@@ -59,7 +59,8 @@
   <section class="screen" data-screen="2" hidden>
     <h1 id="repheadline"></h1>
     <div id="zipresult"></div>
-    <button type="button" class="btn primary sharebtn">Share my receipt</button>
+    <button type="button" class="btn primary gosend">Send my vote to my lawmakers</button>
+    <button type="button" class="btn outline sharebtn">Share my receipt</button>
     <button type="button" class="next" id="goparts">
       <b>5 other things are tucked inside this bill</b>
       <span>Keep or cut each one. Takes about a minute.</span>
@@ -88,7 +89,8 @@
   <section class="screen" data-screen="4" hidden>
     <h1>Your receipt is ready</h1>
     <div class="receipt" id="finalreceipt"></div>
-    <button type="button" class="btn primary sharebtn">Share my receipt</button>
+    <button type="button" class="btn primary gosend">Send my vote to my lawmakers</button>
+    <button type="button" class="btn outline sharebtn">Share my receipt</button>
     <form id="signup" class="card">
       <label for="email">Get the next receipt before Congress votes</label>
       <div class="row"><input type="email" id="email" placeholder="you@example.com" required><button type="submit" class="btn primary small">Notify me</button></div>
@@ -112,6 +114,37 @@
       <p>We don't tell you how to vote, and we don't support or oppose any candidate.</p>
     </details>
     <button type="button" class="link" id="restart">Start over</button>
+  </section>
+
+  <!-- Screen 5: send my vote to my lawmakers -->
+  <section class="screen" data-screen="5" hidden>
+    <h1>Send your vote to your lawmakers</h1>
+    <form id="profileform" class="card">
+      <p class="hint">Their offices only answer people who live in their district, so they ask for your name and home address.</p>
+      <div class="row">
+        <div class="field"><label for="pf-first">First name</label><input id="pf-first" autocomplete="given-name" required></div>
+        <div class="field"><label for="pf-last">Last name</label><input id="pf-last" autocomplete="family-name" required></div>
+      </div>
+      <div class="field"><label for="pf-street">Street address</label><input id="pf-street" autocomplete="street-address" required></div>
+      <div class="row">
+        <div class="field grow"><label for="pf-city">City</label><input id="pf-city" autocomplete="address-level2" required></div>
+        <div class="field zipf"><label for="pf-zip">ZIP</label><input id="pf-zip" inputmode="numeric" pattern="\d{5}" maxlength="5" autocomplete="postal-code" required></div>
+      </div>
+      <div class="field"><label for="pf-email">Email</label><input id="pf-email" type="email" autocomplete="email" required></div>
+      <label class="check"><input type="checkbox" id="pf-save" checked> Save on this phone so next time is one tap</label>
+      <p class="fine">Saved only on this phone. We don't send your name or address to our servers.</p>
+      <p class="err" id="pf-err" hidden></p>
+      <button type="submit" class="btn primary">Write my message</button>
+    </form>
+    <div id="sendlist" hidden>
+      <p class="lead" id="sendintro"></p>
+      <div id="recipients" class="stack"></div>
+      <p class="fine" id="profileline"></p>
+      <div class="row">
+        <button type="button" class="link" id="editprofile">Edit my details</button>
+        <button type="button" class="link" id="forgetprofile">Forget my details</button>
+      </div>
+    </div>
   </section>
 
   <canvas id="sharecanvas" width="1080" height="1080" hidden></canvas>

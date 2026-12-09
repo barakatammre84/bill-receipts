@@ -80,8 +80,9 @@ function compareHeadline() {
 // ---------- ZIP lookup ----------
 let members = null;
 let districts = null;
+async function ensureMembers() { members ??= await (await fetch('data/members.json')).json(); }
 async function lookup(z) {
-  members ??= await (await fetch('data/members.json')).json();
+  await ensureMembers();
   const res = await fetch(`data/zip-${z.slice(0, 3)}.json`);
   const table = res.ok ? await res.json() : {};
   return table[z] || null;
@@ -146,6 +147,109 @@ $('#partvote').addEventListener('click', (e) => {
 });
 $('#skippart').addEventListener('click', () => answerPart(null));
 
+// ---------- Send my vote to my lawmakers ----------
+// The profile stays in this browser only (localStorage); nothing personal is sent to our server.
+let profile = JSON.parse(localStorage.getItem('profile') || 'null');
+let editingProfile = false;
+const PF = ['first', 'last', 'street', 'city', 'zip', 'email'];
+
+function partsSentence() {
+  const keep = R.riders.filter((r) => myVotes[r.id] === 'yea').map((r) => r.short_title);
+  const cut = R.riders.filter((r) => myVotes[r.id] === 'nay').map((r) => r.short_title);
+  const out = [];
+  if (keep.length) out.push(`Of the other parts in this bill, I support: ${keep.join('; ')}.`);
+  if (cut.length) out.push(`I would cut: ${cut.join('; ')}.`);
+  return out.join(' ');
+}
+function messageFor(m, chamber) {
+  const v = myVotes.bill || 'unsure';
+  const title = chamber === 'house' ? 'Representative' : 'Senator';
+  const last = m.n.split(' ').slice(-1)[0];
+  const billNo = R.official_name.match(/H\.R\. \d+/)?.[0];
+  const bill = `the stopgap funding bill${billNo ? ` (${billNo})` : ''} that keeps the government open until March 19`;
+  const lines = [`Dear ${title} ${last},`, ''];
+  lines.push(`I'm your constituent in ${profile.city}, ${profile.zip}. I'm writing about ${bill}.`, '');
+  if (chamber === 'house' && (m.v === 'Yea' || m.v === 'Nay')) {
+    const theirs = m.v === 'Yea' ? 'yes' : 'no';
+    if (v === 'unsure') lines.push(`You voted ${theirs}. I'm still deciding, and I'd like to hear your reasons.`);
+    else if ((v === 'yea') === (m.v === 'Yea')) lines.push(`I would have voted ${WORD[v].toLowerCase()}, and you voted ${theirs}. Thank you.`);
+    else lines.push(`I would have voted ${WORD[v].toLowerCase()}, but you voted ${theirs}. I'd like to understand why.`);
+  } else if (chamber === 'senate') {
+    if (v === 'unsure') lines.push(`The Senate hasn't voted yet. I'm still deciding, and I'd like to know how you plan to vote and why.`);
+    else lines.push(`The Senate hasn't voted yet. I urge you to vote ${WORD[v].toLowerCase()}.`);
+  } else {
+    lines.push(v === 'unsure' ? `I'm still deciding on it, and I'd like to hear your view.` : `I would have voted ${WORD[v].toLowerCase()}.`);
+  }
+  const parts = partsSentence(); if (parts) lines.push('', parts);
+  lines.push('', 'Sincerely,', `${profile.first} ${profile.last}`, profile.street, `${profile.city} ${profile.zip}`, profile.email);
+  return lines.join('\n');
+}
+function fillProfileForm() {
+  PF.forEach((k) => { $('#pf-' + k).value = profile?.[k] || (k === 'zip' ? zip : ''); });
+}
+async function renderSend() {
+  await ensureMembers();
+  const showForm = !profile || editingProfile;
+  $('#profileform').hidden = !showForm;
+  $('#sendlist').hidden = showForm;
+  if (showForm) { fillProfileForm(); return; }
+  if (!districts || zip !== profile.zip) {
+    districts = await lookup(profile.zip);
+    if (districts) { zip = profile.zip; localStorage.setItem('zip', zip); }
+  }
+  if (!districts) {
+    editingProfile = true; await renderSend();
+    $('#pf-err').textContent = `We couldn't find ZIP ${profile.zip}. Try your home ZIP code.`; $('#pf-err').hidden = false;
+    return;
+  }
+  const list = [
+    ...houseMembers().filter(({ m }) => m.b).map(({ m, where }) => ({ m, chamber: 'house', role: `House, ${where}` })),
+    ...[...new Set(districts.map((d) => d.split('-')[0]))].flatMap((st) => (members.senate[st] || []).map((m) => ({ m, chamber: 'senate', role: `Senate, ${st}` }))),
+  ];
+  $('#sendintro').textContent = districts.length > 1
+    ? 'Your ZIP code has more than one House member. Send to the one for your street address, plus your senators.'
+    : 'Tap a button to copy your message and open their official contact page. Paste it there and press send.';
+  $('#recipients').innerHTML = list.map(({ m, role }, i) => `
+    <div class="recip" data-i="${i}">
+      <div class="who"><div><b>${esc(m.n)} (${esc(m.p)})</b><small>${esc(role)}</small></div></div>
+      <details><summary>See or edit the message</summary><textarea aria-label="Message to ${esc(m.n)}"></textarea></details>
+      <button type="button" class="btn primary copyopen">Copy and open their page</button>
+      ${m.ph ? `<a class="btn outline callbtn" href="tel:+1${esc(m.ph.replace(/\D/g, ''))}">Call ${esc(m.ph)}</a>` : ''}
+      <p class="done" hidden></p>
+    </div>`).join('');
+  $$('#recipients .recip').forEach((el) => {
+    const { m, chamber } = list[Number(el.dataset.i)];
+    $('textarea', el).value = messageFor(m, chamber);
+    $('.copyopen', el).addEventListener('click', async () => {
+      const text = $('textarea', el).value;
+      let copied = false;
+      try { await navigator.clipboard.writeText(text); copied = true; } catch { /* clipboard blocked */ }
+      const done = $('.done', el); done.hidden = false;
+      done.textContent = copied
+        ? (m.cf ? 'Copied. Paste it into the message box on their page.' : 'Copied. On their website, tap Contact, then paste it into the message box.')
+        : 'Your browser blocked copying. Open "See or edit the message" and copy it by hand.';
+      if (!copied) $('details', el).open = true;
+      track('send_copy_open');
+      window.open(m.cf || m.url, '_blank', 'noopener');
+    });
+    $('.callbtn', el)?.addEventListener('click', () => track('send_call'));
+  });
+  $('#profileline').textContent = `Sending as ${profile.first} ${profile.last}, ${profile.city} ${profile.zip}.`;
+}
+$('#profileform').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const p = {}; PF.forEach((k) => { p[k] = $('#pf-' + k).value.trim(); });
+  if (!/^\d{5}$/.test(p.zip)) { $('#pf-err').textContent = 'Please enter a 5-digit ZIP code.'; $('#pf-err').hidden = false; return; }
+  $('#pf-err').hidden = true;
+  profile = p; editingProfile = false;
+  if ($('#pf-save').checked) localStorage.setItem('profile', JSON.stringify(p));
+  else localStorage.setItem('profile', 'null');
+  renderSend();
+});
+$('#editprofile').addEventListener('click', () => { editingProfile = true; renderSend(); });
+$('#forgetprofile').addEventListener('click', () => { localStorage.setItem('profile', 'null'); profile = null; renderSend(); });
+$$('.gosend').forEach((b) => b.addEventListener('click', () => show(5)));
+
 // ---------- Draw the current screen ----------
 function render() {
   if (screen === 1) {
@@ -165,6 +269,7 @@ function render() {
     $('#parttext').textContent = r.short_text;
     $('#partsrc').href = r.src; $('#partsrc').textContent = srcLabel(r);
   }
+  if (screen === 5) renderSend();
   if (screen === 4) {
     const answered = R.riders.filter((r) => myVotes[r.id] === 'yea' || myVotes[r.id] === 'nay');
     const kept = answered.filter((r) => myVotes[r.id] === 'yea').length;
