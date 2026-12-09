@@ -4,45 +4,8 @@
 import { parseXml } from "../lib/xml";
 import { arr, houseDate, normalizeBillRef, senateDate, text, toInt } from "../lib/util";
 
-export interface MemberVote {
-  memberId: string; // bioguide for House; LIS id for Senate (mapped to bioguide later)
-  position: string;
-  name: string;
-  party: string;
-  state: string;
-}
-
-export interface RollCall {
-  voteId: string;
-  chamber: "house" | "senate";
-  congress: number;
-  session: number;
-  rollNumber: number;
-  voteDate: string | null;
-  question: string;
-  voteType: string;
-  result: string;
-  description: string;
-  billId: string | null;
-  yea: number | null;
-  nay: number | null;
-  present: number | null;
-  notVoting: number | null;
-  sourceUrl: string;
-  members: MemberVote[];
-}
-
-export function houseRollUrl(year: number, roll: number): string {
-  return `https://clerk.house.gov/evs/${year}/roll${String(roll).padStart(3, "0")}.xml`;
-}
-
-export function senateVoteUrl(congress: number, session: number, n: number): string {
-  return `https://www.senate.gov/legislative/LIS/roll_call_votes/vote${congress}${session}/vote_${congress}_${session}_${String(n).padStart(5, "0")}.xml`;
-}
-
-export function senateMenuUrl(congress: number, session: number): string {
-  return `https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_${congress}_${session}.xml`;
-}
+export { houseRollUrl, senateMenuUrl, senateVoteUrl, type MemberVote, type RollCall } from "./vote-shared";
+import type { MemberVote, RollCall } from "./vote-shared";
 
 /** Returns null if the file is not a real roll call (the Clerk answers missing rolls with an error page). */
 export function parseHouseRoll(xml: string, year: number, sourceUrl: string): RollCall | null {

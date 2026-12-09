@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>This week in Congress | Bill Receipt</title>
+<meta name="description" content="The bills the House is taking up this week, in plain words, and how your own lawmakers voted. Every fact links to the official source.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A3161">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="week.css">
+</head>
+<body>
+<div class="banner">Private test version. Not public yet.</div>
+<header class="top">
+  <a class="logo" href="./" style="text-decoration:none">Bill <b>Receipt</b></a>
+</header>
+
+<main class="screen">
+  <div>
+    <p class="kicker" id="weeklabel">This week in Congress</p>
+    <h1>What Congress is voting on this week</h1>
+  </div>
+  <p class="lead">Straight from the House's own schedule and vote records. Updated automatically through the day.</p>
+
+  <form id="zipform" class="card" autocomplete="postal-code">
+    <label for="zip">See how <i>your</i> lawmakers voted</label>
+    <div class="row">
+      <input id="zip" inputmode="numeric" pattern="\d{5}" maxlength="5" placeholder="Your ZIP code" required>
+      <button type="submit" class="btn primary small">Show</button>
+    </div>
+    <p class="err" id="ziperr" hidden></p>
+    <p class="fine" id="ziphint">Your ZIP code stays on this device.</p>
+  </form>
+  <div id="mine" hidden></div>
+
+  <div id="status" class="card" hidden></div>
+  <div id="bills" class="stack"></div>
+
+  <details class="more" id="othersbox" hidden>
+    <summary id="otherstitle">Other votes this week</summary>
+    <div id="others"></div>
+  </details>
+
+  <a class="next" href="./">
+    <b>The December stopgap: would you have voted for it?</b>
+    <span>Our first full bill receipt. Takes 15 seconds.</span>
+  </a>
+
+  <details class="more">
+    <summary>Where this comes from</summary>
+    <p>The week's plan comes from the House Majority Leader's floor schedule at docs.house.gov. Votes come from the House Clerk (clerk.house.gov) and the Senate (senate.gov). Bill titles, status and the nonpartisan summaries come from Congress.gov, run by the Library of Congress. Members of Congress come from the public unitedstates/congress-legislators project.</p>
+    <p>Bills on the schedule may not come up, and bills can be added during the week. A "voice vote" has no list of who voted how, so it won't show here.</p>
+    <p>Bill Receipt is independent and nonpartisan. We don't tell you how to vote, and we don't support or oppose any candidate.</p>
+  </details>
+</main>
+<script src="week.js" type="module"></script>
+</body>
+</html>

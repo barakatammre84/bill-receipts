@@ -1,6 +1,6 @@
 // Read-only JSON API. The future app (web + mobile) will read from these.
 import type { DB } from "./db/store";
-import { mondayOf } from "./sources/floor";
+import { mondayOf } from "./sources/floor-shared";
 
 const JSON_HEADERS = {
   "Content-Type": "application/json; charset=utf-8",
@@ -216,7 +216,7 @@ export async function weekFeed(db: DB, url: URL, now = new Date()) {
     .prepare(
       `SELECT f.legis_num, f.bill_id, f.title AS schedule_title, f.category, f.doc_url, f.added_at, f.source_url,
               b.title AS official_title, b.status, b.latest_action_date, b.latest_action_text, b.crs_summary, b.congress_gov_url,
-              b.sponsor_name, b.policy_area,
+              b.sponsor_name, b.policy_area, b.crs_summary_version,
               (SELECT json_group_array(json_object('flag', fl.flag, 'label', fl.label, 'explanation', fl.explanation))
                  FROM bill_flags fl WHERE fl.bill_id = f.bill_id) AS flags_json
        FROM floor_items f LEFT JOIN bills b ON b.bill_id = f.bill_id
@@ -249,7 +249,8 @@ export async function weekFeed(db: DB, url: URL, now = new Date()) {
       status: i.status ?? null,
       latest_action: i.latest_action_text ? { date: i.latest_action_date, text: i.latest_action_text } : null,
       summary: shorten(i.crs_summary),
-      summary_source: i.crs_summary ? "Congressional Research Service (nonpartisan), via GovInfo" : null,
+      summary_source: i.crs_summary ? "Congressional Research Service (nonpartisan)" : null,
+      summary_version: i.crs_summary_version ?? null,
       sponsor: i.sponsor_name ?? null,
       topic: i.policy_area ?? null,
       flags: (i.flags ?? []).filter((f: any) => f && f.flag),

@@ -5,9 +5,9 @@ import type { DB } from "../db/store";
 import * as store from "../db/store";
 import type { Fetcher } from "../lib/http";
 import { congressForDate } from "../lib/util";
-import { houseRollUrl, senateMenuUrl, senateVoteUrl } from "../sources/votes";
-import { addDays, floorScheduleUrl, mondayOf } from "../sources/floor";
-import type { JobResult } from "../jobs";
+import { houseRollUrl, senateMenuUrl, senateVoteUrl } from "../sources/vote-shared";
+import { addDays, floorScheduleUrl, mondayOf } from "../sources/floor-shared";
+import type { JobResult } from "../lib/run";
 import { LEGISLATORS_CSV_URL, parseFloorScheduleLite, parseHouseRollLite, parseLegislatorsCsv, parseSenateMenuLite, parseSenateVoteLite } from "./parse";
 import { fetchBillBasics, type KeyedFetcher } from "./congress";
 

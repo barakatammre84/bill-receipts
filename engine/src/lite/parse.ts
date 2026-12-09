@@ -2,8 +2,8 @@
 // A general XML library needs about 12 ms for one House vote; these read only the parts we use
 // and take well under 1 ms. Tests check that they give exactly the same answers as the full parsers.
 import { houseDate, normalizeBillRef, senateDate, toInt } from "../lib/util";
-import type { MemberVote, RollCall } from "../sources/votes";
-import type { FloorItem, FloorWeek } from "../sources/floor";
+import type { MemberVote, RollCall } from "../sources/vote-shared";
+import type { FloorItem, FloorWeek } from "../sources/floor-shared";
 import type { Legislator } from "../sources/legislators";
 
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };

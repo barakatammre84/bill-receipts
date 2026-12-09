@@ -4,7 +4,7 @@ import type { DB } from "../db/store";
 import { countRows } from "../db/store";
 import { ensureSchema } from "../db/schema";
 import { makeFetcher } from "../lib/http";
-import { runLogged } from "../jobs";
+import { runLogged } from "../lib/run";
 import { handleApi } from "../api";
 import { makeCongressFetcher } from "./congress";
 import { syncBillDetailsLite, syncFloorScheduleLite, syncHouseVotesLite, syncLegislatorsLite, syncSenateVotesLite } from "./jobs";
@@ -30,7 +30,10 @@ export async function runEngineJob(name: string, env: EngineEnv) {
   await ensureSchema(db);
   const get = makeFetcher();
   // Until members are loaded, Senate votes can't be matched to people, so load them first.
-  if (name !== "legislators" && (await countRows(db, "legislators")) === 0) name = "legislators";
+  if (name !== "legislators" && (await countRows(db, "legislators")) === 0) {
+    console.log(`${name}: loading members of Congress first`);
+    name = "legislators";
+  }
   switch (name) {
     case "legislators":
       return runLogged(db, name, () => syncLegislatorsLite(db, get));

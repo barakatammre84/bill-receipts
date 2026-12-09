@@ -11,6 +11,8 @@ This folder (`engine/`) holds the **data engine**, the part that runs behind the
 
 > Bill Receipts is an independent, nonpartisan project. It is not affiliated with or endorsed by the U.S. Congress or any government agency.
 
+> **Running today (free plan):** a slimmed-down version of this engine runs inside the main `bill-receipts` Worker, with no extra setup. It loads the House schedule, every House and Senate vote, members, and Congress.gov details for the bills people see. Code: `src/lite/`. Schedule: the main `wrangler.jsonc`. The full engine described below (every bill, receipts flags) needs the Workers Paid plan.
+
 ---
 
 ## Where the data comes from

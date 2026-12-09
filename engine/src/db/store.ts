@@ -2,9 +2,9 @@
 // Works with Cloudflare D1 in production and with a local SQLite adapter in tests.
 import type { ParsedBill } from "../sources/billstatus";
 import type { Flag } from "../analysis/flags";
-import type { RollCall } from "../sources/votes";
+import type { RollCall } from "../sources/vote-shared";
 import type { Legislator } from "../sources/legislators";
-import type { FloorWeek } from "../sources/floor";
+import type { FloorWeek } from "../sources/floor-shared";
 import type { BillBasics } from "../lite/congress";
 import { nowIso } from "../lib/util";
 
