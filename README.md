@@ -1,6 +1,10 @@
 # Bill Receipts prototype
 
-A no-login "bill receipt" page for the December 2026 stopgap spending bill: plain-language summary, Yea/Nay/Unsure votes on the bill and 5 of its parts, ZIP-code lookup of how your lawmakers voted, a shareable receipt image, email signup and a "Civic Pro" pre-order button.
+A no-login "bill receipt" page for the December 2026 stopgap spending bill, built as one step per phone screen: (1) a plain question with Yes / No / Not sure, (2) your vote next to the House result plus a ZIP-code box, (3) how your representative and senators voted, with a Share button, (4) the 5 parts inside the bill, one card at a time (Keep it / Cut it / Skip), (5) your finished receipt, email signup and a "Civic Pro" $4.99 interest button. The phone back button moves between steps. Colors are red, white and navy; Yes and No are never shown in party colors.
+
+The plain-language question, summary and short part texts live in public/data/receipt.json (question, summary, yes_label, house, senate_status, riders[].short_title/short_text). The page can be added to a phone home screen (public/manifest.webmanifest, public/icons/).
+
+Drop-off tracking: the page logs events screen_0 to screen_4 in the events table, so you can count how many visitors reach each step. Votes are still stored as yea/nay/unsure.
 
 Runs on Cloudflare Workers (static files + a small API) with a Cloudflare D1 database. Both fit in Cloudflare's free tier at test-scale traffic.
 

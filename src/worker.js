@@ -1,7 +1,8 @@
 const ITEMS = new Set(['bill', 'milcon-va', 'leg-branch', 'va-nics', 'health', 'organ']);
 const BILLS = new Set(['hr1520-cr-dec2026']);
 const CHOICES = new Set(['yea', 'nay', 'unsure']);
-const EVENTS = new Set(['share', 'preorder_click', 'zip_lookup']);
+// screen_0..screen_4 count how many visitors reach each step, to see where people drop off.
+const EVENTS = new Set(['share', 'preorder_click', 'zip_lookup', 'screen_0', 'screen_1', 'screen_2', 'screen_3', 'screen_4']);
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });

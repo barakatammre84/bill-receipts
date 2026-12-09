@@ -2,28 +2,122 @@
   "id": "hr1520-cr-dec2026",
   "title": "The December stopgap",
   "subtitle": "Keeps the government open until March 19, 2027",
+  "question": "Should the government stay open until March 19?",
+  "summary": "Its money runs out this Friday, Dec 11. This bill keeps most of it running at today's budget for three more months, so there's no shutdown.",
+  "yes_label": "Yes, keep it open",
+  "house": {
+    "result": "Passed",
+    "yes": 344,
+    "no": 74,
+    "date": "Dec 9"
+  },
+  "senate_status": "Not voted yet",
   "official_name": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 (House amendment to H.R. 1520, via H.Res. 1689)",
   "status": [
-    {"label": "House", "value": "Passed 344 to 74 on Dec 9, 2026", "src": "https://clerk.house.gov/evs/2026/roll343.xml", "checked": true},
-    {"label": "Senate", "value": "Has not voted yet (as of Dec 9)", "src": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/", "checked": false},
-    {"label": "Deadline", "value": "Current funding runs out Dec 11, 2026", "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf", "checked": true}
+    {
+      "label": "House",
+      "value": "Passed 344 to 74 on Dec 9, 2026",
+      "src": "https://clerk.house.gov/evs/2026/roll343.xml",
+      "checked": true
+    },
+    {
+      "label": "Senate",
+      "value": "Has not voted yet (as of Dec 9)",
+      "src": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/",
+      "checked": false
+    },
+    {
+      "label": "Deadline",
+      "value": "Current funding runs out Dec 11, 2026",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf",
+      "checked": true
+    }
   ],
   "bullets": [
-    {"text": "Keeps most of the federal government running at today's funding levels until March 19, 2027, so there is no shutdown this week.", "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf", "where": "Division A, Sec. 101 (bill text p. 4)", "checked": true},
-    {"text": "Settles the full 2027 budget for two areas now instead of in March: veterans and military bases, and Congress's own offices.", "src": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year", "where": "Divisions B and C", "checked": false},
-    {"text": "Extends dozens of expiring programs for a few more months, including community health centers, Medicare payment rules, highway programs and farm bill programs.", "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf", "where": "Divisions D, E and F", "checked": false}
+    {
+      "text": "Keeps most of the federal government running at today's funding levels until March 19, 2027, so there is no shutdown this week.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf",
+      "where": "Division A, Sec. 101 (bill text p. 4)",
+      "checked": true
+    },
+    {
+      "text": "Settles the full 2027 budget for two areas now instead of in March: veterans and military bases, and Congress's own offices.",
+      "src": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year",
+      "where": "Divisions B and C",
+      "checked": false
+    },
+    {
+      "text": "Extends dozens of expiring programs for a few more months, including community health centers, Medicare payment rules, highway programs and farm bill programs.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+      "where": "Divisions D, E and F",
+      "checked": false
+    }
   ],
   "process": [
-    {"text": "Text released Dec 8, House vote Dec 9", "src": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year"},
-    {"text": "Fast-track vote that needed two-thirds of the House (the 72-hour reading rule does not apply to this kind of vote)", "src": "https://clerk.house.gov/evs/2026/roll343.xml"},
-    {"text": "Recorded roll call vote #343, so every member's vote is public", "src": "https://clerk.house.gov/evs/2026/roll343.xml"}
+    {
+      "text": "Text released Dec 8, House vote Dec 9",
+      "src": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year"
+    },
+    {
+      "text": "Fast-track vote that needed two-thirds of the House (the 72-hour reading rule does not apply to this kind of vote)",
+      "src": "https://clerk.house.gov/evs/2026/roll343.xml"
+    },
+    {
+      "text": "Recorded roll call vote #343, so every member's vote is public",
+      "src": "https://clerk.house.gov/evs/2026/roll343.xml"
+    }
   ],
   "riders": [
-    {"id": "milcon-va", "title": "A full-year budget for veterans and military bases", "text": "$173.2 billion for 2027, including $123.4 billion for veterans' medical care and $2.2 billion for military family housing.", "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/final-fy27-milcon-va-cr-summary.pdf", "where": "Division C, committee summary", "checked": false},
-    {"id": "leg-branch", "title": "Congress's own budget for the year", "text": "$8.3 billion for Congress and its agencies, including $1.08 billion for House members' office budgets and $720 million for Capitol Police salaries. Office money members don't spend goes to paying down the debt.", "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf", "where": "Division B (bill text p. 24 and pp. 34-35); total from committee summary", "checked": true},
-    {"id": "va-nics", "title": "Veterans' gun background-check records", "text": "Stops the VA from sending a veteran's information to the FBI gun background-check system unless a judge agrees.", "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/final-fy27-milcon-va-cr-summary.pdf", "where": "Division C, committee summary", "checked": false},
-    {"id": "health", "title": "Health program extensions", "text": "Keeps community health centers and diabetes programs funded through March 31, 2027, gives doctors a small Medicare pay increase for that period, and extends a 2% Medicare spending cut by one month.", "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf", "where": "Division D, Secs. 101-102, 304, 308", "checked": false},
-    {"id": "organ", "title": "No organ transplant denials because of disability", "text": "Bars hospitals and the national transplant network from refusing someone a transplant or a spot on the waitlist solely because they have a disability.", "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf", "where": "Division G, Secs. 103-104", "checked": false}
+    {
+      "id": "milcon-va",
+      "title": "A full-year budget for veterans and military bases",
+      "text": "$173.2 billion for 2027, including $123.4 billion for veterans' medical care and $2.2 billion for military family housing.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/final-fy27-milcon-va-cr-summary.pdf",
+      "where": "Division C, committee summary",
+      "checked": false,
+      "short_title": "Veterans and military bases",
+      "short_text": "Sets the full budget for the year: $173 billion, including $123 billion for veterans' medical care."
+    },
+    {
+      "id": "leg-branch",
+      "title": "Congress's own budget for the year",
+      "text": "$8.3 billion for Congress and its agencies, including $1.08 billion for House members' office budgets and $720 million for Capitol Police salaries. Office money members don't spend goes to paying down the debt.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf",
+      "where": "Division B (bill text p. 24 and pp. 34-35); total from committee summary",
+      "checked": true,
+      "short_title": "Congress's own budget",
+      "short_text": "$8.3 billion for Congress this year, including $1.08 billion for House members' offices."
+    },
+    {
+      "id": "va-nics",
+      "title": "Veterans' gun background-check records",
+      "text": "Stops the VA from sending a veteran's information to the FBI gun background-check system unless a judge agrees.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/final-fy27-milcon-va-cr-summary.pdf",
+      "where": "Division C, committee summary",
+      "checked": false,
+      "short_title": "Veterans' gun background checks",
+      "short_text": "The VA can't send a veteran's name to the gun background-check system unless a judge agrees."
+    },
+    {
+      "id": "health",
+      "title": "Health program extensions",
+      "text": "Keeps community health centers and diabetes programs funded through March 31, 2027, gives doctors a small Medicare pay increase for that period, and extends a 2% Medicare spending cut by one month.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+      "where": "Division D, Secs. 101-102, 304, 308",
+      "checked": false,
+      "short_title": "Health programs",
+      "short_text": "Keeps community health centers funded through March 31 and gives doctors a small Medicare raise."
+    },
+    {
+      "id": "organ",
+      "title": "No organ transplant denials because of disability",
+      "text": "Bars hospitals and the national transplant network from refusing someone a transplant or a spot on the waitlist solely because they have a disability.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+      "where": "Division G, Secs. 103-104",
+      "checked": false,
+      "short_title": "Organ transplants and disability",
+      "short_text": "Hospitals can't refuse someone a transplant just because they have a disability."
+    }
   ],
   "money": "Lobbying reports for October to December are due Jan 20, 2027. We will add who lobbied on this bill, with links to each filing, after they are published.",
   "house_vote_src": "https://clerk.house.gov/evs/2026/roll343.xml",
