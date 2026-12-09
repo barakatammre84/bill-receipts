@@ -1,0 +1,29 @@
+# Bill Receipts prototype
+
+A no-login "bill receipt" page for the December 2026 stopgap spending bill: plain-language summary, Yea/Nay/Unsure votes on the bill and 5 of its parts, ZIP-code lookup of how your lawmakers voted, a shareable receipt image, email signup and a "Civic Pro" pre-order button.
+
+Runs on Cloudflare Workers (static files + a small API) with a Cloudflare D1 database. Both fit in Cloudflare's free tier at test-scale traffic.
+
+## Run it on a computer
+    npm install
+    npx wrangler d1 execute bill-receipts --local --file schema.sql
+    npx wrangler dev
+
+## Where the data comes from
+- House vote: House Clerk roll call 343, Dec 9, 2026 (https://clerk.house.gov/evs/2026/roll343.xml). Totals 344 Yea / 74 Nay / 14 Not Voting match the Clerk exactly.
+- Members: unitedstates/congress-legislators (public domain), legislators-current.yaml.
+- ZIP to district: OpenSourceActivismTech/us-zipcodes-congress zccd.csv, built from Census 2020 blocks with 119th Congress districts (the districts in force for this vote).
+- Bill content: public/data/receipt.json. Each line has a source link and a `checked` flag.
+
+## Still to hand-check before anyone outside sees it
+Lines marked `"checked": false` come from the House Appropriations Committee summaries, not yet compared to the bill text:
+- MilCon-VA totals ($173.2B, $123.4B VA medical care, $2.2B family housing)
+- Legislative Branch total ($8.332B) and "unspent office money goes to debt reduction"
+- VA gun background-check (NICS) provision
+- Health extenders (Div. D Secs. 101-102, 304, 308)
+- Organ transplant disability provision (Div. G)
+- Senate status ("has not voted yet") must be updated as soon as the Senate acts.
+- CA-34 (Jimmy Gomez) is in the member list but not on roll call 343; confirm why before showing "Not on this roll call". FL-20 and TX-23 show as vacant.
+
+## Privacy
+Votes are anonymous: a random id kept in the visitor's browser, plus only the first 3 digits of a ZIP code if given. Emails are stored only for the "next receipt" signup.

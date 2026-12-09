@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bill Receipt: The December stopgap</title>
+<meta name="description" content="A 15-second plain-language receipt for the December 2026 stopgap funding bill. Vote on it, see how your lawmakers voted, and share.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%231d4ed8%22/%3E%3Cpath d=%22M9 8h14v16l-3-2-2 2-2-2-2 2-2-2-3 2z%22 fill=%22%23fff%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="banner">Private test version. Not public yet.</div>
+<header class="top"><span class="logo">Bill<b>Receipt</b></span></header>
+
+<main>
+  <article class="receipt" id="receipt">
+    <p class="kicker">Bill receipt · as of <span id="asof"></span></p>
+    <h1 id="title"></h1>
+    <p class="sub" id="subtitle"></p>
+    <dl class="status" id="status"></dl>
+    <div class="tear"></div>
+    <h2>What it does</h2>
+    <ol class="bullets" id="bullets"></ol>
+    <details class="official"><summary>Official name</summary><p id="official"></p></details>
+  </article>
+
+  <section class="card vote-main">
+    <h2>Your vote on the whole bill</h2>
+    <p class="hint">No sign-up. You can change your vote any time.</p>
+    <div class="vote" data-item="bill"></div>
+    <div class="tally" data-tally="bill"></div>
+  </section>
+
+  <section>
+    <h2 class="section-h">Vote on the parts inside it</h2>
+    <p class="hint">Big bills carry extra pieces, often called riders. Tell us which parts you'd keep.</p>
+    <div id="riders"></div>
+  </section>
+
+  <section class="card" id="lawmakers">
+    <h2>How did your lawmakers vote?</h2>
+    <form id="zipform" autocomplete="postal-code">
+      <label for="zip">Your ZIP code</label>
+      <div class="row"><input id="zip" inputmode="numeric" pattern="\d{5}" maxlength="5" placeholder="e.g. 10001" required><button type="submit">Look up</button></div>
+    </form>
+    <div id="zipresult"></div>
+    <p class="fine">House votes from <a id="clerklink" target="_blank" rel="noopener">House Clerk roll call 343</a>. ZIP codes are matched to districts with Census data, so a ZIP that crosses district lines shows every possible member.</p>
+  </section>
+
+  <section class="card share">
+    <h2>Share your receipt</h2>
+    <p class="hint">Makes an image of your vote next to Congress's vote, with the source printed on it.</p>
+    <button id="sharebtn" class="primary" disabled>Vote first to make your image</button>
+    <canvas id="sharecanvas" width="1080" height="1080" hidden></canvas>
+    <img id="shareimg" alt="Your bill receipt image" hidden>
+  </section>
+
+  <section class="card">
+    <h2>How this vote happened</h2>
+    <ul class="process" id="process"></ul>
+  </section>
+
+  <section class="card muted">
+    <h2>Follow the money</h2>
+    <p id="money"></p>
+  </section>
+
+  <section class="card">
+    <h2>Get the next receipt</h2>
+    <p class="hint">One email when the next big bill is headed for a vote. Nothing else.</p>
+    <form id="signup" class="row"><input type="email" id="email" placeholder="you@example.com" required><button type="submit">Notify me</button></form>
+    <p id="signupmsg" class="ok" hidden></p>
+    <div class="pro">
+      <p><b>Civic Pro</b>, $4.99 a month: alerts when your lawmakers vote, and a running scorecard of how often they vote your way.</p>
+      <button id="preorder">I'd pay for this</button>
+      <p id="preordermsg" class="ok" hidden>Thanks. It's not available yet. Leave your email above and you'll be first to hear.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>How we check:</b> every line links to its government source. A <span class="badge ok">✓ checked</span> line has been compared to the bill text itself. A <span class="badge pending">summary</span> line comes from the official committee summary and is still being checked against the bill text.</p>
+    <p>We don't tell you how to vote and we don't support or oppose any candidate.</p>
+  </footer>
+</main>
+<script src="app.js" type="module"></script>
+</body>
+</html>

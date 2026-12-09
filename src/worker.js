@@ -1,0 +1,65 @@
+const ITEMS = new Set(['bill', 'milcon-va', 'leg-branch', 'va-nics', 'health', 'organ']);
+const BILLS = new Set(['hr1520-cr-dec2026']);
+const CHOICES = new Set(['yea', 'nay', 'unsure']);
+const EVENTS = new Set(['share', 'preorder_click', 'zip_lookup']);
+
+const json = (data, status = 200) =>
+  new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
+
+async function body(req) {
+  try { return await req.json(); } catch { return null; }
+}
+const validSid = (s) => typeof s === 'string' && /^[a-z0-9-]{16,64}$/i.test(s);
+
+async function tally(env, bill) {
+  const { results } = await env.DB.prepare(
+    'SELECT item, choice, COUNT(*) AS n FROM votes WHERE bill = ? GROUP BY item, choice'
+  ).bind(bill).all();
+  const out = {};
+  for (const r of results) (out[r.item] ??= { yea: 0, nay: 0, unsure: 0 })[r.choice] = r.n;
+  return out;
+}
+
+export default {
+  async fetch(req, env) {
+    const url = new URL(req.url);
+    const p = url.pathname;
+
+    if (p === '/api/tally' && req.method === 'GET') {
+      const bill = url.searchParams.get('bill');
+      if (!BILLS.has(bill)) return json({ error: 'unknown bill' }, 400);
+      return json(await tally(env, bill));
+    }
+
+    if (p === '/api/vote' && req.method === 'POST') {
+      const b = await body(req);
+      if (!b || !BILLS.has(b.bill) || !ITEMS.has(b.item) || !CHOICES.has(b.choice) || !validSid(b.sid))
+        return json({ error: 'bad request' }, 400);
+      const zip3 = typeof b.zip === 'string' && /^\d{5}$/.test(b.zip) ? b.zip.slice(0, 3) : null;
+      await env.DB.prepare(
+        `INSERT INTO votes (bill, item, sid, choice, zip3) VALUES (?, ?, ?, ?, ?)
+         ON CONFLICT (bill, item, sid) DO UPDATE SET choice = excluded.choice, zip3 = COALESCE(excluded.zip3, votes.zip3)`
+      ).bind(b.bill, b.item, b.sid, b.choice, zip3).run();
+      return json(await tally(env, b.bill));
+    }
+
+    if (p === '/api/signup' && req.method === 'POST') {
+      const b = await body(req);
+      const email = typeof b?.email === 'string' ? b.email.trim().toLowerCase() : '';
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 200) return json({ error: 'bad email' }, 400);
+      await env.DB.prepare('INSERT OR IGNORE INTO signups (email) VALUES (?)').bind(email).run();
+      return json({ ok: true });
+    }
+
+    if (p === '/api/event' && req.method === 'POST') {
+      const b = await body(req);
+      if (!b || !EVENTS.has(b.name)) return json({ error: 'bad request' }, 400);
+      await env.DB.prepare('INSERT INTO events (name, bill, sid) VALUES (?, ?, ?)')
+        .bind(b.name, BILLS.has(b.bill) ? b.bill : null, validSid(b.sid) ? b.sid : null).run();
+      return json({ ok: true });
+    }
+
+    if (p.startsWith('/api/')) return json({ error: 'not found' }, 404);
+    return env.ASSETS.fetch(req);
+  },
+};
