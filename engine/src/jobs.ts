@@ -7,6 +7,7 @@ import { LEGISLATORS_HISTORICAL_URL, LEGISLATORS_URL, parseLegislators } from ".
 import { houseRollUrl, parseHouseRoll, parseSenateMenu, parseSenateVote, senateMenuUrl, senateVoteUrl } from "./sources/votes";
 import { parseBillStatus } from "./sources/billstatus";
 import { computeFlags } from "./analysis/flags";
+import { addDays, billStatusUrlForId, floorScheduleUrl, mondayOf, parseFloorSchedule } from "./sources/floor";
 
 export interface JobOptions {
   housePerRun: number;
@@ -185,4 +186,33 @@ export async function processBillQueue(db: DB, get: Fetcher, opts: JobOptions): 
   const msg = `${saved} bills saved, ${skipped} unchanged, ${errors.length} errors, ${left} still queued`;
   if (errors.length && saved === 0 && skipped === 0) throw new Error(`${msg}. ${errors.slice(0, 5).join(" | ")}`);
   return { items: saved, message: errors.length ? `${msg}. ${errors.slice(0, 5).join(" | ")}` : msg };
+}
+
+// ---------------------------------------------------------------------------
+// 5. The House's weekly floor schedule (hourly)
+// Saves this week's plan (and next week's, once the House posts it, usually Friday), and moves
+// the bills on it to the front of the download line so their details are ready first.
+export async function syncFloorSchedule(db: DB, get: Fetcher, opts: JobOptions): Promise<JobResult> {
+  const thisWeek = mondayOf(opts.now ?? new Date());
+  const notes: string[] = [];
+  let items = 0;
+  const statuses: number[] = [];
+  for (const week of [thisWeek, addDays(thisWeek, 7)]) {
+    const url = floorScheduleUrl(week);
+    const res = await get(url);
+    statuses.push(res.status);
+    const parsed = res.status === 200 ? parseFloorSchedule(res.body, url) : null;
+    if (!parsed) {
+      notes.push(`${week}: not posted (${res.status})`);
+      continue;
+    }
+    await store.saveFloorWeek(db, parsed);
+    const stale = await store.staleScheduledBills(db, parsed.weekDate, 6);
+    await store.queuePriorityBills(db, stale.map(billStatusUrlForId));
+    items += parsed.items.length;
+    notes.push(`${week}: ${parsed.items.length} items, ${stale.length} bills queued first`);
+  }
+  // "Not posted yet" is normal (a 404, or a recess week). Anything else on both weeks means we were blocked.
+  if (statuses.every((s) => s !== 200 && s !== 404)) throw new Error(`Floor schedule unavailable: ${notes.join("; ")}`);
+  return { items, message: notes.join("; ") };
 }

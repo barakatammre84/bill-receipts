@@ -4,6 +4,7 @@ import type { ParsedBill } from "../sources/billstatus";
 import type { Flag } from "../analysis/flags";
 import type { RollCall } from "../sources/votes";
 import type { Legislator } from "../sources/legislators";
+import type { FloorWeek } from "../sources/floor";
 import { nowIso } from "../lib/util";
 
 /** The small part of the D1 API we use. */
@@ -142,7 +143,7 @@ export async function nextQueuedBills(db: DB, limit: number) {
       `SELECT q.source_xml_url AS url, q.file_modified AS modified, b.file_modified AS have
        FROM bill_queue q LEFT JOIN bills b ON b.source_xml_url = q.source_xml_url
        WHERE q.attempts < 3
-       ORDER BY q.file_modified DESC LIMIT ?`,
+       ORDER BY q.priority DESC, q.file_modified DESC LIMIT ?`,
     )
     .bind(limit)
     .all<{ url: string; modified: string; have: string | null }>();
@@ -193,4 +194,55 @@ export async function saveBill(db: DB, b: ParsedBill, flags: Flag[], fileModifie
     db.prepare("DELETE FROM bill_queue WHERE source_xml_url = ?").bind(b.sourceXmlUrl),
   ];
   await db.batch(stmts);
+}
+
+// ---------- House floor schedule ----------
+/** Replaces everything saved for that week with the latest version of the schedule. */
+export async function saveFloorWeek(db: DB, week: FloorWeek): Promise<void> {
+  const now = nowIso();
+  const rows = JSON.stringify(
+    week.items.map((i) => [i.itemId, i.category, i.categoryOrder, i.itemOrder, i.legisNum, i.billId, i.title, i.docUrl, i.addedAt, i.removedAt]),
+  );
+  await db.batch([
+    db.prepare("DELETE FROM floor_items WHERE week_date = ?").bind(week.weekDate),
+    db
+      .prepare(
+        `INSERT OR REPLACE INTO floor_items (item_id, week_date, category, category_order, item_order, legis_num, bill_id, title,
+           doc_url, added_at, removed_at, source_url, synced_at)
+         SELECT json_extract(value, '$[0]'), ?, json_extract(value, '$[1]'), json_extract(value, '$[2]'), json_extract(value, '$[3]'),
+                json_extract(value, '$[4]'), json_extract(value, '$[5]'), json_extract(value, '$[6]'), json_extract(value, '$[7]'),
+                json_extract(value, '$[8]'), json_extract(value, '$[9]'), ?, ?
+         FROM json_each(?)`,
+      )
+      .bind(week.weekDate, week.sourceUrl, now, rows),
+  ]);
+}
+
+/** Bill IDs on the schedule that we have not saved yet, or saved more than `maxAgeHours` ago. */
+export async function staleScheduledBills(db: DB, weekDate: string, maxAgeHours: number): Promise<string[]> {
+  const cutoff = new Date(Date.now() - maxAgeHours * 3_600_000).toISOString();
+  const { results } = await db
+    .prepare(
+      `SELECT DISTINCT f.bill_id FROM floor_items f LEFT JOIN bills b ON b.bill_id = f.bill_id
+       WHERE f.week_date = ? AND f.bill_id IS NOT NULL AND f.removed_at IS NULL AND (b.bill_id IS NULL OR b.synced_at < ?)`,
+    )
+    .bind(weekDate, cutoff)
+    .all<{ bill_id: string }>();
+  return results.map((r) => r.bill_id);
+}
+
+/** Put files at the front of the download line. */
+export async function queuePriorityBills(db: DB, urls: string[]): Promise<void> {
+  if (!urls.length) return;
+  // A fresh "modified" marker each time means a file that failed earlier (for example, a bill
+  // too new to be published yet) gets tried again on the next schedule check.
+  const marker = "schedule:" + nowIso();
+  await db
+    .prepare(
+      `INSERT INTO bill_queue (source_xml_url, file_modified, queued_at, priority)
+       SELECT value, ?, ?, 1 FROM json_each(?) WHERE true
+       ON CONFLICT(source_xml_url) DO UPDATE SET priority = 1, file_modified = excluded.file_modified, attempts = 0`,
+    )
+    .bind(marker, nowIso(), JSON.stringify(urls))
+    .run();
 }

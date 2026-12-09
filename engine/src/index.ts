@@ -5,8 +5,9 @@
 import type { DB } from "./db/store";
 import { countRows } from "./db/store";
 import { makeFetcher } from "./lib/http";
-import { discoverBills, JobOptions, processBillQueue, runLogged, syncHouseVotes, syncLegislators, syncSenateVotes } from "./jobs";
+import { discoverBills, JobOptions, processBillQueue, runLogged, syncFloorSchedule, syncHouseVotes, syncLegislators, syncSenateVotes } from "./jobs";
 import { handleApi } from "./api";
+import { ensureSchema } from "./db/schema";
 
 export interface Env {
   DB: D1Database;
@@ -23,6 +24,7 @@ const VOTES = "*/15 * * * *";
 const BILLS = "*/5 * * * *";
 const DISCOVER = "17 */3 * * *";
 const DAILY = "41 9 * * *";
+const SCHEDULE = "7 * * * *";
 
 function options(env: Env): JobOptions {
   return {
@@ -46,6 +48,8 @@ export async function runJob(name: string, db: DB, env: Env) {
       return runLogged(db, name, () => discoverBills(db, get, opts));
     case "process_bills":
       return runLogged(db, name, () => processBillQueue(db, get, opts));
+    case "floor_schedule":
+      return runLogged(db, name, () => syncFloorSchedule(db, get, opts));
     default:
       return { ok: false, items: 0, message: `Unknown job "${name}"` };
   }
@@ -55,12 +59,16 @@ export default {
   async scheduled(event: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
     const db = env.DB as unknown as DB;
     const work = async () => {
+      await ensureSchema(db);
       switch (event.cron) {
         case DAILY:
           await runJob("legislators", db, env);
           return;
         case DISCOVER:
           await runJob("discover_bills", db, env);
+          return;
+        case SCHEDULE:
+          await runJob("floor_schedule", db, env);
           return;
         case BILLS:
           await runJob("process_bills", db, env);
@@ -72,6 +80,7 @@ export default {
             .prepare("SELECT COUNT(*) AS n FROM sync_log WHERE job = 'discover_bills' AND ok = 1")
             .first<{ n: number }>();
           if (!discovered?.n) await runJob("discover_bills", db, env);
+          if ((await countRows(db, "floor_items")) === 0) await runJob("floor_schedule", db, env);
           await runJob("house_votes", db, env);
           await runJob("senate_votes", db, env);
           return;
@@ -86,6 +95,7 @@ export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const db = env.DB as unknown as DB;
     const url = new URL(req.url);
+    await ensureSchema(db);
 
     // Manual trigger: POST /admin/run?job=house_votes  with header  Authorization: Bearer <ADMIN_TOKEN>
     if (url.pathname === "/admin/run") {

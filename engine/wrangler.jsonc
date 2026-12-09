@@ -12,13 +12,17 @@
       "*/15 * * * *",   // new House and Senate votes
       "*/5 * * * *",    // download and analyze the next batch of changed bills
       "17 */3 * * *",   // look for bills that changed
-      "41 9 * * *"      // refresh members of Congress
+      "41 9 * * *",     // refresh members of Congress
+      "7 * * * *"       // the House's weekly floor schedule (what's coming up this week)
     ]
   },
 
   // Parsing big bills (like the NDAA) needs more than the free plan's 10 ms of CPU.
   // Requires the Workers Paid plan ($5/month).
   "limits": { "cpu_ms": 300000 },
+
+  // Lets the Worker read the files in migrations/ so it can set up its own tables on first run.
+  "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
 
   "d1_databases": [
     {
