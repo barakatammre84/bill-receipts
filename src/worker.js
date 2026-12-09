@@ -20,10 +20,24 @@ async function tally(env, bill) {
   return out;
 }
 
+// Creates the tables on first use, so a new database needs no manual setup.
+let schemaReady = null;
+function ensureSchema(env) {
+  schemaReady ??= env.DB.batch([
+    env.DB.prepare(`CREATE TABLE IF NOT EXISTS votes (bill TEXT NOT NULL, item TEXT NOT NULL, sid TEXT NOT NULL,
+      choice TEXT NOT NULL CHECK (choice IN ('yea','nay','unsure')), zip3 TEXT,
+      created_at TEXT NOT NULL DEFAULT (datetime('now')), PRIMARY KEY (bill, item, sid))`),
+    env.DB.prepare(`CREATE TABLE IF NOT EXISTS signups (email TEXT PRIMARY KEY, created_at TEXT NOT NULL DEFAULT (datetime('now')))`),
+    env.DB.prepare(`CREATE TABLE IF NOT EXISTS events (name TEXT NOT NULL, bill TEXT, sid TEXT, created_at TEXT NOT NULL DEFAULT (datetime('now')))`),
+  ]).catch((e) => { schemaReady = null; throw e; });
+  return schemaReady;
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     const p = url.pathname;
+    if (p.startsWith('/api/')) await ensureSchema(env);
 
     if (p === '/api/tally' && req.method === 'GET') {
       const bill = url.searchParams.get('bill');
