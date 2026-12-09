@@ -27,3 +27,7 @@ Lines marked `"checked": false` come from the House Appropriations Committee sum
 
 ## Privacy
 Votes are anonymous: a random id kept in the visitor's browser, plus only the first 3 digits of a ZIP code if given. Emails are stored only for the "next receipt" signup.
+
+## Hosting
+- Cloudflare D1 database "bill-receipts" (US East) is created and has the tables from schema.sql.
+- Deploys through Cloudflare's "Connect to Git": every push to `main` runs `npx wrangler deploy`.

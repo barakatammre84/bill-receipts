@@ -1,16 +1,13 @@
 {
-  "name": "site",
+  "name": "bill-receipts",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devDependencies": {
     "playwright-core": "^1.65.2",
     "wrangler": "^4.172.1"
-  }
+  },
+  "private": true
 }

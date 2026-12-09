@@ -4,6 +4,6 @@
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
   "d1_databases": [
-    { "binding": "DB", "database_name": "bill-receipts", "database_id": "local-dev-placeholder" }
+    { "binding": "DB", "database_name": "bill-receipts", "database_id": "d5be74f0-b616-4a5c-a4dd-abc84876f97e" }
   ]
 }
