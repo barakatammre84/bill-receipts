@@ -71,7 +71,13 @@ export async function handleApi(req: Request, db: DB): Promise<Response> {
         bills: await count("bills"),
         flags: await count("bill_flags"),
         roll_calls: await count("roll_calls"),
-        member_votes: await count("member_votes"),
+        // Counted from the vote totals so this page stays cheap (no scan of every member's vote).
+        member_votes: Number(
+          (await db
+            .prepare("SELECT SUM(COALESCE(yea,0)+COALESCE(nay,0)+COALESCE(present,0)+COALESCE(not_voting,0)) AS n FROM roll_calls")
+            .first<{ n: number }>())?.n ?? 0,
+        ),
+        floor_items: await count("floor_items"),
         bills_waiting: await count("bill_queue"),
       },
       last_runs: lastRuns,
@@ -135,12 +141,21 @@ export async function handleApi(req: Request, db: DB): Promise<Response> {
   }
 
   if (parts[0] === "api" && parts[1] === "votes" && parts.length === 3) {
-    const vote = await db.prepare("SELECT * FROM roll_calls WHERE vote_id = ?").bind(parts[2]).first();
+    const vote = await db.prepare("SELECT * FROM roll_calls WHERE vote_id = ?").bind(parts[2]).first<Record<string, any>>();
     if (!vote) return json({ error: "Vote not found" }, 404);
-    const { results: members } = await db
+    let { results: members } = await db
       .prepare("SELECT member_id, name, party, state, position FROM member_votes WHERE vote_id = ? ORDER BY state, name")
       .bind(parts[2])
-      .all();
+      .all<Record<string, unknown>>();
+    // Free plan: members are packed inside the roll call row.
+    if (!members.length && vote.members_json) {
+      const pos = JSON.parse(vote.positions_json ?? "{}") as Record<string, string>;
+      members = (JSON.parse(vote.members_json) as string[][])
+        .map(([member_id, name, party, state]) => ({ member_id, name, party, state, position: pos[member_id] }))
+        .sort((a, b) => `${a.state}${a.name}`.localeCompare(`${b.state}${b.name}`));
+    }
+    delete vote.positions_json;
+    delete vote.members_json;
     return json({ vote, members });
   }
 
@@ -148,11 +163,15 @@ export async function handleApi(req: Request, db: DB): Promise<Response> {
     const member = await db.prepare("SELECT * FROM legislators WHERE bioguide_id = ?").bind(parts[2]).first();
     const { results } = await db
       .prepare(
-        `SELECT r.vote_id, r.chamber, r.vote_date, r.question, r.result, r.bill_id, m.position
-         FROM member_votes m JOIN roll_calls r ON r.vote_id = m.vote_id
-         WHERE m.member_id = ? ORDER BY r.vote_date DESC LIMIT ?`,
+        `SELECT vote_id, chamber, vote_date, question, result, bill_id, position FROM (
+           SELECT r.vote_id, r.chamber, r.vote_date, r.question, r.result, r.bill_id, m.position
+           FROM member_votes m JOIN roll_calls r ON r.vote_id = m.vote_id WHERE m.member_id = ?
+           UNION ALL
+           SELECT vote_id, chamber, vote_date, question, result, bill_id, json_extract(positions_json, '$.' || ?)
+           FROM roll_calls WHERE positions_json IS NOT NULL AND json_extract(positions_json, '$.' || ?) IS NOT NULL)
+         ORDER BY vote_date DESC LIMIT ?`,
       )
-      .bind(parts[2], limitParam(url, 50, 500))
+      .bind(parts[2], parts[2], parts[2], limitParam(url, 50, 500))
       .all();
     return json({ member, votes: results });
   }
@@ -272,23 +291,32 @@ async function lawmakers(db: DB, url: URL): Promise<Response> {
   const ids = members.map((m) => m.bioguide_id);
   if (!ids.length) return json({ members: [], votes: [], since });
 
+  // One column per lawmaker: their vote, from the packed free-plan field or the per-member table.
+  const cols = ids
+    .map(
+      (_, i) => `COALESCE(json_extract(r.positions_json, '$.' || ?${i + 1}),
+                 (SELECT position FROM member_votes mv WHERE mv.vote_id = r.vote_id AND mv.member_id = ?${i + 1})) AS p${i}`,
+    )
+    .join(", ");
+  const n = ids.length;
   const { results: rows } = await db
     .prepare(
       `SELECT r.vote_id, r.chamber, r.vote_date, r.question, r.result, r.description, r.bill_id, r.yea, r.nay, r.source_url,
-              b.label AS bill_label, b.title AS bill_title, m.member_id, m.position
-       FROM member_votes m JOIN roll_calls r ON r.vote_id = m.vote_id LEFT JOIN bills b ON b.bill_id = r.bill_id
-       WHERE m.member_id IN (SELECT value FROM json_each(?)) AND r.vote_date >= ?
-       ORDER BY r.vote_date DESC LIMIT 600`,
+              b.label AS bill_label, b.title AS bill_title, ${cols}
+       FROM roll_calls r LEFT JOIN bills b ON b.bill_id = r.bill_id
+       WHERE r.vote_date >= ?${n + 1} ORDER BY r.vote_date DESC LIMIT 300`,
     )
-    .bind(JSON.stringify(ids), since)
+    .bind(...ids, since)
     .all<Record<string, any>>();
 
-  const votes = new Map<string, Record<string, any>>();
+  const votes: Record<string, any>[] = [];
   for (const r of rows) {
-    const { member_id, position, ...vote } = r;
-    const v = votes.get(r.vote_id) ?? { ...vote, positions: {} as Record<string, string> };
-    v.positions[member_id] = position;
-    votes.set(r.vote_id, v);
+    const positions: Record<string, string> = {};
+    ids.forEach((id, i) => {
+      if (r[`p${i}`]) positions[id] = r[`p${i}`];
+      delete r[`p${i}`];
+    });
+    if (Object.keys(positions).length) votes.push({ ...r, positions });
   }
-  return json({ members, since, votes: [...votes.values()], disclaimer: DISCLAIMER });
+  return json({ members, since, votes, disclaimer: DISCLAIMER });
 }

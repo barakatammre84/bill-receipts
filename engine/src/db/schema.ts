@@ -3,12 +3,14 @@
 // (This does the same thing as `wrangler d1 migrations apply`, which also still works.)
 import m0001 from "../../migrations/0001_init.sql";
 import m0002 from "../../migrations/0002_floor_schedule.sql";
+import m0003 from "../../migrations/0003_compact_votes.sql";
 import type { DB } from "./store";
 import { statements } from "./sql-split";
 
 export const MIGRATIONS: [string, string][] = [
   ["0001_init.sql", m0001],
   ["0002_floor_schedule.sql", m0002],
+  ["0003_compact_votes.sql", m0003],
 ];
 
 let ready: Promise<void> | null = null;

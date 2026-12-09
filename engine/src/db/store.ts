@@ -5,6 +5,7 @@ import type { Flag } from "../analysis/flags";
 import type { RollCall } from "../sources/votes";
 import type { Legislator } from "../sources/legislators";
 import type { FloorWeek } from "../sources/floor";
+import type { BillBasics } from "../lite/congress";
 import { nowIso } from "../lib/util";
 
 /** The small part of the D1 API we use. */
@@ -198,7 +199,10 @@ export async function saveBill(db: DB, b: ParsedBill, flags: Flag[], fileModifie
 
 // ---------- House floor schedule ----------
 /** Replaces everything saved for that week with the latest version of the schedule. */
-export async function saveFloorWeek(db: DB, week: FloorWeek): Promise<void> {
+export async function saveFloorWeek(db: DB, week: FloorWeek): Promise<boolean> {
+  // Skip the rewrite when the House has not changed the file since last time (saves database writes).
+  const key = `floor:${week.weekDate}:updated`;
+  if (week.updatedAt && (await getState(db, key)) === week.updatedAt) return false;
   const now = nowIso();
   const rows = JSON.stringify(
     week.items.map((i) => [i.itemId, i.category, i.categoryOrder, i.itemOrder, i.legisNum, i.billId, i.title, i.docUrl, i.addedAt, i.removedAt]),
@@ -216,6 +220,8 @@ export async function saveFloorWeek(db: DB, week: FloorWeek): Promise<void> {
       )
       .bind(week.weekDate, week.sourceUrl, now, rows),
   ]);
+  if (week.updatedAt) await setState(db, key, week.updatedAt);
+  return true;
 }
 
 /** Bill IDs on the schedule that we have not saved yet, or saved more than `maxAgeHours` ago. */
@@ -244,5 +250,74 @@ export async function queuePriorityBills(db: DB, urls: string[]): Promise<void> 
        ON CONFLICT(source_xml_url) DO UPDATE SET priority = 1, file_modified = excluded.file_modified, attempts = 0`,
     )
     .bind(marker, nowIso(), JSON.stringify(urls))
+    .run();
+}
+
+// ---------- free-plan helpers ----------
+/** Saves the basic facts about a bill from Congress.gov. Leaves fuller details from GovInfo alone if we have them. */
+export async function saveBillBasics(db: DB, b: BillBasics): Promise<void> {
+  await db
+    .prepare(
+      `INSERT INTO bills (bill_id, congress, bill_type, number, label, title, introduced_date, origin_chamber, sponsor_bioguide,
+         sponsor_name, policy_area, latest_action_date, latest_action_text, crs_summary, crs_summary_version, congress_gov_url,
+         source_xml_url, synced_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+       ON CONFLICT(bill_id) DO UPDATE SET title=excluded.title, latest_action_date=excluded.latest_action_date,
+         latest_action_text=excluded.latest_action_text, policy_area=COALESCE(excluded.policy_area, bills.policy_area),
+         sponsor_name=COALESCE(excluded.sponsor_name, bills.sponsor_name), sponsor_bioguide=COALESCE(excluded.sponsor_bioguide, bills.sponsor_bioguide),
+         crs_summary=COALESCE(excluded.crs_summary, bills.crs_summary), crs_summary_version=COALESCE(excluded.crs_summary_version, bills.crs_summary_version),
+         congress_gov_url=excluded.congress_gov_url, synced_at=excluded.synced_at`,
+    )
+    .bind(b.billId, b.congress, b.type, b.number, b.label, b.title, b.introducedDate, b.originChamber, b.sponsorBioguide,
+      b.sponsorName, b.policyArea, b.latestActionDate, b.latestActionText, b.crsSummary, b.crsSummaryVersion, b.congressGovUrl,
+      b.sourceUrl, nowIso())
+    .run();
+}
+
+/** Bills people will see first: on this or next week's House schedule, or voted on in the last 14 days. */
+export async function billsNeedingDetails(db: DB, weekDate: string, maxAgeHours: number, limit: number): Promise<string[]> {
+  const cutoff = new Date(Date.now() - maxAgeHours * 3_600_000).toISOString();
+  const { results } = await db
+    .prepare(
+      `WITH wanted AS (
+         SELECT bill_id, 1 AS rank FROM floor_items WHERE week_date >= ? AND removed_at IS NULL AND bill_id IS NOT NULL
+         UNION SELECT bill_id, 2 FROM roll_calls WHERE bill_id IS NOT NULL AND vote_date >= date(?, '-14 days'))
+       SELECT w.bill_id FROM wanted w LEFT JOIN bills b ON b.bill_id = w.bill_id
+       WHERE (b.bill_id IS NULL OR b.synced_at < ?)
+         AND NOT EXISTS (SELECT 1 FROM sync_state s WHERE s.key = 'congress_gov_missing:' || w.bill_id AND s.updated_at >= ?)
+       GROUP BY w.bill_id ORDER BY MIN(w.rank), w.bill_id DESC LIMIT ?`,
+    )
+    .bind(weekDate, weekDate, cutoff, cutoff, limit)
+    .all<{ bill_id: string }>();
+  return results.map((r) => r.bill_id);
+}
+
+/** Roll numbers already saved for one chamber and year/session. */
+export async function savedRollNumbers(db: DB, voteIdPrefix: string): Promise<Set<number>> {
+  const { results } = await db
+    .prepare("SELECT roll_number FROM roll_calls WHERE vote_id >= ? AND vote_id < ?")
+    .bind(voteIdPrefix, voteIdPrefix + "~")
+    .all<{ roll_number: number }>();
+  return new Set(results.map((r) => Number(r.roll_number)));
+}
+
+/** Free plan: saves a roll call as one row, with every member's vote packed inside it. */
+export async function saveRollCallCompact(db: DB, rc: RollCall): Promise<void> {
+  const positions: Record<string, string> = {};
+  for (const m of rc.members) positions[m.memberId] = m.position;
+  const members = rc.members.map((m) => [m.memberId, m.name, m.party, m.state]);
+  await db
+    .prepare(
+      `INSERT INTO roll_calls (vote_id, chamber, congress, session, roll_number, vote_date, question, vote_type, result, description,
+         bill_id, yea, nay, present, not_voting, source_url, synced_at, positions_json, members_json)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+       ON CONFLICT(vote_id) DO UPDATE SET vote_date=excluded.vote_date, question=excluded.question, vote_type=excluded.vote_type,
+         result=excluded.result, description=excluded.description, bill_id=excluded.bill_id, yea=excluded.yea, nay=excluded.nay,
+         present=excluded.present, not_voting=excluded.not_voting, synced_at=excluded.synced_at,
+         positions_json=excluded.positions_json, members_json=excluded.members_json`,
+    )
+    .bind(rc.voteId, rc.chamber, rc.congress, rc.session, rc.rollNumber, rc.voteDate, rc.question, rc.voteType, rc.result,
+      rc.description, rc.billId, rc.yea, rc.nay, rc.present, rc.notVoting, rc.sourceUrl, nowIso(), JSON.stringify(positions),
+      JSON.stringify(members))
     .run();
 }
