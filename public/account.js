@@ -1,7 +1,8 @@
 // Small "Sign in" / "Sign out" link in the page header. "Sign in" opens /signin (Google or LinkedIn).
 // Signing in is optional: everything on the site works without it.
 // Sign-in is tester-only for now (Cloudflare Access locks /signin and /auth/*), so the
-// public header shows no "Sign in" link. Set to true when sign-in opens to everyone.
+// public header shows no "Sign in" link; testers past the Access gate still see it.
+// Set to true when sign-in opens to everyone.
 const SIGNIN_OPEN = false;
 const slot = document.getElementById('account');
 if (slot) {
@@ -17,8 +18,9 @@ if (slot) {
     .then((r) => (r.ok ? r.json() : { signedIn: false }))
     .then((me) => {
       slot.replaceChildren();
+      const canSignIn = SIGNIN_OPEN || me.tester === true;
       if (!me.signedIn) {
-        if (SIGNIN_OPEN) slot.append(signInLink());
+        if (canSignIn) slot.append(signInLink());
         return;
       }
       const hi = document.createElement('span');
@@ -30,7 +32,7 @@ if (slot) {
       out.textContent = 'Sign out';
       out.addEventListener('click', async () => {
         await fetch('/auth/logout', { method: 'POST', credentials: 'same-origin' }).catch(() => {});
-        slot.replaceChildren(...(SIGNIN_OPEN ? [signInLink()] : []));
+        slot.replaceChildren(...(canSignIn ? [signInLink()] : []));
       });
       slot.append(hi, out);
     })
