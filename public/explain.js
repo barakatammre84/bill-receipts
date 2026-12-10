@@ -20,7 +20,7 @@ const LABELS = {
   cbo: 'CBO estimate',
   official_record: 'Official record',
 };
-const KIND = { what: 'Plain-language explainer', matters: 'What to know', debate: 'Why people disagree' };
+const KIND = { what: 'Plain-language explainer', matters: 'What to know', debate: 'Why people disagree', senate: 'Official Senate definition' };
 // Never underline inside these: links, buttons, form fields, source chips, or the share image.
 const SKIP = 'a, button, input, textarea, select, option, label, summary, script, style, canvas, small, .term, .src, .tag, .facts, .receipt, .no-explain, #hiddenlist, dialog';
 // A word is underlined once per screen.
@@ -28,10 +28,33 @@ const SCOPE = '.screen, .card, main, body';
 
 let G = null;
 try { G = await (await fetch('/data/glossary.json')).json(); } catch { /* offline: the page works without explainers */ }
+// The Senate's own glossary, downloaded word for word by the fact engine. Our full explainers win where both exist.
+let S = [];
+try { S = (await (await fetch('/data/glossary-senate.json')).json()).terms || []; } catch { /* not downloaded yet */ }
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+if (G?.terms) {
+  const covered = new Set(G.terms.flatMap((t) => [t.term, ...t.match].map((w) => w.toLowerCase())));
+  const def = new Map(S.map((t) => [t.term.toLowerCase(), t]));
+  for (const t of S) {
+    if (covered.has(t.term.toLowerCase())) continue;
+    const target = t.see ? def.get(t.see.toLowerCase()) : null; // "lie on the table: See motion to table"
+    G.terms.push({
+      id: 'senate-' + t.term.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
+      term: cap(t.term),
+      senate: true,
+      // Only terms of two or more words are underlined on pages ("unanimous consent", "point of order");
+      // single words like "bill" or "act" are too common. All of them are on the glossary page.
+      match: t.term.includes(' ') ? [t.term] : [],
+      cards: [{ kind: 'senate', title: cap(t.term), text: target ? `Same as \u201c${target.term}\u201d: ${target.definition}` : t.definition,
+        sources: [{ label: 'senate_ref', src: 'https://www.senate.gov/about/research-tools/glossary.htm', where: 'Senate glossary' }] }],
+    });
+  }
+}
+export const glossary = G;
 
 if (G?.terms?.length) {
   const byPhrase = new Map();
-  for (const t of G.terms) for (const m of t.match) byPhrase.set(m.toLowerCase(), t);
+  for (const t of G.terms) for (const m of t.match) if (!byPhrase.has(m.toLowerCase())) byPhrase.set(m.toLowerCase(), t);
   // Longest phrases first, so "budget reconciliation" wins over "reconciliation".
   const phrases = [...byPhrase.keys()].sort((a, b) => b.length - a.length);
   const RE = new RegExp(`\\b(${phrases.map((p) => p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'gi');
@@ -88,6 +111,7 @@ if (G?.terms?.length) {
     if (c.text) body += `<p>${esc(c.text)}</p>`;
     if (c.diagram?.length) body += `<ol class="flow" aria-label="How it goes, step by step">${c.diagram.map((d, i) => `<li${i === 1 ? ' class="mid"' : ''}>${esc(d)}</li>`).join('')}</ol>`;
     if (c.points?.length) body += `<ul>${c.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
+    if (c.kind === 'senate') body += `<p class="fine">This is the Senate's own wording, copied from its glossary. We haven't written a plain-language explainer for this word yet.</p>`;
     if (c.kind === 'debate') body += side('For', c.for) + side('Against', c.against) + (c.note ? `<p class="fine">${esc(c.note)}</p>` : '');
     const srcs = c.sources?.length ? `<p class="srcs">${c.sources.map(chip).join(' ')}</p>` : '';
     return `<p class="kicker">${esc(KIND[c.kind] || '')}</p><h2 id="explain-title">${esc(c.title)}</h2>${body}${srcs}`;
@@ -107,7 +131,7 @@ if (G?.terms?.length) {
         <button type="button" class="link close" aria-label="Close">Close</button>
       </div>
       <div class="card-body">${cardHtml(c)}</div>
-      <p class="fine">Checked ${fmtDate(term.checked_on)} · <a class="report" href="${report}">Report a problem</a></p>
+      <p class="fine">${term.checked_on ? `Checked ${fmtDate(term.checked_on)}` : 'Updated automatically from senate.gov'} · <a class="report" href="${report}">Report a problem</a></p>
       <div class="nav">
         ${at > 0 ? '<button type="button" class="btn outline small back">Back</button>' : '<span></span>'}
         ${at < n - 1 ? '<button type="button" class="btn primary small next">Next</button>' : '<button type="button" class="btn primary small done">Done</button>'}

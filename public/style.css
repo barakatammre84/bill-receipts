@@ -130,3 +130,8 @@ dialog.explain::backdrop{background:rgba(19,34,56,.5)}
 .explain .tag-party_committee{border-style:dashed}
 .explain .nav{display:flex;justify-content:space-between;gap:10px}
 .explain .nav .btn{flex:0 0 auto;min-width:120px}
+.gl-h{font-size:19px;margin:8px 0 2px}
+.gl-list{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-direction:column;gap:10px}
+.gl-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.gl-list .term{font-weight:600;color:var(--navy)}
+#q{font:inherit;min-height:52px;border:2px solid var(--line);border-radius:12px;padding:0 14px;width:100%}
