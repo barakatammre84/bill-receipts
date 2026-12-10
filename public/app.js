@@ -79,6 +79,20 @@ $('#partrule').textContent = R.part_rule;
 $('#partsheadline').textContent = `${R.riders.length} more parts of this bill`;
 $('#asof').textContent = `Facts on this page were last checked ${R.as_of_label}.`;
 
+// ---------- Easy to miss: what the automatic scan of the bill text found (engine/factory) ----------
+fetch(`/data/engine/${R.id}.json`).then((r) => (r.ok ? r.json() : null)).then((E) => {
+  if (!E || !E.findings?.length) return;
+  const textUrl = E.checked_against?.text_url;
+  const groups = E.findings_summary.map((g) => {
+    const items = E.findings.filter((f) => f.kind === g.kind);
+    const li = items.map((f) => `<li><b>${esc(f.where)}</b>${f.heading ? ` · ${esc(f.heading.toLowerCase())}` : ''}${f.detail ? `<br>${esc(f.detail)}` : ''}<br><small>"${esc(f.quote)}"</small></li>`).join('');
+    return `<details class="more"><summary>${esc(g.label)} (${g.count})</summary><p class="fine">${esc(items[0].explanation)}</p><ul class="bullets">${li}</ul>
+      ${textUrl ? chip({ label: 'bill_text', src: textUrl, where: 'search for the section number' }) : ''}</details>`;
+  }).join('');
+  $('#hiddenlist').innerHTML = groups;
+  $('#hidden').hidden = false;
+}).catch(() => {});
+
 // ---------- Screens (the phone's back button works too) ----------
 let screen = 0;
 let partIndex = 0;

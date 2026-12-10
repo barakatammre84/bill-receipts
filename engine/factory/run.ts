@@ -1,0 +1,191 @@
+// The fact engine's daily job. Runs for free on GitHub Actions (see .github/workflows/fact-engine.yml),
+// because reading whole bills takes more computer time than Cloudflare's free plan allows.
+//
+// For each published receipt, and for each bill on the House floor this week, it:
+//   1. downloads the official bill status (GovInfo) and the official bill text,
+//   2. finds the details that are easy to miss (textscan.ts),
+//   3. checks the receipt's numbers, sources, balance and wording, and whether it is out of date (checks.ts),
+//   4. saves small JSON files under public/data/engine/ that the website reads.
+//
+// Usage (from engine/):  npx tsx factory/run.ts            all receipts + this week's floor
+//                        npx tsx factory/run.ts receipts   receipts only
+// Needs `pdftotext` (poppler-utils) for bill text that is only published as PDF.
+import { execFileSync } from "node:child_process";
+import { mkdirSync, readFileSync, writeFileSync, existsSync, mkdtempSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { billStatusUrl, parseBillStatus, type ParsedBill } from "../src/sources/billstatus";
+import { floorScheduleUrl, mondayOf, parseFloorSchedule } from "../src/sources/floor";
+import { cleanBillText, extractAmounts, extractPercents, findHidden, splitSections, summarize, vehicleFinding, type Section } from "./textscan";
+import { openTextUrl } from "./run-helpers";
+import { checkBalance, checkFreshness, checkNumbers, checkSources, checkWording, type CheckResult } from "./checks";
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const ROOT = resolve(HERE, "../..");
+const OUT = join(ROOT, "public/data/engine");
+const UA = "OurCivics/0.1 (nonpartisan civic fact engine; https://github.com/barakatammre84/bill-receipts)";
+
+interface TrackedReceipt {
+  id: string;
+  receipt: string; // path from the repo root
+  bill: { congress: number; type: string; number: number };
+  text_url: string; // the official text the receipt was checked against
+}
+
+// ---------- Downloads ----------
+
+async function get(url: string): Promise<Response | null> {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(90_000) });
+      if (res.ok) return res;
+      console.warn(`  ${res.status} ${url}`);
+      if (res.status < 500) return null;
+    } catch (e) {
+      console.warn(`  failed ${url}: ${String(e)}`);
+    }
+    await new Promise((r) => setTimeout(r, 3000));
+  }
+  return null;
+}
+
+/** Bill text as plain lines, from a PDF (via pdftotext) or an HTML/XML/text page. */
+export async function fetchBillText(url: string): Promise<string | null> {
+  const res = await get(url);
+  if (!res) return null;
+  if (/\.pdf($|\?)/i.test(url) || (res.headers.get("content-type") ?? "").includes("pdf")) {
+    const dir = mkdtempSync(join(tmpdir(), "bill-"));
+    const file = join(dir, "bill.pdf");
+    writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+    try {
+      return execFileSync("pdftotext", ["-layout", file, "-"], { maxBuffer: 64 * 1024 * 1024 }).toString("utf8");
+    } catch (e) {
+      console.warn(`  pdftotext failed for ${url}: ${String(e)}`);
+      return null;
+    }
+  }
+  return await res.text();
+}
+
+async function billStatus(congress: number, type: string, number: number): Promise<ParsedBill | null> {
+  const url = billStatusUrl(congress, type as any, number);
+  const res = await get(url);
+  return res ? parseBillStatus(await res.text(), url) : null;
+}
+
+// ---------- One bill ----------
+
+interface Scan { sections: Section[]; findings: ReturnType<typeof findHidden>; }
+
+function scan(raw: string, title: string): Scan {
+  const sections = splitSections(cleanBillText(raw));
+  return { sections, findings: findHidden(sections, title) };
+}
+
+function billSummary(b: ParsedBill | null) {
+  if (!b) return null;
+  return {
+    id: b.billId,
+    label: b.label,
+    title: b.title,
+    status: b.status,
+    latest_action: { date: b.latestActionDate, text: b.latestActionText },
+    sponsor: b.sponsorName,
+    crs_summary: b.crsSummary.slice(0, 1500),
+    crs_summary_version: b.crsSummaryVersion,
+    cbo: b.cbo,
+    text_versions: b.textVersions,
+    congress_gov: b.congressGovUrl,
+    source: b.sourceXmlUrl,
+    source_updated: b.sourceUpdatedAt,
+  };
+}
+
+function save(path: string, data: unknown): boolean {
+  mkdirSync(dirname(path), { recursive: true });
+  const next = JSON.stringify(data, null, 2) + "\n";
+  if (existsSync(path) && readFileSync(path, "utf8") === next) return false;
+  writeFileSync(path, next);
+  return true;
+}
+
+// ---------- Receipts ----------
+
+async function runReceipt(t: TrackedReceipt): Promise<void> {
+  console.log(`Receipt ${t.id}`);
+  const R = JSON.parse(readFileSync(join(ROOT, t.receipt), "utf8"));
+  const bill = await billStatus(t.bill.congress, t.bill.type, t.bill.number);
+  const raw = await fetchBillText(t.text_url);
+  if (!raw) { console.warn("  no bill text; skipped"); return; }
+  const { sections, findings } = scan(raw, R.official_name ?? bill?.title ?? "");
+  const vehicle = bill ? vehicleFinding(bill.label, bill.introducedTitle, R.official_name ?? "") : null;
+  if (vehicle) findings.unshift(vehicle);
+  const amounts = extractAmounts(sections);
+  const facts = [...R.bullets, ...R.riders, ...R.also_in_bill];
+  const checks: CheckResult[] = [
+    ...checkNumbers(facts, amounts, sections, extractPercents(sections)),
+    ...checkSources(facts),
+    ...checkBalance(R.why_yes ?? [], R.why_no ?? []),
+    ...checkWording([
+      { name: "summary", text: R.summary }, { name: "question", text: R.question },
+      ...facts.map((f: any) => ({ name: f.short_title || f.id || f.text.slice(0, 40), text: `${f.text} ${f.short_text ?? ""}` })),
+    ]),
+    ...(bill ? checkFreshness(R.as_of, bill.latestActionDate, bill.latestActionText, bill.textVersions) : []),
+  ];
+  const failed = checks.filter((c) => !c.ok);
+  const changed = save(join(OUT, `${t.id}.json`), {
+    receipt: t.id,
+    receipt_title: R.title,
+    checked_against: { text_url: t.text_url, receipt_as_of: R.as_of },
+    bill: billSummary(bill),
+    sections: sections.length,
+    findings_summary: summarize(findings),
+    findings,
+    checks: { passed: checks.length - failed.length, failed: failed.length, results: checks },
+    stale: checks.some((c) => c.check === "freshness" && !c.ok),
+  });
+  console.log(`  ${sections.length} sections, ${findings.length} findings, ${failed.length} of ${checks.length} checks need a look${changed ? "" : " (no change)"}`);
+}
+
+// ---------- This week's floor ----------
+
+async function runFloor(): Promise<void> {
+  const week = mondayOf(new Date());
+  const url = floorScheduleUrl(week);
+  console.log(`Floor schedule ${url}`);
+  const res = await get(url);
+  const fw = res ? parseFloorSchedule(await res.text(), url) : null;
+  if (!fw) { console.warn("  no schedule this week"); return; }
+  const items = fw.items.filter((i) => !i.removedAt && i.billId).slice(0, 40);
+  const index = [];
+  for (const it of items) {
+    const [congress, type, number] = it.billId!.split("-");
+    const bill = await billStatus(Number(congress), type, Number(number));
+    const textUrl = it.docUrl ? openTextUrl(it.docUrl) : null;
+    const raw = textUrl ? await fetchBillText(textUrl) : null;
+    const s = raw ? scan(raw, bill?.title ?? it.title) : null;
+    const entry = {
+      bill: it.billId,
+      legis_num: it.legisNum,
+      title: it.title,
+      category: it.category,
+      text_url: textUrl,
+      summary: billSummary(bill),
+      sections: s?.sections.length ?? 0,
+      findings_summary: s ? summarize(s.findings) : [],
+      findings: s?.findings ?? [],
+    };
+    save(join(OUT, "bills", `${it.billId}.json`), entry);
+    index.push({ bill: it.billId, legis_num: it.legisNum, title: it.title, cbo: (bill?.cbo ?? []).length, findings: entry.findings.length, text: !!raw });
+    console.log(`  ${it.legisNum}: ${entry.findings.length} findings${raw ? "" : " (no text)"}`);
+  }
+  save(join(OUT, "week.json"), { week, source: url, schedule_updated: fw.updatedAt, bills: index });
+}
+
+// ---------- Main ----------
+
+const only = process.argv[2];
+const tracked: TrackedReceipt[] = JSON.parse(readFileSync(join(HERE, "receipts.json"), "utf8"));
+for (const t of tracked) await runReceipt(t);
+if (only !== "receipts") await runFloor();
