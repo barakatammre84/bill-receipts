@@ -8,6 +8,24 @@ Drop-off tracking: the page logs events screen_0 to screen_4 in the events table
 
 Runs on Cloudflare Workers (static files + a small API) with a Cloudflare D1 database. Both fit in Cloudflare's free tier at test-scale traffic.
 
+## Automatic government data feeds (free plan)
+
+The same Worker also keeps its own copy of the official record, refreshed on a schedule (see `triggers` in wrangler.jsonc):
+
+| Every | What | Official source |
+|---|---|---|
+| 10 min | New House votes, with how every member voted (newest first; older ones fill in over a few days) | House Clerk, clerk.house.gov |
+| 10 min | New Senate votes, with how every senator voted | Senate, senate.gov |
+| hour | The House's plan for this week and next | House floor schedule, docs.house.gov |
+| 15 min | Title, status, sponsor and the nonpartisan CRS summary for bills on the schedule or voted on lately | Congress.gov API (needs the `CONGRESS_API_KEY` secret) |
+| day | Members of Congress | unitedstates/congress-legislators |
+
+Pages and data:
+- `/week.html`: "What Congress is voting on this week", with your own lawmakers' votes after you enter a ZIP code.
+- `/api/week`, `/api/lawmakers?state=NC&district=12`, `/api/votes`, `/api/members/{bioguide}/votes`, `/api/health` (how each feed last ran).
+
+It is sized for Cloudflare's free plan: each run does a little work in under 10 ms, and each vote is stored as one database row so the daily write allowance is never reached. The code is in `engine/` (see `engine/src/lite/`). The fuller engine in `engine/` (every bill since 2025 plus the "receipts" flags) needs the $5/month Workers Paid plan and is not switched on.
+
 ## Run it on a computer
     npm install
     npx wrangler d1 execute bill-receipts --local --file schema.sql

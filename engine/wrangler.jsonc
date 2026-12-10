@@ -1,0 +1,45 @@
+{
+  // Cloudflare settings for the Bill Receipts data engine.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bill-receipts-engine",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // Automatic schedule (times are UTC). Must match the constants in src/index.ts.
+  "triggers": {
+    "crons": [
+      "*/15 * * * *",   // new House and Senate votes
+      "*/5 * * * *",    // download and analyze the next batch of changed bills
+      "17 */3 * * *",   // look for bills that changed
+      "41 9 * * *",     // refresh members of Congress
+      "7 * * * *"       // the House's weekly floor schedule (what's coming up this week)
+    ]
+  },
+
+  // Parsing big bills (like the NDAA) needs more than the free plan's 10 ms of CPU.
+  // Requires the Workers Paid plan ($5/month).
+  "limits": { "cpu_ms": 300000 },
+
+  // Lets the Worker read the files in migrations/ so it can set up its own tables on first run.
+  "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "bill-receipts-engine",
+      // Replace with the id printed by:  npm run db:create
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  "vars": {
+    "CONTACT": "github.com/barakatammre84/bill-receipts",
+    "HOUSE_PER_RUN": "40",
+    "SENATE_PER_RUN": "40",
+    "BILLS_PER_RUN": "60"
+  },
+
+  "observability": { "enabled": true }
+}
