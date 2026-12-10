@@ -459,11 +459,14 @@ function tallyTerms(text: string): void {
   }
 }
 
+// Words everyone already knows, or that appear in every bill; not worth a full explainer.
+const EVERYDAY = new Set(["act", "bill", "committee", "session", "amendment", "class", "member", "resolution", "vote", "law"]);
+
 /** Senate terms that show up in this run's bills but have no full explainer yet, most frequent first. */
 function saveGlossaryGaps(): void {
   const covered = new Set(GLOSSARY.terms.flatMap((t) => [t.term, ...t.match].map((w) => w.toLowerCase())));
   const gaps = senateTerms
-    .filter((t) => !covered.has(t.term.toLowerCase()) && !t.see)
+    .filter((t) => !covered.has(t.term.toLowerCase()) && !t.see && !EVERYDAY.has(t.term.toLowerCase()))
     .map((t) => ({ term: t.term, ...(termCounts.get(t.term.toLowerCase()) ?? { count: 0, bills: 0 }) }))
     .filter((g) => g.count > 0)
     .sort((a, b) => b.bills - a.bills || b.count - a.count)

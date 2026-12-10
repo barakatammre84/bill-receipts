@@ -23,3 +23,6 @@ test('joins a continuation paragraph and records "See" cross references', () => 
   assert.match(by['filibuster'].definition, /continuation paragraph/);
   assert.equal(by['lie on the table'].see, 'motion to table');
 });
+test('does not swallow the site menu after the last entry', () => {
+  assert.equal(by['Calendar of Business'].definition, "The Senate's main calendar.");
+});
