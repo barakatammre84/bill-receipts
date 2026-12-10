@@ -38,6 +38,7 @@
     <p class="kicker" id="kicker"></p>
     <h1 id="question"></h1>
     <p class="lead" id="summary"></p>
+    <div class="card pricetag" id="pricetag" hidden></div>
     <details class="more">
       <summary>Read the details first</summary>
       <ol class="bullets" id="bullets"></ol>
@@ -107,6 +108,7 @@
     <div class="receipt" id="finalreceipt"></div>
     <button type="button" class="btn primary gosend">Send my vote to my lawmakers</button>
     <button type="button" class="btn outline sharebtn">Share my receipt</button>
+    <a class="btn outline yd-link" href="/your-dollar.html">Where did my federal taxes go?</a>
     <form id="signup" class="card">
       <label for="email">Get the next receipt before Congress votes</label>
       <div class="row"><input type="email" id="email" placeholder="you@example.com" required><button type="submit" class="btn primary small">Notify me</button></div>
@@ -134,6 +136,8 @@
       <ul class="process" id="process"></ul>
       <h3>Official name</h3>
       <p id="official"></p>
+      <h3>Why this bill got a receipt</h3>
+      <p>It was the bill with the most federal money in it that got a recorded vote in Congress the week of December 7, 2026. Our <a href="/trust.html#selection">rule</a> now ranks bills by the Congressional Budget Office's estimate of their effect on the federal budget. As of December 10, 2026, we had not found a CBO estimate for this bill on <a href="https://www.cbo.gov/cost-estimates" target="_blank" rel="noopener">cbo.gov</a>, so this receipt was picked before that rule and shows no CBO number. We'll add it here when CBO publishes one.</p>
       <h3>How we check</h3>
       <p>Every fact carries a label that says where it comes from. Tap a label to open the source. "Bill text" means a person compared it word for word with the bill. "Official vote count" comes straight from the House Clerk. "Committee summary" comes from the House Appropriations Committee, which is led by the majority party, and is used only for totals the bill does not state as one number. "In their own words" is a lawmaker's own statement; "News report" is a newspaper's account of what a lawmaker said. Facts that have not been checked are not shown.</p>
       <p>Words with a dotted underline open a short explainer. Each explainer card links to a government source, such as a Congressional Research Service report or the Senate's own glossary.</p>
@@ -179,6 +183,7 @@
 
   <canvas id="sharecanvas" width="1080" height="1350" hidden></canvas>
   <img id="shareimg" alt="Your bill receipt image" hidden>
+  <section class="money-strip" id="moneystrip" data-money-strip hidden aria-label="Follow the money"></section>
 </main>
 <div class="bill-more"><a class="next" href="/#week" style="text-decoration:none">
   <b>More bills this week</b>

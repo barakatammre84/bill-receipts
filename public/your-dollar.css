@@ -1,0 +1,15 @@
+.seg{display:flex;gap:6px;background:#eef0f5;border-radius:12px;padding:4px}
+.segbtn{flex:1;font:inherit;font-weight:600;font-size:15px;min-height:44px;border:0;border-radius:9px;background:transparent;color:var(--navy);cursor:pointer}
+.segbtn[aria-pressed=true]{background:#3C3B6E;color:#fff}
+.field{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+.field select,.field input{font:inherit;font-size:17px;min-height:48px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:#fff}
+.private{font-weight:600;color:#132238}
+.receipt .line.total{border-top:2px dashed var(--line);padding-top:10px;font-weight:700}
+.receipt .line small{display:block;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);font-weight:400}
+.card.note{border-left:4px solid #3C3B6E;background:#f6f7fb}
+.rline summary,.more-lines>summary{list-style:none;cursor:pointer}
+.rline summary::-webkit-details-marker,.more-lines>summary::-webkit-details-marker{display:none}
+.rline[open] summary span:first-child{text-decoration:underline}
+.rdetail{margin:4px 0 6px;font-family:system-ui,sans-serif;font-size:13px;color:#374151;background:#fff;border-radius:6px;padding:6px 8px}
+.more-lines{border-top:1px dotted var(--line);padding-top:8px;display:flex;flex-direction:column;gap:10px}
+.more-lines[open]>summary{color:var(--muted)}

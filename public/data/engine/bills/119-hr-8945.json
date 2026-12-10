@@ -40,5 +40,27 @@
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-hr-8945",
+        "title": "<![CDATA[H.R. 8945, a bill to designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai’anae, Hawai’i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\"]]>",
+        "date": "2026-08-04",
+        "url": "https://www.cbo.gov/publication/62623",
+        "description": "As ordered reported by the House Committee on Oversight and Government Reform on July 22, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
 }
