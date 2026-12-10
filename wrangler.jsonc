@@ -4,8 +4,13 @@
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*", "/auth/*"] },
   // LinkedIn sign-in. The client ID is public; the secret is set in Cloudflare as LINKEDIN_CLIENT_SECRET.
-  // TURNSTILE_SITE_KEY: public key of the Turnstile widget "Our Civics". Its secret is TURNSTILE_SECRET, a Worker secret set in the dashboard.
-  "vars": { "LINKEDIN_CLIENT_ID": "86b1u8oqshtax7", "TURNSTILE_SITE_KEY": "0x4AAAAAAGonIqiMaX0kZ6gp" },
+  "vars": {
+    "LINKEDIN_CLIENT_ID": "86b1u8oqshtax7",
+    // Public ID of the Google "Our Civics site" sign-in client (project our-civics). The secret is GOOGLE_CLIENT_SECRET in Cloudflare.
+    "GOOGLE_CLIENT_ID": "651197356250-kolnf7bdnm14idvpqfrpq7m9ql30pfni.apps.googleusercontent.com",
+    // Public key of the Turnstile widget "Our Civics" (bot check). Its secret is TURNSTILE_SECRET, a Worker secret set in the dashboard.
+    "TURNSTILE_SITE_KEY": "0x4AAAAAAGonIqiMaX0kZ6gp"
+  },
   "d1_databases": [
     { "binding": "DB", "database_name": "bill-receipts", "database_id": "2963c857-444f-4555-86aa-367fdd1f4e44" }
   ],
