@@ -10,3 +10,8 @@ fetch('/data/corrections.json').then((r) => r.json()).then(({ items }) => {
         <p><a class="src" href="${esc(c.src)}" target="_blank" rel="noopener">Official source</a></p></li>`).join('')}</ol>`
     : '<p class="fine">No corrections yet.</p>';
 }).catch(() => { box.innerHTML = '<p class="fine">The log couldn\'t load just now. Please refresh.</p>'; });
+
+// Only claim the bot check when it is switched on (server returns a site key only when both keys are set).
+fetch('/api/config').then((r) => r.json()).then(({ turnstile }) => {
+  if (turnstile) document.getElementById('botcheck').textContent = "; and a Cloudflare bot check before a browser's first vote";
+}).catch(() => {});
