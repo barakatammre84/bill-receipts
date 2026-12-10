@@ -1,5 +1,6 @@
 import { findDistricts, savedDistricts, splitPrompt, wireSplitPrompt } from '/district.js';
 import { humanToken } from '/human.js';
+import { renderMoneyStrip } from '/money-strip.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -85,6 +86,14 @@ $('#asof').textContent = `Facts on this page were last checked ${R.as_of_label}.
 fetch(`/data/engine/${R.id}.json`).then((r) => (r.ok ? r.json() : null)).then((E) => {
   if (!E) return;
   renderPriceTag(E);
+  // The money strip at the bottom of every screen: this bill's cost first, then the national numbers.
+  const strip = $('#moneystrip');
+  if (strip) {
+    const T = E.price_tag, L = E.cbo_list;
+    const line = T ? `<b>This bill:</b> ${esc(T.headline)} ${esc(T.what)}, ${esc(T.period)} (≈ ${esc(T.per_person)} per person).`
+      : L ? `<b>This bill:</b> ${esc(L.headline)}` : '';
+    if (line) { strip.dataset.moneyExtra = line; renderMoneyStrip(strip); }
+  }
   // Reasons from the House floor, picked by rule from the Congressional Record (engine/factory/debate.ts).
   const D = E.debate;
   if (D && D.yes?.length) {
