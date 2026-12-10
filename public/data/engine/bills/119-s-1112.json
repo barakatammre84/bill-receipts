@@ -1,0 +1,55 @@
+{
+  "bill": "119-s-1112",
+  "legis_num": "S. 1112",
+  "title": "Big Bend National Park Boundary Adjustment Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1112es/html/BILLS-119s1112es.htm",
+  "summary": {
+    "id": "119-s-1112",
+    "label": "S. 1112",
+    "title": "Big Bend National Park Boundary Adjustment Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2025-06-23",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Cornyn, John [R-TX]",
+    "crs_summary": "Big Bend National Park Boundary Adjustment Act\nThis bill authorizes the Department of the Interior to acquire, by donation or exchange, approximately 6,100 acres of land or interests in land generally identified as Tracts to Include in Boundary on the map titled Big Bend National Park, Proposed Boundary Adjustment and dated November 2022.\nUpon the acquisition of any land or interests in land, Interior shall revise the boundary of the park to include the acquired land or interests in land and shall administer them as part of the park.\nInterior, in carrying out this bill, may not use eminent domain or condemnation.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2025-06-18T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1112es/xml/BILLS-119s1112es.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-03-25T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1112is/xml/BILLS-119s1112is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1112",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1112.xml",
+    "source_updated": "2026-12-04T16:23:53Z"
+  },
+  "sections": 3,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Introduced in Senate",
+      "date": "2025-03-25",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1112is/html/BILLS-119s1112is.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2025-06-18",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1112es/html/BILLS-119s1112es.htm"
+    },
+    "changes": [],
+    "total": 0
+  }
+}

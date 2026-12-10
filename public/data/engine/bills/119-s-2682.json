@@ -1,0 +1,55 @@
+{
+  "bill": "119-s-2682",
+  "legis_num": "S. 2682",
+  "title": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2682cps/html/BILLS-119s2682cps.htm",
+  "summary": {
+    "id": "119-s-2682",
+    "label": "S. 2682",
+    "title": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2025-08-08",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Blumenthal, Richard [D-CT]",
+    "crs_summary": "Captain Paul W. “Bud” Bucha VA Medical Center Act of 2025\nThis bill designates the medical center of the Department of Veterans Affairs in West Haven, Connecticut, as the Captain Paul W. “Bud” Bucha Department of Veterans Affairs Medical Center or the Captain Paul W. “Bud” Bucha VA Medical Center.",
+    "crs_summary_version": "Introduced in Senate",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Considered and Passed Senate",
+        "date": "2025-08-02T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2682cps/xml/BILLS-119s2682cps.xml"
+      },
+      {
+        "type": "Engrossed in Senate",
+        "date": "2025-08-02T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2682es/xml/BILLS-119s2682es.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2682",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2682.xml",
+    "source_updated": "2026-07-21T20:17:46Z"
+  },
+  "sections": 3,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Considered and Passed Senate",
+      "date": "2025-08-02",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2682cps/html/BILLS-119s2682cps.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2025-08-02",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2682es/html/BILLS-119s2682es.htm"
+    },
+    "changes": [],
+    "total": 0
+  }
+}

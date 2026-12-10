@@ -20,6 +20,7 @@ import { floorScheduleUrl, mondayOf, parseFloorSchedule } from "../src/sources/f
 import { cleanBillText, extractAmounts, extractPercents, findHidden, splitSections, summarize, vehicleFinding, type Section } from "./textscan";
 import { openTextUrl } from "./run-helpers";
 import { findDebates, houseVotes, pickBothSides } from "./debate";
+import { compareVersions, districtSpendingRequest, mergeDistrictSpending, parseSapIndex, reportCitations, reportUrl, reportViews, SAP_INDEX, sapPosition, type Sap, AWARD_GROUPS } from "./sources";
 import { checkBalance, checkFreshness, checkNumbers, checkSources, checkWording, type CheckResult } from "./checks";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -74,7 +75,78 @@ export async function fetchBillText(url: string): Promise<string | null> {
 async function billStatus(congress: number, type: string, number: number): Promise<ParsedBill | null> {
   const url = billStatusUrl(congress, type as any, number);
   const res = await get(url);
-  return res ? parseBillStatus(await res.text(), url) : null;
+  if (!res) return null;
+  const xml = await res.text();
+  const bill = parseBillStatus(xml, url);
+  if (bill) rawStatus.set(bill.billId, xml);
+  return bill;
+}
+const rawStatus = new Map<string, string>();
+
+// ---------- More official sources (sources.ts) ----------
+
+let sapIndex: Sap[] | null = null;
+async function whiteHouse(billId: string) {
+  if (!sapIndex) {
+    const res = await get(SAP_INDEX);
+    sapIndex = res ? parseSapIndex(await res.text(), Number(billId.split("-")[0])) : [];
+  }
+  const hits = sapIndex.filter((s) => s.billId === billId);
+  const out = [];
+  for (const h of hits.slice(0, 3)) {
+    const text = await fetchBillText(h.url);
+    if (text) out.push({ title: h.title, url: h.url, ...sapPosition(text) });
+  }
+  return out;
+}
+
+async function committeeReports(billId: string) {
+  const out = [];
+  for (const citation of reportCitations(rawStatus.get(billId) ?? "").slice(0, 3)) {
+    const url = reportUrl(citation);
+    const res = url ? await get(url) : null;
+    if (!res) continue;
+    const { views, cbo } = reportViews(await res.text());
+    out.push({ citation, url, views, cbo });
+  }
+  return out;
+}
+
+const htmlOf = (xmlUrl: string) => xmlUrl.replace(/\/xml\/(BILLS-[^/]+)\.xml$/, "/html/$1.htm");
+
+async function versionChanges(bill: ParsedBill | null) {
+  const v = [...(bill?.textVersions ?? [])].filter((x) => x.url).sort((a, b) => a.date.localeCompare(b.date));
+  if (v.length < 2) return null;
+  const [older, newer] = v.slice(-2);
+  const [a, b] = [await get(htmlOf(older.url)), await get(htmlOf(newer.url))];
+  if (!a || !b) return null;
+  const changes = compareVersions(await a.text(), await b.text());
+  return { from: { type: older.type, date: older.date.slice(0, 10), url: htmlOf(older.url) }, to: { type: newer.type, date: newer.date.slice(0, 10), url: htmlOf(newer.url) }, changes: changes.slice(0, 60), total: changes.length };
+}
+
+/** Last complete federal budget year (October to September) of spending in every district. */
+async function districtSpending() {
+  const now = new Date();
+  const fy = now.getUTCMonth() >= 9 ? now.getUTCFullYear() : now.getUTCFullYear() - 1; // FY ends Sept 30
+  const start = `${fy - 1}-10-01`, end = `${fy}-09-30`;
+  const byGroup: Record<string, any[]> = {};
+  for (const group of Object.keys(AWARD_GROUPS)) {
+    try {
+      const res = await fetch("https://api.usaspending.gov/api/v2/search/spending_by_geography/", {
+        method: "POST", headers: { "content-type": "application/json", "User-Agent": UA }, body: JSON.stringify(districtSpendingRequest(group, start, end)), signal: AbortSignal.timeout(120_000),
+      });
+      if (res.ok) byGroup[group] = ((await res.json()) as any).results ?? [];
+      else console.warn(`  USAspending ${group}: ${res.status}`);
+    } catch (e) { console.warn(`  USAspending ${group}: ${String(e)}`); }
+  }
+  if (!Object.keys(byGroup).length) return;
+  save(join(OUT, "district-spending.json"), {
+    fiscal_year: fy, period: { start, end }, scope: "Place of performance (where the work is done)",
+    source: "https://www.usaspending.gov/search", api: "https://api.usaspending.gov/api/v2/search/spending_by_geography/",
+    note: "Contracts, grants and direct payments (such as Social Security and farm payments) recorded on USAspending.gov, the official source of federal spending data run by the Treasury Department. Loans are not included.",
+    districts: mergeDistrictSpending(byGroup),
+  });
+  console.log(`District spending FY${fy}: ${Object.values(byGroup).map((r) => r.length).join("/")} districts`);
 }
 
 // ---------- One bill ----------
@@ -161,6 +233,9 @@ async function runReceipt(t: TrackedReceipt): Promise<void> {
     ...(bill ? checkFreshness(R.as_of, bill.latestActionDate, bill.latestActionText, bill.textVersions) : []),
   ];
   const debate = await floorDebate(t);
+  const billId = bill?.billId ?? "";
+  const white_house = billId ? await whiteHouse(billId) : [];
+  const reports = billId ? await committeeReports(billId) : [];
   const failed = checks.filter((c) => !c.ok);
   const changed = save(join(OUT, `${t.id}.json`), {
     receipt: t.id,
@@ -173,6 +248,8 @@ async function runReceipt(t: TrackedReceipt): Promise<void> {
     checks: { passed: checks.length - failed.length, failed: failed.length, results: checks },
     stale: checks.some((c) => c.check === "freshness" && !c.ok),
     debate,
+    white_house,
+    committee_reports: reports,
   });
   console.log(`  ${sections.length} sections, ${findings.length} findings, ${failed.length} of ${checks.length} checks need a look${changed ? "" : " (no change)"}`);
 }
@@ -194,6 +271,9 @@ async function runFloor(): Promise<void> {
     const textUrl = it.docUrl ? openTextUrl(it.docUrl) : null;
     const raw = textUrl ? await fetchBillText(textUrl) : null;
     const s = raw ? scan(raw, bill?.title ?? it.title) : null;
+    const white_house = await whiteHouse(it.billId!);
+    const reports = bill ? await committeeReports(bill.billId) : [];
+    const versions = await versionChanges(bill);
     const entry = {
       bill: it.billId,
       legis_num: it.legisNum,
@@ -204,9 +284,12 @@ async function runFloor(): Promise<void> {
       sections: s?.sections.length ?? 0,
       findings_summary: s ? summarize(s.findings) : [],
       findings: s?.findings ?? [],
+      white_house,
+      committee_reports: reports,
+      versions,
     };
     save(join(OUT, "bills", `${it.billId}.json`), entry);
-    index.push({ bill: it.billId, legis_num: it.legisNum, title: it.title, cbo: (bill?.cbo ?? []).length, findings: entry.findings.length, text: !!raw });
+    index.push({ bill: it.billId, legis_num: it.legisNum, title: it.title, cbo: (bill?.cbo ?? []).length, findings: entry.findings.length, text: !!raw, white_house: white_house.map((w) => w.stance), minority_views: reports.some((r) => r.views.length), version_changes: versions?.total ?? 0 });
     console.log(`  ${it.legisNum}: ${entry.findings.length} findings${raw ? "" : " (no text)"}`);
   }
   save(join(OUT, "week.json"), { week, source: url, schedule_updated: fw.updatedAt, bills: index });
@@ -217,4 +300,4 @@ async function runFloor(): Promise<void> {
 const only = process.argv[2];
 const tracked: TrackedReceipt[] = JSON.parse(readFileSync(join(HERE, "receipts.json"), "utf8"));
 for (const t of tracked) await runReceipt(t);
-if (only !== "receipts") await runFloor();
+if (only !== "receipts") { await runFloor(); await districtSpending(); }

@@ -1,0 +1,44 @@
+{
+  "bill": "119-hr-7882",
+  "legis_num": "H.R. 7882",
+  "title": "To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/H7882_SUS_xml.pdf",
+  "summary": {
+    "id": "119-hr-7882",
+    "label": "H.R. 7882",
+    "title": "To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico.",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-06-10",
+      "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by Unanimous Consent."
+    },
+    "sponsor": "Rep. Stauber, Pete [R-MN-8]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nThis bill authorizes the Bureau of Land Management (BLM) to lease deposits of minerals located on federal land within the city of Carlsbad, New Mexico, if the city provides written consent. When issuing a lease, the BLM must include a no surface occupancy stipulation in it. A lessee or operator of such lease must provide certain financial assurances before commencing operations under the lease.",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [
+      {
+        "date": "2026-09-29T18:08:00Z",
+        "title": "H.R. 7882, a bill to provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico",
+        "url": "https://www.cbo.gov/publication/62816",
+        "description": "As ordered reported by the House Committee on Natural Resources on June 10, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-03-09T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7882ih/xml/BILLS-119hr7882ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7882",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7882.xml",
+    "source_updated": "2026-12-04T13:06:20Z"
+  },
+  "sections": 1,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null
+}

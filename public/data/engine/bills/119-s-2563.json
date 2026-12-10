@@ -1,0 +1,76 @@
+{
+  "bill": "119-s-2563",
+  "legis_num": "S. 2563",
+  "title": "Global Investment in American Jobs Act of 2025",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s2563es.pdf",
+  "summary": {
+    "id": "119-s-2563",
+    "label": "S. 2563",
+    "title": "Global Investment in American Jobs Act of 2025",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-03-24",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Young, Todd [R-IN]",
+    "crs_summary": "Global Investment in American Jobs Act of 2025\nThis bill requires the Department of Commerce and the Government Accountability Office to review and report on the global competitiveness of the United States in attracting foreign direct investment from responsible private sector entities based in trusted countries. The review must address foreign trade barriers faced by advanced technology firms.\nAmong other elements, the review must include an assessment of (1) the current economic impact of foreign direct investment in the United States; (2) federal policies that facilitate foreign direct investment; (3) challenges posed by foreign direct investment, particularly acquisitions, in the United States by state-owned or state-backed enterprises, including by companies or entities owned by foreign countries of concern (e.g., China); and (4) the adequacy of federal efforts to encourage and facilitate foreign direct investment in the United States.\nCommerce must report to Congress on the findings of the review and include recommendations for increasing the global competitiveness of the United States in attracting foreign direct investment.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2026-01-13T22:01:00Z",
+        "title": "S. 2563, Global Investment in American Jobs Act of 2025",
+        "url": "https://www.cbo.gov/publication/62017",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on October 21, 2025"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-03-22T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2563es/xml/BILLS-119s2563es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-03-12T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2563rs/xml/BILLS-119s2563rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-07-31T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2563is/xml/BILLS-119s2563is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2563",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2563.xml",
+    "source_updated": "2026-12-03T14:29:42Z"
+  },
+  "sections": 4,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-116",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt116/html/CRPT-119srpt116.htm",
+      "views": [],
+      "cbo": [
+        "2563 would cost $2 million over the 2026-2030 period."
+      ]
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-03-12",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2563rs/html/BILLS-119s2563rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-03-22",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2563es/html/BILLS-119s2563es.htm"
+    },
+    "changes": [],
+    "total": 0
+  }
+}

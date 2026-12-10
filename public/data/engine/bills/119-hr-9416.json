@@ -1,0 +1,37 @@
+{
+  "bill": "119-hr-9416",
+  "legis_num": "H.R. 9416",
+  "title": "Ocmulgee Mounds National Park Redesignation Act, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/h9416_rh_xml.pdf",
+  "summary": {
+    "id": "119-hr-9416",
+    "label": "H.R. 9416",
+    "title": "Ocmulgee Mounds National Park Redesignation Act",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-11-18",
+      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+    },
+    "sponsor": "Rep. Scott, Austin [R-GA-8]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nOcmulgee Mounds National Park Redesignation Act\nThis bill redesignates the Ocmulgee Mounds National Historical Park in Georgia as the Ocmulgee Mounds National Park. Additionally, the bill provides for land to be taken into trust for the benefit of the Muscogee (Creek) Nation.\nThe National Park Service (NPS) must allow fishing on the waters of the national park. However, the NPS may limit fishing in certain zones or periods for reasons of public safety, administration, fish or wildlife management, or emergencies.\nUpon the request of the Muscogee (Creek) Nation, the Department of the Interior must take into trust approximately 133.88 acres of land owned by the Tribe for the benefit of the Tribe. Land taken into trust must be considered part of the Muscogee Creek Indian Reservation. The bill prohibits the Tribe from conducting gaming activities on such land.",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-06-24T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416ih/xml/BILLS-119hr9416ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9416",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9416.xml",
+    "source_updated": "2026-12-04T16:47:24Z"
+  },
+  "sections": 6,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null
+}

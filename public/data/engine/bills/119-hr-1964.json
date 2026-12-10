@@ -1,0 +1,37 @@
+{
+  "bill": "119-hr-1964",
+  "legis_num": "H.R. 1964",
+  "title": "Las Cruces Bataan Memorial Clinic Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1964ih/html/BILLS-119hr1964ih.htm",
+  "summary": {
+    "id": "119-hr-1964",
+    "label": "H.R. 1964",
+    "title": "Las Cruces Bataan Memorial Clinic Act",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2025-03-27",
+      "text": "Referred to the Subcommittee on Health."
+    },
+    "sponsor": "Rep. Vasquez, Gabe [D-NM-2]",
+    "crs_summary": "",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2025-03-06T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1964ih/xml/BILLS-119hr1964ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/1964",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1964.xml",
+    "source_updated": "2025-12-11T09:07:46Z"
+  },
+  "sections": 2,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null
+}

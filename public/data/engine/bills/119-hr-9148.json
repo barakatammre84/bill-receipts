@@ -1,0 +1,37 @@
+{
+  "bill": "119-hr-9148",
+  "legis_num": "H.R. 9148",
+  "title": "Scipio Jones House Assessment Act, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/h9148_rh_xml.pdf",
+  "summary": {
+    "id": "119-hr-9148",
+    "label": "H.R. 9148",
+    "title": "Scipio Jones House Assessment Act",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-11-18",
+      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+    },
+    "sponsor": "Rep. Hill, J. French [R-AR-2]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nScipio Jones House Assessment Act\nThis bill requires the Department of the Interior to study and determine the suitability and feasibility of (1) designating the Scipio A. Jones House in Little Rock, Arkansas, as a a National Historic Landmark or affiliated area of the National Park System; and (2) including the house as a part of the Little Rock Central High School National Historic Site. In conducting the study, Interior must evaluate the national significance of the house and consider alternatives for preservation.",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-06-04T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9148ih/xml/BILLS-119hr9148ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9148",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9148.xml",
+    "source_updated": "2026-12-04T15:44:41Z"
+  },
+  "sections": 3,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null
+}

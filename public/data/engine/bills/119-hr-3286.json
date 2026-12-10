@@ -1,0 +1,37 @@
+{
+  "bill": "119-hr-3286",
+  "legis_num": "H.R. 3286",
+  "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/h3286_rh_xml.pdf",
+  "summary": {
+    "id": "119-hr-3286",
+    "label": "H.R. 3286",
+    "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-11-18",
+      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+    },
+    "sponsor": "Rep. Guthrie, Brett [R-KY-2]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nMammoth Cave National Park Boundary Adjustment Act of 2026\nThis bill authorizes the National Park Service (NPS) to expand the boundary of Mammoth Cave National Park in Kentucky. Specifically, the bill authorizes the NPS to acquire approximately 551.14 acres of land and land interests for the park. The NPS may only obtain such land and interests from a willing seller, donation, or exchange.",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2025-05-08T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3286ih/xml/BILLS-119hr3286ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3286",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3286.xml",
+    "source_updated": "2026-12-03T23:12:51Z"
+  },
+  "sections": 2,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null
+}
