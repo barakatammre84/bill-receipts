@@ -2,6 +2,7 @@ import { findDistricts, savedDistricts, splitPrompt, wireSplitPrompt } from '/di
 import { humanToken } from '/human.js';
 import { renderMoneyStrip } from '/money-strip.js';
 import { moneyRecordsHtml } from '/money-record.js';
+import { getLobbying, lobbyingHtml } from './influence.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -147,6 +148,10 @@ function renderFamily(E) {
   html += '<p class="fine">Found automatically by looking for the official names of these programs in the bill. Naming a program does not by itself say whether families gain or pay; the price tag below and the bill\'s own words show what changes.</p>';
   box.innerHTML = html;
   box.hidden = false;
+  getLobbying().then((L) => {
+    const line = lobbyingHtml(L?.bills?.[E.bill?.id]);
+    if (line) box.insertAdjacentHTML('beforeend', `<h3>Who lobbied on it</h3>${line}`);
+  });
 }
 
 function renderPriceTag(E) {

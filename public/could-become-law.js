@@ -2,6 +2,8 @@
 // Data: /data/engine/could-become-law.json (official bill status + recorded votes, CBO figures where we have them).
 // "Your share" uses only the tax total the person chose to keep on this device on /your-dollar.html.
 
+import { getLobbying, lobbyingHtml } from './influence.js';
+
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
 const day = (iso) => { if (!iso) return ''; const [y, m, d] = iso.slice(0, 10).split('-').map(Number); return `${MONTHS[m - 1]} ${d}, ${y}`; };
@@ -25,7 +27,7 @@ function latestStep(b) {
   return `Latest step (${day(b.latest_action?.date)}): ${esc(b.latest_action?.text)}`;
 }
 
-function card(b, mine) {
+function card(b, mine, L) {
   const P = b.price;
   let cost;
   if (P) {
@@ -44,12 +46,13 @@ function card(b, mine) {
     <p class="fine"><b>${esc(b.next)}.</b> ${latestStep(b)}</p>
     ${cost}
     ${b.family ? `<p class="money"><b>For families, it touches:</b> ${esc(b.family)}</p>` : ''}
+    ${lobbyingHtml(L?.bills?.[b.id])}
     <div class="links">${b.receipt_url ? `<a href="${esc(b.receipt_url)}"><b>Read our bill receipt</b></a>` : ''}<a href="${esc(b.congress_gov)}" target="_blank" rel="noopener">Congress.gov page</a>${b.text_url ? `<a href="${esc(b.text_url)}" target="_blank" rel="noopener">Latest bill text</a>` : ''}</div>
   </article>`;
 }
 
 export async function renderCouldBecomeLaw(box) {
-  const D = await fetch('/data/engine/could-become-law.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const [D, L] = await Promise.all([fetch('/data/engine/could-become-law.json').then((r) => (r.ok ? r.json() : null)).catch(() => null), getLobbying()]);
   if (!box || !D?.bills?.length) return;
   let mine = null;
   try { mine = JSON.parse(localStorage.getItem('yd:taxes') || 'null'); } catch {}
@@ -58,9 +61,9 @@ export async function renderCouldBecomeLaw(box) {
   const ends = D.congress_ends ? `Bills that don't pass both the House and the Senate in the same form by ${day(D.congress_ends)}, when this Congress ends, have to start over.` : '';
   box.innerHTML = `<div><p class="kicker">Could become law</p><h2>Bills one vote or one signature away</h2></div>
     <p class="hint">${bills.length} bills have passed the House, the Senate, or both, and are not law yet. ${ends} ${mine ? '' : '<a href="/your-dollar.html">Add your taxes</a> to see your share of each cost (it stays on your device).'}</p>
-    <div class="stack">${first.map((b) => card(b, mine)).join('')}</div>
-    ${rest.length ? `<details class="more"><summary>${rest.length} more bills</summary><div class="stack">${rest.map((b) => card(b, mine)).join('')}</div></details>` : ''}
-    <p class="fine">From official bill status records (GovInfo) and recorded votes. Cost figures are CBO's own, as printed in committee reports. "Your share" divides each year's cost by the share of all federal taxes you pay; for bills that add to deficits, that money is borrowed now and repaid later.</p>`;
+    <div class="stack">${first.map((b) => card(b, mine, L)).join('')}</div>
+    ${rest.length ? `<details class="more"><summary>${rest.length} more bills</summary><div class="stack">${rest.map((b) => card(b, mine, L)).join('')}</div></details>` : ''}
+    <p class="fine">From official bill status records (GovInfo) and recorded votes. Cost figures are CBO's own, as printed in committee reports. Lobbying lines come from Lobbying Disclosure Act reports. "Your share" divides each year's cost by the share of all federal taxes you pay; for bills that add to deficits, that money is borrowed now and repaid later.</p>`;
   box.hidden = false;
 }
 

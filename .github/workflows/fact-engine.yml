@@ -6,7 +6,12 @@ name: Fact engine
 on:
   schedule:
     - cron: "17 */6 * * *" # every 6 hours (UTC)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Run one part only (receipts, pending, influence); leave empty for everything"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -18,7 +23,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -33,7 +38,9 @@ jobs:
         run: npm ci
       - name: Run the fact engine
         working-directory: engine
-        run: npx tsx factory/run.ts
+        env:
+          ONLY: ${{ inputs.only }}
+        run: npx tsx factory/run.ts $ONLY
       - name: Save results
         run: |
           git add public/data/engine

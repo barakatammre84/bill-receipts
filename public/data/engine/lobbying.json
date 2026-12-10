@@ -1,0 +1,252 @@
+{
+ "note": "Organizations whose lobbying reports name each bill, from the Lobbying Disclosure Act database run by the Secretary of the Senate and the Clerk of the House. Reports are filed every three months, up to 20 days after each quarter ends, so recent lobbying shows up later.",
+ "source": {
+  "label": "official_record",
+  "src": "https://lda.gov/",
+  "where": "Lobbying Disclosure Act reports (Senate and House)"
+ },
+ "bills": {
+  "119-hr-11235": {
+   "label": "H.R. 11235",
+   "checked_on": "2026-12-10",
+   "organizations": 0,
+   "reports": 0,
+   "top": []
+  },
+  "119-hr-185": {
+   "label": "H.R. 185",
+   "checked_on": "2026-12-10",
+   "organizations": 1,
+   "reports": 1,
+   "top": [
+    {
+     "client": "DEMAND PROGRESS ACTION, INC",
+     "reports": 1,
+     "hired": [],
+     "issue": "Law Enforcement/Crime/Criminal Justice",
+     "latest_url": "https://lda.gov/filings/public/filing/969fa4f8-9843-49f5-bcff-4cd7aa75caa7/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2025"
+    }
+   ]
+  },
+  "119-hr-3495": {
+   "label": "H.R. 3495",
+   "checked_on": "2026-12-10",
+   "organizations": 4,
+   "reports": 25,
+   "top": [
+    {
+     "client": "USANA HEALTH SCIENCES INC.",
+     "reports": 8,
+     "hired": [
+      "MICHAEL BEST STRATEGIES LLC"
+     ],
+     "issue": "Telecommunications",
+     "latest_url": "https://lda.gov/filings/public/filing/13fb4427-db2a-4358-9f52-c2645349a70e/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "ALTICOR INC",
+     "reports": 6,
+     "hired": [],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/54d63365-22a2-444d-84ae-419e11d3e4a5/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "CALIFORNIA ASSOCIATION OF REALTORS",
+     "reports": 6,
+     "hired": [],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/a6deb92c-9392-43df-805f-6a34cb72e91f/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "NATIONAL ASSOCIATION OF REALTORS",
+     "reports": 5,
+     "hired": [],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/42cee678-7b46-4fec-bcc9-d67a7b34c86e/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    }
+   ]
+  },
+  "119-hr-4382": {
+   "label": "H.R. 4382",
+   "checked_on": "2026-12-10",
+   "organizations": 1,
+   "reports": 3,
+   "top": [
+    {
+     "client": "LA 2028 -LOS ANGELES ORGANIZING COMMITTEE FOR OLYMPIC AND PARALYMPIC GAMES 2028",
+     "reports": 3,
+     "hired": [
+      "THE NICKLES GROUP, LLC"
+     ],
+     "issue": "Sports/Athletics",
+     "latest_url": "https://lda.gov/filings/public/filing/54360145-24c0-45d6-9360-86a27c60e4cf/print/",
+     "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+    }
+   ]
+  },
+  "119-hr-5267": {
+   "label": "H.R. 5267",
+   "checked_on": "2026-12-10",
+   "organizations": 18,
+   "reports": 59,
+   "top": [
+    {
+     "client": "AMERICAN HOTEL & LODGING ASSOCIATION",
+     "reports": 6,
+     "hired": [
+      "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+      "ULMAN PUBLIC POLICY & FEDERAL RELATIONS",
+      "TIBER CREEK GROUP"
+     ],
+     "issue": "Travel/Tourism",
+     "latest_url": "https://lda.gov/filings/public/filing/53dab47f-bb42-4d40-b8e7-d1fc81bb89c7/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "HILTON WORLDWIDE",
+     "reports": 5,
+     "hired": [],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/8705aff9-7602-4b6d-a1d8-9183ad958326/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "AFL-CIO",
+     "reports": 4,
+     "hired": [],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "EPCON JV, LLC",
+     "reports": 4,
+     "hired": [
+      "SCHOENING STRATEGIES, LLC"
+     ],
+     "issue": "Housing",
+     "latest_url": "https://lda.gov/filings/public/filing/cf4d2146-944d-437b-9de3-e10914b83fb0/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "INTERNATIONAL FRANCHISE ASSOCIATION (IFA)",
+     "reports": 4,
+     "hired": [
+      "KOUNTOUPES DENHAM CARR & REID, LLC"
+     ],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/73641878-9be8-43fa-b358-c9b1a6270bac/print/",
+     "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
+    },
+    {
+     "client": "MCDONALD'S CORPORATION",
+     "reports": 4,
+     "hired": [
+      "BROWNSTEIN HYATT FARBER SCHRECK, LLP"
+     ],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/ec256a32-3a9f-4b31-8109-c63df55271b1/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "UPS (UNITED PARCEL SERVICE)",
+     "reports": 4,
+     "hired": [],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/888399ba-c02f-4abd-8ea7-124fa8d69558/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "WYNDHAM HOTELS & RESORTS, INC.",
+     "reports": 4,
+     "hired": [
+      "BROWNSTEIN HYATT FARBER SCHRECK, LLP"
+     ],
+     "issue": "Travel/Tourism",
+     "latest_url": "https://lda.gov/filings/public/filing/8f0320d0-43d1-43a1-bfcd-00ead8297127/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "ACORN CONSULTING ON BEHALF OF INTERNATIONAL FRANCHISE ASSOCIATION",
+     "reports": 3,
+     "hired": [
+      "CAPITOL COUNSEL LLC"
+     ],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/5260dd8c-4414-4d61-b0c4-ee9f7eb86584/print/",
+     "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+    },
+    {
+     "client": "ALLIANCE FOR RETIRED AMERICANS",
+     "reports": 3,
+     "hired": [],
+     "issue": "Small Business",
+     "latest_url": "https://lda.gov/filings/public/filing/908656cb-1cce-42bc-847a-c6064b4c0fa9/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "FEDEX CORPORATION",
+     "reports": 3,
+     "hired": [],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/b7e108a2-508d-46ee-b01d-6b1b0c32b4a5/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2025"
+    },
+    {
+     "client": "INTERNATIONAL FRANCHISE ASSOCIATION",
+     "reports": 3,
+     "hired": [
+      "OFF HILL STRATEGIES L.L.C.",
+      "HARBINGER STRATEGIES, LLC"
+     ],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/d92cb322-6ee5-43f2-bc76-a8e0dba2f274/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "NATIONAL RESTAURANT ASSOCIATION",
+     "reports": 3,
+     "hired": [],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/ce31e38d-e745-4144-911b-fff1ce564e7d/print/",
+     "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+    },
+    {
+     "client": "THE WENDY'S COMPANY",
+     "reports": 3,
+     "hired": [],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/add11425-619b-4b09-96dc-b7380858e8a7/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    },
+    {
+     "client": "CENTER FOR INDIVIDUAL FREEDOM",
+     "reports": 2,
+     "hired": [],
+     "issue": "Labor Issues/Antitrust/Workplace",
+     "latest_url": "https://lda.gov/filings/public/filing/c0be59de-6c62-43b2-af87-9c2fb9141a21/print/",
+     "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+    }
+   ]
+  },
+  "119-s-162": {
+   "label": "S. 162",
+   "checked_on": "2026-12-10",
+   "organizations": 0,
+   "reports": 0,
+   "top": []
+  },
+  "119-s-675": {
+   "label": "S. 675",
+   "checked_on": "2026-12-10",
+   "organizations": 0,
+   "reports": 0,
+   "top": []
+  }
+ }
+}

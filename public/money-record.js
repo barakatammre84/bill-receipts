@@ -1,7 +1,10 @@
 // A lawmaker's money record: the CBO cost estimates of the bills they voted Yes or No on, added up.
 // Votes: /api/members/{id}/votes (official House Clerk and Senate records).
 // Costs: /data/engine/price-tags.json (CBO's own sentences, found by the fact engine).
+// Campaign money: /data/engine/campaign-money.json (FEC), see influence.js.
 // Neutral by design: it shows costs and savings side by side and never scores or ranks anyone.
+
+import { campaignHtml, getCampaign } from './influence.js';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const PASSAGE = /\bpass|conference report|concur/i;
@@ -67,21 +70,32 @@ const memberVotes = (id) => {
 };
 const getTags = () => (tagsPromise ??= fetch('/data/engine/price-tags.json').then((r) => (r.ok ? r.json() : { bills: {} })).catch(() => ({ bills: {} })));
 
-/** HTML for a list of members ({ bioguide_id, full_name, party, chamber }). Empty string when nothing is counted yet. */
+/** HTML for a list of members ({ bioguide_id, full_name, party, chamber }). Empty string when we have nothing for them. */
 export async function moneyRecordsHtml(members) {
-  const tags = (await getTags()).bills || {};
-  if (!Object.keys(tags).length) return '';
+  const [T, C] = await Promise.all([getTags(), getCampaign()]);
+  const tags = T.bills || {};
+  const haveTags = Object.keys(tags).length > 0;
+  if (!haveTags && !C) return '';
   const rows = await Promise.all(members.map(async (m) => {
-    const r = await memberVotes(m.bioguide_id);
-    if (!r) return '';
-    const t = tally(r.votes || [], tags);
     const name = `${esc(m.full_name)}${m.party ? ` (${esc(m.party[0])})` : ''}`;
-    if (!t.counted) return `<div class="mr-one"><b>${name}</b><p class="fine">No votes yet on bills with a CBO cost figure in our records.</p></div>`;
-    return `<div class="mr-one"><b>${name}</b><ul class="bullets">${sideLine('Voted Yes on', t.yes)}${sideLine('Voted No on', t.no)}</ul></div>`;
+    const cash = campaignHtml(m, C);
+    let votes = '';
+    if (haveTags) {
+      const r = await memberVotes(m.bioguide_id);
+      const t = r ? tally(r.votes || [], tags) : null;
+      if (t?.counted) votes = `<ul class="bullets">${sideLine('Voted Yes on', t.yes)}${sideLine('Voted No on', t.no)}</ul>`;
+      else if (r) votes = '<p class="fine">No votes yet on bills with a CBO cost figure in our records.</p>';
+    }
+    if (!votes && !cash) return '';
+    return `<div class="mr-one"><b>${name}</b>${votes}${cash}</div>`;
   }));
   const body = rows.join('');
   if (!body) return '';
+  const intro = [
+    haveTags ? 'What the Congressional Budget Office estimated for the bills each lawmaker voted Yes or No on, added up. "+" means more spending or larger deficits, "−" means savings. Only bills with a CBO figure in our records are counted, and the list grows each week.' : '',
+    C ? "Campaign money is what each lawmaker's own campaign reported to the Federal Election Commission for this election cycle. Money that outside groups spent for or against them is not included." : '',
+  ].filter(Boolean).join(' ');
   return `<section class="card money-record"><p class="kicker">Money record</p>
-    <p class="fine">What the Congressional Budget Office estimated for the bills each lawmaker voted Yes or No on, added up. "+" means more spending or larger deficits, "−" means savings. Only bills with a CBO figure in our records are counted, and the list grows each week.</p>
+    <p class="fine">${intro}</p>
     ${body}</section>`;
 }

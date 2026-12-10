@@ -23,6 +23,9 @@ import { findDebates, houseVotes, pickBothSides } from "./debate";
 import { compareVersions, districtSpendingRequest, mergeDistrictSpending, parseSapIndex, reportCitations, reportUrl, reportViews, SAP_INDEX, sapPosition, type Sap, AWARD_GROUPS } from "./sources";
 import { cboFeedUrl, cboSection, cboStatus, parseCboFeed, priceEffects, priceTag, categoryRequest, districtDetail, DETAIL_AWARD_TYPES, type CboListing } from "./money";
 import { familyLine, familyMoney } from "./household";
+import { FEC_BULK, fecCycle, lobbyingFor, lobbySummary, ldaSearchUrl, parseCandidates, parseCommittees, pickCandidateId, topCommitteeGivers } from "./influence";
+import { LEGISLATORS_URL } from "../src/sources/legislators";
+import { billLabel, makeBillId } from "../src/lib/util";
 import { FOREIGN_AID_CSV, parseForeignAid } from "./money";
 import { DEBT_URL, fiscalYearOf, MTS_LATEST_URL, mtsTable9Url, parseDebt, parseMtsTable9 } from "./money";
 import { checkBalance, checkFreshness, checkNumbers, checkSources, checkWording, type CheckResult } from "./checks";
@@ -607,11 +610,104 @@ async function couldBecomeLaw(max = 60) {
   console.log(`Could become law: ${out.length} bills (${out.filter((b) => b.price).length} with a CBO figure); looked up ${looked}`);
 }
 
+// ---------- Campaign money (FEC bulk files), once a week ----------
+
+async function unzipText(url: string): Promise<string | null> {
+  const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(300_000) });
+  if (!res.ok) { console.warn(`  ${url}: ${res.status}`); return null; }
+  const dir = mkdtempSync(join(tmpdir(), "fec-"));
+  const file = join(dir, "f.zip");
+  writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+  return execFileSync("unzip", ["-p", file], { maxBuffer: 1024 * 1024 * 1024 }).toString("latin1");
+}
+
+async function campaignMoney() {
+  const file = join(OUT, "campaign-money.json");
+  let old: any = null;
+  try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
+  if (old?.checked_on && Date.now() - Date.parse(old.checked_on) < 6.5 * 864e5) return;
+  try {
+    const cycle = fecCycle(new Date());
+    const U = FEC_BULK(cycle);
+    const legRes = await fetch(LEGISLATORS_URL, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(60_000) });
+    if (!legRes.ok) throw new Error(`legislators ${legRes.status}`);
+    const people = (await legRes.json()) as any[];
+    const candText = await unzipText(U.candidates);
+    if (!candText) throw new Error("no candidates file");
+    const cands = parseCandidates(candText);
+    const pick = new Map<string, string>(); // bioguide → FEC candidate ID
+    for (const p of people) {
+      const term = p.terms?.[p.terms.length - 1];
+      const id = pickCandidateId(p.id?.fec ?? [], term?.type === "sen" ? "senate" : "house", cands);
+      if (id && p.id?.bioguide) pick.set(p.id.bioguide, id);
+    }
+    const names = parseCommittees((await unzipText(U.committees)) ?? "");
+    const gifts = await unzipText(U.pacGifts);
+    const top = gifts ? topCommitteeGivers(gifts, names, new Set(pick.values())) : new Map();
+    const members: Record<string, any> = {};
+    for (const [bio, cid] of pick) members[bio] = { ...cands.get(cid)!, top_committees: top.get(cid) ?? [] };
+    save(file, {
+      note: "Campaign money for each member of Congress in this two-year election cycle, from the Federal Election Commission's bulk data. Receipts are what the member's own campaign committee reported. Top committees are political action committees and other committees that gave directly to the campaign. Spending by outside groups for or against a member is not included.",
+      cycle, checked_on: new Date().toISOString().slice(0, 10),
+      source: { label: "official_record", src: `https://www.fec.gov/data/browse-data/?tab=bulk-data`, where: `Federal Election Commission, ${cycle - 1}-${cycle} bulk data` },
+      members,
+    });
+    console.log(`Campaign money: ${Object.keys(members).length} members, cycle ${cycle}`);
+  } catch (e) { console.warn(`  Campaign money not updated: ${String(e)}`); }
+}
+
+// ---------- Lobbying on each bill (lda.gov), each bill once a day ----------
+
+async function lobbying() {
+  const file = join(OUT, "lobbying.json");
+  let old: any = null;
+  try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
+  const today = new Date().toISOString().slice(0, 10);
+  const bills: Record<string, any> = { ...(old?.bills ?? {}) };
+  const want = new Map<string, { label: string; after?: string }>();
+  for (const t of tracked) want.set(makeBillId(t.bill.congress, t.bill.type, t.bill.number), { label: billLabel(t.bill.type as any, t.bill.number), after: t.text_date });
+  try { for (const b of JSON.parse(readFileSync(join(OUT, "week.json"), "utf8")).bills ?? []) if (b.bill && b.legis_num) want.set(b.bill, { label: b.legis_num }); } catch {}
+  try { for (const b of JSON.parse(readFileSync(join(OUT, "could-become-law.json"), "utf8")).bills ?? []) if (!want.has(b.id)) want.set(b.id, { label: b.label }); } catch {}
+  const year = new Date().getUTCFullYear();
+  let asked = 0, stop = false;
+  for (const [id, w] of want) {
+    if (bills[id]?.checked_on === today || asked >= 120) continue;
+    const filings = [];
+    let ok = true;
+    for (const y of [year, year - 1]) {
+      let url: string | null = ldaSearchUrl(w.label, y);
+      for (let page = 0; url && page < 12 && ok; page++) {
+        asked++;
+        try {
+          const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(60_000) });
+          if (res.status === 429) { ok = false; stop = true; console.warn("  lda.gov: rate limited; the rest wait for the next run"); break; }
+          if (!res.ok) { ok = false; console.warn(`  lda.gov ${w.label}: ${res.status}`); break; }
+          const j = (await res.json()) as any;
+          filings.push(...lobbyingFor(j.results ?? [], w.label, w.after));
+          url = j.next ?? null;
+        } catch (e) { ok = false; console.warn(`  lda.gov ${w.label}: ${String(e)}`); }
+        await new Promise((r) => setTimeout(r, 4000)); // anonymous use is limited to about 15 requests a minute
+      }
+    }
+    if (stop) break;
+    if (!ok) continue; // keep the last good count rather than save a partial one
+    const summary = lobbySummary(filings);
+    bills[id] = { label: w.label, checked_on: today, organizations: summary.length, reports: filings.length, top: summary.slice(0, 15), ...(w.after ? { counted_from: w.after } : {}) };
+  }
+  save(file, {
+    note: "Organizations whose lobbying reports name each bill, from the Lobbying Disclosure Act database run by the Secretary of the Senate and the Clerk of the House. Reports are filed every three months, up to 20 days after each quarter ends, so recent lobbying shows up later.",
+    source: { label: "official_record", src: "https://lda.gov/", where: "Lobbying Disclosure Act reports (Senate and House)" },
+    bills,
+  });
+  console.log(`Lobbying: ${Object.keys(bills).length} bills, ${asked} lookups this run`);
+}
+
 // ---------- Main ----------
 
 const only = process.argv[2];
 const tracked: TrackedReceipt[] = JSON.parse(readFileSync(join(HERE, "receipts.json"), "utf8"));
-if (only !== "pending") for (const t of tracked) await runReceipt(t);
+if (only !== "pending" && only !== "influence") for (const t of tracked) await runReceipt(t);
 if (only === "pending") { await priceTagBackfill(40); await couldBecomeLaw(); }
-if (only !== "receipts" && only !== "pending") { await federalBudget(); await foreignAid(); await runFloor(); await priceTagBackfill(); await couldBecomeLaw(); await districtSpending(); }
+if (only === "influence") { await lobbying(); await campaignMoney(); }
+if (only !== "receipts" && only !== "pending" && only !== "influence") { await federalBudget(); await foreignAid(); await runFloor(); await priceTagBackfill(); await couldBecomeLaw(); await lobbying(); await campaignMoney(); await districtSpending(); }
 if (priceStore) save(PRICE_FILE, priceStore);

@@ -1,4 +1,5 @@
 import { moneyRecordsHtml } from '/money-record.js';
+import { lobbyingByLabel, lobbyingHtml } from './influence.js';
 import { findDistricts, savedDistricts, splitPrompt, wireSplitPrompt } from '/district.js';
 
 const $ = (s) => document.querySelector(s);
@@ -11,7 +12,7 @@ const chamberName = (c) => (c === 'senate' ? 'Senate' : 'House');
 const passedWord = (r) => (/pass|agreed|confirmed/i.test(r) ? 'passed' : /fail|reject|not agreed/i.test(r) ? 'rejected' : (r || '').toLowerCase());
 
 let week = null;
-let money = {}, family = {}; // bill label → CBO cost line, from the fact engine (public/data/engine/week.json)
+let money = {}, family = {}, lobbying = {}; // bill label → CBO cost line, from the fact engine (public/data/engine/week.json)
 const key = (label) => String(label || '').replace(/[^a-z0-9]/gi, '').toLowerCase();
 let mine = null; // { members, votes }
 
@@ -61,6 +62,7 @@ function billCard(b) {
     ${voted ? '' : quietly ? '<p class="fine">Passed without a recorded vote, so there is no list of how each member voted.</p>' : `<p class="fine">${esc(b.how.explanation)}</p>`}
     ${money[key(b.label)] ? `<p class="money"><b>Cost:</b> ${esc(money[key(b.label)])}</p>` : ''}
     ${family[key(b.label)] ? `<p class="money"><b>For families, it touches:</b> ${esc(family[key(b.label)])}</p>` : ''}
+    ${lobbyingHtml(lobbying[key(b.label)])}
     ${summary}
     ${latest}
     ${b.votes.map(voteLine).join('')}
@@ -134,6 +136,8 @@ $('#zipform').addEventListener('submit', async (e) => {
     $('#ziperr').textContent = 'Something went wrong. Please try again.'; $('#ziperr').hidden = false;
   } finally { btn.disabled = false; }
 });
+
+lobbyingByLabel().then((L) => { lobbying = L; render(); }).catch(() => {});
 
 // Each bill's cost, from CBO, as found by the fact engine. Loads alongside the week; a miss just leaves the line out.
 getJson('/data/engine/week.json').then((E) => {
