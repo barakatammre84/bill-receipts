@@ -2,26 +2,176 @@
   "fiscal_year": 2026,
   "period": "October 1, 2025 to September 30, 2026",
   "checked_on": "2026-12-10",
-  "note": "Final totals for the budget year. They change once a year, when CBO publishes its review of the next year (usually in October or November).",
+  "note": "Final totals for the budget year, by the government's official spending categories (budget functions). They change once a year.",
   "totals": {
     "outlays": 7396,
     "receipts": 5403,
     "deficit": 1992,
     "unit": "billion dollars",
-    "sources": [{ "label": "cbo", "src": "https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf", "where": "Monthly Budget Review, FY2026" }]
+    "sources": [
+      {
+        "label": "official_record",
+        "src": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2026-09-30&page[size]=100",
+        "where": "U.S. Treasury, Monthly Treasury Statement, FY2026"
+      },
+      {
+        "label": "cbo",
+        "src": "https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf",
+        "where": "CBO Monthly Budget Review, FY2026"
+      }
+    ]
   },
-  "debt_held_by_public": { "amount": 32.4, "unit": "trillion dollars", "as_of": "2026-09-30", "sources": [{ "label": "official_record", "src": "https://files.gao.gov/reports/GAO-27-108795/index.html", "where": "GAO-27-108795" }] },
+  "debt_held_by_public": {
+    "amount": 32.4,
+    "unit": "trillion dollars",
+    "as_of": "2026-09-30",
+    "sources": [
+      {
+        "label": "official_record",
+        "src": "https://files.gao.gov/reports/GAO-27-108795/index.html",
+        "where": "GAO-27-108795"
+      }
+    ]
+  },
   "spending": [
-    { "id": "social_security", "name": "Social Security", "amount": 1654, "set_by": "standing_law", "payroll_funded": "all" },
-    { "id": "interest", "name": "Interest on the debt", "amount": 1142, "set_by": "must_pay", "detail": "CBO's figure for net interest on the public debt. Treasury's broader \"net interest\" category was $1,052 billion." },
-    { "id": "medicare", "name": "Medicare", "amount": 1069, "set_by": "standing_law", "payroll_funded": 403.2, "detail": "Net of premiums people pay. About $403 billion of Medicare's hospital insurance (Part A) was paid by the Medicare payroll tax in 2025 (Medicare Trustees)." },
-    { "id": "defense", "name": "Defense (military)", "amount": 917, "set_by": "yearly_bills" },
-    { "id": "medicaid", "name": "Medicaid", "amount": 723, "set_by": "standing_law" },
-    { "id": "other", "name": "Everything else", "amount": 1891, "set_by": "mixed", "detail": "For example: veterans, food aid, federal retirement, highways, schools, health research, border and law enforcement, and running federal agencies. Some is set by standing law, some by yearly funding bills." }
+    {
+      "id": "social_security",
+      "name": "Social Security",
+      "amount": 1667.1,
+      "set_by": "standing_law",
+      "detail": "Retirement, disability and survivor benefits.",
+      "payroll_funded": "all"
+    },
+    {
+      "id": "medicare",
+      "name": "Medicare",
+      "amount": 1072.6,
+      "set_by": "standing_law",
+      "detail": "Health insurance for people 65 and older and some people with disabilities, after the premiums they pay.",
+      "payroll_funded": 403.2
+    },
+    {
+      "id": "interest",
+      "name": "Interest on the debt",
+      "amount": 1051.8,
+      "set_by": "must_pay",
+      "detail": "Interest the government pays on money it has borrowed, minus interest it earns."
+    },
+    {
+      "id": "health",
+      "name": "Health, including Medicaid",
+      "amount": 1025.6,
+      "set_by": "mixed",
+      "detail": "Mostly Medicaid (about $723 billion, per CBO). Also health insurance tax credits for marketplace plans, medical research (NIH), disease control (CDC), food and drug safety (FDA), and other health programs."
+    },
+    {
+      "id": "defense",
+      "name": "National defense",
+      "amount": 965.2,
+      "set_by": "yearly_bills",
+      "detail": "Military pay, weapons, bases and operations, plus the Energy Department's nuclear weapons work."
+    },
+    {
+      "id": "income_security",
+      "name": "Income security",
+      "amount": 694.2,
+      "set_by": "mixed",
+      "detail": "Food aid (SNAP), school meals, unemployment benefits, Supplemental Security Income, federal employee retirement, housing help, and the refundable parts of tax credits such as the Earned Income Tax Credit and child tax credit."
+    },
+    {
+      "id": "veterans",
+      "name": "Veterans' benefits and services",
+      "amount": 416.2,
+      "set_by": "mixed",
+      "detail": "Disability payments, VA health care and the GI Bill."
+    },
+    {
+      "id": "transportation",
+      "name": "Transportation",
+      "amount": 142.9,
+      "set_by": "mixed",
+      "detail": "Highways, public transit, air traffic control and rail."
+    },
+    {
+      "id": "justice",
+      "name": "Law enforcement and courts",
+      "amount": 109.9,
+      "set_by": "yearly_bills",
+      "detail": "FBI, border and immigration enforcement, federal courts and prisons."
+    },
+    {
+      "id": "education",
+      "name": "Education, jobs and social services",
+      "amount": 107.6,
+      "set_by": "mixed",
+      "detail": "Grants to schools, special education, Pell Grants, student loan costs, job training and Head Start."
+    },
+    {
+      "id": "community",
+      "name": "Community development and disaster relief",
+      "amount": 62.4,
+      "set_by": "mixed",
+      "detail": "Disaster relief (FEMA), community development grants and rural development."
+    },
+    {
+      "id": "environment",
+      "name": "Natural resources and environment",
+      "amount": 57.1,
+      "set_by": "yearly_bills",
+      "detail": "National parks, public lands, wildfire fighting, water projects and the EPA."
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture",
+      "amount": 52.6,
+      "set_by": "mixed",
+      "detail": "Farm support payments, crop insurance and farm research."
+    },
+    {
+      "id": "international",
+      "name": "International affairs",
+      "amount": 48.0,
+      "set_by": "yearly_bills",
+      "detail": "Diplomacy and embassies, foreign aid, and military aid to other countries."
+    },
+    {
+      "id": "science",
+      "name": "Science and space",
+      "amount": 39.9,
+      "set_by": "yearly_bills",
+      "detail": "NASA and the National Science Foundation."
+    },
+    {
+      "id": "government",
+      "name": "Running the government",
+      "amount": 32.3,
+      "set_by": "yearly_bills",
+      "detail": "The IRS, Congress, the White House and federal buildings."
+    },
+    {
+      "id": "energy",
+      "name": "Energy",
+      "amount": 21.0,
+      "set_by": "mixed",
+      "detail": "Energy research, efficiency and federal power programs."
+    }
   ],
   "spending_sources": [
-    { "label": "cbo", "src": "https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf", "where": "Monthly Budget Review, FY2026" },
-    { "label": "official_record", "src": "https://www.everycrsreport.com/files/2026-07-27_R43122_c62bed3a53adb4ca573ed677d0f189256fc884bb.html", "where": "CRS R43122, citing the 2026 Medicare Trustees Report (Part A payroll taxes, 2025)" }
+    {
+      "label": "official_record",
+      "src": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2026-09-30&page[size]=100",
+      "where": "U.S. Treasury, Monthly Treasury Statement (Table 9), FY2026"
+    },
+    {
+      "label": "official_record",
+      "src": "https://www.everycrsreport.com/files/2026-07-27_R43122_c62bed3a53adb4ca573ed677d0f189256fc884bb.html",
+      "where": "CRS R43122, citing the 2026 Medicare Trustees Report (Part A payroll taxes, 2025)"
+    },
+    {
+      "label": "cbo",
+      "src": "https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf",
+      "where": "CBO Monthly Budget Review (Medicaid)"
+    }
   ],
   "set_by_words": {
     "standing_law": "Set by standing law. Paid every year unless Congress changes the law.",
@@ -30,18 +180,150 @@
     "mixed": "Partly standing law, partly yearly funding bills."
   },
   "taxes_2026": {
-    "standard_deduction": { "single": 16100, "married": 32200, "head": 24150 },
-    "brackets": {
-      "single": [[12400, 0.10], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], [null, 0.37]],
-      "married": [[24800, 0.10], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], [null, 0.37]],
-      "head": [[17700, 0.10], [67450, 0.12], [105700, 0.22], [201750, 0.24], [256200, 0.32], [640600, 0.35], [null, 0.37]]
+    "standard_deduction": {
+      "single": 16100,
+      "married": 32200,
+      "head": 24150
     },
-    "child_credit": { "per_child": 2200, "phaseout_start": { "single": 200000, "head": 200000, "married": 400000 }, "phaseout_per_1000": 50 },
-    "social_security": { "rate": 0.062, "wage_cap": 184500 },
-    "medicare": { "rate": 0.0145, "additional_rate": 0.009, "additional_over": { "single": 200000, "head": 200000, "married": 250000 } },
+    "brackets": {
+      "single": [
+        [
+          12400,
+          0.1
+        ],
+        [
+          50400,
+          0.12
+        ],
+        [
+          105700,
+          0.22
+        ],
+        [
+          201775,
+          0.24
+        ],
+        [
+          256225,
+          0.32
+        ],
+        [
+          640600,
+          0.35
+        ],
+        [
+          null,
+          0.37
+        ]
+      ],
+      "married": [
+        [
+          24800,
+          0.1
+        ],
+        [
+          100800,
+          0.12
+        ],
+        [
+          211400,
+          0.22
+        ],
+        [
+          403550,
+          0.24
+        ],
+        [
+          512450,
+          0.32
+        ],
+        [
+          768700,
+          0.35
+        ],
+        [
+          null,
+          0.37
+        ]
+      ],
+      "head": [
+        [
+          17700,
+          0.1
+        ],
+        [
+          67450,
+          0.12
+        ],
+        [
+          105700,
+          0.22
+        ],
+        [
+          201750,
+          0.24
+        ],
+        [
+          256200,
+          0.32
+        ],
+        [
+          640600,
+          0.35
+        ],
+        [
+          null,
+          0.37
+        ]
+      ]
+    },
+    "child_credit": {
+      "per_child": 2200,
+      "phaseout_start": {
+        "single": 200000,
+        "head": 200000,
+        "married": 400000
+      },
+      "phaseout_per_1000": 50
+    },
+    "social_security": {
+      "rate": 0.062,
+      "wage_cap": 184500
+    },
+    "medicare": {
+      "rate": 0.0145,
+      "additional_rate": 0.009,
+      "additional_over": {
+        "single": 200000,
+        "head": 200000,
+        "married": 250000
+      }
+    },
     "sources": [
-      { "label": "official_record", "src": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill", "where": "IRS, 2026 tax year adjustments" },
-      { "label": "official_record", "src": "https://www.ssa.gov/cola/factsheets/2026.html", "where": "Social Security Administration, 2026 fact sheet" }
+      {
+        "label": "official_record",
+        "src": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+        "where": "IRS, 2026 tax year adjustments"
+      },
+      {
+        "label": "official_record",
+        "src": "https://www.ssa.gov/cola/factsheets/2026.html",
+        "where": "Social Security Administration, 2026 fact sheet"
+      }
     ]
-  }
+  },
+  "spending_negative": [
+    {
+      "id": "commerce",
+      "name": "Commerce and housing credit",
+      "amount": -15.5,
+      "detail": "Housing and business credit programs brought in more than they paid out."
+    },
+    {
+      "id": "offsetting",
+      "name": "Money coming back to the government",
+      "amount": -155.0,
+      "detail": "Payments counted as negative spending, such as agencies' payments into federal employee retirement funds and fees for offshore oil and gas leases."
+    }
+  ]
 }

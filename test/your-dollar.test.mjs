@@ -46,9 +46,10 @@ test('two tracks: income tax never goes to Social Security', () => {
   assert.ok(!r.income.some((x) => x.id === 'social_security'));
   assert.equal(r.income.reduce((s, x) => s + x.amount, 0), 10000);
   assert.equal(r.payroll[0].amount, 4650);
-  assert.equal(r.income[0].id, 'other'); // "Everything else" is the largest line
-  const interest = r.income.find((x) => x.id === 'interest').amount;
-  assert.equal(interest, Math.round(10000 * 1142 / (7396 - 1654 - 403.2)));
+  assert.equal(r.income[0].id, 'interest'); // the largest line once Social Security is left out
+  const base = B.spending.filter((x) => x.payroll_funded !== 'all').reduce((s, x) => s + x.amount - (typeof x.payroll_funded === 'number' ? x.payroll_funded : 0), 0);
+  assert.ok(Math.abs(r.income[0].amount - 10000 * 1051.8 / base) <= 1);
+  assert.equal(r.income.length, 16);
   assert.equal(r.per_dollar, 1.37);
   assert.equal(r.borrowed_share, 26.9);
 });
