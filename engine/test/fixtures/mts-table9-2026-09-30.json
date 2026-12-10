@@ -1,0 +1,235 @@
+{
+"data": [
+{
+"record_date": "2026-09-30",
+"classification_desc": "Receipts",
+"src_line_nbr": "1",
+"line_code_nbr": "10",
+"current_fytd_rcpt_outly_amt": "null"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Net Outlays",
+"src_line_nbr": "13",
+"line_code_nbr": "130",
+"current_fytd_rcpt_outly_amt": "null"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "General Government",
+"src_line_nbr": "30",
+"line_code_nbr": "300",
+"current_fytd_rcpt_outly_amt": "32343463387.61"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Net Interest",
+"src_line_nbr": "31",
+"line_code_nbr": "320",
+"current_fytd_rcpt_outly_amt": "1051753969311.11"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Undistributed Offsetting Receipts",
+"src_line_nbr": "32",
+"line_code_nbr": "330",
+"current_fytd_rcpt_outly_amt": "-155018778526.26"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Total",
+"src_line_nbr": "33",
+"line_code_nbr": "340",
+"current_fytd_rcpt_outly_amt": "7395799983313.23"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Social Insurance and Retirement Receipts:",
+"src_line_nbr": "4",
+"line_code_nbr": "40",
+"current_fytd_rcpt_outly_amt": "null"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Health",
+"src_line_nbr": "24",
+"line_code_nbr": "240",
+"current_fytd_rcpt_outly_amt": "1025587234576.31"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Medicare",
+"src_line_nbr": "25",
+"line_code_nbr": "250",
+"current_fytd_rcpt_outly_amt": "1072626018868.53"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Income Security",
+"src_line_nbr": "26",
+"line_code_nbr": "260",
+"current_fytd_rcpt_outly_amt": "694224470394.36"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Social Security",
+"src_line_nbr": "27",
+"line_code_nbr": "270",
+"current_fytd_rcpt_outly_amt": "1667097265194.46"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Veterans Benefits and Services",
+"src_line_nbr": "28",
+"line_code_nbr": "280",
+"current_fytd_rcpt_outly_amt": "416204104589.87"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Administration of Justice",
+"src_line_nbr": "29",
+"line_code_nbr": "290",
+"current_fytd_rcpt_outly_amt": "109915442478.90"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Individual Income Taxes",
+"src_line_nbr": "2",
+"line_code_nbr": "20",
+"current_fytd_rcpt_outly_amt": "2845526866159.55"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Corporation Income Taxes",
+"src_line_nbr": "3",
+"line_code_nbr": "30",
+"current_fytd_rcpt_outly_amt": "381414689057.62"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Total",
+"src_line_nbr": "12",
+"line_code_nbr": "120",
+"current_fytd_rcpt_outly_amt": "5403326758960.81"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Energy",
+"src_line_nbr": "17",
+"line_code_nbr": "170",
+"current_fytd_rcpt_outly_amt": "20970860009.28"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Natural Resources and Environment",
+"src_line_nbr": "18",
+"line_code_nbr": "180",
+"current_fytd_rcpt_outly_amt": "57098136028.25"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Agriculture",
+"src_line_nbr": "19",
+"line_code_nbr": "190",
+"current_fytd_rcpt_outly_amt": "52566167744.02"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Other Retirement",
+"src_line_nbr": "7",
+"line_code_nbr": "70",
+"current_fytd_rcpt_outly_amt": "8431476188.91"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Excise Taxes",
+"src_line_nbr": "8",
+"line_code_nbr": "80",
+"current_fytd_rcpt_outly_amt": "105995126578.38"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Employment and General Retirement",
+"src_line_nbr": "5",
+"line_code_nbr": "50",
+"current_fytd_rcpt_outly_amt": "1754273234159.58"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Unemployment Insurance",
+"src_line_nbr": "6",
+"line_code_nbr": "60",
+"current_fytd_rcpt_outly_amt": "49090010812.43"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Community and Regional Development",
+"src_line_nbr": "22",
+"line_code_nbr": "220",
+"current_fytd_rcpt_outly_amt": "62429584486.16"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Education, Training, Employment, and Social Services",
+"src_line_nbr": "23",
+"line_code_nbr": "230",
+"current_fytd_rcpt_outly_amt": "107551403356.47"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Estate and Gift Taxes",
+"src_line_nbr": "9",
+"line_code_nbr": "90",
+"current_fytd_rcpt_outly_amt": "38720146356.13"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Customs Duties",
+"src_line_nbr": "10",
+"line_code_nbr": "100",
+"current_fytd_rcpt_outly_amt": "173218614643.40"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Miscellaneous Receipts",
+"src_line_nbr": "11",
+"line_code_nbr": "110",
+"current_fytd_rcpt_outly_amt": "46656595004.81"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "National Defense",
+"src_line_nbr": "14",
+"line_code_nbr": "140",
+"current_fytd_rcpt_outly_amt": "965160356821.48"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "International Affairs",
+"src_line_nbr": "15",
+"line_code_nbr": "150",
+"current_fytd_rcpt_outly_amt": "48014568338.42"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "General Science, Space, and Technology",
+"src_line_nbr": "16",
+"line_code_nbr": "160",
+"current_fytd_rcpt_outly_amt": "39876759073.93"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Commerce and Housing Credit",
+"src_line_nbr": "20",
+"line_code_nbr": "200",
+"current_fytd_rcpt_outly_amt": "-15465292145.92"
+},
+{
+"record_date": "2026-09-30",
+"classification_desc": "Transportation",
+"src_line_nbr": "21",
+"line_code_nbr": "210",
+"current_fytd_rcpt_outly_amt": "142864249326.25"
+}
+]
+}

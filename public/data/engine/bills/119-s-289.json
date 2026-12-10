@@ -58,7 +58,34 @@
         "Because there is only a small market for consumer products containing that much sodium nitrite and some states already have curtailed the sale of products containing sodium nitrite, CBO estimates that the cost of the mandate would not exceed the private- sector threshold established in UMRA ($206 million in 2025, adjusted annually for inflation).",
         "Based on voluntary compliance with the specified standard by domestic manufacturers and current state and local laws requiring compliance, CBO estimates that the cost of the mandate would not exceed the annual private-sector threshold established in UMRA ($206 million in 2025, adjusted annually for inflation).",
         "289 would cost $2 million over the 2025-2030 period; any related spending would be subject to the availability of appropriated funds."
-      ]
+      ],
+      "price_tag": {
+        "headline": "+$2 million",
+        "what": "in spending, if Congress provides the money in funding bills",
+        "period": "2025-2030",
+        "years": 6,
+        "per_year": "$333,333",
+        "per_person": "1 cents",
+        "per_person_note": "$2 million divided by 341,800,000 people (Census Bureau, Vintage 2025 estimate). A way to picture the size, not a bill anyone gets.",
+        "effects": [
+          {
+            "what": "spending subject to appropriation",
+            "change": "increase",
+            "amount": 2000000,
+            "period": "2025-2030",
+            "years": 6,
+            "sentence": "Using information from the Consumer Product Safety Commission, CBO estimates that implementing S. 289 would cost $2 million over the 2025-2030 period; any related spending would be subject to the availability of appropriated funds.",
+            "label": "Increases spending subject to appropriation by $2 million over 2025-2030"
+          }
+        ],
+        "population": {
+          "value": 341800000,
+          "as_of": "2025-07-01",
+          "src": "https://www.census.gov/newsroom/press-releases/2026/population-growth-slows.html",
+          "label": "Census Bureau, Vintage 2025 estimate"
+        }
+      },
+      "cbo_missing_at_filing": false
     }
   ],
   "versions": {
@@ -74,5 +101,57 @@
     },
     "changes": [],
     "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-289",
+        "title": "S. 289, Youth Poisoning Protection Act",
+        "date": "2025-07-29",
+        "url": "https://www.cbo.gov/publication/61597",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on March 12, 2025"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": {
+    "headline": "+$2 million",
+    "what": "in spending, if Congress provides the money in funding bills",
+    "period": "2025-2030",
+    "years": 6,
+    "per_year": "$333,333",
+    "per_person": "1 cents",
+    "per_person_note": "$2 million divided by 341,800,000 people (Census Bureau, Vintage 2025 estimate). A way to picture the size, not a bill anyone gets.",
+    "effects": [
+      {
+        "what": "spending subject to appropriation",
+        "change": "increase",
+        "amount": 2000000,
+        "period": "2025-2030",
+        "years": 6,
+        "sentence": "Using information from the Consumer Product Safety Commission, CBO estimates that implementing S. 289 would cost $2 million over the 2025-2030 period; any related spending would be subject to the availability of appropriated funds.",
+        "label": "Increases spending subject to appropriation by $2 million over 2025-2030"
+      }
+    ],
+    "population": {
+      "value": 341800000,
+      "as_of": "2025-07-01",
+      "src": "https://www.census.gov/newsroom/press-releases/2026/population-growth-slows.html",
+      "label": "Census Bureau, Vintage 2025 estimate"
+    },
+    "source": {
+      "label": "cbo",
+      "src": "https://www.govinfo.gov/content/pkg/CRPT-119srpt49/html/CRPT-119srpt49.htm",
+      "where": "as printed in S. Rept. 119-49"
+    }
   }
 }

@@ -20,6 +20,7 @@ for (const id of receipts) {
     ${E.stale ? '<p class="stale">Congress has acted since this receipt was checked. Update it.</p>' : ''}
     <p class="fine">Checked against <a href="${esc(E.checked_against.text_url)}" target="_blank" rel="noopener">the bill text</a> · receipt last checked ${esc(E.checked_against.receipt_as_of)} · ${E.sections} sections read</p>
     <table><tr><th>Check</th><th>Result</th><th>Details</th></tr>${rows}</table>
+    <h3>Price tag</h3><p>${E.price_tag ? `${esc(E.price_tag.headline)} ${esc(E.price_tag.what)} (${esc(E.price_tag.period)}), about ${esc(E.price_tag.per_person)} per person` : esc(E.cbo_list?.headline || 'Not checked yet')}</p>
     <h3>Easy to miss in the bill text</h3><ul>${found}</ul></div>`);
 }
 
@@ -47,7 +48,7 @@ async function billDetail(id) {
 if (W) {
   const wh = (b) => (b.white_house?.length ? esc(b.white_house.join(', ')) : '-');
   $('#week').innerHTML = `<p class="fine">Week of ${esc(W.week)} · <a href="${esc(W.source)}" target="_blank" rel="noopener">House floor schedule</a></p>
-  <table><tr><th>Bill</th><th>Easy-to-miss items</th><th>CBO cost estimates</th><th>White House</th><th>Minority views</th><th>Changes since last version</th></tr>${W.bills.map((b) => `<tr><td><details data-bill="${esc(b.bill)}"><summary><b>${esc(b.legis_num)}</b> ${esc(b.title)}</summary><div class="detail">Loading…</div></details></td><td>${b.text ? b.findings : 'Text not posted'}</td><td>${b.cbo}</td><td>${wh(b)}</td><td>${b.minority_views ? 'Yes' : '-'}</td><td>${b.version_changes ?? '-'}</td></tr>`).join('')}</table>`;
+  <table><tr><th>Bill</th><th>Easy-to-miss items</th><th>CBO cost estimates</th><th>White House</th><th>Minority views</th><th>Changes since last version</th></tr>${W.bills.map((b) => `<tr><td><details data-bill="${esc(b.bill)}"><summary><b>${esc(b.legis_num)}</b> ${esc(b.title)}</summary><div class="detail">Loading…</div></details></td><td>${b.text ? b.findings : 'Text not posted'}</td><td>${b.cbo}${b.cbo_estimate ? `<br><small>${esc(b.cbo_estimate)}</small>` : ''}${b.price ? `<br><b>${esc(b.price)}</b>` : ''}</td><td>${wh(b)}</td><td>${b.minority_views ? 'Yes' : '-'}</td><td>${b.version_changes ?? '-'}</td></tr>`).join('')}</table>`;
   for (const d of document.querySelectorAll('details[data-bill]')) {
     d.addEventListener('toggle', async () => { if (d.open && !d.dataset.loaded) { d.dataset.loaded = '1'; d.querySelector('.detail').innerHTML = await billDetail(d.dataset.bill); } });
   }

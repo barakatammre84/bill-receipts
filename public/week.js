@@ -10,6 +10,8 @@ const chamberName = (c) => (c === 'senate' ? 'Senate' : 'House');
 const passedWord = (r) => (/pass|agreed|confirmed/i.test(r) ? 'passed' : /fail|reject|not agreed/i.test(r) ? 'rejected' : (r || '').toLowerCase());
 
 let week = null;
+let money = {}; // bill label → CBO cost line, from the fact engine (public/data/engine/week.json)
+const key = (label) => String(label || '').replace(/[^a-z0-9]/gi, '').toLowerCase();
 let mine = null; // { members, votes }
 
 async function getJson(url) {
@@ -56,6 +58,7 @@ function billCard(b) {
     <div class="meta"><span class="chip ${voted || quietly ? 'done' : ''}">${voted ? 'Voted' : quietly ? 'Passed, no roll call' : 'Coming up'}</span><span>${esc(b.label)}</span><span>·</span><span title="${esc(b.how.explanation)}">${esc(b.how.label)}</span>${b.topic ? `<span>·</span><span>${esc(b.topic)}</span>` : ''}</div>
     <h2>${esc(b.title)}</h2>
     ${voted ? '' : quietly ? '<p class="fine">Passed without a recorded vote, so there is no list of how each member voted.</p>' : `<p class="fine">${esc(b.how.explanation)}</p>`}
+    ${money[key(b.label)] ? `<p class="money"><b>Cost:</b> ${esc(money[key(b.label)])}</p>` : ''}
     ${summary}
     ${latest}
     ${b.votes.map(voteLine).join('')}
@@ -126,6 +129,12 @@ $('#zipform').addEventListener('submit', async (e) => {
     $('#ziperr').textContent = 'Something went wrong. Please try again.'; $('#ziperr').hidden = false;
   } finally { btn.disabled = false; }
 });
+
+// Each bill's cost, from CBO, as found by the fact engine. Loads alongside the week; a miss just leaves the line out.
+getJson('/data/engine/week.json').then((E) => {
+  for (const b of E.bills || []) money[key(b.legis_num)] = b.price ? `${b.price} (CBO estimate)` : b.cbo_estimate;
+  render();
+}).catch(() => {});
 
 try {
   week = await getJson('/api/week');

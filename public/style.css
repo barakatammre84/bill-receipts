@@ -86,3 +86,19 @@ a.btn{display:flex;align-items:center;justify-content:center;text-decoration:non
 
 .account-wrap{display:flex;align-items:center;gap:6px}#account{display:flex;align-items:center;gap:6px;font-size:14px}.account-link{font-size:14px;color:var(--navy);display:inline-flex;align-items:center}.account-name{color:var(--muted)}
 .logo img{display:block;height:34px;width:auto}
+.pricetag{border-left:4px solid #3C3B6E}
+.pricetag .pt-row{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;background:#f6f7fb;border-radius:10px;padding:10px 12px}
+.pricetag .pt-big{font-size:24px}
+.pricetag .pt-per{text-align:right}
+.note-badge{border-left:3px solid #B22234;padding-left:8px;margin-top:6px}
+a.yd-link{display:flex;align-items:center;justify-content:center;text-decoration:none}
+a.yd-card{text-decoration:none;color:inherit}
+.money-strip{background:#fff;border:1px solid var(--line);border-left:4px solid #3C3B6E;border-radius:12px;padding:12px 14px;display:block}
+.money-strip .kicker{margin:0 0 6px}
+.money-strip .ms-lines{margin:0 0 8px;padding-left:18px;font-size:15px}
+.money-strip .ms-lines li{margin:2px 0}
+.money-strip .ms-extra{margin:0 0 8px;font-size:15px}
+.money-strip .ms-go{display:inline-block;font-weight:600;margin-bottom:6px}
+.money-strip .fine{margin:0}
+.money-strip .src{margin-right:6px}
+.bill .money{margin:6px 0;padding:6px 10px;background:#f6f7fb;border-left:3px solid #3C3B6E;border-radius:6px;font-size:15px}
