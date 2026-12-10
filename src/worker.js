@@ -1,5 +1,7 @@
 // The data engine (official bills, votes, the House schedule) runs inside this Worker on the free plan.
 import { ENGINE_API_PATHS, engineFetch, engineScheduled } from '../engine/src/lite/index.ts';
+// Optional "Sign in with LinkedIn". Votes stay anonymous either way.
+import { handleAuth } from './auth.js';
 
 const ITEMS = new Set(['bill', 'milcon-va', 'leg-branch', 'va-nics', 'health', 'organ']);
 const BILLS = new Set(['hr1520-cr-dec2026']);
@@ -52,6 +54,10 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     const p = url.pathname;
+    if (p.startsWith('/auth/') || p === '/api/me') {
+      const res = await handleAuth(req, env);
+      if (res) return res;
+    }
     if (p.startsWith('/api/')) await ensureSchema(env);
 
     if (p === '/api/tally' && req.method === 'GET') {
