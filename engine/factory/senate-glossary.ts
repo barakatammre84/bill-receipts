@@ -45,7 +45,8 @@ export function parseSenateGlossary(html: string): SenateTerm[] {
       started = true;
       const see = /^See (.+?)\.?$/i.exec(def)?.[1];
       out.push({ term, definition: def, ...(see ? { see } : {}) });
-    } else if (started && out.length && line.length > 20 && !/^(current senate committees|for additional information)/i.test(line)) {
+    } else if (started && out.length && line.length > 20 && /[.!?)"”]$/.test(line) && !/^(current senate committees|for additional information)/i.test(line)) {
+      // Only full sentences count as a continuation; the site's menus and footers after the last entry don't.
       // A continuation line of the entry above (some entries run over more than one paragraph).
       const last = out[out.length - 1];
       if (last.definition.length < 1200) last.definition += " " + line;
