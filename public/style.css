@@ -81,3 +81,26 @@ a.btn{display:flex;align-items:center;justify-content:center;text-decoration:non
 
 .account-wrap{display:flex;align-items:center;gap:6px}#account{display:flex;align-items:center;gap:6px;font-size:14px}.account-link{font-size:14px;color:var(--navy);display:inline-flex;align-items:center}.account-name{color:var(--muted)}
 .logo img{display:block;height:34px;width:auto}
+/* Tap-to-explain words (glossary.js) */
+.term{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:help;text-decoration:underline dotted var(--navy);text-decoration-thickness:2px;text-underline-offset:3px;-webkit-tap-highlight-color:transparent}
+.term:hover,.term[aria-expanded=true]{background:#e8ecf3;border-radius:3px}
+.termpop{position:absolute;z-index:50;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(19,34,56,.18);padding:12px 14px 14px;font-size:15px;line-height:1.45;color:var(--ink)}
+.termpop p{margin:6px 0 8px}
+.termpop a{font-size:14px}
+.termpop-head{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--navy)}
+.termpop-x{font:inherit;font-size:22px;line-height:1;background:none;border:0;color:var(--muted);cursor:pointer;min-width:36px;min-height:36px}
+.tip{margin:0;font-size:14px;color:var(--muted)}
+/* Where the bill is: House -> Senate -> President -> Law */
+.stepper{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;counter-reset:s}
+.stepper li{position:relative;text-align:center;font-size:13px;line-height:1.3;color:var(--muted);padding-top:34px}
+.stepper li::before{content:counter(s);counter-increment:s;position:absolute;top:0;left:50%;transform:translateX(-50%);width:26px;height:26px;border-radius:50%;border:2px solid var(--line);background:#fff;font-weight:700;line-height:26px;font-size:14px;color:var(--muted)}
+.stepper li::after{content:"";position:absolute;top:13px;left:calc(50% + 17px);right:calc(-50% + 17px);border-top:2px solid var(--line)}
+.stepper li:last-child::after{display:none}
+.stepper li.done{color:var(--ink)}
+.stepper li.done::before{content:"✓";background:var(--navy);border-color:var(--navy);color:#fff}
+.stepper li.done::after{border-color:var(--navy)}
+.stepper li.now::before{border-color:var(--red);color:var(--red)}
+.stepper li.now{color:var(--ink)}
+.stepper b{display:block;font-size:14px}
+.stepcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 12px 12px;display:flex;flex-direction:column;gap:10px}
+.stepcard h2{margin:0;font-size:15px;color:var(--navy)}

@@ -1,5 +1,6 @@
 import { findDistricts, savedDistricts, splitPrompt, wireSplitPrompt } from '/district.js';
 import { humanToken } from '/human.js';
+import { loadGlossary, explainWords } from '/glossary.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -9,7 +10,7 @@ const PART_WORD = { yea: 'Support', nay: 'Oppose' };
 const MIN_TALLY = 100; // don't show visitor totals until there are enough votes to mean anything
 
 const sid = localStorage.getItem('sid') || (() => { const s = crypto.randomUUID(); localStorage.setItem('sid', s); return s; })();
-const R = await (await fetch('/data/receipt.json')).json();
+const [R] = await Promise.all([fetch('/data/receipt.json').then((r) => r.json()), loadGlossary()]);
 const myVotes = JSON.parse(localStorage.getItem('votes:' + R.id) || '{}');
 let zip = localStorage.getItem('zip') || '';
 let tallies = {};
@@ -58,6 +59,34 @@ $('#alsoin').innerHTML = R.also_in_bill.map((b) => `<li>${esc(b.text)}<br>${srcL
 $('#partrule').textContent = R.part_rule;
 $('#partsheadline').textContent = `${R.riders.length} more parts of this bill`;
 $('#asof').textContent = `Facts on this page were last checked ${R.as_of_label}.`;
+
+// ---------- Where this bill is: House -> Senate -> President -> Law ----------
+// Built from the receipt's status lines, so it can't drift from them.
+{
+  const stat = (label) => (R.status || []).find((x) => x.label === label)?.value || '';
+  const passed = (v) => /^passed/i.test(v);
+  const house = stat('House'), senate = stat('Senate'), pres = stat('President');
+  const signed = /^signed/i.test(pres), vetoed = /^vetoed/i.test(pres);
+  const steps = [
+    { name: 'House', done: passed(house), note: passed(house) ? `Passed ${R.house.yes}–${R.house.no} · ${R.house.date}` : 'Not voted yet' },
+    { name: 'Senate', done: passed(senate), note: passed(senate) ? 'Passed' : "Hasn't voted yet" },
+    { name: 'President', done: signed, note: signed ? 'Signed' : vetoed ? 'Vetoed' : 'Signs it or vetoes it' },
+    { name: 'Law', done: signed, note: signed ? 'It is law' : 'Only after all three' },
+  ];
+  const now = steps.findIndex((x) => !x.done);
+  $('#stepper').innerHTML = steps
+    .map((x, i) => `<li class="${x.done ? 'done' : i === now ? 'now' : ''}"${i === now ? ' aria-current="step"' : ''}><b>${esc(x.name)}</b>${esc(x.note)}</li>`)
+    .join('');
+}
+
+// ---------- Tap-to-explain words ----------
+// Each word is underlined once per screen, at its first use.
+{
+  const s0 = new Set();
+  for (const id of ['#question', '#summary', '#stepper', '#bullets', '#why']) explainWords($(id), s0);
+  const s4 = new Set();
+  for (const id of ['#bullets2', '#why2', '#alsoin', '#partrule', '#process']) explainWords($(id), s4);
+}
 
 // ---------- Screens (the phone's back button works too) ----------
 let screen = 0;
@@ -310,6 +339,7 @@ function render() {
     $('#partsides').innerHTML = (r.sides || []).map((x) => `<p><b>${esc(x.label)}:</b> ${esc(x.text)} <a class="src" href="${esc(x.src)}" target="_blank" rel="noopener">Source</a></p>`).join('');
     $('#partfull').textContent = `${r.text}${r.where ? ` (${r.where})` : ''}`;
     $('#partfull').closest('details').open = false;
+    { const seen = new Set(); for (const id of ['#parttitle', '#parttext', '#partsides', '#partfull']) explainWords($(id), seen); }
     $('#partsrc').href = r.src; $('#partsrc').textContent = srcLabel(r);
   }
   if (screen === 5) renderSend();
