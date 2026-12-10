@@ -77,3 +77,5 @@ a.btn{display:flex;align-items:center;justify-content:center;text-decoration:non
 .humancheck{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50}
 .splitform{margin-top:12px}
 .corrlog{padding-left:20px}.corrlog li{margin-bottom:16px}.corrlog p{margin:4px 0}
+
+.account-wrap{display:flex;align-items:center;gap:6px}#account{display:flex;align-items:center;gap:6px;font-size:14px}.account-link{font-size:14px;color:var(--navy);display:inline-flex;align-items:center}.account-name{color:var(--muted)}
