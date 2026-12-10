@@ -1,4 +1,4 @@
-// Bill Receipts — data engine (Cloudflare Worker)
+// Our Civics — data engine (Cloudflare Worker)
 //
 // Runs on a schedule (see "triggers" in wrangler.jsonc) and keeps the database current with
 // official bills, House and Senate votes, and members of Congress. Also serves a read-only API.

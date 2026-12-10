@@ -6,7 +6,7 @@ const PART_WORD = { yea: 'Support', nay: 'Oppose' };
 const MIN_TALLY = 100; // don't show visitor totals until there are enough votes to mean anything
 
 const sid = localStorage.getItem('sid') || (() => { const s = crypto.randomUUID(); localStorage.setItem('sid', s); return s; })();
-const R = await (await fetch('data/receipt.json')).json();
+const R = await (await fetch('/data/receipt.json')).json();
 const myVotes = JSON.parse(localStorage.getItem('votes:' + R.id) || '{}');
 let zip = localStorage.getItem('zip') || '';
 let tallies = {};
@@ -90,10 +90,10 @@ function compareHeadline() {
 // ---------- ZIP lookup ----------
 let members = null;
 let districts = null;
-async function ensureMembers() { members ??= await (await fetch('data/members.json')).json(); }
+async function ensureMembers() { members ??= await (await fetch('/data/members.json')).json(); }
 async function lookup(z) {
   await ensureMembers();
-  const res = await fetch(`data/zip-${z.slice(0, 3)}.json`);
+  const res = await fetch(`/data/zip-${z.slice(0, 3)}.json`);
   const table = res.ok ? await res.json() : {};
   return table[z] || null;
 }
@@ -313,7 +313,7 @@ function drawShare() {
   ctx.fillStyle = '#ffffff'; ctx.fillRect(60, 60, W - 120, W - 120);
   ctx.textBaseline = 'top';
   ctx.font = '600 30px system-ui, sans-serif'; ctx.fillStyle = RED;
-  ctx.fillText('BILL RECEIPT', P + 20, P + 20);
+  ctx.fillText('OUR CIVICS · BILL RECEIPT', P + 20, P + 20);
   ctx.fillStyle = INK; ctx.font = '700 60px system-ui, sans-serif';
   let y = wrap(ctx, R.question, P + 20, P + 70, W - 2 * P - 40, 68);
   ctx.setLineDash([14, 10]); ctx.strokeStyle = '#d7dde8'; ctx.lineWidth = 3;

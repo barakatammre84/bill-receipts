@@ -82,12 +82,13 @@ function renderMine() {
   const box = $('#mine');
   if (!mine) { box.hidden = true; return; }
   box.hidden = false;
+  if (!mine.members || !mine.members.length) { box.innerHTML = '<p class="hint">We\'re still loading the list of lawmakers for your area. Please check back soon.</p>'; return; }
   const names = mine.members.map((m) => `${esc(m.full_name)} (${PARTY[m.party] || esc(m.party)}, ${m.chamber === 'senate' ? 'Senate' : 'House'})`);
   box.innerHTML = `<p class="hint">Showing votes for ${names.join(', ')}.${mine.split ? ' Your ZIP code covers more than one House district, so we picked the first. Your street address decides which is yours.' : ''}</p>`;
 }
 
 async function lookupZip(z) {
-  const res = await fetch(`data/zip-${z.slice(0, 3)}.json`);
+  const res = await fetch(`/data/zip-${z.slice(0, 3)}.json`);
   const table = res.ok ? await res.json() : {};
   return table[z] || null;
 }
