@@ -40,5 +40,27 @@
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-hr-7031",
+        "title": "H.R. 7031, Making National Parks Safer Act",
+        "date": "2026-11-23",
+        "url": "https://www.cbo.gov/publication/62928",
+        "description": "As ordered reported by the House Committee on Natural Resources on November 18, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
 }

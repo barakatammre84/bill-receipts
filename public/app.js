@@ -84,6 +84,7 @@ $('#asof').textContent = `Facts on this page were last checked ${R.as_of_label}.
 // ---------- Easy to miss: what the automatic scan of the bill text found (engine/factory) ----------
 fetch(`/data/engine/${R.id}.json`).then((r) => (r.ok ? r.json() : null)).then((E) => {
   if (!E) return;
+  renderPriceTag(E);
   // Reasons from the House floor, picked by rule from the Congressional Record (engine/factory/debate.ts).
   const D = E.debate;
   if (D && D.yes?.length) {
@@ -115,6 +116,38 @@ fetch(`/data/engine/${R.id}.json`).then((r) => (r.ok ? r.json() : null)).then((E
   }).join('');
   $('#hiddenlist').insertAdjacentHTML('beforeend', groups);
   $('#hidden').hidden = false;
+}).catch(() => {});
+
+// ---------- The price tag: CBO's cost figure, or a plain note that there isn't one (engine/factory/money.ts) ----------
+function renderPriceTag(E) {
+  const box = $('#pricetag');
+  if (!box) return;
+  const T = E.price_tag, L = E.cbo_list;
+  let html = '<p class="kicker">The price tag</p>';
+  if (T) {
+    html += `<div class="pt-row"><div><b class="pt-big">${esc(T.headline)}</b><br><span class="fine">${esc(T.what)}, ${esc(T.period)}</span></div>
+      <div class="pt-per"><b>≈ ${esc(T.per_person)}</b><br><span class="fine">per person in the U.S.</span></div></div>
+      <ul class="bullets">${T.effects.map((e) => `<li>${esc(e.label)}</li>`).join('')}</ul>
+      <p class="fine">About ${esc(T.per_year)} a year. ${esc(T.per_person_note)}</p>
+      <span class="facts">${chip(T.source)} ${chip({ label: 'official_record', src: T.population.src, where: T.population.label })}</span>`;
+  } else if (L) {
+    html += `<p><b>${esc(L.headline)}</b></p>`;
+    if (L.weekly_summary) html += `<p class="fine">${chip({ label: 'cbo', src: L.weekly_summary.url, where: L.weekly_summary.title })}</p>`;
+    for (const x of L.estimates || []) html += `<p class="fine">${chip({ label: 'cbo', src: x.url, where: `${x.date}: ${x.description}` })}</p>`;
+    if (E.price_tag_note) html += `<p class="fine">${esc(E.price_tag_note)}</p>`;
+    html += `<p class="fine">The Congressional Budget Office (CBO) estimates what most bills cost before Congress votes, but not always. Checked automatically against <a href="${esc(L.list_url)}" target="_blank" rel="noopener">CBO's list of cost estimates</a>${L.checked_on ? ` on ${fmtDate(L.checked_on)}` : ''}.</p>`;
+  } else return;
+  box.innerHTML = html;
+  box.hidden = false;
+}
+
+// Facts from GAO and CBO about what stopgaps have cost before, on stopgap bills only.
+fetch('/data/money-context.json').then((r) => (r.ok ? r.json() : null)).then((C) => {
+  const ctx = C && Object.values(C).find((c) => new RegExp(c.match, 'i').test(`${R.title} ${R.official_name}`));
+  if (!ctx || !$('#pricetag')) return;
+  const list = `<details class="more"><summary>${esc(ctx.title)}</summary><p class="fine">${esc(ctx.intro)}</p>
+    <ul class="bullets">${ctx.facts.map((f) => `<li>${esc(f.text)}<br>${srcLink(f)}</li>`).join('')}</ul></details>`;
+  $('#pricetag').insertAdjacentHTML('afterend', list);
 }).catch(() => {});
 
 // ---------- Screens (the phone's back button works too) ----------
@@ -204,8 +237,18 @@ function repHeadline() {
   return (rv === 'Yea') === (mine === 'yea') ? 'Your representative agreed with you.' : 'Your representative voted the other way.';
 }
 // Federal money spent in each district last budget year (USAspending.gov, written by the fact engine).
-let spending = null;
+let spending = null, spendDetail = null;
 fetch('/data/engine/district-spending.json').then((r) => (r.ok ? r.json() : null)).then((x) => { spending = x; if (districts) render(); }).catch(() => {});
+fetch('/data/engine/district-detail.json').then((r) => (r.ok ? r.json() : null)).then((x) => { spendDetail = x; if (districts) render(); }).catch(() => {});
+const title = (s) => s.toLowerCase().replace(/\b([a-z])/g, (c) => c.toUpperCase()).replace(/\b(Of|And|The|For|In|Llc|Inc)\b/g, (w) => ({ Llc: 'LLC', Inc: 'Inc.' }[w] || w.toLowerCase()));
+function detailHtml(key) {
+  const x = spendDetail?.districts?.[key];
+  if (!x) return '';
+  const ag = x.agencies.map((a) => `${esc(a.name)} (${money(a.amount)})`).join(', ');
+  const rc = x.recipients.map((r) => `<li>${esc(title(r.name))}: ${money(r.amount)}${r.state_office ? ' <small>(state office)</small>' : ''}</li>`).join('');
+  const badge = x.state_pass_through ? `<p class="fine note-badge">At least ${Math.round(x.state_grant_share * 100)}% of the grant money counted here was paid to state government offices. States usually pass much of that on to cities, schools and programs statewide, so this district's grant total may include money spent elsewhere in the state.</p>` : '';
+  return `${ag ? `<br><small>Top agencies: ${ag}</small>` : ''}${rc ? `<details class="more"><summary>Top recipients of grants and contracts</summary><ul class="bullets">${rc}</ul></details>` : ''}${badge}`;
+}
 const money = (n) => (n >= 1e9 ? `$${(n / 1e9).toFixed(1)} billion` : n >= 1e6 ? `$${Math.round(n / 1e6)} million` : `$${Math.round(n || 0).toLocaleString('en-US')}`);
 function spendingNote() {
   if (!spending || !districts) return '';
@@ -215,11 +258,11 @@ function spendingNote() {
     const x = spending.districts[key];
     if (!x) return '';
     const where = n === '0' ? `${st} at-large` : `${st} district ${n}`;
-    return `<li><b>${esc(where)}:</b> ${money(x.direct_payments)} in direct payments (such as Social Security and farm payments), ${money(x.grants)} in grants, ${money(x.contracts)} in contracts</li>`;
+    return `<li><b>${esc(where)}:</b> ${money(x.direct_payments)} in direct payments (such as Social Security and farm payments), ${money(x.grants)} in grants, ${money(x.contracts)} in contracts${detailHtml(key)}</li>`;
   }).join('');
   if (!rows) return '';
-  return `<h3>Federal money spent where you live</h3><p class="fine">Budget year ${spending.fiscal_year} (Oct 1, ${spending.fiscal_year - 1} to Sept 30, ${spending.fiscal_year}), counted where the work is done. Loans are not included.</p>
-    <ul class="bullets">${rows}</ul><p class="fine"><a class="src tag tag-vote_count" href="${esc(spending.source)}" target="_blank" rel="noopener">USAspending.gov (U.S. Treasury)</a></p>`;
+  return `<h3>Federal money spent where you live</h3><p class="fine">Budget year ${spending.fiscal_year} (Oct 1, ${spending.fiscal_year - 1} to Sept 30, ${spending.fiscal_year}), counted where the work is done. Loans are not included, because USAspending records a loan's expected cost to taxpayers rather than the amount lent. Money arriving this year can come from laws passed in earlier years. Locations are as agencies report them, and some are less exact than others.</p>
+    <ul class="bullets">${rows}</ul><p class="fine"><a class="src tag tag-vote_count" href="${esc(spending.source)}" target="_blank" rel="noopener">USAspending.gov (U.S. Treasury)</a> <a href="/your-dollar.html">Where your own federal taxes went</a></p>`;
 }
 function renderZip() {
   const out = $('#zipresult');

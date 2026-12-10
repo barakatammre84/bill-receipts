@@ -1,0 +1,21 @@
+{
+  "stopgap": {
+    "match": "stopgap|continuing appropriations",
+    "title": "What stopgap bills have cost before",
+    "intro": "Findings from Congress's auditors (GAO) and budget office (CBO) about past stopgaps and shutdowns.",
+    "facts": [
+      {
+        "text": "GAO found that working under stopgap funding delayed some Defense Department programs and raised some costs. In one case, a facilities contract at Joint Base San Antonio was estimated at $579,000. After the full-year budget passed, the quoted price was $1,445,000.",
+        "sources": [{ "label": "official_record", "src": "https://www.gao.gov/products/GAO-26-107065", "where": "GAO-26-107065, Jan 2026" }]
+      },
+      {
+        "text": "GAO also found that three agencies it studied, and the people they fund, had ways to keep programs running under stopgap funding.",
+        "sources": [{ "label": "official_record", "src": "https://www.gao.gov/products/GAO-22-104701", "where": "GAO-22-104701, 2022" }]
+      },
+      {
+        "text": "During the fall 2025 shutdown, CBO estimated that a six-week shutdown would delay about $54 billion in federal spending, and that about $11 billion of lost economic output (in 2025 dollars) would not be recovered. This was a forecast made during the shutdown, not a final count.",
+        "sources": [{ "label": "cbo", "src": "https://www.cbo.gov/system/files/2025-10/61823-Shutdown.pdf", "where": "CBO, Oct 29, 2025" }]
+      }
+    ]
+  }
+}

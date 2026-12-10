@@ -1,0 +1,47 @@
+{
+  "fiscal_year": 2026,
+  "period": "October 1, 2025 to September 30, 2026",
+  "checked_on": "2026-12-10",
+  "note": "Final totals for the budget year. They change once a year, when CBO publishes its review of the next year (usually in October or November).",
+  "totals": {
+    "outlays": 7396,
+    "receipts": 5403,
+    "deficit": 1992,
+    "unit": "billion dollars",
+    "sources": [{ "label": "cbo", "src": "https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf", "where": "Monthly Budget Review, FY2026" }]
+  },
+  "debt_held_by_public": { "amount": 32.4, "unit": "trillion dollars", "as_of": "2026-09-30", "sources": [{ "label": "official_record", "src": "https://files.gao.gov/reports/GAO-27-108795/index.html", "where": "GAO-27-108795" }] },
+  "spending": [
+    { "id": "social_security", "name": "Social Security", "amount": 1654, "set_by": "standing_law", "payroll_funded": "all" },
+    { "id": "interest", "name": "Interest on the debt", "amount": 1142, "set_by": "must_pay", "detail": "CBO's figure for net interest on the public debt. Treasury's broader \"net interest\" category was $1,052 billion." },
+    { "id": "medicare", "name": "Medicare", "amount": 1069, "set_by": "standing_law", "payroll_funded": 403.2, "detail": "Net of premiums people pay. About $403 billion of Medicare's hospital insurance (Part A) was paid by the Medicare payroll tax in 2025 (Medicare Trustees)." },
+    { "id": "defense", "name": "Defense (military)", "amount": 917, "set_by": "yearly_bills" },
+    { "id": "medicaid", "name": "Medicaid", "amount": 723, "set_by": "standing_law" },
+    { "id": "other", "name": "Everything else", "amount": 1891, "set_by": "mixed", "detail": "For example: veterans, food aid, federal retirement, highways, schools, health research, border and law enforcement, and running federal agencies. Some is set by standing law, some by yearly funding bills." }
+  ],
+  "spending_sources": [
+    { "label": "cbo", "src": "https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf", "where": "Monthly Budget Review, FY2026" },
+    { "label": "official_record", "src": "https://www.everycrsreport.com/files/2026-07-27_R43122_c62bed3a53adb4ca573ed677d0f189256fc884bb.html", "where": "CRS R43122, citing the 2026 Medicare Trustees Report (Part A payroll taxes, 2025)" }
+  ],
+  "set_by_words": {
+    "standing_law": "Set by standing law. Paid every year unless Congress changes the law.",
+    "must_pay": "Must be paid. Set by past borrowing and interest rates.",
+    "yearly_bills": "Set by Congress's yearly funding bills.",
+    "mixed": "Partly standing law, partly yearly funding bills."
+  },
+  "taxes_2026": {
+    "standard_deduction": { "single": 16100, "married": 32200, "head": 24150 },
+    "brackets": {
+      "single": [[12400, 0.10], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], [null, 0.37]],
+      "married": [[24800, 0.10], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], [null, 0.37]],
+      "head": [[17700, 0.10], [67450, 0.12], [105700, 0.22], [201750, 0.24], [256200, 0.32], [640600, 0.35], [null, 0.37]]
+    },
+    "child_credit": { "per_child": 2200, "phaseout_start": { "single": 200000, "head": 200000, "married": 400000 }, "phaseout_per_1000": 50 },
+    "social_security": { "rate": 0.062, "wage_cap": 184500 },
+    "medicare": { "rate": 0.0145, "additional_rate": 0.009, "additional_over": { "single": 200000, "head": 200000, "married": 250000 } },
+    "sources": [
+      { "label": "official_record", "src": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill", "where": "IRS, 2026 tax year adjustments" },
+      { "label": "official_record", "src": "https://www.ssa.gov/cola/factsheets/2026.html", "where": "Social Security Administration, 2026 fact sheet" }
+    ]
+  }
+}
