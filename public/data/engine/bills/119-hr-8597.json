@@ -1,0 +1,66 @@
+{
+  "bill": "119-hr-8597",
+  "legis_num": "H.R. 8597",
+  "title": "Air Traffic Situational Awareness Enhancement Act, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/h8597_rh_xml.pdf",
+  "summary": {
+    "id": "119-hr-8597",
+    "label": "H.R. 8597",
+    "title": "Air Traffic Situational Awareness Enhancement Act",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-09-15",
+      "text": "Ordered to be Reported (Amended) by Voice Vote."
+    },
+    "sponsor": "Rep. Begich, Nicholas J. [R-AK-At Large]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nAir Traffic Situational Awareness Enhancement Act\nThis bill requires that the Federal Aviation Administration (FAA) acquire and install supplemental surveillance tools at contract air traffic control towers that are not equipped with situational awareness tools. (Operating as part of the FAA Contract Tower Program, these FAA-regulated air traffic control towers are staffed by private company employees rather than federal workers.)\nSpecifically, the FAA must acquire and install approved Airborne Position Reference Tools (APRTs) at contract towers that are not equipped with Standard Terminal Automation Replacement Systems (STARS) or other situational awareness tools. (APRTs are supplemental surveillance tools that enhance situational awareness.) The Department of Transportation (DOT) must reimburse an airport sponsor or air traffic control tower for the cost of any approved situational awareness system (including APRT) that was independently acquired and installed before the FAA installs the required equipment under this bill.\nFurther, for contract towers that, on the date of the bill's enactment, are not equipped with STARS or other situational awareness tools, the FAA must purchase, install, and maintain STARS using services provided directly from an original equipment manufacturer or by the FAA. DOT must also provide reim",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-04-30T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8597ih/xml/BILLS-119hr8597ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8597",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8597.xml",
+    "source_updated": "2026-12-06T00:06:22Z"
+  },
+  "sections": 2,
+  "findings_summary": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 2",
+      "heading": "IMPROVEMENTS TO AIR TRAFFIC SITUATIONAL AWARENESS",
+      "quote": "… Notwithstanding any other provision of law, the Secretary of Transportation shall provide to any airport sponsor or air traffic control tower described in subsection (a)— (1) reimbursement for any approved situational awareness system (including Airborne …"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

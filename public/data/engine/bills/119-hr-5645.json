@@ -1,0 +1,51 @@
+{
+  "bill": "119-hr-5645",
+  "legis_num": "H.R. 5645",
+  "title": "Pray Safe Act of 2025, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/H5645_SUS_xml[1].pdf",
+  "summary": {
+    "id": "119-hr-5645",
+    "label": "H.R. 5645",
+    "title": "Pray Safe Act of 2025",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-09-15",
+      "text": "Ordered to be Reported (Amended) by Voice Vote."
+    },
+    "sponsor": "Rep. Meng, Grace [D-NY-6]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nPray Safe Act of 2025\nThis bill temporarily establishes within the Department of Homeland Security (DHS) a centralized federal clearinghouse to provide information and resources (e.g., best practices and grant information) on safety and security for nonprofit organizations, including faith-based organizations, and houses of worship regarding natural or manmade disasters, terrorist attacks, and other threats or incidents. DHS must annually update the clearinghouse and periodically report these updates to Congress.\nAdditionally, the bill requires the Government Accountability Office to report to Congress on the status of federal grants and other resources devoted to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship.\nThe bill's requirements sunset four years after the bill's enactment.",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2025-09-30T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5645ih/xml/BILLS-119hr5645ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/5645",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5645.xml",
+    "source_updated": "2026-12-03T19:58:26Z"
+  },
+  "sections": 4,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

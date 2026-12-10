@@ -1,0 +1,89 @@
+{
+  "bill": "119-s-861",
+  "legis_num": "S. 861",
+  "title": "Disaster Assistance Simplification Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s861es.pdf",
+  "summary": {
+    "id": "119-s-861",
+    "label": "S. 861",
+    "title": "Disaster Assistance Simplification Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2025-12-17",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Peters, Gary C. [D-MI]",
+    "crs_summary": "Disaster Assistance Simplification Act\nThis bill directs the Federal Emergency Management Agency (FEMA) to develop and establish a unified intake process and system for applicants for assistance provided by a disaster assistance agency.\nThe system must\n• facilitate a consolidated application for any form of disaster assistance provided by a disaster assistance agency when appropriate to support the nature and purposes of the assistance;\n• carry out the purposes of disaster assistance programs swiftly, efficiently, equitably, and in accordance with specified laws and privacy and data protections; and\n• support the detection, prevention, and investigation of waste, fraud, abuse, or discrimination in the administration of disaster assistance programs.\nFurther, the system must, among other things\n• accept applications for disaster assistance programs;\n• permit applicants to receive status updates on such applications;\n• allow applicants to update disaster assistance information throughout their recovery journeys;\n• permit the distribution of information on additional recovery resources to disaster survivors that may be available in a disaster-stricken jurisdiction in coordination with appropriate federal, state, local, and tribal partners; and\n• permit disaster assistance agencies to communicate directly with disaster survivors.\nNot later than 30 days after receiving a request from a disaster assistance agency to update questions in the consolidated application needed to administ",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2026-04-13T13:49:00Z",
+        "title": "S. 861, Disaster Assistance Simplification Act",
+        "url": "https://www.cbo.gov/publication/62325",
+        "description": "As passed by the Senate on December 16, 2025"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2025-12-16T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s861es/xml/BILLS-119s861es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2025-11-07T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s861rs/xml/BILLS-119s861rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-03-05T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s861is/xml/BILLS-119s861is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/861",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s861.xml",
+    "source_updated": "2026-06-28T22:02:59Z"
+  },
+  "sections": 3,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2025-11-07",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s861rs/html/BILLS-119s861rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2025-12-16",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s861es/html/BILLS-119s861es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-861",
+        "title": "S. 861, Disaster Assistance Simplification Act",
+        "date": "2026-04-13",
+        "url": "https://www.cbo.gov/publication/62325",
+        "description": "As passed by the Senate on December 16, 2025"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

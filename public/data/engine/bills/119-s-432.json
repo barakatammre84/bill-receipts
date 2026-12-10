@@ -1,0 +1,69 @@
+{
+  "bill": "119-s-432",
+  "legis_num": "S. 432",
+  "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/S432_SUS_xml.pdf",
+  "summary": {
+    "id": "119-s-432",
+    "label": "S. 432",
+    "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-11-17",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Gillibrand, Kirsten E. [D-NY]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.\nFort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act\nThis bill establishes the Fort Ontario Holocaust Refugee Shelter National Historical Park in New York, contingent on the acquisition of sufficient land by the Department of the Interior. The park is established to preserve and interpret the stories of World War II refugees housed at Fort Ontario.\nUnder the bill, Interior may (1) acquire land within the proposed park boundary; and (2) enter into agreements concerning significant historic or cultural resources on nonfederal land in or near the park, provided the agreements ensure reasonable public access.\nInterior may also enter into cooperative agreements for the provision of interpretive and educational resources in the park.\nInterior must complete a general management plan for the park within a specified period.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-11-12T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s432es/xml/BILLS-119s432es.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-02-05T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s432is/xml/BILLS-119s432is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/432",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s432.xml",
+    "source_updated": "2026-12-07T12:53:04Z"
+  },
+  "sections": 3,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Introduced in Senate",
+      "date": "2025-02-05",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s432is/html/BILLS-119s432is.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-11-12",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s432es/html/BILLS-119s432es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

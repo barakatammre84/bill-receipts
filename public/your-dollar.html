@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Where your federal taxes went | Our Civics</title>
+<meta name="description" content="Type your pay or your taxes and see where your federal tax dollars went last budget year, using official CBO and IRS figures. Nothing you type leaves your device.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Our Civics">
+<meta property="og:title" content="Where your federal taxes went">
+<meta property="og:description" content="Your own taxpayer receipt, from official CBO and IRS figures. Nothing you type leaves your device.">
+<meta property="og:image" content="https://ourcivics.us/brand/og-image.png">
+<meta name="theme-color" content="#3C3B6E">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home.css">
+<link rel="stylesheet" href="/your-dollar.css">
+</head>
+<body>
+<div class="banner">Private test version. Not public yet.</div>
+<header class="top">
+  <a class="logo" href="/" style="text-decoration:none"><img src="/brand/horizontal-color.svg" alt="Our Civics" height="34"></a>
+  <span class="account-wrap"><a class="link account-link" href="/trust.html">About</a><span id="account"></span></span>
+</header>
+<main>
+  <section class="stack">
+    <p class="kicker">Your Vote, Your Dollar</p>
+    <h1>Where your federal taxes went</h1>
+    <p class="lead" id="period"></p>
+    <p class="fine private">🔒 What you type stays on this device. It is never sent to us or saved.</p>
+
+    <form id="taxform" class="card" autocomplete="off">
+      <div class="seg" role="tablist" aria-label="How to enter your taxes">
+        <button type="button" class="segbtn" data-mode="estimate" aria-pressed="true">Estimate from my pay</button>
+        <button type="button" class="segbtn" data-mode="known" aria-pressed="false">I know my taxes</button>
+      </div>
+      <div data-show="estimate">
+        <div class="field"><label for="status">Filing as</label>
+          <select id="status"><option value="single">Single</option><option value="married">Married, filing jointly</option><option value="head">Head of household</option></select></div>
+        <div class="row">
+          <div class="field grow"><label for="wages1">Yearly pay before taxes</label><input id="wages1" inputmode="numeric" placeholder="$60,000" value="60,000"></div>
+          <div class="field grow" id="w2box" hidden><label for="wages2">Spouse's yearly pay</label><input id="wages2" inputmode="numeric" placeholder="$0"></div>
+        </div>
+        <div class="field"><label for="kids">Children under 17</label><input id="kids" inputmode="numeric" value="0"></div>
+        <p class="fine">A rough estimate for people paid by wages who take the standard deduction, using the IRS's 2026 tax tables. Your tax return is more exact.</p>
+      </div>
+      <div data-show="known" hidden>
+        <div class="field"><label for="k-income">Federal income tax for the year</label><input id="k-income" inputmode="numeric" placeholder="From your tax return"></div>
+        <div class="row">
+          <div class="field grow"><label for="k-ss">Social Security tax</label><input id="k-ss" inputmode="numeric" placeholder="W-2 box 4"></div>
+          <div class="field grow"><label for="k-med">Medicare tax</label><input id="k-med" inputmode="numeric" placeholder="W-2 box 6"></div>
+        </div>
+      </div>
+    </form>
+
+    <div class="seg" role="tablist" aria-label="Which tax">
+      <button type="button" class="segbtn" data-track="income" aria-pressed="true">Income tax</button>
+      <button type="button" class="segbtn" data-track="payroll" aria-pressed="false">Payroll tax</button>
+    </div>
+    <div class="receipt" id="receipt" aria-live="polite"></div>
+    <p class="fine" id="tracknote"></p>
+    <p id="sources"></p>
+
+    <div class="card note" id="borrowed"></div>
+    <div class="card note" id="votedon"></div>
+
+    <details class="more">
+      <summary>How we worked this out</summary>
+      <ul class="bullets">
+        <li><b>Two kinds of tax, kept apart.</b> By law, the Social Security tax pays for Social Security, and the Medicare tax pays for Medicare's hospital insurance. So the payroll tab sends them there. The income tax tab splits your income tax across all other federal spending, in proportion to what was spent. Social Security is left out of it, so nothing is counted twice.</li>
+        <li><b>It is an illustration.</b> Tax dollars aren't tagged one by one. This shows your share of what the government spent, the same idea as the 2011 White House "taxpayer receipt".</li>
+        <li><b>What is not included:</b> taxes you pay indirectly, such as corporate taxes, gas and other excise taxes, and tariffs built into prices. The refundable part of the child tax credit is also left out.</li>
+        <li><b>Spending figures</b> are the U.S. Treasury's final totals for the budget year, in the government's official spending categories (budget functions). Medicare is shown after the premiums people pay. Medicaid is part of Health.</li>
+      </ul>
+    </details>
+    <p class="fine">Spot a mistake? Email <a href="mailto:corrections@ourcivics.us?subject=Problem%20with%3A%20Where%20your%20federal%20taxes%20went">corrections@ourcivics.us</a>.</p>
+  </section>
+</main>
+<footer class="homefoot">
+  <b>Our Civics</b>
+  <span>Independent and nonpartisan. Not affiliated with Congress, the IRS, the Treasury, CBO, any party or candidate, or any government entity.</span>
+  <a href="/trust.html">Trust and privacy</a>
+</footer>
+<script src="/your-dollar.js" type="module"></script>
+<script src="/account.js" type="module"></script>
+<script src="/sw-register.js" defer></script>
+</body>
+</html>

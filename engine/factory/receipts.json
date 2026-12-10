@@ -11,6 +11,8 @@
     "house_roll": "https://clerk.house.gov/evs/2026/roll343.xml",
     "debate_dates": [
       "2026-12-09"
-    ]
+    ],
+    "text_date": "2026-12-08",
+    "vote_date": "2026-12-09"
   }
 ]

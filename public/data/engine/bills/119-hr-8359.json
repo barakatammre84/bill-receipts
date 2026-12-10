@@ -1,0 +1,66 @@
+{
+  "bill": "119-hr-8359",
+  "legis_num": "H.R. 8359",
+  "title": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8359ih/html/BILLS-119hr8359ih.htm",
+  "summary": {
+    "id": "119-hr-8359",
+    "label": "H.R. 8359",
+    "title": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-07-22",
+      "text": "Ordered to be Reported by Voice Vote."
+    },
+    "sponsor": "Rep. Wagner, Ann [R-MO-2]",
+    "crs_summary": "This bill updates in statute the address of the Specialist Jeffrey L. White, Jr. Post Office in Pacific, Missouri, since the post office has moved to a new building.",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [
+      {
+        "date": "2026-08-04T16:03:00Z",
+        "title": "H.R. 8359, a bill to change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+        "url": "https://www.cbo.gov/publication/62627",
+        "description": "As ordered reported by the House Committee on Oversight and Government Reform on July 22, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-04-16T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8359ih/xml/BILLS-119hr8359ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8359",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8359.xml",
+    "source_updated": "2026-12-03T17:35:30Z"
+  },
+  "sections": 1,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-hr-8359",
+        "title": "H.R. 8359, a bill to change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+        "date": "2026-08-04",
+        "url": "https://www.cbo.gov/publication/62627",
+        "description": "As ordered reported by the House Committee on Oversight and Government Reform on July 22, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

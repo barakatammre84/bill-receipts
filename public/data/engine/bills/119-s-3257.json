@@ -1,0 +1,115 @@
+{
+  "bill": "119-s-3257",
+  "legis_num": "S. 3257",
+  "title": "John A. Hauser Mental Health in Aviation Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/S 3257.pdf",
+  "summary": {
+    "id": "119-s-3257",
+    "label": "S. 3257",
+    "title": "John A. Hauser Mental Health in Aviation Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-10-01",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Hoeven, John [R-ND]",
+    "crs_summary": "John A. Hauser Mental Health in Aviation Act\nThis bill requires the Federal Aviation Administration (FAA) to review and update its regulations and policies on mental health for pilots and air traffic controllers.\nIn general, the FAA must update regulations to encourage individuals carrying out aviation activities to seek help for and disclose mental health conditions or symptoms of mental health conditions. Further, the FAA must implement the 2024 recommendations of the Mental Health and Aviation Medical Clearances Aviation Rulemaking Committee.\nThe FAA must also periodically review and update the applicable regulations, policies, orders, and guidance on mental health-related special issuance for pilots and air traffic controllers. A special issuance is a discretionary document from the FAA which allows a pilot or air traffic controller with a disqualifying medical condition to serve. \nAmong other things, the review and update must\n• consider reclassifying additional medications and treatments that may be safely prescribed to pilots and air traffic controllers to treat mental health conditions,\n• provide additional information and training on mental health issues for aviation medical examiners (AMEs), and\n• improve the special issuance process for pilots and air traffic controllers.\n The bill authorizes the FAA to take actions to recruit and train additional AMEs.\nThe bill also directs the FAA to carry out a public information campaign or education efforts to (1) destigmatize",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2026-05-26T20:25:00Z",
+        "title": "S. 3257, Mental Health in Aviation Act of 2026",
+        "url": "https://www.cbo.gov/publication/62475",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on April 14, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-09-24T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257es/xml/BILLS-119s3257es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-09-14T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257rs/xml/BILLS-119s3257rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-11-20T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257is/xml/BILLS-119s3257is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3257",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3257.xml",
+    "source_updated": "2026-12-03T20:00:21Z"
+  },
+  "sections": 7,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-139",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt139/html/CRPT-119srpt139.htm",
+      "views": [],
+      "cbo": [
+        "Based on historical spending for the other activities under the bill, CBO estimates that implementing the public awareness campaign and the regulatory and reporting requirements would cost $4 million over the 2026-2031 period.",
+        "Lastly, the bill would set aside $15 million each year from 2026 through 2028 from amounts already authorized to be appropriated for those years for the FAA for the purpose of hiring and training additional medical examiners.",
+        "Because the $15 million set aside each year for hiring and training would come from an existing authorization of appropriations, CBO does not attribute an increase in spending subject to appropriation to that provision."
+      ],
+      "price_tag": null,
+      "cbo_missing_at_filing": true
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-09-14",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257rs/html/BILLS-119s3257rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-09-24",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257es/html/BILLS-119s3257es.htm"
+    },
+    "changes": [
+      {
+        "kind": "reworded",
+        "where": "Sec. 3",
+        "heading": "REGULATIONS FOR INDIVIDUALS CARRYING OUT AVIATION ACTIVITIES",
+        "detail": "cut: \"to\" (after \"…of mental health conditions; and (2)\")"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 5",
+        "heading": "IMPROVING CAPACITY FOR THE OFFICE OF AEROSPACE MEDICINE",
+        "detail": "was: …OFFICE OF AEROSPACE MEDICINE. Of the amounts made available pursuant to section 106(k)(1) of title 49, United States Code, the Administrator shall…; now: …OFFICE OF AEROSPACE MEDICINE. Section 106(k)(2) of title 49, United States Code, is amended by adding at the end the following new subparagraph: (E) Not…"
+      }
+    ],
+    "total": 2
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-3257",
+        "title": "S. 3257, Mental Health in Aviation Act of 2026",
+        "date": "2026-05-26",
+        "url": "https://www.cbo.gov/publication/62475",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on April 14, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

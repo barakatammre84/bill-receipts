@@ -1,0 +1,98 @@
+{
+  "bill": "119-s-3258",
+  "legis_num": "S. 3258",
+  "title": "Aviation Medication Transparency Act of 2026",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/S 3258.pdf",
+  "summary": {
+    "id": "119-s-3258",
+    "label": "S. 3258",
+    "title": "Aviation Medication Transparency Act of 2026",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-10-01",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Duckworth, Tammy [D-IL]",
+    "crs_summary": "Aviation Medication Transparency Act of 2026\nThis bill directs the Federal Aviation Administration (FAA) to compile, publish, and annually update a list of medications that may be safely prescribed to or purchased over the counter by pilots and air traffic controllers for the purposes of issuing a medical certification or medical clearance. The list must be publicly available on the FAA website and distributed to those seeking a license and medical certification.\nCurrently, the FAA does not have a list of approved medications. However, the FAA does have lists for Aviation Medical Examiners of Do Not Issue medications and Do Not Fly medications.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2026-08-18T16:00:00Z",
+        "title": "S. 3258, Aviation Medication Transparency Act of 2026",
+        "url": "https://www.cbo.gov/publication/62702",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on July 22, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-09-24T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258es/xml/BILLS-119s3258es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-09-14T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258rs/xml/BILLS-119s3258rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-11-20T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258is/xml/BILLS-119s3258is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3258",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3258.xml",
+    "source_updated": "2026-12-03T21:27:58Z"
+  },
+  "sections": 2,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-140",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt140/html/CRPT-119srpt140.htm",
+      "views": [],
+      "cbo": [],
+      "price_tag": null,
+      "cbo_missing_at_filing": true
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-09-14",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258rs/html/BILLS-119s3258rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-09-24",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258es/html/BILLS-119s3258es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-3258",
+        "title": "S. 3258, Aviation Medication Transparency Act of 2026",
+        "date": "2026-08-18",
+        "url": "https://www.cbo.gov/publication/62702",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on July 22, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

@@ -1,0 +1,81 @@
+{
+  "bill": "119-hr-8674",
+  "legis_num": "H.R. 8674",
+  "title": "Geese House Site Conveyance Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/h8674_rh_xml.pdf",
+  "summary": {
+    "id": "119-hr-8674",
+    "label": "H.R. 8674",
+    "title": "Geese House Site Conveyance Act",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-11-18",
+      "text": "Ordered to be Reported by Unanimous Consent."
+    },
+    "sponsor": "Rep. Begich, Nicholas J. [R-AK-At Large]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nGeese House Site Conveyance Act\nThis bill directs the Department of the Interior to convey approximately 21,578 acres within Denali National Park and Preserve in Alaska to Doyon, Limited. (Doyon is an Alaska Native regional corporation with headquarters in Fairbanks, Alaska.)\nThe bill identifies the federal land to be conveyed to Doyon and excludes certain lots and lakebed areas from the conveyance. Interior must reserve public easements when conveying the land.\nThe bill prohibits Doyon from (1) alienating or transferring the conveyed land to any person or entity other than the United States, (2) authorizing mining or mineral activities on the conveyed land, or (3) permitting development of the conveyed land for any use that would derogate the cultural value or significance of the Geese House. (Geese House is a geological formation of longstanding cultural and spiritual significance to the Athabascan people. The site is located near Lake Minchumina in Alaska.)",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [
+      {
+        "date": "2026-11-23T20:06:00Z",
+        "title": "H.R. 8674, Geese House Site Conveyance Act",
+        "url": "https://www.cbo.gov/publication/62929",
+        "description": "As ordered reported by the House Committee on Natural Resources on November 18, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-05-07T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8674ih/xml/BILLS-119hr8674ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8674",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8674.xml",
+    "source_updated": "2026-12-04T14:40:16Z"
+  },
+  "sections": 3,
+  "findings_summary": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 2",
+      "heading": "GEESE HOUSE CONVEYANCE",
+      "quote": "… Notwithstanding any other provision of law, with respect to Federal land conveyed pursuant to this section, Doyon, Limited may not— (1) alienate or transfer the conveyed land to any person or entity other than the United States; (2) authorize mining or mineral …"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-hr-8674",
+        "title": "H.R. 8674, Geese House Site Conveyance Act",
+        "date": "2026-11-23",
+        "url": "https://www.cbo.gov/publication/62929",
+        "description": "As ordered reported by the House Committee on Natural Resources on November 18, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

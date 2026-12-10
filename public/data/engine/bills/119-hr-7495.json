@@ -1,0 +1,66 @@
+{
+  "bill": "119-hr-7495",
+  "legis_num": "H.R. 7495",
+  "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/h7495_rh_xml.pdf",
+  "summary": {
+    "id": "119-hr-7495",
+    "label": "H.R. 7495",
+    "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-11-18",
+      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+    },
+    "sponsor": "Rep. Fitzgerald, Scott [R-WI-5]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nThis bill directs the Department of the Interior to authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run in 1862 during the Civil War.\nSpecifically, Interior may establish\n• a memorial within the boundaries of Antietam National Battlefield in Maryland to honor the officers and enlisted men of the Second, Third, Fifth, Sixth, and Seventh Wisconsin Infantry Regiments who fought in the Battle of Antietam; and\n• a memorial within the boundaries of Manassas National Battlefield Park in Virginia to honor the officers and enlisted men of the Second, Sixth, and Seventh Wisconsin Infantry Regiments who fought in the Second Battle of Bull Run.\nThe bill prohibits federal funds from being used to pay any expense to establish the memorials.",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [
+      {
+        "date": "2026-11-24T19:37:00Z",
+        "title": "H.R. 7495, a bill to authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes",
+        "url": "https://www.cbo.gov/publication/62931",
+        "description": "As ordered reported by the House Committee on Natural Resources on November 18, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-02-11T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7495ih/xml/BILLS-119hr7495ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7495",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7495.xml",
+    "source_updated": "2026-12-04T12:17:12Z"
+  },
+  "sections": 1,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-hr-7495",
+        "title": "H.R. 7495, a bill to authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes",
+        "date": "2026-11-24",
+        "url": "https://www.cbo.gov/publication/62931",
+        "description": "As ordered reported by the House Committee on Natural Resources on November 18, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

@@ -1,0 +1,66 @@
+{
+  "bill": "119-hr-8730",
+  "legis_num": "H.R. 8730",
+  "title": "Connected Vehicle Security Act of 2026, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/H8730_SUS_01_xml.pdf",
+  "summary": {
+    "id": "119-hr-8730",
+    "label": "H.R. 8730",
+    "title": "Connected Vehicle Security Act of 2026",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-05-11",
+      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+    },
+    "sponsor": "Rep. Moolenaar, John R. [R-MI-2]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nConnected Vehicle Security Act of 2026\nThis bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea.\nCurrent regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia.\nThe bill expands the BIS regulatory framework, including by expanding the countries covered by the prohibition to include China, Russia, Iran, and North Korea. (Current BIS regulations apply only to China and Russia.) BIS must update its regulations in accordance with the bill.\nThe bill delays implementation of certain prohibitions, including by delaying the implementation of hardware prohibitions until 2032 for hardware that is covered by the bill but not covered by BIS regulations. It allows for delayed implementation until 2034 for electric vehicle battery hardware, subject to certification that the delay is necessary and not outweighed by any unacceptable national security risk.\nBy January 1, 2027,",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-05-11T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730ih/xml/BILLS-119hr8730ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml",
+    "source_updated": "2026-12-05T09:06:16Z"
+  },
+  "sections": 12,
+  "findings_summary": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 11",
+      "heading": "INTERACTION WITH REGULATIONS",
+      "quote": "… Notwithstanding section 4(b)(1)(E)(i), an authorization that applies to a manufacturer of motor vehicles that has conducted manufacturing operations in the United States for not fewer than 5 years and has been selling passenger vehicles in the …"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

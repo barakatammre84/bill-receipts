@@ -1,0 +1,66 @@
+{
+  "bill": "119-hr-8225",
+  "legis_num": "H.R. 8225",
+  "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8225ih/html/BILLS-119hr8225ih.htm",
+  "summary": {
+    "id": "119-hr-8225",
+    "label": "H.R. 8225",
+    "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-04-29",
+      "text": "Ordered to be Reported by Voice Vote."
+    },
+    "sponsor": "Rep. Moore, Blake D. [R-UT-1]",
+    "crs_summary": "This bill designates the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [
+      {
+        "date": "2026-05-14T19:10:00Z",
+        "title": "H.R. 8225, a bill to designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the “Sorensen-Estrada Post Office”",
+        "url": "https://www.cbo.gov/publication/62433",
+        "description": "As ordered reported by the House Committee on Oversight and Government Reform on April 29, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-04-09T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8225ih/xml/BILLS-119hr8225ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8225",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8225.xml",
+    "source_updated": "2026-09-24T21:38:23Z"
+  },
+  "sections": 1,
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-hr-8225",
+        "title": "H.R. 8225, a bill to designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the &#x201C;Sorensen-Estrada Post Office&#x201D;",
+        "date": "2026-05-14",
+        "url": "https://www.cbo.gov/publication/62433",
+        "description": "As ordered reported by the House Committee on Oversight and Government Reform on April 29, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+      "date": "2026-12-04",
+      "url": "https://www.cbo.gov/publication/62900",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

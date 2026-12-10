@@ -1550,5 +1550,27 @@
     "yes": [],
     "no": [],
     "pages": []
-  }
+  },
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "H. Rept. 119-159",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt159/html/CRPT-119hrpt159.htm",
+      "views": [],
+      "cbo": [],
+      "price_tag": null,
+      "cbo_missing_at_filing": true
+    }
+  ],
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list as of the vote.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null,
+    "list_url": "https://www.cbo.gov/rss/119congress-cost-estimates.xml",
+    "checked_on": "2026-12-10"
+  },
+  "price_tag": null,
+  "price_tag_note": "This bill number was reused for new text, so the committee report and any CBO figure under it describe the old text, not what was voted on."
 }
