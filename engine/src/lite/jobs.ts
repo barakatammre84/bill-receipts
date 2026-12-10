@@ -109,7 +109,7 @@ export async function syncSenateVotesLite(db: DB, get: Fetcher, opts: LiteOption
     const menu = await get(senateMenuUrl(congress, s));
     if (menu.status !== 200) {
       notes.push(`session ${s}: vote list unavailable (${menu.status})`);
-      if (s === session) throw new Error(`Senate vote list unavailable (${menu.status})`);
+      if (s === session) throw new Error(`Senate vote list unavailable (${menu.status}${menu.detail ? ` ${menu.detail}` : ""})`);
       continue;
     }
     const have = await store.savedRollNumbers(db, `senate-${congress}-${s}-`);

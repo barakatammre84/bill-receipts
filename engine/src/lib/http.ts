@@ -2,6 +2,8 @@
 export interface FetchResult {
   status: number;
   body: string;
+  /** For refusals: which server answered and the first words of its reply, for the sync log. */
+  detail?: string;
 }
 
 export type Fetcher = (url: string) => Promise<FetchResult>;
@@ -21,7 +23,10 @@ export function makeFetcher(contact = "see GitHub repo barakatammre84/bill-recei
           await new Promise((r) => setTimeout(r, 2000));
           continue;
         }
-        return { status: res.status, body: res.status === 200 ? await res.text() : "" };
+        if (res.status === 200) return { status: 200, body: await res.text() };
+        const text = await res.text().catch(() => "");
+        const detail = `${res.headers.get("server") ?? "?"}: ${text.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 120)}`;
+        return { status: res.status, body: "", detail };
       } catch (e) {
         lastErr = e;
         if (attempt === 0) await new Promise((r) => setTimeout(r, 2000));

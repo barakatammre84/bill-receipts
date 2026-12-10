@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Our Civics: See what Congress voted on, and how your lawmakers voted.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0A3161">
+<meta name="theme-color" content="#3C3B6E">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -76,7 +76,7 @@
     <li><b>How many people:</b> the number of votes is shown next to every total. Totals stay hidden until at least 100 people have voted, and we never publish a group's totals (such as a state or district) until at least 50 people in it have voted.</li>
     <li><b>No margin of error:</b> margins of error only apply to random samples. This isn't one, so we don't give one.</li>
     <li><b>No weighting:</b> totals are raw counts. We don't adjust them to match the country by age, party, or anything else.</li>
-    <li><b>Checks against stuffing:</b> one vote per question per browser (you can change it, which replaces your earlier vote); a limit of 30 votes a minute from one network; and a Cloudflare bot check before a browser's first vote.</li>
+    <li><b>Checks against stuffing:</b> one vote per question per browser (you can change it, which replaces your earlier vote); a limit of 30 votes a minute from one network<span id="botcheck"></span>.</li>
     <li><b>Use of AI:</b> AI helps draft the plain-language receipt from official sources. A person checks the draft against those sources and labels each figure "Bill text" or "Committee summary". AI is not used to collect, count, or adjust votes.</li>
     <li><b>Limits:</b> people who visit a civic site are not a mirror of all Americans. One person can vote from more than one device. Totals can move fast when a receipt is shared widely in one community. Read them as "what visitors chose", not "what America thinks".</li>
   </ul>
@@ -87,6 +87,7 @@
     <li><b>Your votes</b> are saved with a random code from your browser, not your name.</li>
     <li><b>Your ZIP code:</b> we keep only the first 3 digits, never with your name.</li>
     <li><b>Your street address</b>, if you type it to find your district, passes through our server to the U.S. Census Bureau's free address lookup. We don't save it or log it. This device remembers only your ZIP code and district.</li>
+    <li><b>Signing in is optional</b> (open to invited testers only for now). If you sign in with Google or LinkedIn, we save your name, email address, profile photo link and the account number that service gives us, plus a sign-in cookie that lasts 30 days. Your votes are not linked to your sign-in.</li>
     <li><b>Your email</b>, only if you give it, to send you the next receipt. We'll stop whenever you ask.</li>
     <li><b>Small groups stay private.</b> We never publish how a group voted until at least 50 people in it have voted.</li>
     <li>We count which screens people reach, to make the app simpler. We don't use advertising trackers.</li>

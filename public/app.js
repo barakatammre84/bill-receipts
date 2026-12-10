@@ -193,7 +193,7 @@ function partsSentence() {
   const cut = R.riders.filter((r) => myVotes[r.id] === 'nay').map((r) => r.short_title);
   const out = [];
   if (keep.length) out.push(`Of the other parts in this bill, I support: ${keep.join('; ')}.`);
-  if (cut.length) out.push(`I would cut: ${cut.join('; ')}.`);
+  if (cut.length) out.push(`I oppose: ${cut.join('; ')}.`);
   return out.join(' ');
 }
 function messageFor(m, chamber) {
@@ -264,11 +264,12 @@ async function renderSend() {
       try { await navigator.clipboard.writeText(text); copied = true; } catch { /* clipboard blocked */ }
       const done = $('.done', el); done.hidden = false;
       done.textContent = copied
-        ? (m.cf ? 'Copied. Paste it into the message box on their page.' : 'Copied. On their website, tap Contact, then paste it into the message box.')
+        ? (m.cf ? 'Copied. Paste it into the message box on their page.' : m.url ? 'Copied. On their website, tap Contact, then paste it into the message box.' : 'Copied. Find their website on the official House page that opened, tap Contact, then paste it into the message box.')
         : 'Your browser blocked copying. Open "See or edit the message" and copy it by hand.';
       if (!copied) $('details', el).open = true;
       track('send_copy_open');
-      window.open(m.cf || m.url, '_blank', 'noopener');
+      // A few members have no website in the public dataset; send those people to the House's own lookup page.
+      window.open(m.cf || m.url || (chamber === 'house' ? 'https://www.house.gov/representatives/find-your-representative' : 'https://www.senate.gov/senators/senators-contact.htm'), '_blank', 'noopener');
     });
     $('.callbtn', el)?.addEventListener('click', () => track('send_call'));
     $('.xbtn', el)?.addEventListener('click', () => track('send_x'));
@@ -336,7 +337,7 @@ function wrap(ctx, text, x, y, maxW, lh) {
 }
 function drawShare() {
   const c = $('#sharecanvas'), ctx = c.getContext('2d'), W = 1080, H = 1350, P = 80;
-  const NAVY = '#0A3161', RED = '#B31942', INK = '#14213d', MUTED = '#4b5563';
+  const NAVY = '#3C3B6E', RED = '#B22234', INK = '#132238', MUTED = '#4b5563';
   ctx.fillStyle = '#f4f6fa'; ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = RED; ctx.fillRect(0, 0, W, 16);
   ctx.fillStyle = '#ffffff'; ctx.fillRect(60, 60, W - 120, H - 120);

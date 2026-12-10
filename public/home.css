@@ -1,5 +1,5 @@
 /* Home page (ourcivics.us) */
-.hero{background:var(--navy);color:#fff;padding:28px 0 26px}
+.hero{background:var(--deep);color:#fff;padding:28px 0 26px}
 .hero .wrap{max-width:520px;margin:0 auto;padding:0 20px;display:flex;flex-direction:column;gap:14px}
 .hero .kicker{color:#f3c5d1}
 .hero h1{color:#fff;font-size:30px;line-height:1.15}
@@ -7,7 +7,7 @@
 .hero .card{color:var(--ink);margin-top:6px}
 .hero label{color:var(--navy)}
 .stack-l{display:flex;flex-direction:column;gap:32px;padding-top:24px}
-.feature{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink);box-shadow:0 2px 8px rgba(10,49,97,.08)}
+.feature{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink);box-shadow:0 2px 8px rgba(19,34,56,.08)}
 .feature .f-title{font-size:23px;line-height:1.2;color:var(--navy)}
 .feature .f-sub{font-size:16px;color:#374151}
 .feature .f-status{display:flex;flex-direction:column;gap:4px;font-size:15px}
@@ -21,7 +21,7 @@
 .soon p{margin:0}
 .kicker.muted{color:var(--muted)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.homefoot{background:var(--navy);color:#dbe3f0;margin-top:40px;padding:24px 20px 36px;display:flex;flex-direction:column;gap:8px;font-size:13px;line-height:1.5}
+.homefoot{background:var(--deep);color:#dbe3f0;margin-top:40px;padding:24px 20px 36px;display:flex;flex-direction:column;gap:8px;font-size:13px;line-height:1.5}
 .homefoot>*{max-width:480px;width:100%;margin:0 auto}
 .homefoot b{color:#fff;font-size:17px}
 .homefoot a{color:#fff}
