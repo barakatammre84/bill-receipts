@@ -57,3 +57,5 @@ input{font:inherit;font-size:18px;flex:1;min-width:0;min-height:52px;padding:0 1
 .ok{color:var(--navy);font-size:15px;margin:0}
 .err{color:var(--red);font-size:15px;margin:0}
 #shareimg{width:100%;border-radius:8px;border:1px solid var(--line)}
+
+.account-wrap{display:flex;align-items:center;gap:6px}#account{display:flex;align-items:center;gap:6px;font-size:14px}.account-link{font-size:14px;color:var(--navy);display:inline-flex;align-items:center}.account-name{color:var(--muted)}
