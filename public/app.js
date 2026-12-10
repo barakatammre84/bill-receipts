@@ -2,7 +2,8 @@ const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const WORD = { yea: 'Yes', nay: 'No', unsure: 'Not sure' };
-const PART_WORD = { yea: 'Keep', nay: 'Cut' };
+const PART_WORD = { yea: 'Support', nay: 'Oppose' };
+const MIN_TALLY = 100; // don't show visitor totals until there are enough votes to mean anything
 
 const sid = localStorage.getItem('sid') || (() => { const s = crypto.randomUUID(); localStorage.setItem('sid', s); return s; })();
 const R = await (await fetch('data/receipt.json')).json();
@@ -16,7 +17,7 @@ const srcLabel = (x) => (x.checked ? 'Source: bill text' : 'Source: committee su
 const srcLink = (x) => `<a class="src" href="${esc(x.src)}" target="_blank" rel="noopener">${srcLabel(x)}${x.where ? ', ' + esc(x.where) : ''}</a>`;
 
 // ---------- Static text ----------
-$('#kicker').textContent = `Congress voted ${R.house.date}`;
+$('#kicker').textContent = `The House voted ${R.house.date} · Updated ${R.as_of_label}`;
 $('#question').textContent = R.question;
 $('#summary').textContent = R.summary;
 $('#yeslabel').textContent = R.yes_label;
@@ -25,6 +26,15 @@ $('#bullets').innerHTML = bulletsHtml;
 $('#bullets2').innerHTML = bulletsHtml;
 $('#process').innerHTML = R.process.map((p) => `<li><a href="${esc(p.src)}" target="_blank" rel="noopener">${esc(p.text)}</a></li>`).join('');
 $('#official').textContent = R.official_name;
+const whyList = (items) => items.map((w) => `<li>${esc(w.text)}<br><small>${esc(w.who)}</small> <a class="src" href="${esc(w.src)}" target="_blank" rel="noopener">Source</a></li>`).join('');
+const whyHtml = `<h3>Why some voted Yes</h3><ul class="bullets">${whyList(R.why_yes)}</ul>
+  <h3>Why some voted No</h3><ul class="bullets">${whyList(R.why_no)}</ul><p class="fine">${esc(R.why_note)}</p>`;
+$('#why').innerHTML = whyHtml;
+$('#why2').innerHTML = whyHtml;
+$('#alsoin').innerHTML = R.also_in_bill.map((b) => `<li>${esc(b.text)}<br>${srcLink(b)}</li>`).join('');
+$('#partrule').textContent = R.part_rule;
+$('#partsheadline').textContent = `${R.riders.length} more parts of this bill`;
+$('#asof').textContent = `Facts on this page were last checked ${R.as_of_label}.`;
 
 // ---------- Screens (the phone's back button works too) ----------
 let screen = 0;
@@ -67,9 +77,9 @@ const houseLine = () => `${R.house.result.toUpperCase()} ${R.house.yes}-${R.hous
 function tallyLine() {
   const v = tallies.bill; if (!v) return '';
   const n = v.yea + v.nay + v.unsure;
-  if (n < 5) return '';
+  if (n < MIN_TALLY) return '';
   const pct = (x) => Math.round((x / n) * 100);
-  return `<div class="tear">Visitors so far (${n}): ${pct(v.yea)}% Yes, ${pct(v.nay)}% No, ${pct(v.unsure)}% Not sure</div>`;
+  return `<div class="tear">Site visitors (${n}, not a scientific poll): ${pct(v.yea)}% Yes, ${pct(v.nay)}% No, ${pct(v.unsure)}% Not sure</div>`;
 }
 function compareHeadline() {
   const v = myVotes.bill, h = R.house.result === 'Passed' ? 'Yes' : 'No';
@@ -159,10 +169,13 @@ function render() {
   if (screen === 2) { $('#repheadline').textContent = repHeadline(); renderZip(); }
   if (screen === 3) {
     const r = R.riders[partIndex];
-    $('#partcount').textContent = `Tucked inside · ${partIndex + 1} of ${R.riders.length}`;
+    $('#partcount').textContent = `Also in this bill · ${partIndex + 1} of ${R.riders.length}`;
     $('#dots').innerHTML = R.riders.map((_, i) => `<i class="${i <= partIndex ? 'on' : ''}"></i>`).join('');
     $('#parttitle').textContent = r.short_title;
     $('#parttext').textContent = r.short_text;
+    $('#partsides').innerHTML = (r.sides || []).map((x) => `<p><b>${esc(x.label)}:</b> ${esc(x.text)} <a class="src" href="${esc(x.src)}" target="_blank" rel="noopener">Source</a></p>`).join('');
+    $('#partfull').textContent = `${r.text}${r.where ? ` (${r.where})` : ''}`;
+    $('#partfull').closest('details').open = false;
     $('#partsrc').href = r.src; $('#partsrc').textContent = srcLabel(r);
   }
   if (screen === 4) {
@@ -174,7 +187,7 @@ function render() {
       <div class="line"><span>MY VOTE</span><b>${WORD[myVotes.bill].toUpperCase()}</b></div>
       <div class="line"><span>HOUSE</span><b>${houseLine()}</b></div>
       ${rep === 'Yea' || rep === 'Nay' ? `<div class="line"><span>MY REP</span><b>${rep === 'Yea' ? 'YES' : 'NO'}</b></div>` : ''}
-      <div class="line tear"><span>Parts I'd keep</span><b>${answered.length ? `${kept} of ${answered.length}` : 'Skipped'}</b></div>`;
+      <div class="line tear"><span>Parts I support</span><b>${answered.length ? `${kept} of ${answered.length}` : 'Skipped'}</b></div>`;
   }
 }
 
@@ -212,7 +225,7 @@ function drawShare() {
   const riderVotes = R.riders.filter((r) => myVotes[r.id] === 'yea' || myVotes[r.id] === 'nay').slice(0, 5);
   if (riderVotes.length) {
     ctx.font = '600 26px system-ui, sans-serif'; ctx.fillStyle = MUTED;
-    ctx.fillText("PARTS INSIDE IT: I'D KEEP OR CUT", P + 20, y + 10); y += 56;
+    ctx.fillText('PARTS OF THE BILL: I SUPPORT OR OPPOSE', P + 20, y + 10); y += 56;
     for (const r of riderVotes) {
       ctx.font = '30px system-ui, sans-serif'; ctx.fillStyle = INK;
       let t = r.short_title; while (ctx.measureText(t).width > W - 2 * P - 220) t = t.slice(0, -2);

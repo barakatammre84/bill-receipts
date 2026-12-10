@@ -32,10 +32,11 @@
       <button type="button" class="btn outline" data-c="nay">No</button>
       <button type="button" class="link big" data-c="unsure">Not sure</button>
     </div>
-    <p class="fine">Free. No sign-up. Every fact links to the government source.</p>
+    <p class="fine">Free. No sign-up. Every fact links to its source.</p>
     <details class="more">
       <summary>Read the details first</summary>
       <ol class="bullets" id="bullets"></ol>
+      <div class="why" id="why"></div>
     </details>
   </section>
 
@@ -61,8 +62,8 @@
     <div id="zipresult"></div>
     <button type="button" class="btn primary sharebtn">Share my receipt</button>
     <button type="button" class="next" id="goparts">
-      <b>5 other things are tucked inside this bill</b>
-      <span>Keep or cut each one. Takes about a minute.</span>
+      <b id="partsheadline">More parts of this bill</b>
+      <span>Support or oppose each one. Takes about a minute.</span>
     </button>
   </section>
 
@@ -75,11 +76,14 @@
     <article class="part">
       <h2 id="parttitle"></h2>
       <p id="parttext"></p>
+      <div id="partsides"></div>
+      <details class="more"><summary>Full details</summary><p id="partfull"></p></details>
       <a id="partsrc" class="src" target="_blank" rel="noopener">Source</a>
+      <p class="fine">Congress voted on the whole bill, not on each part.</p>
     </article>
     <div class="row" id="partvote">
-      <button type="button" class="btn primary" data-c="yea">Keep it</button>
-      <button type="button" class="btn outline" data-c="nay">Cut it</button>
+      <button type="button" class="btn primary" data-c="yea">Support</button>
+      <button type="button" class="btn outline" data-c="nay">Oppose</button>
     </div>
     <button type="button" class="link big" id="skippart">Skip</button>
   </section>
@@ -103,12 +107,18 @@
       <summary>More details and sources</summary>
       <h3>What the bill does</h3>
       <ol class="bullets" id="bullets2"></ol>
+      <div class="why" id="why2"></div>
+      <h3>Everything else in this bill</h3>
+      <ul class="bullets" id="alsoin"></ul>
+      <p class="fine" id="partrule"></p>
       <h3>How the vote happened</h3>
       <ul class="process" id="process"></ul>
       <h3>Official name</h3>
       <p id="official"></p>
       <h3>How we check</h3>
-      <p>Every line links to its source. "Bill text" means we compared it with the bill itself. "Committee summary" means it comes from the official House committee summary and is still being checked against the bill text.</p>
+      <p>Every line links to its source. "Bill text" means a person compared it with the bill itself. "Committee summary" means it comes from the House Appropriations Committee's summary (the committee is led by the majority party) and is still being checked against the bill text.</p>
+      <p>Visitor totals count votes from people who used this site. They are not a scientific poll.</p>
+      <p id="asof"></p>
       <p>We don't tell you how to vote, and we don't support or oppose any candidate.</p>
     </details>
     <button type="button" class="link" id="restart">Start over</button>
