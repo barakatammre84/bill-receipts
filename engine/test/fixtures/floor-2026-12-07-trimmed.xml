@@ -1,0 +1,73 @@
+<floorschedule congress-num="119" week-date="2026-12-07" create-date="2026-12-02T17:19:17.267" orig-publish-date="2026-12-02T17:29:34.277" update-date="2026-12-09T14:40:46.560">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <!-- Trimmed copy of https://docs.house.gov/billsthisweek/20261207/20261207.xml (most suspension items removed) -->
+  <category type="Items that may be considered under suspension of the rules" sort-order="1">
+    <floor-items>
+      <floor-item id="409877" add-date="2026-12-02T17:20:14.877" remove-date="" sort-order="2" publish-date="2026-12-02T17:29:34.277">
+        <legis-num>S. 2682</legis-num>
+        <floor-text>Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025 </floor-text>
+        <files>
+          <file doc-url="https://www.congress.gov/119/bills/s2682/BILLS-119s2682cps.pdf" doc-type="PDF" add-date="2026-12-02T17:20:14.883" sort-order="1" publish-date="2026-12-02T17:29:34.277"/>
+        </files>
+      </floor-item>
+      <floor-item id="409878" add-date="2026-12-02T17:20:36.387" remove-date="" sort-order="3" publish-date="2026-12-02T17:29:34.277">
+        <legis-num>H.R. 1964</legis-num>
+        <floor-text>Las Cruces Bataan Memorial Clinic Act </floor-text>
+        <files>
+          <file doc-url="https://www.congress.gov/119/bills/hr1964/BILLS-119hr1964ih.pdf" doc-type="PDF" add-date="2026-12-02T17:20:36.393" sort-order="1" publish-date="2026-12-02T17:29:34.277"/>
+        </files>
+      </floor-item>
+      <floor-item id="409879" add-date="2026-12-02T17:20:49.657" remove-date="" sort-order="4" publish-date="2026-12-02T17:29:34.277">
+        <legis-num>H.R. 8597 </legis-num>
+        <floor-text>Air Traffic Situational Awareness Enhancement Act, as amended </floor-text>
+        <files>
+          <file doc-url="http://docs.house.gov/billsthisweek/20261207/h8597_rh_xml.pdf" doc-type="PDF" add-date="2026-12-02T17:20:49.657" sort-order="1" publish-date="2026-12-02T17:29:34.277"/>
+        </files>
+      </floor-item>
+    </floor-items>
+  </category>
+  <category type="Items that may be considered pursuant to a rule" sort-order="4">
+    <floor-items>
+      <floor-item id="409934" add-date="2026-12-07T10:54:54.303" remove-date="" sort-order="1" publish-date="2026-12-07T14:12:38.650">
+        <legis-num>S. 4668</legis-num>
+        <floor-text>Protect College Sports Act of 2026</floor-text>
+        <files>
+          <file doc-url="https://www.govinfo.gov/content/pkg/BILLS-119s4668es/pdf/BILLS-119s4668es.pdf" doc-type="PDF" add-date="2026-12-07T10:54:54.307" sort-order="1" publish-date="2026-12-07T14:12:38.650"/>
+          <file doc-url="https://www.govinfo.gov/content/pkg/BILLS-119s4668es/xml/BILLS-119s4668es.xml" doc-type="XML" add-date="2026-12-07T10:54:54.307" sort-order="2" publish-date="2026-12-07T14:12:38.650"/>
+        </files>
+      </floor-item>
+      <floor-item id="409945" add-date="2026-12-08T18:13:12.633" remove-date="" sort-order="2" publish-date="2026-12-08T18:31:18.143">
+        <legis-num>H.R. 11244</legis-num>
+        <floor-text>Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027</floor-text>
+        <updates>
+          <update-date date="2026-12-08T18:49:13.970" publish-date="2026-12-08T18:49:28.500">
+            <explanatory-notes doc-modified="True">Bill number added</explanatory-notes>
+          </update-date>
+        </updates>
+        <files>
+          <file doc-url="http://docs.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf" doc-type="PDF" add-date="2026-12-08T18:24:28.887" sort-order="1" publish-date="2026-12-08T18:31:18.143"/>
+        </files>
+      </floor-item>
+      <floor-item id="409948" add-date="2026-12-09T14:39:11.467" remove-date="" sort-order="4" publish-date="2026-12-09T14:40:46.560">
+        <legis-num>H.R. 11270</legis-num>
+        <floor-text>Farm, Food, and National Security Act of 2026</floor-text>
+        <files>
+          <file doc-url="http://docs.house.gov/billsthisweek/20261207/FFNSA26_01_xml.pdf" doc-type="PDF" add-date="2026-12-09T14:39:11.490" sort-order="1" publish-date="2026-12-09T14:40:46.560"/>
+        </files>
+      </floor-item>
+    </floor-items>
+  </category>
+  <category type="Items that may be considered" sort-order="5">
+    <floor-items>
+      <floor-item id="409944" add-date="2026-12-08T17:29:51.813" remove-date="" sort-order="1" publish-date="2026-12-08T17:30:21.420">
+        <legis-num>H.Res. 1684</legis-num>
+        <floor-text>Impeaching President Donald J. Trump for high crimes and misdemeanors.</floor-text>
+        <files>
+          <file doc-url="https://www.congress.gov/119/bills/hres1684/BILLS-119hres1684ih.pdf" doc-type="PDF" add-date="2026-12-08T17:29:51.817" sort-order="1" publish-date="2026-12-08T17:30:21.420"/>
+        </files>
+      </floor-item>
+    </floor-items>
+  </category>
+</floorschedule>

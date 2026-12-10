@@ -11,5 +11,20 @@
     "d1_databases": [
       { "binding": "DB", "database_name": "bill-receipts-preview", "database_id": "98200f53-f6c8-42c6-91d8-b459369dda09" }
     ]
-  }
+  },
+
+  // Automatic government data feeds (times are UTC). Must match SCHEDULES in engine/src/lite/index.ts.
+  // The free plan allows 5 schedules per account and 10 ms of computer time per run.
+  "triggers": {
+    "crons": [
+      "*/10 * * * *",      // new House votes (clerk.house.gov)
+      "5-59/10 * * * *",   // new Senate votes (senate.gov)
+      "7 * * * *",         // the House's weekly floor schedule (docs.house.gov)
+      "2-59/15 * * * *",   // official bill details for the bills people see (Congress.gov)
+      "41 9 * * *"         // members of Congress
+    ]
+  },
+  // Lets the Worker read engine/migrations so it can set up its own tables.
+  "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
+  "observability": { "enabled": true }
 }
