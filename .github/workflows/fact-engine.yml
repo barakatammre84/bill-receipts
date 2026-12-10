@@ -40,6 +40,7 @@ jobs:
         working-directory: engine
         env:
           ONLY: ${{ inputs.only }}
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
         run: npx tsx factory/run.ts $ONLY
       - name: Save results
         run: |

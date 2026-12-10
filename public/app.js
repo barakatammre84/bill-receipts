@@ -3,6 +3,7 @@ import { humanToken } from '/human.js';
 import { renderMoneyStrip } from '/money-strip.js';
 import { moneyRecordsHtml } from '/money-record.js';
 import { getLobbying, lobbyingHtml } from './influence.js';
+import { districtFamilyHtml, getDistrictFamily } from './district-family.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -307,12 +308,13 @@ function renderZip() {
   const sen = states.flatMap((s) => (members.senate[s] || []).map((m) => memberRow(m, `Senate, ${s}`))).join('');
   const split = districts.length > 1 ? splitPrompt(districts.length) : '';
   const note = foundNote ? `<p class="hint">${esc(foundNote)}</p>` : '';
-  out.innerHTML = `${note}<div class="card">${house}${sen}</div>${split}${spendingNote()}<div id="moneyrecord"></div><p class="fine">House votes from <a href="${esc(R.house_vote_src)}" target="_blank" rel="noopener">House Clerk roll call 343</a>.</p>`;
+  out.innerHTML = `${note}<div class="card">${house}${sen}</div>${split}${spendingNote()}<div id="whohere"></div><div id="moneyrecord"></div><p class="fine">House votes from <a href="${esc(R.house_vote_src)}" target="_blank" rel="noopener">House Clerk roll call 343</a>.</p>`;
   // Each lawmaker's money record (money-record.js). The receipt's own member list has no IDs, so look them up.
   const asked = districts;
   Promise.all(districts.map((d) => { const [st, n] = d.split('-'); return fetch(`/api/lawmakers?state=${st}&district=${n}`).then((r) => (r.ok ? r.json() : { members: [] })); }))
     .then((parts) => { const m = new Map(); parts.forEach((p) => (p.members || []).forEach((x) => m.set(x.bioguide_id, x))); return moneyRecordsHtml([...m.values()].sort((a, b) => (a.chamber === 'senate') - (b.chamber === 'senate'))); })
     .then((html) => { if (html && districts === asked && $('#moneyrecord')) $('#moneyrecord').innerHTML = html; }).catch(() => {});
+  getDistrictFamily().then((D) => { const html = districtFamilyHtml(asked, D); if (html && districts === asked && $('#whohere')) $('#whohere').innerHTML = html; });
   wireSplitPrompt(out, zip, (r) => { districts = r.districts; foundNote = ''; render(); });
 }
 $('#zipform').addEventListener('submit', async (e) => {
