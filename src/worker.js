@@ -1,5 +1,6 @@
 // The data engine (official bills, votes, the House schedule) runs inside this Worker on the free plan.
 import { ENGINE_API_PATHS, engineFetch, engineScheduled } from '../engine/src/lite/index.ts';
+import { districtForAddress } from './district.js';
 // Optional "Sign in with LinkedIn". Votes stay anonymous either way.
 import { handleAuth } from './auth.js';
 
@@ -22,6 +23,27 @@ async function tooFast(env, req, kind) {
   return !success;
 }
 const slowDown = () => json({ error: 'too many requests, please wait a minute' }, 429);
+
+// Bot check (Cloudflare Turnstile). Off until TURNSTILE_SECRET is set as a secret on the Worker
+// and TURNSTILE_SITE_KEY as a variable. Each browser passes the check once, before its first vote.
+async function humanChecked(env, req, sid, token) {
+  if (!env.TURNSTILE_SECRET) return true;
+  const seen = await env.DB.prepare('SELECT 1 FROM verified WHERE sid = ?').bind(sid).first();
+  if (seen) return true;
+  if (typeof token !== 'string' || !token || token.length > 2048) return false;
+  const form = new FormData();
+  form.append('secret', env.TURNSTILE_SECRET);
+  form.append('response', token);
+  const ip = req.headers.get('cf-connecting-ip'); if (ip) form.append('remoteip', ip);
+  const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body: form })
+    .then((x) => x.json()).catch(() => null);
+  // If Cloudflare's checker itself can't be reached, let the vote through rather than lose it;
+  // the per-network rate limit still applies.
+  if (r === null) { console.log('turnstile siteverify unreachable'); return true; }
+  if (!r.success) return false;
+  await env.DB.prepare('INSERT OR IGNORE INTO verified (sid) VALUES (?)').bind(sid).run();
+  return true;
+}
 
 async function body(req) {
   try { return await req.json(); } catch { return null; }
@@ -46,6 +68,8 @@ function ensureSchema(env) {
       created_at TEXT NOT NULL DEFAULT (datetime('now')), PRIMARY KEY (bill, item, sid))`),
     env.DB.prepare(`CREATE TABLE IF NOT EXISTS signups (email TEXT PRIMARY KEY, created_at TEXT NOT NULL DEFAULT (datetime('now')))`),
     env.DB.prepare(`CREATE TABLE IF NOT EXISTS events (name TEXT NOT NULL, bill TEXT, sid TEXT, created_at TEXT NOT NULL DEFAULT (datetime('now')))`),
+    // Browsers that passed the bot check once. Holds only the random browser code, nothing personal.
+    env.DB.prepare(`CREATE TABLE IF NOT EXISTS verified (sid TEXT PRIMARY KEY, created_at TEXT NOT NULL DEFAULT (datetime('now')))`),
   ]).catch((e) => { schemaReady = null; throw e; });
   return schemaReady;
 }
@@ -71,12 +95,32 @@ export default {
       const b = await body(req);
       if (!b || !BILLS.has(b.bill) || !ITEMS.has(b.item) || !CHOICES.has(b.choice) || !validSid(b.sid))
         return json({ error: 'bad request' }, 400);
+      if (!(await humanChecked(env, req, b.sid, b.ts))) return json({ error: 'bot check needed' }, 403);
       const zip3 = typeof b.zip === 'string' && /^\d{5}$/.test(b.zip) ? b.zip.slice(0, 3) : null;
       await env.DB.prepare(
         `INSERT INTO votes (bill, item, sid, choice, zip3) VALUES (?, ?, ?, ?, ?)
          ON CONFLICT (bill, item, sid) DO UPDATE SET choice = excluded.choice, zip3 = COALESCE(excluded.zip3, votes.zip3)`
       ).bind(b.bill, b.item, b.sid, b.choice, zip3).run();
       return json(await tally(env, b.bill));
+    }
+
+    // Settings the pages need. The Turnstile site key is public by design.
+    if (p === '/api/config' && req.method === 'GET') {
+      return json({ turnstile: env.TURNSTILE_SECRET && env.TURNSTILE_SITE_KEY ? env.TURNSTILE_SITE_KEY : null });
+    }
+
+    // Street address -> congressional district, through the Census Bureau. The address arrives in the
+    // request body (never the URL, so it stays out of request logs) and is not saved anywhere.
+    if (p === '/api/district' && req.method === 'POST') {
+      if (await tooFast(env, req, 'district')) return slowDown();
+      const b = await body(req);
+      const address = typeof b?.address === 'string' ? b.address.replace(/\s+/g, ' ').trim() : '';
+      if (address.length < 8 || address.length > 200) return json({ error: 'bad address' }, 400);
+      try {
+        return json(await districtForAddress(address));
+      } catch {
+        return json({ error: 'lookup unavailable' }, 503);
+      }
     }
 
     if (p === '/api/signup' && req.method === 'POST') {

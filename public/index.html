@@ -38,14 +38,14 @@
     <p class="kicker">Independent · Nonpartisan · Free</p>
     <h1>See what Congress voted on, and how your lawmakers voted.</h1>
     <p class="lead">Every bill gets a plain-language receipt: what it does, what it costs, and the reasons each side gave. Every line links to its source.</p>
-    <form id="zipform" class="card" autocomplete="postal-code">
+    <form id="zipform" class="card">
       <label for="zip">Who represents you?</label>
       <div class="row">
-        <input id="zip" inputmode="numeric" pattern="\d{5}" maxlength="5" placeholder="Your ZIP code" required>
+        <input id="zip" autocomplete="street-address" placeholder="ZIP code or street address" required>
         <button type="submit" class="btn primary small">Show me</button>
       </div>
       <p class="err" id="ziperr" hidden></p>
-      <p class="fine" id="ziphint">Your ZIP code stays on this device. No sign-up.</p>
+      <p class="fine" id="ziphint">Don't know your district? Type your street address. It goes to the U.S. Census Bureau's free lookup to find your district, and we don't save it. No sign-up.</p>
     </form>
   </div>
 </section>

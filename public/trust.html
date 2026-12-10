@@ -43,6 +43,15 @@
     <li>Every figure is labeled. <b>"Bill text"</b> means a person checked it against the bill. <b>"Committee summary"</b> means it comes from the official committee summary and hasn't been checked against the bill yet.</li>
   </ol>
 
+  <h2 id="selection">Which bills get a receipt</h2>
+  <p>We don't hand-pick bills by topic. The rule:</p>
+  <ol class="bullets">
+    <li><b>Every bill on the House floor schedule</b> appears automatically in "This week in Congress", with each recorded vote, filled in by code from the House floor schedule, the House Clerk, the Senate and Congress.gov.</li>
+    <li><b>Each week, one full receipt</b> goes to the bill with the most federal money in it that got a recorded vote in the House or Senate that week.</li>
+    <li>If no bill with money in it got a recorded vote, the receipt goes to the bill whose recorded vote was closest (the smallest gap between Yes and No).</li>
+    <li>If we ever break this rule, we'll say so on the receipt and say why.</li>
+  </ol>
+
   <h2>Where the facts come from</h2>
   <ul class="bullets">
     <li>How each member voted: <a href="https://clerk.house.gov/Votes" target="_blank" rel="noopener">House Clerk</a> and <a href="https://www.senate.gov/legislative/votes_new.htm" target="_blank" rel="noopener">U.S. Senate</a> roll call records</li>
@@ -51,14 +60,33 @@
     <li>Lawmakers' names, districts, and office phones: the public <a href="https://github.com/unitedstates/congress-legislators" target="_blank" rel="noopener">congress-legislators</a> dataset</li>
   </ul>
 
-  <h2>Found a mistake?</h2>
-  <p>We'll check any reported mistake against the source, fix it, and note the fix on the receipt. A corrections email address is being set up.</p>
+  <h2 id="corrections">Found a mistake?</h2>
+  <p>Email <a href="mailto:corrections@ourcivics.us">corrections@ourcivics.us</a> with a link to the official source. We check every report against the source. When something is wrong, we fix it and add it to the log below with the date, what the page said, and what it says now.</p>
+  <h3>Corrections log</h3>
+  <div id="corrlog"><p class="fine">Loading…</p></div>
+
+  <h2 id="totals">How these totals work</h2>
+  <p>The "site visitors" totals on a receipt show how people who used this site voted. Here is everything you need to judge them.</p>
+  <ul class="bullets">
+    <li><b>Who runs and pays for it:</b> Our Civics, run by an independent founder and paid for by the founder. No party, campaign, PAC, or government pays for it.</li>
+    <li><b>How answers are collected:</b> on this website. Anyone who visits can vote. People choose to take part, so this is an opt-in sample, not a random one. Nobody is paid or rewarded for voting.</li>
+    <li><b>Who is counted:</b> visitors to this site. We don't check whether someone is a citizen, a registered voter, or lives in a district.</li>
+    <li><b>Exact questions:</b> on the bill, "Would you have voted for this stopgap spending bill?" with Yes, No, or Not sure. On each part, Support, Oppose, or Skip. Before voting, people see a one-paragraph summary and can open the details and both sides' reasons. Half of visitors see No (and Oppose) first, half see Yes (and Support) first.</li>
+    <li><b>Language and dates:</b> English only. Votes count from the day the receipt is published until it is replaced. The receipt shows the date its facts were last checked.</li>
+    <li><b>How many people:</b> the number of votes is shown next to every total. Totals stay hidden until at least 100 people have voted, and we never publish a group's totals (such as a state or district) until at least 50 people in it have voted.</li>
+    <li><b>No margin of error:</b> margins of error only apply to random samples. This isn't one, so we don't give one.</li>
+    <li><b>No weighting:</b> totals are raw counts. We don't adjust them to match the country by age, party, or anything else.</li>
+    <li><b>Checks against stuffing:</b> one vote per question per browser (you can change it, which replaces your earlier vote); a limit of 30 votes a minute from one network; and a Cloudflare bot check before a browser's first vote.</li>
+    <li><b>Use of AI:</b> AI helps draft the plain-language receipt from official sources. A person checks the draft against those sources and labels each figure "Bill text" or "Committee summary". AI is not used to collect, count, or adjust votes.</li>
+    <li><b>Limits:</b> people who visit a civic site are not a mirror of all Americans. One person can vote from more than one device. Totals can move fast when a receipt is shared widely in one community. Read them as "what visitors chose", not "what America thinks".</li>
+  </ul>
 
   <h2>What we keep about you</h2>
   <ul class="bullets">
     <li><b>No account needed.</b> You can read and vote without signing up.</li>
     <li><b>Your votes</b> are saved with a random code from your browser, not your name.</li>
     <li><b>Your ZIP code:</b> we keep only the first 3 digits, never with your name.</li>
+    <li><b>Your street address</b>, if you type it to find your district, passes through our server to the U.S. Census Bureau's free address lookup. We don't save it or log it. This device remembers only your ZIP code and district.</li>
     <li><b>Your email</b>, only if you give it, to send you the next receipt. We'll stop whenever you ask.</li>
     <li><b>Small groups stay private.</b> We never publish how a group voted until at least 50 people in it have voted.</li>
     <li>We count which screens people reach, to make the app simpler. We don't use advertising trackers.</li>
@@ -68,5 +96,6 @@
 
   <p class="fine">Last updated December 2026.</p>
 </main>
+<script src="/trust.js" type="module"></script>
 </body>
 </html>

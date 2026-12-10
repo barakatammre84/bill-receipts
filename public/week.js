@@ -1,3 +1,5 @@
+import { findDistricts, savedDistricts, splitPrompt, wireSplitPrompt } from '/district.js';
+
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const WORD = { Yea: 'Yes', Aye: 'Yes', Nay: 'No', No: 'No', 'Not Voting': 'Did not vote', Present: 'Present' };
@@ -84,36 +86,43 @@ function renderMine() {
   box.hidden = false;
   if (!mine.members || !mine.members.length) { box.innerHTML = '<p class="hint">We\'re still loading the list of lawmakers for your area. Please check back soon.</p>'; return; }
   const names = mine.members.map((m) => `${esc(m.full_name)} (${PARTY[m.party] || esc(m.party)}, ${m.chamber === 'senate' ? 'Senate' : 'House'})`);
-  box.innerHTML = `<p class="hint">Showing votes for ${names.join(', ')}.${mine.split ? ' Your ZIP code covers more than one House district, so we picked the first. Your street address decides which is yours.' : ''}</p>`;
+  const note = mine.note ? `<p class="hint">${esc(mine.note)}</p>` : '';
+  box.innerHTML = `${note}<p class="hint">Showing votes for ${names.join(', ')}.</p>${mine.split ? splitPrompt(mine.districts.length) : ''}`;
+  wireSplitPrompt(box, mine.zip, (r) => showMine(r).catch(() => {}));
 }
 
-async function lookupZip(z) {
-  const res = await fetch(`/data/zip-${z.slice(0, 3)}.json`);
-  const table = res.ok ? await res.json() : {};
-  return table[z] || null;
-}
-
-async function loadMine(z) {
-  const districts = await lookupZip(z);
-  if (!districts) {
-    $('#ziperr').textContent = `We couldn't find ZIP ${z}. PO box and business ZIP codes aren't in Census data. Try your home ZIP.`;
-    $('#ziperr').hidden = false;
-    return;
-  }
-  $('#ziperr').hidden = true;
-  const [state, num] = districts[0].split('-');
+// r = { districts: ['TX-35', 'TX-37'], zip, exact, note } from district.js.
+// A split ZIP code shows every House member it touches (plus the senators) until the person adds a street address.
+async function showMine(r) {
   const since = week?.week || new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
-  mine = await getJson(`/api/lawmakers?state=${state}&district=${num}&since=${since}`);
-  mine.split = districts.length > 1;
-  localStorage.setItem('zip', z);
+  const parts = await Promise.all(r.districts.map((d) => {
+    const [state, num] = d.split('-');
+    return getJson(`/api/lawmakers?state=${state}&district=${num}&since=${since}`);
+  }));
+  const members = new Map(), votes = new Map();
+  for (const p of parts) {
+    for (const m of p.members || []) members.set(m.bioguide_id, m);
+    for (const v of p.votes || []) {
+      const prev = votes.get(v.vote_id);
+      votes.set(v.vote_id, prev ? { ...prev, positions: { ...prev.positions, ...v.positions } } : v);
+    }
+  }
+  mine = { members: [...members.values()], votes: [...votes.values()], split: !r.exact, districts: r.districts, zip: r.zip, note: r.note };
   renderMine();
   render();
 }
 
-$('#zipform').addEventListener('submit', (e) => {
+$('#zipform').addEventListener('submit', async (e) => {
   e.preventDefault();
-  const z = $('#zip').value.trim();
-  if (/^\d{5}$/.test(z)) loadMine(z).catch(() => { $('#ziperr').textContent = 'Something went wrong. Please try again.'; $('#ziperr').hidden = false; });
+  const btn = $('#zipform button'); btn.disabled = true;
+  try {
+    const r = await findDistricts($('#zip').value);
+    if (r.error) { $('#ziperr').textContent = r.error; $('#ziperr').hidden = false; return; }
+    $('#ziperr').hidden = true;
+    await showMine(r);
+  } catch {
+    $('#ziperr').textContent = 'Something went wrong. Please try again.'; $('#ziperr').hidden = false;
+  } finally { btn.disabled = false; }
 });
 
 try {
@@ -123,5 +132,5 @@ try {
   $('#status').hidden = false;
   $('#status').innerHTML = '<p>We couldn\'t load this week\'s data just now. Please try again in a minute.</p>';
 }
-const saved = localStorage.getItem('zip');
-if (saved) { $('#zip').value = saved; loadMine(saved).catch(() => {}); }
+const saved = await savedDistricts();
+if (saved) { $('#zip').value = saved.zip; showMine(saved).catch(() => {}); }

@@ -1,3 +1,6 @@
+import { findDistricts, savedDistricts, splitPrompt, wireSplitPrompt } from '/district.js';
+import { humanToken } from '/human.js';
+
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -15,6 +18,17 @@ const post = (path, data) => fetch(path, { method: 'POST', headers: { 'content-t
 const track = (name) => post('/api/event', { name, bill: R.id, sid }).catch(() => {});
 const srcLabel = (x) => (x.checked ? 'Source: bill text' : 'Source: committee summary');
 const srcLink = (x) => `<a class="src" href="${esc(x.src)}" target="_blank" rel="noopener">${srcLabel(x)}${x.where ? ', ' + esc(x.where) : ''}</a>`;
+
+// ---------- Answer order ----------
+// Online, people pick the first choice a little more often. So half of visitors see No (and Oppose)
+// first, and half see Yes (and Support) first. The order is kept per device so it doesn't jump around.
+const order = localStorage.getItem('order') || (() => { const o = Math.random() < 0.5 ? 'yes-first' : 'no-first'; localStorage.setItem('order', o); return o; })();
+if (order === 'no-first') {
+  for (const box of ['#billvote', '#partvote']) {
+    const yes = $(`${box} [data-c="yea"]`), no = $(`${box} [data-c="nay"]`);
+    yes.before(no);
+  }
+}
 
 // ---------- Static text ----------
 $('#kicker').textContent = `The House voted ${R.house.date} · Updated ${R.as_of_label}`;
@@ -57,12 +71,20 @@ history.replaceState({ screen: 0, partIndex: 0 }, '');
 $('#back').addEventListener('click', () => history.back());
 
 // ---------- Voting ----------
+async function sendVote(item, choice) {
+  const data = { bill: R.id, item, choice, sid, zip: zip || undefined };
+  let res = await post('/api/vote', data);
+  if (res.status === 403) { // first vote from this browser: pass the bot check once, then retry
+    const ts = await humanToken();
+    if (ts) res = await post('/api/vote', { ...data, ts });
+  }
+  return res.ok ? res.json() : null;
+}
 function saveVote(item, choice) {
   if (choice) myVotes[item] = choice; else delete myVotes[item];
   localStorage.setItem('votes:' + R.id, JSON.stringify(myVotes));
   if (!choice) return;
-  post('/api/vote', { bill: R.id, item, choice, sid, zip: zip || undefined })
-    .then((res) => (res.ok ? res.json() : null))
+  sendVote(item, choice)
     .then((t) => { if (t) { tallies = t; render(); } })
     .catch(() => { /* offline: the vote is still saved in this browser */ });
 }
@@ -79,7 +101,7 @@ function tallyLine() {
   const n = v.yea + v.nay + v.unsure;
   if (n < MIN_TALLY) return '';
   const pct = (x) => Math.round((x / n) * 100);
-  return `<div class="tear">Site visitors (${n}, not a scientific poll): ${pct(v.yea)}% Yes, ${pct(v.nay)}% No, ${pct(v.unsure)}% Not sure</div>`;
+  return `<div class="tear">Site visitors (${n}, not a scientific poll): ${pct(v.yea)}% Yes, ${pct(v.nay)}% No, ${pct(v.unsure)}% Not sure. <a href="/trust.html#totals">How these totals work</a></div>`;
 }
 function compareHeadline() {
   const v = myVotes.bill, h = R.house.result === 'Passed' ? 'Yes' : 'No';
@@ -91,12 +113,7 @@ function compareHeadline() {
 let members = null;
 let districts = null;
 async function ensureMembers() { members ??= await (await fetch('/data/members.json')).json(); }
-async function lookup(z) {
-  await ensureMembers();
-  const res = await fetch(`/data/zip-${z.slice(0, 3)}.json`);
-  const table = res.ok ? await res.json() : {};
-  return table[z] || null;
-}
+let foundNote = '';
 function memberRow(m, role) {
   const cls = m.v === 'Yea' || m.v === 'Nay' ? m.v : 'other';
   const label = m.v === 'Yea' ? 'Yes' : m.v === 'Nay' ? 'No' : m.v === 'Senate has not voted' ? 'Not voted yet' : m.v;
@@ -113,6 +130,7 @@ function repHeadline() {
   if (!districts) return 'Share your receipt';
   const reps = houseMembers();
   if (reps.length > 1) return `Your ZIP code has ${reps.length} House members. Here's how each voted.`;
+  if (!members.house[reps[0].d]) return 'That House seat was empty at the time of the vote.';
   const rv = reps[0].m.v, mine = myVotes.bill;
   if (rv !== 'Yea' && rv !== 'Nay') return 'Your representative did not vote on this bill.';
   if (mine === 'unsure') return `Your representative voted ${WORD[rv === 'Yea' ? 'yea' : 'nay']}.`;
@@ -124,21 +142,19 @@ function renderZip() {
   const house = houseMembers().map(({ where, m }) => memberRow(m, `House, ${where}`)).join('');
   const states = [...new Set(districts.map((d) => d.split('-')[0]))];
   const sen = states.flatMap((s) => (members.senate[s] || []).map((m) => memberRow(m, `Senate, ${s}`))).join('');
-  const split = districts.length > 1 ? `<p class="hint">Your street address decides which one is yours.</p>` : '';
-  out.innerHTML = `<div class="card">${house}${sen}</div>${split}<p class="fine">House votes from <a href="${esc(R.house_vote_src)}" target="_blank" rel="noopener">House Clerk roll call 343</a>.</p>`;
+  const split = districts.length > 1 ? splitPrompt(districts.length) : '';
+  const note = foundNote ? `<p class="hint">${esc(foundNote)}</p>` : '';
+  out.innerHTML = `${note}<div class="card">${house}${sen}</div>${split}<p class="fine">House votes from <a href="${esc(R.house_vote_src)}" target="_blank" rel="noopener">House Clerk roll call 343</a>.</p>`;
+  wireSplitPrompt(out, zip, (r) => { districts = r.districts; foundNote = ''; render(); });
 }
 $('#zipform').addEventListener('submit', async (e) => {
   e.preventDefault();
-  const z = $('#zip').value.trim();
-  if (!/^\d{5}$/.test(z)) return;
-  const found = await lookup(z);
-  if (!found) {
-    $('#ziperr').textContent = `We couldn't find ZIP ${z}. PO box and business ZIP codes aren't in Census data. Try your home ZIP.`;
-    $('#ziperr').hidden = false;
-    return;
-  }
+  const btn = $('#zipform button'); btn.disabled = true;
+  const r = await findDistricts($('#zip').value).finally(() => { btn.disabled = false; });
+  if (r.error) { $('#ziperr').textContent = r.error; $('#ziperr').hidden = false; return; }
   $('#ziperr').hidden = true;
-  zip = z; districts = found; localStorage.setItem('zip', z);
+  await ensureMembers();
+  zip = r.zip; districts = r.districts; foundNote = r.note || '';
   if (myVotes.bill) saveVote('bill', myVotes.bill); // attaches the ZIP area to the vote
   track('zip_lookup');
   show(2);
@@ -204,8 +220,10 @@ async function renderSend() {
   $('#sendlist').hidden = showForm;
   if (showForm) { fillProfileForm(); return; }
   if (!districts || zip !== profile.zip) {
-    districts = await lookup(profile.zip);
-    if (districts) { zip = profile.zip; localStorage.setItem('zip', zip); }
+    localStorage.setItem('zip', profile.zip);
+    const r = await savedDistricts(); // reuses the exact district if we already found it for this ZIP
+    districts = r?.districts || null;
+    if (districts) zip = profile.zip;
   }
   if (!districts) {
     editingProfile = true; await renderSend();
