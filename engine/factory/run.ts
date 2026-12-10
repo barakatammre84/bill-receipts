@@ -5,6 +5,7 @@
 //   1. downloads the official bill status (GovInfo) and the official bill text,
 //   2. finds the details that are easy to miss (textscan.ts),
 //   3. checks the receipt's numbers, sources, balance and wording, and whether it is out of date (checks.ts),
+//      and checks the plain-language explainers (glossary.ts),
 //   4. saves small JSON files under public/data/engine/ that the website reads.
 //
 // Usage (from engine/):  npx tsx factory/run.ts            all receipts + this week's floor
@@ -24,6 +25,8 @@ import { compareVersions, districtSpendingRequest, mergeDistrictSpending, parseS
 import { cboFeedUrl, cboSection, cboStatus, parseCboFeed, priceEffects, priceTag, categoryRequest, districtDetail, DETAIL_AWARD_TYPES, type CboListing } from "./money";
 import { DEBT_URL, fiscalYearOf, MTS_LATEST_URL, mtsTable9Url, parseDebt, parseMtsTable9 } from "./money";
 import { checkBalance, checkFreshness, checkNumbers, checkSources, checkWording, type CheckResult } from "./checks";
+import { checkGlossary, type Glossary } from "./glossary";
+import { looksRight, parseSenateGlossary, SENATE_GLOSSARY_URL, type SenateTerm } from "./senate-glossary";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, "../..");
@@ -283,6 +286,7 @@ async function runReceipt(t: TrackedReceipt): Promise<void> {
   const bill = await billStatus(t.bill.congress, t.bill.type, t.bill.number);
   const raw = await fetchBillText(t.text_url);
   if (!raw) { console.warn("  no bill text; skipped"); return; }
+  tallyTerms(raw);
   const { sections, findings } = scan(raw, R.official_name ?? bill?.title ?? "");
   const vehicle = bill ? vehicleFinding(bill.label, bill.introducedTitle, R.official_name ?? "") : null;
   if (vehicle) findings.unshift(vehicle);
@@ -343,6 +347,7 @@ async function runFloor(): Promise<void> {
     const bill = await billStatus(Number(congress), type, Number(number));
     const textUrl = it.docUrl ? openTextUrl(it.docUrl) : null;
     const raw = textUrl ? await fetchBillText(textUrl) : null;
+    if (raw) tallyTerms(raw);
     const s = raw ? scan(raw, bill?.title ?? it.title) : null;
     const white_house = await whiteHouse(it.billId!);
     const reports = bill ? await committeeReports(bill.billId) : [];
@@ -418,9 +423,71 @@ async function federalBudget() {
   console.log(`Treasury: FY${out.final?.fiscal_year} final, ${out.year_to_date ? `FY${out.year_to_date.fiscal_year} through ${out.year_to_date.record_date}` : "no year-to-date"}, debt ${out.debt?.record_date}`);
 }
 
+// ---------- Glossary: the Senate's official definitions, and which words still need a full explainer ----------
+
+const GLOSSARY: Glossary = JSON.parse(readFileSync(join(ROOT, "public/data/glossary.json"), "utf8"));
+const SENATE_FILE = join(ROOT, "public/data/glossary-senate.json");
+let senateTerms: SenateTerm[] = existsSync(SENATE_FILE) ? JSON.parse(readFileSync(SENATE_FILE, "utf8")).terms ?? [] : [];
+
+async function senateGlossary(): Promise<void> {
+  console.log(`Senate glossary ${SENATE_GLOSSARY_URL}`);
+  const res = await get(SENATE_GLOSSARY_URL);
+  if (!res) { console.warn("  not downloaded; keeping the last copy"); return; }
+  const terms = parseSenateGlossary(await res.text());
+  if (!looksRight(terms)) { console.warn(`  page layout looks different (${terms.length} terms); keeping the last copy`); return; }
+  senateTerms = terms;
+  const changed = save(SENATE_FILE, {
+    about: "The U.S. Senate's glossary, copied word for word by the fact engine (engine/factory/senate-glossary.ts). Public domain U.S. government text.",
+    source: SENATE_GLOSSARY_URL,
+    terms,
+  });
+  console.log(`  ${terms.length} terms${changed ? " (updated)" : " (no change)"}`);
+}
+
+// How often each glossary word appears in the bill text the engine reads this run.
+const termCounts = new Map<string, { count: number; bills: number }>();
+function tallyTerms(text: string): void {
+  const words = [...GLOSSARY.terms.flatMap((t) => t.match), ...senateTerms.map((t) => t.term)];
+  for (const w of words) {
+    const re = new RegExp(`\\b${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "gi");
+    const n = text.match(re)?.length ?? 0;
+    if (!n) continue;
+    const k = w.toLowerCase();
+    const c = termCounts.get(k) ?? { count: 0, bills: 0 };
+    c.count += n; c.bills += 1;
+    termCounts.set(k, c);
+  }
+}
+
+/** Senate terms that show up in this run's bills but have no full explainer yet, most frequent first. */
+function saveGlossaryGaps(): void {
+  const covered = new Set(GLOSSARY.terms.flatMap((t) => [t.term, ...t.match].map((w) => w.toLowerCase())));
+  const gaps = senateTerms
+    .filter((t) => !covered.has(t.term.toLowerCase()) && !t.see)
+    .map((t) => ({ term: t.term, ...(termCounts.get(t.term.toLowerCase()) ?? { count: 0, bills: 0 }) }))
+    .filter((g) => g.count > 0)
+    .sort((a, b) => b.bills - a.bills || b.count - a.count)
+    .slice(0, 25);
+  const full = GLOSSARY.terms.map((t) => ({ term: t.term, count: t.match.reduce((n, w) => n + (termCounts.get(w.toLowerCase())?.count ?? 0), 0) }));
+  save(join(OUT, "glossary-gaps.json"), {
+    about: "Words from the Senate glossary that appear in the bills the engine read, but have no full plain-language explainer yet. Write the top ones next.",
+    next_to_write: gaps,
+    full_explainers_seen: full.sort((a, b) => b.count - a.count),
+  });
+  console.log(`Glossary: ${senateTerms.length} Senate terms, ${gaps.length} common words still need a full explainer`);
+}
+
 // ---------- Main ----------
 
 const only = process.argv[2];
 const tracked: TrackedReceipt[] = JSON.parse(readFileSync(join(HERE, "receipts.json"), "utf8"));
+await senateGlossary();
 for (const t of tracked) await runReceipt(t);
+{ // The plain-language explainers (public/data/glossary.json): same rules every run.
+  const results = checkGlossary(GLOSSARY);
+  const failed = results.filter((c) => !c.ok);
+  save(join(OUT, "glossary-checks.json"), { terms: GLOSSARY.terms.length, checks: { passed: results.length - failed.length, failed: failed.length, results: failed } });
+  console.log(`Explainers: ${failed.length} of ${results.length} checks need a look`);
+}
 if (only !== "receipts") { await federalBudget(); await runFloor(); await districtSpending(); }
+saveGlossaryGaps();
