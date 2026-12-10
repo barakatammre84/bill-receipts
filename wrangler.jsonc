@@ -13,17 +13,11 @@
     ]
   },
 
-  // Automatic government data feeds (times are UTC). Must match SCHEDULES in engine/src/lite/index.ts.
-  // The free plan allows 5 schedules per account and 10 ms of computer time per run.
-  "triggers": {
-    "crons": [
-      "*/10 * * * *",      // new House votes (clerk.house.gov)
-      "5-59/10 * * * *",   // new Senate votes (senate.gov)
-      "7 * * * *",         // the House's weekly floor schedule (docs.house.gov)
-      "2-59/15 * * * *",   // official bill details for the bills people see (Congress.gov)
-      "41 9 * * *"         // members of Congress
-    ]
-  },
+  // Automatic government data feeds: one schedule every 5 minutes (UTC) that takes turns between
+  // House votes, Senate votes, the House floor schedule, Congress.gov bill details and members.
+  // See jobForTime in engine/src/lite/index.ts. The free plan allows 5 schedules per account in total,
+  // shared with other Workers in the account, so this uses only one. Each run gets 10 ms of computer time.
+  "triggers": { "crons": ["*/5 * * * *"] },
   // Lets the Worker read engine/migrations so it can set up its own tables.
   "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
   "observability": { "enabled": true }

@@ -14,14 +14,8 @@ export interface EngineEnv {
   CONGRESS_API_KEY?: string;
 }
 
-// Must match "triggers.crons" in the main wrangler.jsonc (the free plan allows 5 per account).
-export const SCHEDULES: Record<string, string> = {
-  "*/10 * * * *": "house_votes",
-  "5-59/10 * * * *": "senate_votes",
-  "7 * * * *": "floor_schedule",
-  "2-59/15 * * * *": "bill_details",
-  "41 9 * * *": "legislators",
-};
+import { CRON, jobForTime } from "./schedule";
+export { CRON, jobForTime };
 
 export const ENGINE_API_PATHS = /^\/api\/(health|week|lawmakers|bills|votes|members|flags)(\/|$)/;
 
@@ -52,12 +46,12 @@ export async function runEngineJob(name: string, env: EngineEnv) {
   }
 }
 
-export async function engineScheduled(cron: string, env: EngineEnv): Promise<void> {
-  const job = SCHEDULES[cron];
-  if (!job) {
+export async function engineScheduled(cron: string, scheduledTime: number, env: EngineEnv): Promise<void> {
+  if (cron !== CRON) {
     console.warn(`No job is set up for schedule "${cron}"`);
     return;
   }
+  const job = jobForTime(new Date(scheduledTime));
   const r = await runEngineJob(job, env);
   console.log(`${job}: ${r.ok ? "ok" : "FAILED"}: ${r.message}`);
 }
