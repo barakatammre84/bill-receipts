@@ -1,5 +1,6 @@
 import { moneyRecordsHtml } from '/money-record.js';
 import { lobbyingByLabel, lobbyingHtml } from './influence.js';
+import { districtFamilyHtml, getDistrictFamily } from './district-family.js';
 import { findDistricts, savedDistricts, splitPrompt, wireSplitPrompt } from '/district.js';
 
 const $ = (s) => document.querySelector(s);
@@ -98,6 +99,7 @@ function renderMine() {
   wireSplitPrompt(box, mine.zip, (r) => showMine(r).catch(() => {}));
   // Each lawmaker's money record: CBO's figures for the bills they voted on, added up (money-record.js).
   const shown = mine;
+  getDistrictFamily().then((D) => { const html = districtFamilyHtml(mine.districts, D); if (html && mine === shown) box.insertAdjacentHTML('beforeend', html); });
   moneyRecordsHtml(mine.members).then((html) => { if (html && mine === shown) box.insertAdjacentHTML('beforeend', html); }).catch(() => {});
 }
 

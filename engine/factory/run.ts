@@ -26,6 +26,7 @@ import { cboFeedUrl, cboSection, cboStatus, parseCboFeed, priceEffects, priceTag
 import { familyLine, familyMoney } from "./household";
 import { FEC_BULK, fecCycle, lobbyingFor, lobbySummary, ldaSearchUrl, parseCandidates, parseCommittees, pickCandidateId, topCommitteeGivers } from "./influence";
 import { LEGISLATORS_URL } from "../src/sources/legislators";
+import { acsUrl, DETAIL_VARS, familyFacts, parseAcs, SUBJECT_VARS } from "./census";
 import { billLabel, makeBillId } from "../src/lib/util";
 import { FOREIGN_AID_CSV, parseForeignAid } from "./money";
 import { DEBT_URL, fiscalYearOf, MTS_LATEST_URL, mtsTable9Url, parseDebt, parseMtsTable9 } from "./money";
@@ -764,6 +765,47 @@ function saveGlossaryGaps(): void {
   console.log(`Glossary: ${senateTerms.length} Senate terms, ${gaps.length} common words still need a full explainer`);
 }
 
+// ---------- Who lives in each district (Census American Community Survey), checked once a week ----------
+
+async function districtFamilies() {
+  const key = process.env.CENSUS_API_KEY?.trim();
+  if (!key) { console.log("Census: no CENSUS_API_KEY, skipped"); return; }
+  const file = join(OUT, "district-family.json");
+  let old: any = null;
+  try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
+  if (old?.checked_on && Date.now() - Date.parse(old.checked_on) < 6.5 * 864e5) return;
+  const getRows = async (url: string) => {
+    const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(120_000), redirect: "manual" });
+    if (!res.ok) { console.warn(`  Census ${url.split("?")[0]}: HTTP ${res.status}${res.headers.get("location") ? ` -> ${res.headers.get("location")}` : ""}`); return null; } // 404: year not out yet; redirect: key refused
+    return (await res.json()) as unknown[][];
+  };
+  const detail = Object.values(DETAIL_VARS) as string[], subject = Object.values(SUBJECT_VARS) as string[];
+  try {
+    const now = new Date().getUTCFullYear();
+    for (const year of [now - 1, now - 2]) {
+      const d = await getRows(acsUrl(year, "detail", detail, "district", key));
+      if (!d) continue;
+      const s = await getRows(acsUrl(year, "subject", subject, "district", key));
+      const dn = await getRows(acsUrl(year, "detail", detail, "nation", key));
+      const sn = await getRows(acsUrl(year, "subject", subject, "nation", key));
+      const D = parseAcs(d), S = s ? parseAcs(s) : {}, N = dn ? parseAcs(dn).US : null, NS = sn ? parseAcs(sn).US : {};
+      const districts: Record<string, any> = {};
+      for (const k of Object.keys(D)) districts[k] = familyFacts(D[k], S[k]);
+      if (Object.keys(districts).length < 400) throw new Error(`only ${Object.keys(districts).length} districts`);
+      save(file, {
+        note: `Who lives in each congressional district, from the Census Bureau's ${year} American Community Survey (1-year estimates). These are survey estimates with a margin of error, and some districts have no figure for a fact when too few people answered. Shares are of people (poverty, veterans age 18+, uninsured) or of households (food help, Social Security, homeowners, renters).`,
+        year, checked_on: new Date().toISOString().slice(0, 10),
+        source: { label: "official_record", src: `https://data.census.gov/`, where: `U.S. Census Bureau, American Community Survey ${year} 1-year estimates` },
+        nation: N ? familyFacts(N, NS) : null,
+        districts,
+      });
+      console.log(`Census: ${Object.keys(districts).length} districts, survey year ${year}`);
+      return;
+    }
+    console.warn("  Census: no survey year found (or the key was refused)");
+  } catch (e) { console.warn(`  Census not updated: ${String(e).replace(key, "[key]")}`); }
+}
+
 // ---------- Main ----------
 
 const only = process.argv[2];
@@ -778,7 +820,7 @@ if (whole || only === "receipts") { // The plain-language explainers (public/dat
   console.log(`Explainers: ${failed.length} of ${results.length} checks need a look`);
 }
 if (only === "pending") { await priceTagBackfill(40); await couldBecomeLaw(); }
-if (only === "influence") { await lobbying(); await campaignMoney(); }
-if (whole) { await federalBudget(); await foreignAid(); await runFloor(); await priceTagBackfill(); await couldBecomeLaw(); await lobbying(); await campaignMoney(); await districtSpending(); }
+if (only === "influence") { await lobbying(); await campaignMoney(); await districtFamilies(); }
+if (whole) { await federalBudget(); await foreignAid(); await runFloor(); await priceTagBackfill(); await couldBecomeLaw(); await lobbying(); await campaignMoney(); await districtFamilies(); await districtSpending(); }
 if (whole || only === "receipts") saveGlossaryGaps();
 if (priceStore) save(PRICE_FILE, priceStore);

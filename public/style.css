@@ -139,3 +139,10 @@ dialog.explain::backdrop{background:rgba(19,34,56,.5)}
 .gl-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 .gl-list .term{font-weight:600;color:var(--navy)}
 #q{font:inherit;min-height:52px;border:2px solid var(--line);border-radius:12px;padding:0 14px;width:100%}
+
+/* "Who lives here" (district-family.js) */
+.district-family h3{font-size:16px;margin:12px 0 4px}
+.district-family table.fam{width:100%;border-collapse:collapse;font-size:15px}
+.district-family .fam th,.district-family .fam td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+.district-family .fam th[scope=row]{text-align:left;font-weight:400}
+.district-family .fam thead th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
