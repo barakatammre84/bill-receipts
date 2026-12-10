@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /studio
+Disallow: /engine
+Disallow: /api/
+Disallow: /auth/
+Disallow: /signin
+
+Sitemap: https://ourcivics.us/sitemap.xml
