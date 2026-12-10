@@ -7,6 +7,7 @@ import { makeFetcher } from "../lib/http";
 import { runLogged } from "../lib/run";
 import { handleApi } from "../api";
 import { makeCongressFetcher } from "./congress";
+import { handleRelay, RELAY_PATH } from "./relay";
 import { syncBillDetailsLite, syncFloorScheduleLite, syncHouseVotesLite, syncLegislatorsLite, syncSenateVotesLite } from "./jobs";
 
 export interface EngineEnv {
@@ -60,4 +61,13 @@ export async function engineFetch(req: Request, env: EngineEnv): Promise<Respons
   const db = env.DB as unknown as DB;
   await ensureSchema(db);
   return handleApi(req, db);
+}
+
+export { RELAY_PATH };
+
+/** POST from the GitHub Action that relays official Senate vote files (see relay.ts). */
+export async function engineRelay(req: Request, env: EngineEnv): Promise<Response> {
+  const db = env.DB as unknown as DB;
+  await ensureSchema(db);
+  return handleRelay(req, db);
 }

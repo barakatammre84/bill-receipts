@@ -1,5 +1,5 @@
 // The data engine (official bills, votes, the House schedule) runs inside this Worker on the free plan.
-import { ENGINE_API_PATHS, engineFetch, engineScheduled } from '../engine/src/lite/index.ts';
+import { ENGINE_API_PATHS, RELAY_PATH, engineFetch, engineRelay, engineScheduled } from '../engine/src/lite/index.ts';
 import { districtForAddress } from './district.js';
 // Optional "Sign in with LinkedIn". Votes stay anonymous either way.
 import { handleAuth } from './auth.js';
@@ -82,6 +82,8 @@ export default {
       const res = await handleAuth(req, env);
       if (res) return res;
     }
+    // Official Senate vote files relayed by our GitHub Action (senate.gov often refuses Cloudflare's servers).
+    if (p === RELAY_PATH && req.method === 'POST') return engineRelay(req, env);
     if (p.startsWith('/api/')) await ensureSchema(env);
 
     if (p === '/api/tally' && req.method === 'GET') {
