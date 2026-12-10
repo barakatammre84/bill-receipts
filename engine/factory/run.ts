@@ -23,6 +23,11 @@ import { openTextUrl } from "./run-helpers";
 import { findDebates, houseVotes, pickBothSides } from "./debate";
 import { compareVersions, districtSpendingRequest, mergeDistrictSpending, parseSapIndex, reportCitations, reportUrl, reportViews, SAP_INDEX, sapPosition, type Sap, AWARD_GROUPS } from "./sources";
 import { cboFeedUrl, cboSection, cboStatus, parseCboFeed, priceEffects, priceTag, categoryRequest, districtDetail, DETAIL_AWARD_TYPES, type CboListing } from "./money";
+import { familyLine, familyMoney } from "./household";
+import { FEC_BULK, fecCycle, lobbyingFor, lobbySummary, ldaSearchUrl, parseCandidates, parseCommittees, pickCandidateId, topCommitteeGivers } from "./influence";
+import { LEGISLATORS_URL } from "../src/sources/legislators";
+import { billLabel, makeBillId } from "../src/lib/util";
+import { FOREIGN_AID_CSV, parseForeignAid } from "./money";
 import { DEBT_URL, fiscalYearOf, MTS_LATEST_URL, mtsTable9Url, parseDebt, parseMtsTable9 } from "./money";
 import { checkBalance, checkFreshness, checkNumbers, checkSources, checkWording, type CheckResult } from "./checks";
 import { checkGlossary, type Glossary } from "./glossary";
@@ -36,6 +41,7 @@ const UA = "OurCivics/0.1 (nonpartisan civic fact engine; https://github.com/bar
 interface TrackedReceipt {
   id: string;
   receipt: string; // path from the repo root
+  page?: string; // the receipt page on the site
   bill: { congress: number; type: string; number: number };
   text_url: string; // the official text the receipt was checked against
   text_date?: string; // YYYY-MM-DD the voted text was posted (CBO estimates before this are for an older version)
@@ -310,6 +316,8 @@ async function runReceipt(t: TrackedReceipt): Promise<void> {
   const cbo_list = billId && listings.length ? cboStatus(listings, billId, { voteDate: t.vote_date, textDate: t.text_date }) : null;
   // A "vehicle" bill reuses an old number for new text, so its committee report (and CBO figure) is about the old text.
   const price_tag = pickPriceTag(reports, !!vehicle);
+  const family_money = familyMoney(sections);
+  if (bill) notePriceTag(bill.billId, R.official_name ?? bill.title, price_tag);
   const failed = checks.filter((c) => !c.ok);
   const changed = save(join(OUT, `${t.id}.json`), {
     receipt: t.id,
@@ -317,6 +325,8 @@ async function runReceipt(t: TrackedReceipt): Promise<void> {
     checked_against: { text_url: t.text_url, receipt_as_of: R.as_of },
     bill: billSummary(bill),
     sections: sections.length,
+    family_line: familyLine(family_money),
+    family_money,
     findings_summary: summarize(findings),
     findings,
     checks: { passed: checks.length - failed.length, failed: failed.length, results: checks },
@@ -355,6 +365,8 @@ async function runFloor(): Promise<void> {
     const listings = await cboList(Number(congress));
     const cbo_list = listings.length ? cboStatus(listings, it.billId!, { suspensionWeek: /suspension/i.test(it.category) ? week : undefined }) : null;
     const price_tag = pickPriceTag(reports, false);
+    const family_money = s ? familyMoney(s.sections) : [];
+    notePriceTag(it.billId!, it.title, price_tag);
     const entry = {
       bill: it.billId,
       legis_num: it.legisNum,
@@ -363,6 +375,8 @@ async function runFloor(): Promise<void> {
       text_url: textUrl,
       summary: billSummary(bill),
       sections: s?.sections.length ?? 0,
+      family_line: familyLine(family_money),
+      family_money,
       findings_summary: s ? summarize(s.findings) : [],
       findings: s?.findings ?? [],
       white_house,
@@ -372,7 +386,7 @@ async function runFloor(): Promise<void> {
       price_tag,
     };
     save(join(OUT, "bills", `${it.billId}.json`), entry);
-    index.push({ bill: it.billId, legis_num: it.legisNum, title: it.title, cbo: (bill?.cbo ?? []).length, findings: entry.findings.length, text: !!raw, white_house: white_house.map((w) => w.stance), minority_views: reports.some((r) => r.views.length), version_changes: versions?.total ?? 0, cbo_estimate: cbo_list?.headline ?? null, price: price_tag ? `${price_tag.headline} ${price_tag.what} (${price_tag.period})` : null });
+    index.push({ bill: it.billId, legis_num: it.legisNum, title: it.title, cbo: (bill?.cbo ?? []).length, findings: entry.findings.length, text: !!raw, white_house: white_house.map((w) => w.stance), minority_views: reports.some((r) => r.views.length), version_changes: versions?.total ?? 0, cbo_estimate: cbo_list?.headline ?? null, family: familyLine(family_money), price: price_tag ? `${price_tag.headline} ${price_tag.what} (${price_tag.period})` : null });
     console.log(`  ${it.legisNum}: ${entry.findings.length} findings${raw ? "" : " (no text)"}`);
   }
   save(join(OUT, "week.json"), { week, source: url, schedule_updated: fw.updatedAt, bills: index });
@@ -423,6 +437,276 @@ async function federalBudget() {
   console.log(`Treasury: FY${out.final?.fiscal_year} final, ${out.year_to_date ? `FY${out.year_to_date.fiscal_year} through ${out.year_to_date.record_date}` : "no year-to-date"}, debt ${out.debt?.record_date}`);
 }
 
+// ---------- Every CBO price tag we have found, for lawmakers' money records ----------
+
+const PRICE_FILE = join(OUT, "price-tags.json");
+let priceStore: { note: string; bills: Record<string, any>; checked: Record<string, string> } | null = null;
+function prices() {
+  if (!priceStore) {
+    try { priceStore = JSON.parse(readFileSync(PRICE_FILE, "utf8")); } catch {}
+    priceStore ??= { note: "", bills: {}, checked: {} };
+    priceStore.note = "CBO cost estimates found by the fact engine, by bill. Each comes from CBO's own sentences as printed in the committee report. Used to total the costs and savings of the bills each lawmaker voted on.";
+  }
+  return priceStore;
+}
+function notePriceTag(billId: string, title: string, tag: ReturnType<typeof pickPriceTag>) {
+  const P = prices();
+  P.checked[billId] = new Date().toISOString().slice(0, 10);
+  if (!tag) return;
+  P.bills[billId] = {
+    title, headline: tag.headline, what: tag.what, period: tag.period, per_person: tag.per_person, source: tag.source,
+    effects: tag.effects.map((e) => ({ what: e.what, change: e.change, amount: e.amount, period: e.period })),
+  };
+}
+
+/** Looks up CBO estimates for bills that had recent roll-call votes, a few each run (each lookup reads 1-4 official pages). */
+async function priceTagBackfill(max = 25) {
+  const P = prices();
+  const ids = new Set<string>();
+  for (const chamber of ["house", "senate"]) {
+    try { for (const v of await recentVotes(chamber)) if (v.bill_id && /^\d+-(hr|s|hjres|sjres)-\d+$/.test(v.bill_id)) ids.add(v.bill_id); }
+    catch (e) { console.warn(`  votes list ${chamber}: ${String(e)}`); }
+  }
+  const monthAgo = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+  const todo = [...ids].filter((id) => !P.bills[id] && !(P.checked[id] && P.checked[id] > monthAgo)).slice(0, max);
+  for (const id of todo) {
+    const [congress, type, number] = id.split("-");
+    const bill = await billStatus(Number(congress), type, Number(number));
+    const reports = bill ? await committeeReports(bill.billId) : [];
+    notePriceTag(id, bill?.title ?? id, pickPriceTag(reports, false));
+  }
+  console.log(`Price tags: ${Object.keys(P.bills).length} bills with a CBO figure; looked up ${todo.length} of ${ids.size} voted bills this run`);
+}
+
+// ---------- Foreign aid by country (ForeignAssistance.gov), once a day ----------
+
+async function foreignAid() {
+  const file = join(OUT, "foreign-aid.json");
+  const today = new Date().toISOString().slice(0, 10);
+  let old: any = null;
+  try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
+  if (old?.checked_on === today) return;
+  try {
+    const res = await fetch(FOREIGN_AID_CSV, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(120_000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const csv = await res.text();
+    if (!csv.startsWith('"Country Code"')) throw new Error("not the expected file");
+    const A = parseForeignAid(csv);
+    const lm = res.headers.get("last-modified");
+    save(file, {
+      note: "U.S. foreign aid paid out (disbursed), by country, from ForeignAssistance.gov, the official U.S. government foreign assistance dataset kept by the State Department. Covers economic and military aid from all agencies. Filled in automatically.",
+      source: { label: "official_record", src: "https://foreignassistance.gov/data", where: "ForeignAssistance.gov, U.S. foreign aid by country" },
+      data_updated: lm ? new Date(lm).toISOString().slice(0, 10) : null,
+      checked_on: today,
+      latest_complete: A.latest_complete,
+      ...(A.so_far ? { so_far: { fiscal_year: A.so_far.fiscal_year, total: A.so_far.total } } : {}),
+    });
+    console.log(`Foreign aid: FY${A.latest_complete.fiscal_year} $${(A.latest_complete.total / 1e9).toFixed(1)}B across ${A.latest_complete.countries_count} countries`);
+  } catch (e) { console.warn(`  Foreign aid not updated: ${String(e)}`); }
+}
+
+// ---------- Bills that could become law: passed one chamber (or both) but not signed yet ----------
+
+const WAITING: Record<string, { label: string; next: string }> = {
+  passed_house: { label: "Passed the House", next: "Waiting on the Senate" },
+  passed_senate: { label: "Passed the Senate", next: "Waiting on the House" },
+  passed_both: { label: "Passed the House and Senate", next: "Waiting on the President (or final agreement between the chambers)" },
+};
+
+/** A vote on passing a bill (not a procedural vote about it). House: "On Passage", "Suspend the Rules and Pass". Senate: "On the Joint Resolution H.J.Res. 213". */
+const isPassageVote = (q: string) => /\bpass|conference report|concur|^On the (Joint )?Resolution\b|^On the Bill\b/i.test(q) && !/recommit|table|cloture|proceed|previous question|reconsider/i.test(q);
+
+/** The latest roll calls from the site's public vote feed (or a saved copy, for local runs: VOTES_JSON=file). */
+async function recentVotes(chamber: string): Promise<any[]> {
+  if (process.env.VOTES_JSON) return JSON.parse(readFileSync(process.env.VOTES_JSON, "utf8"))[chamber] ?? [];
+  const res = await fetch(`https://ourcivics.us/api/votes?chamber=${chamber}&limit=100`, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30_000) });
+  if (!res.ok) { console.warn(`  votes list ${chamber}: ${res.status}`); return []; }
+  return ((await res.json()) as any).votes ?? [];
+}
+
+async function couldBecomeLaw(max = 60) {
+  const file = join(OUT, "could-become-law.json");
+  let old: any = null;
+  try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
+  const today = new Date().toISOString().slice(0, 10);
+  const prev = new Map<string, any>((old?.bills ?? []).map((b: any) => [b.id, b]));
+  const ids = new Set<string>();
+  const passedBy = new Map<string, { house: string | null; senate: string | null }>();
+  // Our own receipts: a House vote on a rule or amendment can carry the bill (e.g. H.Res. 1689 for H.R. 1520).
+  for (const t of tracked) {
+    const id = `${t.bill.congress}-${t.bill.type}-${t.bill.number}`;
+    ids.add(id);
+    if (t.house_roll && t.vote_date) passedBy.set(id, { house: t.vote_date, senate: passedBy.get(id)?.senate ?? null });
+  }
+  for (const chamber of ["house", "senate"]) {
+    try {
+      const votes = await recentVotes(chamber);
+      for (const v of votes) {
+        if (!v.bill_id || !/^\d+-(hr|s|hjres|sjres)-\d+$/.test(v.bill_id)) continue;
+        ids.add(v.bill_id);
+        // The official status file can lag a few days behind the roll call, so trust a recorded passage vote too.
+        if (isPassageVote(v.question ?? "") && /passed|agreed/i.test(v.result ?? "") && !/rejected|failed/i.test(v.result ?? "")) {
+          const k = passedBy.get(v.bill_id) ?? { house: null, senate: null };
+          if (!k[chamber as "house" | "senate"] || v.vote_date > k[chamber as "house" | "senate"]!) k[chamber as "house" | "senate"] = v.vote_date;
+          passedBy.set(v.bill_id, k);
+        }
+      }
+    } catch (e) { console.warn(`  votes list ${chamber}: ${String(e)}`); }
+  }
+  try { for (const b of JSON.parse(readFileSync(join(OUT, "week.json"), "utf8")).bills ?? []) if (/^\d+-(hr|s|hjres|sjres)-\d+$/.test(b.bill)) ids.add(b.bill); } catch {}
+  if (!ids.size) return;
+  const out: any[] = [];
+  let looked = 0;
+  for (const id of ids) {
+    const p = prev.get(id);
+    if (p?.checked_on === today || looked >= max) { if (p) out.push(p); continue; }
+    looked++;
+    const [congress, type, number] = id.split("-");
+    const bill = await billStatus(Number(congress), type, Number(number));
+    if (!bill) { if (p) out.push(p); continue; }
+    const pv = passedBy.get(id);
+    // A receipt's bill can be a reused "vehicle" number whose official history belongs to an older bill.
+    const isReceipt = tracked.some((t) => `${t.bill.congress}-${t.bill.type}-${t.bill.number}` === id);
+    let status = isReceipt ? "introduced" : bill.status;
+    if (status !== "became_law" && status !== "vetoed" && pv) {
+      const h = status === "passed_house" || status === "passed_both" || !!pv.house;
+      const se = status === "passed_senate" || status === "passed_both" || !!pv.senate;
+      status = h && se ? "passed_both" : h ? "passed_house" : se ? "passed_senate" : status;
+    }
+    const w = WAITING[status];
+    if (!w) continue; // became law, vetoed, or not passed by either chamber
+    const latestText = [...bill.textVersions].filter((x) => x.url).sort((a, b) => a.date.localeCompare(b.date)).pop();
+    let family: string | null = p?.family ?? null;
+    if (latestText && latestText.url !== p?.text_url) {
+      const raw = await fetchBillText(htmlOf(latestText.url));
+      if (raw) family = familyLine(familyMoney(splitSections(cleanBillText(raw))));
+    }
+    const tag = prices().bills[id] ?? null;
+    const entry: any = {
+      id, label: bill.label, title: bill.title, status, status_label: w.label, next: w.next,
+      latest_action: { date: bill.latestActionDate, text: bill.latestActionText },
+      ...(pv ? { recorded_passage: pv } : {}),
+      price: tag ? { headline: tag.headline, what: tag.what, period: tag.period, per_person: tag.per_person, effects: tag.effects, source: tag.source } : null,
+      cbo_on_file: bill.cbo.map((c) => ({ date: c.date, url: c.url })).slice(0, 2),
+      family, text_url: latestText?.url ?? null, congress_gov: bill.congressGovUrl, checked_on: today,
+    };
+    if (isReceipt) {
+      // Use our checked receipt (the voted text, its name, its CBO status), not the old bill's history.
+      const t = tracked.find((x) => `${x.bill.congress}-${x.bill.type}-${x.bill.number}` === id)!;
+      try {
+        const R = JSON.parse(readFileSync(join(ROOT, t.receipt), "utf8"));
+        const E = JSON.parse(readFileSync(join(OUT, `${t.id}.json`), "utf8"));
+        Object.assign(entry, {
+          title: R.official_name ?? R.title, receipt_url: t.page ?? null,
+          latest_action: { date: t.vote_date, text: "Passed the House in a recorded vote." },
+          price: E.price_tag ? entry.price : null, cbo_on_file: [], cbo_note: E.cbo_list?.headline ?? null,
+          family: E.family_line ?? null, text_url: t.text_url,
+        });
+      } catch {}
+    }
+    out.push(entry);
+  }
+  out.sort((a, b) => String(b.latest_action.date).localeCompare(String(a.latest_action.date)));
+  save(file, {
+    note: "Bills with a recorded vote that passed one chamber, or both, and are not law yet. From official bill status records (GovInfo BILLSTATUS). Cost from CBO's own sentences where we have them.",
+    congress_ends: "2027-01-03",
+    bills: out,
+  });
+  console.log(`Could become law: ${out.length} bills (${out.filter((b) => b.price).length} with a CBO figure); looked up ${looked}`);
+}
+
+// ---------- Campaign money (FEC bulk files), once a week ----------
+
+async function unzipText(url: string): Promise<string | null> {
+  const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(300_000) });
+  if (!res.ok) { console.warn(`  ${url}: ${res.status}`); return null; }
+  const dir = mkdtempSync(join(tmpdir(), "fec-"));
+  const file = join(dir, "f.zip");
+  writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+  return execFileSync("unzip", ["-p", file], { maxBuffer: 1024 * 1024 * 1024 }).toString("latin1");
+}
+
+async function campaignMoney() {
+  const file = join(OUT, "campaign-money.json");
+  let old: any = null;
+  try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
+  if (old?.checked_on && Date.now() - Date.parse(old.checked_on) < 6.5 * 864e5) return;
+  try {
+    const cycle = fecCycle(new Date());
+    const U = FEC_BULK(cycle);
+    const legRes = await fetch(LEGISLATORS_URL, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(60_000) });
+    if (!legRes.ok) throw new Error(`legislators ${legRes.status}`);
+    const people = (await legRes.json()) as any[];
+    const candText = await unzipText(U.candidates);
+    if (!candText) throw new Error("no candidates file");
+    const cands = parseCandidates(candText);
+    const pick = new Map<string, string>(); // bioguide → FEC candidate ID
+    for (const p of people) {
+      const term = p.terms?.[p.terms.length - 1];
+      const id = pickCandidateId(p.id?.fec ?? [], term?.type === "sen" ? "senate" : "house", cands);
+      if (id && p.id?.bioguide) pick.set(p.id.bioguide, id);
+    }
+    const names = parseCommittees((await unzipText(U.committees)) ?? "");
+    const gifts = await unzipText(U.pacGifts);
+    const top = gifts ? topCommitteeGivers(gifts, names, new Set(pick.values())) : new Map();
+    const members: Record<string, any> = {};
+    for (const [bio, cid] of pick) members[bio] = { ...cands.get(cid)!, top_committees: top.get(cid) ?? [] };
+    save(file, {
+      note: "Campaign money for each member of Congress in this two-year election cycle, from the Federal Election Commission's bulk data. Receipts are what the member's own campaign committee reported. Top committees are political action committees and other committees that gave directly to the campaign. Spending by outside groups for or against a member is not included.",
+      cycle, checked_on: new Date().toISOString().slice(0, 10),
+      source: { label: "official_record", src: `https://www.fec.gov/data/browse-data/?tab=bulk-data`, where: `Federal Election Commission, ${cycle - 1}-${cycle} bulk data` },
+      members,
+    });
+    console.log(`Campaign money: ${Object.keys(members).length} members, cycle ${cycle}`);
+  } catch (e) { console.warn(`  Campaign money not updated: ${String(e)}`); }
+}
+
+// ---------- Lobbying on each bill (lda.gov), each bill once a day ----------
+
+async function lobbying() {
+  const file = join(OUT, "lobbying.json");
+  let old: any = null;
+  try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
+  const today = new Date().toISOString().slice(0, 10);
+  const bills: Record<string, any> = { ...(old?.bills ?? {}) };
+  const want = new Map<string, { label: string; after?: string }>();
+  for (const t of tracked) want.set(makeBillId(t.bill.congress, t.bill.type, t.bill.number), { label: billLabel(t.bill.type as any, t.bill.number), after: t.text_date });
+  try { for (const b of JSON.parse(readFileSync(join(OUT, "week.json"), "utf8")).bills ?? []) if (b.bill && b.legis_num) want.set(b.bill, { label: b.legis_num }); } catch {}
+  try { for (const b of JSON.parse(readFileSync(join(OUT, "could-become-law.json"), "utf8")).bills ?? []) if (!want.has(b.id)) want.set(b.id, { label: b.label }); } catch {}
+  const year = new Date().getUTCFullYear();
+  let asked = 0, stop = false;
+  for (const [id, w] of want) {
+    if (bills[id]?.checked_on === today || asked >= 120) continue;
+    const filings = [];
+    let ok = true;
+    for (const y of [year, year - 1]) {
+      let url: string | null = ldaSearchUrl(w.label, y);
+      for (let page = 0; url && page < 12 && ok; page++) {
+        asked++;
+        try {
+          const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(60_000) });
+          if (res.status === 429) { ok = false; stop = true; console.warn("  lda.gov: rate limited; the rest wait for the next run"); break; }
+          if (!res.ok) { ok = false; console.warn(`  lda.gov ${w.label}: ${res.status}`); break; }
+          const j = (await res.json()) as any;
+          filings.push(...lobbyingFor(j.results ?? [], w.label, w.after));
+          url = j.next ?? null;
+        } catch (e) { ok = false; console.warn(`  lda.gov ${w.label}: ${String(e)}`); }
+        await new Promise((r) => setTimeout(r, 4000)); // anonymous use is limited to about 15 requests a minute
+      }
+    }
+    if (stop) break;
+    if (!ok) continue; // keep the last good count rather than save a partial one
+    const summary = lobbySummary(filings);
+    bills[id] = { label: w.label, checked_on: today, organizations: summary.length, reports: filings.length, top: summary.slice(0, 15), ...(w.after ? { counted_from: w.after } : {}) };
+  }
+  save(file, {
+    note: "Organizations whose lobbying reports name each bill, from the Lobbying Disclosure Act database run by the Secretary of the Senate and the Clerk of the House. Reports are filed every three months, up to 20 days after each quarter ends, so recent lobbying shows up later.",
+    source: { label: "official_record", src: "https://lda.gov/", where: "Lobbying Disclosure Act reports (Senate and House)" },
+    bills,
+  });
+  console.log(`Lobbying: ${Object.keys(bills).length} bills, ${asked} lookups this run`);
+}
+
 // ---------- Glossary: the Senate's official definitions, and which words still need a full explainer ----------
 
 const GLOSSARY: Glossary = JSON.parse(readFileSync(join(ROOT, "public/data/glossary.json"), "utf8"));
@@ -459,11 +743,14 @@ function tallyTerms(text: string): void {
   }
 }
 
+// Words everyone already knows, or that appear in every bill; not worth a full explainer.
+const EVERYDAY = new Set(["act", "bill", "committee", "session", "amendment", "class", "member", "resolution", "vote", "law"]);
+
 /** Senate terms that show up in this run's bills but have no full explainer yet, most frequent first. */
 function saveGlossaryGaps(): void {
   const covered = new Set(GLOSSARY.terms.flatMap((t) => [t.term, ...t.match].map((w) => w.toLowerCase())));
   const gaps = senateTerms
-    .filter((t) => !covered.has(t.term.toLowerCase()) && !t.see)
+    .filter((t) => !covered.has(t.term.toLowerCase()) && !t.see && !EVERYDAY.has(t.term.toLowerCase()))
     .map((t) => ({ term: t.term, ...(termCounts.get(t.term.toLowerCase()) ?? { count: 0, bills: 0 }) }))
     .filter((g) => g.count > 0)
     .sort((a, b) => b.bills - a.bills || b.count - a.count)
@@ -481,13 +768,17 @@ function saveGlossaryGaps(): void {
 
 const only = process.argv[2];
 const tracked: TrackedReceipt[] = JSON.parse(readFileSync(join(HERE, "receipts.json"), "utf8"));
-await senateGlossary();
-for (const t of tracked) await runReceipt(t);
-{ // The plain-language explainers (public/data/glossary.json): same rules every run.
+const whole = only !== "receipts" && only !== "pending" && only !== "influence";
+if (whole || only === "receipts") await senateGlossary();
+if (only !== "pending" && only !== "influence") for (const t of tracked) await runReceipt(t);
+if (whole || only === "receipts") { // The plain-language explainers (public/data/glossary.json): same rules every run.
   const results = checkGlossary(GLOSSARY);
   const failed = results.filter((c) => !c.ok);
   save(join(OUT, "glossary-checks.json"), { terms: GLOSSARY.terms.length, checks: { passed: results.length - failed.length, failed: failed.length, results: failed } });
   console.log(`Explainers: ${failed.length} of ${results.length} checks need a look`);
 }
-if (only !== "receipts") { await federalBudget(); await runFloor(); await districtSpending(); }
-saveGlossaryGaps();
+if (only === "pending") { await priceTagBackfill(40); await couldBecomeLaw(); }
+if (only === "influence") { await lobbying(); await campaignMoney(); }
+if (whole) { await federalBudget(); await foreignAid(); await runFloor(); await priceTagBackfill(); await couldBecomeLaw(); await lobbying(); await campaignMoney(); await districtSpending(); }
+if (whole || only === "receipts") saveGlossaryGaps();
+if (priceStore) save(PRICE_FILE, priceStore);

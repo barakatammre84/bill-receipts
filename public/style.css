@@ -116,6 +116,10 @@ a.yd-card{text-decoration:none;color:inherit}
 .money-strip .fine{margin:0}
 .money-strip .src{margin-right:6px}
 .bill .money{margin:6px 0;padding:6px 10px;background:#f6f7fb;border-left:3px solid #3C3B6E;border-radius:6px;font-size:15px}
+.family{border-left:4px solid #B22234}
+.family h3{font-size:16px;margin:10px 0 2px}
+.money-record .mr-one{margin-top:10px}
+.money-record .mr-one .bullets{margin:4px 0 0}
 
 /* Plain-language explainers (public/explain.js): tappable words and the card sheet. */
 .term{cursor:pointer;text-decoration:underline dotted var(--navy);text-decoration-thickness:2px;text-underline-offset:3px;border-radius:3px}

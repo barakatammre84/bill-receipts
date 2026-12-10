@@ -50,6 +50,91 @@
     "source_updated": "2026-11-25T20:16:19Z"
   },
   "sections": 244,
+  "family_line": "Health care (Medicare, Telehealth) · Veterans' benefits (Veterans' disability pay and pensions, Veterans' health care, GI Bill and readjustment)",
+  "family_money": [
+    {
+      "id": "health",
+      "label": "Health care",
+      "explanation": "Names a public health coverage program or its payments.",
+      "programs": [
+        {
+          "name": "Medicare",
+          "count": 7,
+          "places": [
+            "Division D, Sec. 301",
+            "Division D, Sec. 302",
+            "Division D, Sec. 303",
+            "Division D, Sec. 304",
+            "Division D, Sec. 306",
+            "Division D, Sec. 307",
+            "Division D, Sec. 309"
+          ],
+          "quote": "Section 1848(e)(1)(E) of the Social Security Act (42 U.S.C. 1395w–4(e)(1)(E)) is amended by striking ‘‘January 1, 2027’’ and inserting ‘‘April 1, 2027’’.",
+          "where": "Division D, Sec. 301",
+          "heading": "EXTENSION OF THE WORK GEOGRAPHIC INDEX FLOOR"
+        },
+        {
+          "name": "Telehealth",
+          "count": 1,
+          "places": [
+            "Division C, Sec. 251"
+          ],
+          "quote": "… be made available for rural health care; $3,801,724,000 shall be made available for veterans’ homelessness programs; $6,676,902,000 shall be made available for telehealth for veterans; $655,201,000 shall be made available for opioid …",
+          "where": "Division C, Sec. 251",
+          "heading": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "label": "Veterans' benefits",
+      "explanation": "Names benefits or care for veterans.",
+      "programs": [
+        {
+          "name": "Veterans' disability pay and pensions",
+          "count": 4,
+          "places": [
+            "Division C, Sec. 135",
+            "Division C, Sec. 201",
+            "Division C, Sec. 206",
+            "Division C, Sec. 207"
+          ],
+          "quote": "… TITLE II DEPARTMENT OF VETERANS AFFAIRS VETERANS BENEFITS ADMINISTRATION COMPENSATION AND PENSIONS (INCLUDING TRANSFER OF FUNDS) For the payment of compensation benefits to or on behalf of veterans and a pilot program for disability …",
+          "where": "Division C, Sec. 135",
+          "heading": ""
+        },
+        {
+          "name": "Veterans' health care",
+          "count": 11,
+          "places": [
+            "Division C, Sec. 135",
+            "Division C, Sec. 229",
+            "Division C, Sec. 233",
+            "Division C, Sec. 236",
+            "Division C, Sec. 245",
+            "Division C, Sec. 249",
+            "Division C, Sec. 251",
+            "Division C, Sec. 252"
+          ],
+          "quote": "… VETERANS HEALTH ADMINISTRATION MEDICAL SERVICES For necessary expenses for furnishing, as authorized by law, inpatient and outpatient care and treatment to beneficiaries of the Department of Veterans",
+          "where": "Division C, Sec. 135",
+          "heading": ""
+        },
+        {
+          "name": "GI Bill and readjustment",
+          "count": 3,
+          "places": [
+            "Division C, Sec. 135",
+            "Division C, Sec. 201",
+            "Division C, Sec. 206"
+          ],
+          "quote": "… READJUSTMENT BENEFITS For the payment of readjustment and rehabilitation benefits to or on behalf of veterans as authorized by chapters 21, 30, 31, 33, 34, 35, 36, 39, 41, 51, 53, 55, and 61 of title",
+          "where": "Division C, Sec. 135",
+          "heading": ""
+        }
+      ]
+    }
+  ],
   "findings_summary": [
     {
       "kind": "vehicle",
@@ -1564,8 +1649,16 @@
   ],
   "cbo_list": {
     "estimated_before_vote": false,
-    "headline": "No CBO cost estimate on CBO's list as of the vote.",
-    "estimates": [],
+    "headline": "CBO published its cost estimate after the vote.",
+    "estimates": [
+      {
+        "billId": "119-hr-1520",
+        "title": "H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+        "date": "2026-12-10",
+        "url": "https://www.cbo.gov/publication/63017",
+        "description": "As Passed by the House of Representatives on December 9, 2026"
+      }
+    ],
     "earlier_versions": [],
     "weekly_summary": null,
     "list_url": "https://www.cbo.gov/rss/119congress-cost-estimates.xml",
