@@ -10,9 +10,24 @@ const LABELS = { cbo: 'CBO estimate', official_record: 'Official record' };
 const chip = (s) => `<a class="src tag tag-${esc(s.label)}" href="${esc(s.src)}" target="_blank" rel="noopener">${esc(s.where || LABELS[s.label] || 'Source')}</a>`;
 
 const B = await (await fetch('/data/budget-fy2026.json')).json();
+// Newer official numbers, fetched from the U.S. Treasury by the fact engine (public/data/engine/federal-budget.json).
+// If that file is missing or older, the hand-checked file above is used as is.
+const L = await fetch('/data/engine/federal-budget.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+const fmtDate = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+if (L?.final && L.final.fiscal_year >= B.fiscal_year) {
+  const f = L.final, fy = f.fiscal_year;
+  B.fiscal_year = fy;
+  B.period = `October 1, ${fy - 1} to September 30, ${fy}`;
+  for (const x of [...B.spending, ...B.spending_negative]) if (f.functions[x.id] != null) x.amount = f.functions[x.id];
+  B.spending.sort((a, b) => b.amount - a.amount);
+  B.totals = { ...B.totals, outlays: f.outlays, receipts: f.receipts, deficit: f.deficit, sources: [f.source, ...B.totals.sources.filter((s) => s.label !== 'official_record')] };
+  B.spending_sources = [f.source, ...B.spending_sources.filter((s) => !/treasury/i.test(s.where))];
+  B.live = true;
+}
+if (L?.debt) B.debt_held_by_public = { amount: L.debt.held_by_public.toFixed(2), as_of: L.debt.record_date, sources: [L.debt.source] };
 let mode = 'estimate', track = 'income';
 
-$('#period').textContent = `Budget year ${B.fiscal_year} (${B.period}). Official figures from the U.S. Treasury, CBO and the IRS.`;
+$('#period').textContent = `Budget year ${B.fiscal_year} (${B.period}). Official figures from the U.S. Treasury, CBO and the IRS.` + (B.live ? ` Spending and debt numbers update automatically from the Treasury (last checked ${fmtDate(L.budget_checked_on)}).` : '');
 $('#sources').innerHTML = [...B.spending_sources, ...B.taxes_2026.sources].map(chip).join(' ') + ` <span class="checked-on">Checked ${new Date(B.checked_on + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</span>`;
 const t = B.totals;
 $('#votedon').innerHTML = `<p><b>Does Congress vote on all of this every year?</b> No. Social Security, Medicare and Medicaid are paid under standing law unless Congress changes it. Interest must be paid. Defense and much of "everything else" are set by yearly funding bills, like the ones on our bill receipts.</p>`;
@@ -44,7 +59,9 @@ function render() {
     : 'By law, these taxes go to Social Security and to Medicare\'s hospital insurance.';
   $('#borrowed').innerHTML = `<p><b>Also true:</b> the government spent $${(t.outlays / 1000).toFixed(2)} trillion and collected $${(t.receipts / 1000).toFixed(2)} trillion. That is about <b>$${r.per_dollar.toFixed(2)} spent for every $1 collected</b>. The gap, $${(t.deficit / 1000).toFixed(2)} trillion, was borrowed (${r.borrowed_share}% of spending).`
     + (r.total > 0 ? ` At that rate, alongside your ${usd(r.total)} in taxes, about ${usd(r.borrowed_alongside)} more was spent and borrowed. That is the nationwide ratio, not a debt in your name.` : '')
-    + ` Debt held by the public: $${B.debt_held_by_public.amount} trillion.</p><p>${B.totals.sources.map(chip).join(' ')} ${chip(B.debt_held_by_public.sources[0])}</p>`;
+    + ` Debt held by the public${B.debt_held_by_public.as_of ? ` on ${fmtDate(B.debt_held_by_public.as_of)}` : ''}: $${B.debt_held_by_public.amount} trillion.</p>`
+    + (L?.year_to_date ? `<p><b>This budget year so far</b> (through ${fmtDate(L.year_to_date.record_date)}, ${L.year_to_date.months} month${L.year_to_date.months > 1 ? 's' : ''}): spent $${L.year_to_date.outlays.toLocaleString('en-US')} billion, collected $${L.year_to_date.receipts.toLocaleString('en-US')} billion, borrowed $${L.year_to_date.deficit.toLocaleString('en-US')} billion. ${chip({ ...L.year_to_date.source, where: 'Treasury, this year so far' })}</p>` : '')
+    + `<p>${B.totals.sources.map(chip).join(' ')} ${chip(B.debt_held_by_public.sources[0])}</p>`;
 }
 
 $$('[data-mode]').forEach((b) => b.addEventListener('click', () => {

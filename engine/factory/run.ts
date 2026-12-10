@@ -22,6 +22,7 @@ import { openTextUrl } from "./run-helpers";
 import { findDebates, houseVotes, pickBothSides } from "./debate";
 import { compareVersions, districtSpendingRequest, mergeDistrictSpending, parseSapIndex, reportCitations, reportUrl, reportViews, SAP_INDEX, sapPosition, type Sap, AWARD_GROUPS } from "./sources";
 import { cboFeedUrl, cboSection, cboStatus, parseCboFeed, priceEffects, priceTag, categoryRequest, districtDetail, DETAIL_AWARD_TYPES, type CboListing } from "./money";
+import { DEBT_URL, fiscalYearOf, MTS_LATEST_URL, mtsTable9Url, parseDebt, parseMtsTable9 } from "./money";
 import { checkBalance, checkFreshness, checkNumbers, checkSources, checkWording, type CheckResult } from "./checks";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -372,9 +373,54 @@ async function runFloor(): Promise<void> {
   save(join(OUT, "week.json"), { week, source: url, schedule_updated: fw.updatedAt, bills: index });
 }
 
+// ---------- U.S. Treasury: national totals for the taxpayer receipt ----------
+
+const TREASURY_SOURCE = { label: "official_record", where: "U.S. Treasury, Monthly Treasury Statement (Table 9)" };
+
+async function treasuryJson(url: string): Promise<any[] | null> {
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(url, { headers: { "User-Agent": UA, accept: "application/json" }, signal: AbortSignal.timeout(60_000) });
+      if (res.ok) return ((await res.json()) as any).data ?? [];
+      console.warn(`  Treasury ${res.status}: ${url}`);
+    } catch (e) { console.warn(`  Treasury: ${String(e)}`); }
+    await new Promise((r) => setTimeout(r, 2000 * (i + 1)));
+  }
+  return null;
+}
+
+/** Latest finished budget year + this budget year so far (monthly) and the debt (daily). Keeps the old file if anything fails a check. */
+async function federalBudget() {
+  const file = join(OUT, "federal-budget.json");
+  let old: any = null;
+  try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
+  const out: any = { ...(old ?? {}), note: "Filled in automatically from the U.S. Treasury's Fiscal Data service. Spending and taxes update monthly (about the 8th business day); the debt updates every business day." };
+  try {
+    const latest = (await treasuryJson(MTS_LATEST_URL))?.[0]?.record_date as string | undefined;
+    if (!latest) throw new Error("no latest Monthly Treasury Statement");
+    const { fiscal_year, months } = fiscalYearOf(latest);
+    const finalDate = months === 12 ? latest : `${fiscal_year - 1}-09-30`;
+    const finalRows = await treasuryJson(mtsTable9Url(finalDate));
+    if (!finalRows) throw new Error("final year download failed");
+    out.final = { ...parseMtsTable9(finalRows), source: { ...TREASURY_SOURCE, src: mtsTable9Url(finalDate) } };
+    if (months < 12) {
+      const ytdRows = await treasuryJson(mtsTable9Url(latest));
+      if (ytdRows) out.year_to_date = { ...parseMtsTable9(ytdRows), source: { ...TREASURY_SOURCE, src: mtsTable9Url(latest) } };
+    } else delete out.year_to_date;
+    out.budget_checked_on = new Date().toISOString().slice(0, 10);
+  } catch (e) { console.warn(`  Treasury budget not updated: ${String(e)}`); }
+  try {
+    const rows = await treasuryJson(DEBT_URL);
+    if (rows) { out.debt = { ...parseDebt(rows), source: { label: "official_record", where: "U.S. Treasury, Debt to the Penny", src: DEBT_URL } }; out.debt_checked_on = new Date().toISOString().slice(0, 10); }
+  } catch (e) { console.warn(`  Treasury debt not updated: ${String(e)}`); }
+  if (!out.final && !out.debt) return;
+  save(file, out);
+  console.log(`Treasury: FY${out.final?.fiscal_year} final, ${out.year_to_date ? `FY${out.year_to_date.fiscal_year} through ${out.year_to_date.record_date}` : "no year-to-date"}, debt ${out.debt?.record_date}`);
+}
+
 // ---------- Main ----------
 
 const only = process.argv[2];
 const tracked: TrackedReceipt[] = JSON.parse(readFileSync(join(HERE, "receipts.json"), "utf8"));
 for (const t of tracked) await runReceipt(t);
-if (only !== "receipts") { await runFloor(); await districtSpending(); }
+if (only !== "receipts") { await federalBudget(); await runFloor(); await districtSpending(); }

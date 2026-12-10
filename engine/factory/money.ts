@@ -203,3 +203,55 @@ export function districtDetail(state: string, agencies: { name: string; amount: 
     state_grant_share: Math.round(share * 100) / 100,
   };
 }
+
+// ---------- U.S. Treasury: national spending, taxes and debt (updated automatically) ----------
+
+export const FISCAL_API = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service";
+/** Monthly Treasury Statement, Table 9: receipts and outlays by budget function, fiscal year to date. */
+export const mtsTable9Url = (recordDate: string) =>
+  `${FISCAL_API}/v1/accounting/mts/mts_table_9?filter=record_date:eq:${recordDate}&fields=record_date,classification_desc,line_code_nbr,current_fytd_rcpt_outly_amt&page[size]=100`;
+export const MTS_LATEST_URL = `${FISCAL_API}/v1/accounting/mts/mts_table_9?sort=-record_date&fields=record_date&page[size]=1`;
+/** Debt to the Penny: published every business day. */
+export const DEBT_URL = `${FISCAL_API}/v2/accounting/od/debt_to_penny?sort=-record_date&page[size]=1`;
+
+/** Treasury line codes → the receipt's category ids (public/data/budget-fy2026.json). Line codes are stable; names can be reworded. */
+export const MTS_LINES: Record<string, string> = {
+  "140": "defense", "150": "international", "160": "science", "170": "energy", "180": "environment", "190": "agriculture",
+  "200": "commerce", "210": "transportation", "220": "community", "230": "education", "240": "health", "250": "medicare",
+  "260": "income_security", "270": "social_security", "280": "veterans", "290": "justice", "300": "government",
+  "320": "interest", "330": "offsetting",
+};
+
+const billions = (s: string) => Math.round(parseFloat(s) / 1e8) / 10; // dollars → billions, 1 decimal
+
+/** The budget year (Oct 1 – Sept 30) a Treasury record date falls in, and how many months of it are counted. */
+export function fiscalYearOf(recordDate: string) {
+  const [y, m] = recordDate.split("-").map(Number);
+  return { fiscal_year: m >= 10 ? y + 1 : y, months: ((m - 10 + 12) % 12) + 1 };
+}
+
+/** Reads one month of Table 9. Throws if the categories don't add up to Treasury's own total (a safety check before publishing). */
+export function parseMtsTable9(rows: { record_date: string; classification_desc: string; line_code_nbr: string; current_fytd_rcpt_outly_amt: string }[]) {
+  if (!rows.length) throw new Error("Treasury returned no rows");
+  const record_date = rows[0].record_date;
+  const by = new Map(rows.map((r) => [r.line_code_nbr, r]));
+  const amt = (code: string) => {
+    const v = by.get(code)?.current_fytd_rcpt_outly_amt;
+    if (v == null || v === "null" || Number.isNaN(parseFloat(v))) throw new Error(`Treasury line ${code} missing`);
+    return v;
+  };
+  const functions: Record<string, number> = {};
+  let sum = 0;
+  for (const [code, id] of Object.entries(MTS_LINES)) { const v = amt(code); functions[id] = billions(v); sum += parseFloat(v); }
+  const outlaysRaw = parseFloat(amt("340")), receiptsRaw = parseFloat(amt("120"));
+  if (Math.abs(sum - outlaysRaw) > 1e9) throw new Error(`Categories add to ${sum}, Treasury total is ${outlaysRaw}`);
+  const outlays = billions(amt("340")), receipts = billions(amt("120"));
+  return { record_date, ...fiscalYearOf(record_date), outlays, receipts, deficit: Math.round((outlaysRaw - receiptsRaw) / 1e8) / 10, functions };
+}
+
+export function parseDebt(rows: { record_date: string; debt_held_public_amt: string; tot_pub_debt_out_amt: string }[]) {
+  const r = rows[0];
+  if (!r) throw new Error("Treasury returned no debt record");
+  const t = (s: string) => Math.round(parseFloat(s) / 1e10) / 100; // dollars → trillions, 2 decimals
+  return { record_date: r.record_date, held_by_public: t(r.debt_held_public_amt), total: t(r.tot_pub_debt_out_amt) };
+}

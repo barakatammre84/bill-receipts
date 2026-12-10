@@ -1,0 +1,83 @@
+{
+  "note": "Filled in automatically from the U.S. Treasury's Fiscal Data service. Spending and taxes update monthly (about the 8th business day); the debt updates every business day.",
+  "final": {
+    "record_date": "2026-09-30",
+    "fiscal_year": 2026,
+    "months": 12,
+    "outlays": 7395.8,
+    "receipts": 5403.3,
+    "deficit": 1992.5,
+    "functions": {
+      "defense": 965.2,
+      "international": 48,
+      "science": 39.9,
+      "energy": 21,
+      "environment": 57.1,
+      "agriculture": 52.6,
+      "commerce": -15.5,
+      "transportation": 142.9,
+      "community": 62.4,
+      "education": 107.6,
+      "health": 1025.6,
+      "medicare": 1072.6,
+      "income_security": 694.2,
+      "social_security": 1667.1,
+      "veterans": 416.2,
+      "justice": 109.9,
+      "government": 32.3,
+      "interest": 1051.8,
+      "offsetting": -155
+    },
+    "source": {
+      "label": "official_record",
+      "where": "U.S. Treasury, Monthly Treasury Statement (Table 9)",
+      "src": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2026-09-30&fields=record_date,classification_desc,line_code_nbr,current_fytd_rcpt_outly_amt&page[size]=100"
+    }
+  },
+  "year_to_date": {
+    "record_date": "2026-10-31",
+    "fiscal_year": 2027,
+    "months": 1,
+    "outlays": 773,
+    "receipts": 368.9,
+    "deficit": 404.1,
+    "functions": {
+      "defense": 128.9,
+      "international": 4.5,
+      "science": 3.3,
+      "energy": 1.9,
+      "environment": 5.5,
+      "agriculture": 17.6,
+      "commerce": 0.5,
+      "transportation": 13,
+      "community": 3.6,
+      "education": 13.7,
+      "health": 93.5,
+      "medicare": 170,
+      "income_security": 58.5,
+      "social_security": 142.7,
+      "veterans": 54.3,
+      "justice": 8.7,
+      "government": 5,
+      "interest": 103.1,
+      "offsetting": -55.2
+    },
+    "source": {
+      "label": "official_record",
+      "where": "U.S. Treasury, Monthly Treasury Statement (Table 9)",
+      "src": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2026-10-31&fields=record_date,classification_desc,line_code_nbr,current_fytd_rcpt_outly_amt&page[size]=100"
+    }
+  },
+  "budget_checked_on": "2026-12-10",
+  "debt": {
+    "record_date": "2026-12-08",
+    "held_by_public": 33.04,
+    "total": 40.83,
+    "source": {
+      "label": "official_record",
+      "where": "U.S. Treasury, Debt to the Penny",
+      "src": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page[size]=1"
+    }
+  },
+  "debt_checked_on": "2026-12-10"
+}
