@@ -26,3 +26,4 @@
 .homefoot b{color:#fff;font-size:17px}
 .homefoot a{color:#fff}
 .bill-more{max-width:520px;margin:0 auto 24px;padding:0 20px}
+.soonbadge{align-self:flex-start;font-size:13px;font-weight:700;color:var(--navy);background:#e8ecf3;border-radius:999px;padding:4px 12px}
