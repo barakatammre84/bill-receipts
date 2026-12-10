@@ -1,6 +1,8 @@
 import { findDistricts, savedDistricts, splitPrompt, wireSplitPrompt } from '/district.js';
 import { humanToken } from '/human.js';
 import { renderMoneyStrip } from '/money-strip.js';
+import { moneyRecordsHtml } from '/money-record.js';
+import { getLobbying, lobbyingHtml } from './influence.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -85,6 +87,7 @@ $('#asof').textContent = `Facts on this page were last checked ${R.as_of_label}.
 // ---------- Easy to miss: what the automatic scan of the bill text found (engine/factory) ----------
 fetch(`/data/engine/${R.id}.json`).then((r) => (r.ok ? r.json() : null)).then((E) => {
   if (!E) return;
+  renderFamily(E);
   renderPriceTag(E);
   // The money strip at the bottom of every screen: this bill's cost first, then the national numbers.
   const strip = $('#moneystrip');
@@ -128,6 +131,29 @@ fetch(`/data/engine/${R.id}.json`).then((r) => (r.ok ? r.json() : null)).then((E
 }).catch(() => {});
 
 // ---------- The price tag: CBO's cost figure, or a plain note that there isn't one (engine/factory/money.ts) ----------
+// "For your family": which household-money programs the bill's text names (engine/factory/household.ts).
+function renderFamily(E) {
+  const box = $('#family');
+  if (!box || !E.family_money) return;
+  const A = E.family_money;
+  const textUrl = E.checked_against?.text_url;
+  let html = '<p class="kicker">For your family</p>';
+  if (!A.length) {
+    html += '<p>The bill text does not name tax credits, food help, health coverage, Social Security, veterans\' benefits, housing help, student aid, child care, unemployment or government fees.</p>';
+  } else {
+    html += `<p><b>This bill touches:</b> ${A.map((a) => `${esc(a.label)} <small>(${a.programs.map((p) => esc(p.name)).join(', ')})</small>`).join(' · ')}</p>`;
+    html += `<details class="more"><summary>Where the bill says it</summary>${A.map((a) => `<h3>${esc(a.label)}</h3><p class="fine">${esc(a.explanation)}</p><ul class="bullets">${a.programs.map((p) => `<li><b>${esc(p.name)}</b>: named in ${p.count} section${p.count > 1 ? 's' : ''}<br><small>${esc(p.where)}${p.heading ? ` · ${esc(p.heading.toLowerCase())}` : ''}: "${esc(p.quote)}"</small></li>`).join('')}</ul>`).join('')}
+      ${textUrl ? chip({ label: 'bill_text', src: textUrl, where: 'Read the bill text' }) : ''}</details>`;
+  }
+  html += '<p class="fine">Found automatically by looking for the official names of these programs in the bill. Naming a program does not by itself say whether families gain or pay; the price tag below and the bill\'s own words show what changes.</p>';
+  box.innerHTML = html;
+  box.hidden = false;
+  getLobbying().then((L) => {
+    const line = lobbyingHtml(L?.bills?.[E.bill?.id]);
+    if (line) box.insertAdjacentHTML('beforeend', `<h3>Who lobbied on it</h3>${line}`);
+  });
+}
+
 function renderPriceTag(E) {
   const box = $('#pricetag');
   if (!box) return;
@@ -281,7 +307,12 @@ function renderZip() {
   const sen = states.flatMap((s) => (members.senate[s] || []).map((m) => memberRow(m, `Senate, ${s}`))).join('');
   const split = districts.length > 1 ? splitPrompt(districts.length) : '';
   const note = foundNote ? `<p class="hint">${esc(foundNote)}</p>` : '';
-  out.innerHTML = `${note}<div class="card">${house}${sen}</div>${split}${spendingNote()}<p class="fine">House votes from <a href="${esc(R.house_vote_src)}" target="_blank" rel="noopener">House Clerk roll call 343</a>.</p>`;
+  out.innerHTML = `${note}<div class="card">${house}${sen}</div>${split}${spendingNote()}<div id="moneyrecord"></div><p class="fine">House votes from <a href="${esc(R.house_vote_src)}" target="_blank" rel="noopener">House Clerk roll call 343</a>.</p>`;
+  // Each lawmaker's money record (money-record.js). The receipt's own member list has no IDs, so look them up.
+  const asked = districts;
+  Promise.all(districts.map((d) => { const [st, n] = d.split('-'); return fetch(`/api/lawmakers?state=${st}&district=${n}`).then((r) => (r.ok ? r.json() : { members: [] })); }))
+    .then((parts) => { const m = new Map(); parts.forEach((p) => (p.members || []).forEach((x) => m.set(x.bioguide_id, x))); return moneyRecordsHtml([...m.values()].sort((a, b) => (a.chamber === 'senate') - (b.chamber === 'senate'))); })
+    .then((html) => { if (html && districts === asked && $('#moneyrecord')) $('#moneyrecord').innerHTML = html; }).catch(() => {});
   wireSplitPrompt(out, zip, (r) => { districts = r.districts; foundNote = ''; render(); });
 }
 $('#zipform').addEventListener('submit', async (e) => {

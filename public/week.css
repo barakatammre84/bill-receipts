@@ -11,3 +11,4 @@
 .yours{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px;padding:4px 0}
 .links{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px}
 .others li{margin-bottom:10px;font-size:15px}
+.cbl h3{font-size:18px;margin:0}

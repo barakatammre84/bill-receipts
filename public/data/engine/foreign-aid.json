@@ -1,0 +1,173 @@
+{
+  "note": "U.S. foreign aid paid out (disbursed), by country, from ForeignAssistance.gov, the official U.S. government foreign assistance dataset kept by the State Department. Covers economic and military aid from all agencies. Filled in automatically.",
+  "source": {
+    "label": "official_record",
+    "src": "https://foreignassistance.gov/data",
+    "where": "ForeignAssistance.gov, U.S. foreign aid by country"
+  },
+  "data_updated": "2026-12-02",
+  "checked_on": "2026-12-10",
+  "latest_complete": {
+    "fiscal_year": 2025,
+    "total": 47841649644,
+    "countries_count": 183,
+    "top": [
+      {
+        "code": "UKR",
+        "name": "Ukraine",
+        "region": "Europe and Eurasia",
+        "amount": 6752933185
+      },
+      {
+        "code": "ISR",
+        "name": "Israel",
+        "region": "Middle East and North Africa",
+        "amount": 3310792558
+      },
+      {
+        "code": "JOR",
+        "name": "Jordan",
+        "region": "Middle East and North Africa",
+        "amount": 1653205369
+      },
+      {
+        "code": "ETH",
+        "name": "Ethiopia",
+        "region": "Sub-Saharan Africa",
+        "amount": 919783491
+      },
+      {
+        "code": "COD",
+        "name": "Democratic Republic of the Congo",
+        "region": "Sub-Saharan Africa",
+        "amount": 749911359
+      },
+      {
+        "code": "NGA",
+        "name": "Nigeria",
+        "region": "Sub-Saharan Africa",
+        "amount": 730604879
+      },
+      {
+        "code": "SDN",
+        "name": "Sudan",
+        "region": "Sub-Saharan Africa",
+        "amount": 709141579
+      },
+      {
+        "code": "KEN",
+        "name": "Kenya",
+        "region": "Sub-Saharan Africa",
+        "amount": 654733803
+      },
+      {
+        "code": "MOZ",
+        "name": "Mozambique",
+        "region": "Sub-Saharan Africa",
+        "amount": 586945992
+      },
+      {
+        "code": "UGA",
+        "name": "Uganda",
+        "region": "Sub-Saharan Africa",
+        "amount": 512908005
+      },
+      {
+        "code": "SSD",
+        "name": "South Sudan",
+        "region": "Sub-Saharan Africa",
+        "amount": 507363106
+      },
+      {
+        "code": "SOM",
+        "name": "Somalia",
+        "region": "Sub-Saharan Africa",
+        "amount": 497620342
+      },
+      {
+        "code": "PSE",
+        "name": "West Bank and Gaza",
+        "region": "Middle East and North Africa",
+        "amount": 496170280
+      },
+      {
+        "code": "COL",
+        "name": "Colombia",
+        "region": "Western Hemisphere",
+        "amount": 493297785
+      },
+      {
+        "code": "TZA",
+        "name": "Tanzania",
+        "region": "Sub-Saharan Africa",
+        "amount": 480295326
+      },
+      {
+        "code": "LBN",
+        "name": "Lebanon",
+        "region": "Middle East and North Africa",
+        "amount": 456084159
+      },
+      {
+        "code": "AFG",
+        "name": "Afghanistan",
+        "region": "South and Central Asia",
+        "amount": 431441204
+      },
+      {
+        "code": "ZMB",
+        "name": "Zambia",
+        "region": "Sub-Saharan Africa",
+        "amount": 409374522
+      },
+      {
+        "code": "FSM",
+        "name": "Micronesia, Federated States of",
+        "region": "East Asia and Oceania",
+        "amount": 400599422
+      },
+      {
+        "code": "ZAF",
+        "name": "South Africa",
+        "region": "Sub-Saharan Africa",
+        "amount": 399132963
+      },
+      {
+        "code": "BGD",
+        "name": "Bangladesh",
+        "region": "South and Central Asia",
+        "amount": 393699167
+      },
+      {
+        "code": "HTI",
+        "name": "Haiti",
+        "region": "Western Hemisphere",
+        "amount": 393147052
+      },
+      {
+        "code": "SEN",
+        "name": "Senegal",
+        "region": "Sub-Saharan Africa",
+        "amount": 360680617
+      },
+      {
+        "code": "SYR",
+        "name": "Syria",
+        "region": "Middle East and North Africa",
+        "amount": 355956238
+      },
+      {
+        "code": "CIV",
+        "name": "Cote d'Ivoire",
+        "region": "Sub-Saharan Africa",
+        "amount": 335167925
+      }
+    ],
+    "other_countries": 8550954144,
+    "regional_and_worldwide": 16299705172
+  },
+  "so_far": {
+    "fiscal_year": 2026,
+    "total": 13685550148
+  }
+}
