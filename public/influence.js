@@ -27,11 +27,12 @@ export function campaignHtml(member, D) {
   const c = D?.members?.[member.bioguide_id];
   if (!c?.receipts) return '';
   const parts = campaignParts(c);
+  const rest = 100 - parts.reduce((t, p) => t + p.pct, 0);
   const top = (c.top_committees || []).map((t) => `<li>${esc(t.name)}: ${money(t.amount)}</li>`).join('');
   const fec = `https://www.fec.gov/data/candidate/${encodeURIComponent(c.cand_id)}/`;
-  return `<p class="money"><b>Campaign money ${D.cycle - 1}–${String(D.cycle).slice(2)}:</b> raised ${money(c.receipts)}${c.through ? ` through ${day(c.through)}` : ''}${parts.length ? `: ${parts.map((p) => `${p.pct}% from ${p.who}`).join(', ')}` : ''}.
+  return `<p class="money"><b>Campaign money ${D.cycle - 1}–${String(D.cycle).slice(2)}:</b> raised ${money(c.receipts)}${c.through ? ` through ${day(c.through)}` : ''}${parts.length ? `: ${parts.map((p) => `${p.pct ? `${p.pct}%` : 'under 1%'} from ${p.who}`).join(', ')}` : ''}${rest >= 5 ? `, and ${rest}% from other sources such as transfers from other campaign committees, loans and refunds` : ''}.
     <a class="src" href="${esc(fec)}" target="_blank" rel="noopener">FEC</a></p>
-    ${top ? `<details class="more"><summary>Committees that gave the most</summary><ul class="bullets">${top}</ul><p class="fine">Direct gifts to the campaign. Each committee files its own reports with the FEC.</p></details>` : ''}`;
+    ${top ? `<details class="more"><summary>Committees that gave the most</summary><ul class="bullets">${top}</ul><p class="fine">Direct gifts to the campaign, as each giving committee reported them to the FEC. These can differ from the campaign's own totals above, which come from the campaign's reports.</p></details>` : ''}`;
 }
 
 /** Who lobbied on a bill: one line, with the organizations behind a tap. '' when nothing is on file. */
