@@ -1,0 +1,88 @@
+{
+  "note": "CBO cost estimates found by the fact engine, by bill. Each comes from CBO's own sentences as printed in the committee report. Used to total the costs and savings of the bills each lawmaker voted on.",
+  "bills": {
+    "119-s-289": {
+      "title": "Youth Poisoning Protection Act",
+      "headline": "+$2 million",
+      "what": "in spending, if Congress provides the money in funding bills",
+      "period": "2025-2030",
+      "per_person": "1 cents",
+      "source": {
+        "label": "cbo",
+        "src": "https://www.govinfo.gov/content/pkg/CRPT-119srpt49/html/CRPT-119srpt49.htm",
+        "where": "as printed in S. Rept. 119-49"
+      },
+      "effects": [
+        {
+          "what": "spending subject to appropriation",
+          "change": "increase",
+          "amount": 2000000,
+          "period": "2025-2030"
+        }
+      ]
+    },
+    "119-s-675": {
+      "title": "Theodore Roosevelt Presidential Library Act",
+      "headline": "+$50 million",
+      "what": "in spending, if Congress provides the money in funding bills",
+      "period": "2027-2031",
+      "per_person": "15 cents",
+      "source": {
+        "label": "cbo",
+        "src": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt866/html/CRPT-119hrpt866.htm",
+        "where": "as printed in H. Rept. 119-866"
+      },
+      "effects": [
+        {
+          "what": "spending subject to appropriation",
+          "change": "increase",
+          "amount": 50000000,
+          "period": "2027-2031"
+        }
+      ]
+    }
+  },
+  "checked": {
+    "119-hr-1520": "2026-12-10",
+    "119-hr-1964": "2026-12-10",
+    "119-s-1112": "2026-12-10",
+    "119-hr-7495": "2026-12-10",
+    "119-hr-10443": "2026-12-10",
+    "119-hr-8276": "2026-12-10",
+    "119-hr-7882": "2026-12-10",
+    "119-hr-8409": "2026-12-10",
+    "119-s-432": "2026-12-10",
+    "119-s-3257": "2026-12-10",
+    "119-s-2682": "2026-12-10",
+    "119-hr-8674": "2026-12-10",
+    "119-hr-8419": "2026-12-10",
+    "119-s-1377": "2026-12-10",
+    "119-hr-9148": "2026-12-10",
+    "119-hr-4283": "2026-12-10",
+    "119-s-4460": "2026-12-10",
+    "119-s-289": "2026-12-10",
+    "119-s-2563": "2026-12-10",
+    "119-hr-8730": "2026-12-10",
+    "119-s-861": "2026-12-10",
+    "119-hr-9416": "2026-12-10",
+    "119-hr-3286": "2026-12-10",
+    "119-hr-6099": "2026-12-10",
+    "119-hr-8597": "2026-12-10",
+    "119-s-2754": "2026-12-10",
+    "119-s-675": "2026-12-10",
+    "119-hr-8945": "2026-12-10",
+    "119-s-1051": "2026-12-10",
+    "119-hr-7031": "2026-12-10",
+    "119-hr-2488": "2026-12-10",
+    "119-hr-9026": "2026-12-10",
+    "119-hr-5645": "2026-12-10",
+    "119-s-2887": "2026-12-10",
+    "119-hr-8546": "2026-12-10",
+    "119-s-3258": "2026-12-10",
+    "119-s-257": "2026-12-10",
+    "119-hr-8359": "2026-12-10",
+    "119-hr-8999": "2026-12-10",
+    "119-hr-8225": "2026-12-10",
+    "119-hr-8326": "2026-12-10"
+  }
+}

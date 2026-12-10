@@ -1,3 +1,4 @@
+import { moneyRecordsHtml } from '/money-record.js';
 import { findDistricts, savedDistricts, splitPrompt, wireSplitPrompt } from '/district.js';
 
 const $ = (s) => document.querySelector(s);
@@ -10,7 +11,7 @@ const chamberName = (c) => (c === 'senate' ? 'Senate' : 'House');
 const passedWord = (r) => (/pass|agreed|confirmed/i.test(r) ? 'passed' : /fail|reject|not agreed/i.test(r) ? 'rejected' : (r || '').toLowerCase());
 
 let week = null;
-let money = {}; // bill label → CBO cost line, from the fact engine (public/data/engine/week.json)
+let money = {}, family = {}; // bill label → CBO cost line, from the fact engine (public/data/engine/week.json)
 const key = (label) => String(label || '').replace(/[^a-z0-9]/gi, '').toLowerCase();
 let mine = null; // { members, votes }
 
@@ -59,6 +60,7 @@ function billCard(b) {
     <h2>${esc(b.title)}</h2>
     ${voted ? '' : quietly ? '<p class="fine">Passed without a recorded vote, so there is no list of how each member voted.</p>' : `<p class="fine">${esc(b.how.explanation)}</p>`}
     ${money[key(b.label)] ? `<p class="money"><b>Cost:</b> ${esc(money[key(b.label)])}</p>` : ''}
+    ${family[key(b.label)] ? `<p class="money"><b>For families, it touches:</b> ${esc(family[key(b.label)])}</p>` : ''}
     ${summary}
     ${latest}
     ${b.votes.map(voteLine).join('')}
@@ -92,6 +94,9 @@ function renderMine() {
   const note = mine.note ? `<p class="hint">${esc(mine.note)}</p>` : '';
   box.innerHTML = `${note}<p class="hint">Showing votes for ${names.join(', ')}.</p>${mine.split ? splitPrompt(mine.districts.length) : ''}`;
   wireSplitPrompt(box, mine.zip, (r) => showMine(r).catch(() => {}));
+  // Each lawmaker's money record: CBO's figures for the bills they voted on, added up (money-record.js).
+  const shown = mine;
+  moneyRecordsHtml(mine.members).then((html) => { if (html && mine === shown) box.insertAdjacentHTML('beforeend', html); }).catch(() => {});
 }
 
 // r = { districts: ['TX-35', 'TX-37'], zip, exact, note } from district.js.
@@ -132,7 +137,7 @@ $('#zipform').addEventListener('submit', async (e) => {
 
 // Each bill's cost, from CBO, as found by the fact engine. Loads alongside the week; a miss just leaves the line out.
 getJson('/data/engine/week.json').then((E) => {
-  for (const b of E.bills || []) money[key(b.legis_num)] = b.price ? `${b.price} (CBO estimate)` : b.cbo_estimate;
+  for (const b of E.bills || []) { money[key(b.legis_num)] = b.price ? `${b.price} (CBO estimate)` : b.cbo_estimate; if (b.family) family[key(b.legis_num)] = b.family; }
   render();
 }).catch(() => {});
 
