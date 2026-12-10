@@ -326,7 +326,7 @@ function wrap(ctx, text, x, y, maxW, lh) {
 }
 function drawShare() {
   const c = $('#sharecanvas'), ctx = c.getContext('2d'), W = 1080, P = 80;
-  const NAVY = '#0A3161', RED = '#B31942', INK = '#14213d', MUTED = '#4b5563';
+  const NAVY = '#3C3B6E', RED = '#B22234', INK = '#132238', MUTED = '#4b5563';
   ctx.fillStyle = '#f4f6fa'; ctx.fillRect(0, 0, W, W);
   ctx.fillStyle = RED; ctx.fillRect(0, 0, W, 16);
   ctx.fillStyle = '#ffffff'; ctx.fillRect(60, 60, W - 120, W - 120);
