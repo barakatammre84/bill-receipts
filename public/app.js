@@ -164,7 +164,7 @@ function partsSentence() {
 function messageFor(m, chamber) {
   const v = myVotes.bill || 'unsure';
   const title = chamber === 'house' ? 'Representative' : 'Senator';
-  const last = m.n.split(' ').slice(-1)[0];
+  const last = m.ln || m.n.replace(/,?\s+(Jr\.|Sr\.|II|III|IV|V)$/, '').split(' ').slice(-1)[0];
   const billNo = R.official_name.match(/H\.R\. \d+/)?.[0];
   const bill = `the stopgap funding bill${billNo ? ` (${billNo})` : ''} that keeps the government open until March 19`;
   const lines = [`Dear ${title} ${last},`, ''];
@@ -175,8 +175,8 @@ function messageFor(m, chamber) {
     else if ((v === 'yea') === (m.v === 'Yea')) lines.push(`I would have voted ${WORD[v].toLowerCase()}, and you voted ${theirs}. Thank you.`);
     else lines.push(`I would have voted ${WORD[v].toLowerCase()}, but you voted ${theirs}. I'd like to understand why.`);
   } else if (chamber === 'senate') {
-    if (v === 'unsure') lines.push(`The Senate hasn't voted yet. I'm still deciding, and I'd like to know how you plan to vote and why.`);
-    else lines.push(`The Senate hasn't voted yet. I urge you to vote ${WORD[v].toLowerCase()}.`);
+    if (v === 'unsure') lines.push(`The Senate hasn't voted on this bill. I'm still deciding, and I'd like to know where you stand and why.`);
+    else lines.push(`The Senate hasn't voted on this bill. I'd like you to ${v === 'yea' ? 'support' : 'oppose'} it, and to tell me how you plan to vote.`);
   } else {
     lines.push(v === 'unsure' ? `I'm still deciding on it, and I'd like to hear your view.` : `I would have voted ${WORD[v].toLowerCase()}.`);
   }
