@@ -57,5 +57,22 @@ input{font:inherit;font-size:18px;flex:1;min-width:0;min-height:52px;padding:0 1
 .ok{color:var(--navy);font-size:15px;margin:0}
 .err{color:var(--red);font-size:15px;margin:0}
 #shareimg{width:100%;border-radius:8px;border:1px solid var(--line)}
+.field{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
+.field label{font-size:15px}
+.field.zipf{flex:0 0 110px}
+.check{display:flex;gap:10px;align-items:center;font-weight:400;font-size:15px}
+.check input{flex:0 0 22px;min-height:22px;width:22px;height:22px}
+.recip{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.recip .who{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.recip .who small{display:block;color:var(--muted);font-size:14px}
+.recip textarea{font:inherit;font-size:15px;line-height:1.45;width:100%;min-height:220px;border:2px solid var(--line);border-radius:10px;padding:10px 12px;resize:vertical}
+.recip .btn{min-height:52px;font-size:17px}
+.recip .done{margin:0;color:var(--navy);font-size:15px;font-weight:600}
+a.btn{display:flex;align-items:center;justify-content:center;text-decoration:none}
+.doc{display:block}.doc h1{margin:8px 0 16px}.doc h2{font-size:20px;margin:28px 0 8px}.doc p{margin:0 0 12px}
+.notice{background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy);border-radius:8px;padding:12px 14px;font-size:15px}
+.foot{max-width:520px;margin:0 auto;padding:0 20px 32px;font-size:13px;color:var(--muted);text-align:center}
+.foot a{color:var(--muted)}
 
 .account-wrap{display:flex;align-items:center;gap:6px}#account{display:flex;align-items:center;gap:6px;font-size:14px}.account-link{font-size:14px;color:var(--navy);display:inline-flex;align-items:center}.account-name{color:var(--muted)}
+.logo img{display:block;height:34px;width:auto}

@@ -1,6 +1,6 @@
 {
-  "name": "Bill Receipt",
-  "short_name": "Bill Receipt",
+  "name": "Our Civics",
+  "short_name": "Our Civics",
   "description": "What Congress just voted on, in 15 seconds. Vote on it yourself and see how your representative voted.",
   "start_url": "/",
   "scope": "/",

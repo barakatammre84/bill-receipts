@@ -7,10 +7,21 @@ const ITEMS = new Set(['bill', 'milcon-va', 'leg-branch', 'va-nics', 'health', '
 const BILLS = new Set(['hr1520-cr-dec2026']);
 const CHOICES = new Set(['yea', 'nay', 'unsure']);
 // screen_0..screen_4 count how many visitors reach each step, to see where people drop off.
-const EVENTS = new Set(['share', 'preorder_click', 'zip_lookup', 'screen_0', 'screen_1', 'screen_2', 'screen_3', 'screen_4']);
+const EVENTS = new Set(['share', 'preorder_click', 'zip_lookup', 'screen_0', 'screen_1', 'screen_2', 'screen_3', 'screen_4', 'screen_5', 'send_copy_open', 'send_call', 'screen_home']);
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
+
+// Limits how fast one network can vote or sign up, so a script can't stuff the counts.
+// The IP address is only used for counting in memory at Cloudflare; it is never saved.
+async function tooFast(env, req, kind) {
+  const limiter = kind === 'signup' ? env.SIGNUP_LIMIT : env.VOTE_LIMIT;
+  if (!limiter) return false;
+  const ip = req.headers.get('cf-connecting-ip') || 'unknown';
+  const { success } = await limiter.limit({ key: `${kind}:${ip}` });
+  return !success;
+}
+const slowDown = () => json({ error: 'too many requests, please wait a minute' }, 429);
 
 async function body(req) {
   try { return await req.json(); } catch { return null; }
@@ -56,6 +67,7 @@ export default {
     }
 
     if (p === '/api/vote' && req.method === 'POST') {
+      if (await tooFast(env, req, 'vote')) return slowDown();
       const b = await body(req);
       if (!b || !BILLS.has(b.bill) || !ITEMS.has(b.item) || !CHOICES.has(b.choice) || !validSid(b.sid))
         return json({ error: 'bad request' }, 400);
@@ -68,6 +80,7 @@ export default {
     }
 
     if (p === '/api/signup' && req.method === 'POST') {
+      if (await tooFast(env, req, 'signup')) return slowDown();
       const b = await body(req);
       const email = typeof b?.email === 'string' ? b.email.trim().toLowerCase() : '';
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 200) return json({ error: 'bad email' }, 400);
@@ -77,7 +90,9 @@ export default {
 
     if (p === '/api/event' && req.method === 'POST') {
       const b = await body(req);
-      if (!b || !EVENTS.has(b.name)) return json({ error: 'bad request' }, 400);
+      // from_x, from_bluesky, ...: a visitor arrived from one of our own posts (tracked link).
+      const fromPost = typeof b?.name === 'string' && /^from_(x|bluesky|reddit|creator|email|other)$/.test(b.name);
+      if (!b || !(EVENTS.has(b.name) || fromPost)) return json({ error: 'bad request' }, 400);
       await env.DB.prepare('INSERT INTO events (name, bill, sid) VALUES (?, ?, ?)')
         .bind(b.name, BILLS.has(b.bill) ? b.bill : null, validSid(b.sid) ? b.sid : null).run();
       return json({ ok: true });

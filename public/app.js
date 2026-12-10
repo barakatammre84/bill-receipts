@@ -2,10 +2,11 @@ const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const WORD = { yea: 'Yes', nay: 'No', unsure: 'Not sure' };
-const PART_WORD = { yea: 'Keep', nay: 'Cut' };
+const PART_WORD = { yea: 'Support', nay: 'Oppose' };
+const MIN_TALLY = 100; // don't show visitor totals until there are enough votes to mean anything
 
 const sid = localStorage.getItem('sid') || (() => { const s = crypto.randomUUID(); localStorage.setItem('sid', s); return s; })();
-const R = await (await fetch('data/receipt.json')).json();
+const R = await (await fetch('/data/receipt.json')).json();
 const myVotes = JSON.parse(localStorage.getItem('votes:' + R.id) || '{}');
 let zip = localStorage.getItem('zip') || '';
 let tallies = {};
@@ -16,7 +17,7 @@ const srcLabel = (x) => (x.checked ? 'Source: bill text' : 'Source: committee su
 const srcLink = (x) => `<a class="src" href="${esc(x.src)}" target="_blank" rel="noopener">${srcLabel(x)}${x.where ? ', ' + esc(x.where) : ''}</a>`;
 
 // ---------- Static text ----------
-$('#kicker').textContent = `Congress voted ${R.house.date}`;
+$('#kicker').textContent = `The House voted ${R.house.date} · Updated ${R.as_of_label}`;
 $('#question').textContent = R.question;
 $('#summary').textContent = R.summary;
 $('#yeslabel').textContent = R.yes_label;
@@ -25,6 +26,15 @@ $('#bullets').innerHTML = bulletsHtml;
 $('#bullets2').innerHTML = bulletsHtml;
 $('#process').innerHTML = R.process.map((p) => `<li><a href="${esc(p.src)}" target="_blank" rel="noopener">${esc(p.text)}</a></li>`).join('');
 $('#official').textContent = R.official_name;
+const whyList = (items) => items.map((w) => `<li>${esc(w.text)}<br><small>${esc(w.who)}</small> <a class="src" href="${esc(w.src)}" target="_blank" rel="noopener">Source</a></li>`).join('');
+const whyHtml = `<h3>Why some voted Yes</h3><ul class="bullets">${whyList(R.why_yes)}</ul>
+  <h3>Why some voted No</h3><ul class="bullets">${whyList(R.why_no)}</ul><p class="fine">${esc(R.why_note)}</p>`;
+$('#why').innerHTML = whyHtml;
+$('#why2').innerHTML = whyHtml;
+$('#alsoin').innerHTML = R.also_in_bill.map((b) => `<li>${esc(b.text)}<br>${srcLink(b)}</li>`).join('');
+$('#partrule').textContent = R.part_rule;
+$('#partsheadline').textContent = `${R.riders.length} more parts of this bill`;
+$('#asof').textContent = `Facts on this page were last checked ${R.as_of_label}.`;
 
 // ---------- Screens (the phone's back button works too) ----------
 let screen = 0;
@@ -67,9 +77,9 @@ const houseLine = () => `${R.house.result.toUpperCase()} ${R.house.yes}-${R.hous
 function tallyLine() {
   const v = tallies.bill; if (!v) return '';
   const n = v.yea + v.nay + v.unsure;
-  if (n < 5) return '';
+  if (n < MIN_TALLY) return '';
   const pct = (x) => Math.round((x / n) * 100);
-  return `<div class="tear">Visitors so far (${n}): ${pct(v.yea)}% Yes, ${pct(v.nay)}% No, ${pct(v.unsure)}% Not sure</div>`;
+  return `<div class="tear">Site visitors (${n}, not a scientific poll): ${pct(v.yea)}% Yes, ${pct(v.nay)}% No, ${pct(v.unsure)}% Not sure</div>`;
 }
 function compareHeadline() {
   const v = myVotes.bill, h = R.house.result === 'Passed' ? 'Yes' : 'No';
@@ -80,9 +90,10 @@ function compareHeadline() {
 // ---------- ZIP lookup ----------
 let members = null;
 let districts = null;
+async function ensureMembers() { members ??= await (await fetch('/data/members.json')).json(); }
 async function lookup(z) {
-  members ??= await (await fetch('data/members.json')).json();
-  const res = await fetch(`data/zip-${z.slice(0, 3)}.json`);
+  await ensureMembers();
+  const res = await fetch(`/data/zip-${z.slice(0, 3)}.json`);
   const table = res.ok ? await res.json() : {};
   return table[z] || null;
 }
@@ -146,6 +157,109 @@ $('#partvote').addEventListener('click', (e) => {
 });
 $('#skippart').addEventListener('click', () => answerPart(null));
 
+// ---------- Send my vote to my lawmakers ----------
+// The profile stays in this browser only (localStorage); nothing personal is sent to our server.
+let profile = JSON.parse(localStorage.getItem('profile') || 'null');
+let editingProfile = false;
+const PF = ['first', 'last', 'street', 'city', 'zip', 'email'];
+
+function partsSentence() {
+  const keep = R.riders.filter((r) => myVotes[r.id] === 'yea').map((r) => r.short_title);
+  const cut = R.riders.filter((r) => myVotes[r.id] === 'nay').map((r) => r.short_title);
+  const out = [];
+  if (keep.length) out.push(`Of the other parts in this bill, I support: ${keep.join('; ')}.`);
+  if (cut.length) out.push(`I would cut: ${cut.join('; ')}.`);
+  return out.join(' ');
+}
+function messageFor(m, chamber) {
+  const v = myVotes.bill || 'unsure';
+  const title = chamber === 'house' ? 'Representative' : 'Senator';
+  const last = m.ln || m.n.replace(/,?\s+(Jr\.|Sr\.|II|III|IV|V)$/, '').split(' ').slice(-1)[0];
+  const billNo = R.official_name.match(/H\.R\. \d+/)?.[0];
+  const bill = `the stopgap funding bill${billNo ? ` (${billNo})` : ''} that keeps the government open until March 19`;
+  const lines = [`Dear ${title} ${last},`, ''];
+  lines.push(`I'm your constituent in ${profile.city}, ${profile.zip}. I'm writing about ${bill}.`, '');
+  if (chamber === 'house' && (m.v === 'Yea' || m.v === 'Nay')) {
+    const theirs = m.v === 'Yea' ? 'yes' : 'no';
+    if (v === 'unsure') lines.push(`You voted ${theirs}. I'm still deciding, and I'd like to hear your reasons.`);
+    else if ((v === 'yea') === (m.v === 'Yea')) lines.push(`I would have voted ${WORD[v].toLowerCase()}, and you voted ${theirs}. Thank you.`);
+    else lines.push(`I would have voted ${WORD[v].toLowerCase()}, but you voted ${theirs}. I'd like to understand why.`);
+  } else if (chamber === 'senate') {
+    if (v === 'unsure') lines.push(`The Senate hasn't voted on this bill. I'm still deciding, and I'd like to know where you stand and why.`);
+    else lines.push(`The Senate hasn't voted on this bill. I'd like you to ${v === 'yea' ? 'support' : 'oppose'} it, and to tell me how you plan to vote.`);
+  } else {
+    lines.push(v === 'unsure' ? `I'm still deciding on it, and I'd like to hear your view.` : `I would have voted ${WORD[v].toLowerCase()}.`);
+  }
+  const parts = partsSentence(); if (parts) lines.push('', parts);
+  lines.push('', 'Sincerely,', `${profile.first} ${profile.last}`, profile.street, `${profile.city} ${profile.zip}`, profile.email);
+  return lines.join('\n');
+}
+function fillProfileForm() {
+  PF.forEach((k) => { $('#pf-' + k).value = profile?.[k] || (k === 'zip' ? zip : ''); });
+}
+async function renderSend() {
+  await ensureMembers();
+  const showForm = !profile || editingProfile;
+  $('#profileform').hidden = !showForm;
+  $('#sendlist').hidden = showForm;
+  if (showForm) { fillProfileForm(); return; }
+  if (!districts || zip !== profile.zip) {
+    districts = await lookup(profile.zip);
+    if (districts) { zip = profile.zip; localStorage.setItem('zip', zip); }
+  }
+  if (!districts) {
+    editingProfile = true; await renderSend();
+    $('#pf-err').textContent = `We couldn't find ZIP ${profile.zip}. Try your home ZIP code.`; $('#pf-err').hidden = false;
+    return;
+  }
+  const list = [
+    ...houseMembers().filter(({ m }) => m.b).map(({ m, where }) => ({ m, chamber: 'house', role: `House, ${where}` })),
+    ...[...new Set(districts.map((d) => d.split('-')[0]))].flatMap((st) => (members.senate[st] || []).map((m) => ({ m, chamber: 'senate', role: `Senate, ${st}` }))),
+  ];
+  $('#sendintro').textContent = districts.length > 1
+    ? 'Your ZIP code has more than one House member. Send to the one for your street address, plus your senators.'
+    : 'Tap a button to copy your message and open their official contact page. Paste it there and press send.';
+  $('#recipients').innerHTML = list.map(({ m, role }, i) => `
+    <div class="recip" data-i="${i}">
+      <div class="who"><div><b>${esc(m.n)} (${esc(m.p)})</b><small>${esc(role)}</small></div></div>
+      <details><summary>See or edit the message</summary><textarea aria-label="Message to ${esc(m.n)}"></textarea></details>
+      <button type="button" class="btn primary copyopen">Copy and open their page</button>
+      ${m.ph ? `<a class="btn outline callbtn" href="tel:+1${esc(m.ph.replace(/\D/g, ''))}">Call ${esc(m.ph)}</a>` : ''}
+      <p class="done" hidden></p>
+    </div>`).join('');
+  $$('#recipients .recip').forEach((el) => {
+    const { m, chamber } = list[Number(el.dataset.i)];
+    $('textarea', el).value = messageFor(m, chamber);
+    $('.copyopen', el).addEventListener('click', async () => {
+      const text = $('textarea', el).value;
+      let copied = false;
+      try { await navigator.clipboard.writeText(text); copied = true; } catch { /* clipboard blocked */ }
+      const done = $('.done', el); done.hidden = false;
+      done.textContent = copied
+        ? (m.cf ? 'Copied. Paste it into the message box on their page.' : 'Copied. On their website, tap Contact, then paste it into the message box.')
+        : 'Your browser blocked copying. Open "See or edit the message" and copy it by hand.';
+      if (!copied) $('details', el).open = true;
+      track('send_copy_open');
+      window.open(m.cf || m.url, '_blank', 'noopener');
+    });
+    $('.callbtn', el)?.addEventListener('click', () => track('send_call'));
+  });
+  $('#profileline').textContent = `Sending as ${profile.first} ${profile.last}, ${profile.city} ${profile.zip}.`;
+}
+$('#profileform').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const p = {}; PF.forEach((k) => { p[k] = $('#pf-' + k).value.trim(); });
+  if (!/^\d{5}$/.test(p.zip)) { $('#pf-err').textContent = 'Please enter a 5-digit ZIP code.'; $('#pf-err').hidden = false; return; }
+  $('#pf-err').hidden = true;
+  profile = p; editingProfile = false;
+  if ($('#pf-save').checked) localStorage.setItem('profile', JSON.stringify(p));
+  else localStorage.setItem('profile', 'null');
+  renderSend();
+});
+$('#editprofile').addEventListener('click', () => { editingProfile = true; renderSend(); });
+$('#forgetprofile').addEventListener('click', () => { localStorage.setItem('profile', 'null'); profile = null; renderSend(); });
+$$('.gosend').forEach((b) => b.addEventListener('click', () => show(5)));
+
 // ---------- Draw the current screen ----------
 function render() {
   if (screen === 1) {
@@ -159,12 +273,16 @@ function render() {
   if (screen === 2) { $('#repheadline').textContent = repHeadline(); renderZip(); }
   if (screen === 3) {
     const r = R.riders[partIndex];
-    $('#partcount').textContent = `Tucked inside · ${partIndex + 1} of ${R.riders.length}`;
+    $('#partcount').textContent = `Also in this bill · ${partIndex + 1} of ${R.riders.length}`;
     $('#dots').innerHTML = R.riders.map((_, i) => `<i class="${i <= partIndex ? 'on' : ''}"></i>`).join('');
     $('#parttitle').textContent = r.short_title;
     $('#parttext').textContent = r.short_text;
+    $('#partsides').innerHTML = (r.sides || []).map((x) => `<p><b>${esc(x.label)}:</b> ${esc(x.text)} <a class="src" href="${esc(x.src)}" target="_blank" rel="noopener">Source</a></p>`).join('');
+    $('#partfull').textContent = `${r.text}${r.where ? ` (${r.where})` : ''}`;
+    $('#partfull').closest('details').open = false;
     $('#partsrc').href = r.src; $('#partsrc').textContent = srcLabel(r);
   }
+  if (screen === 5) renderSend();
   if (screen === 4) {
     const answered = R.riders.filter((r) => myVotes[r.id] === 'yea' || myVotes[r.id] === 'nay');
     const kept = answered.filter((r) => myVotes[r.id] === 'yea').length;
@@ -174,7 +292,7 @@ function render() {
       <div class="line"><span>MY VOTE</span><b>${WORD[myVotes.bill].toUpperCase()}</b></div>
       <div class="line"><span>HOUSE</span><b>${houseLine()}</b></div>
       ${rep === 'Yea' || rep === 'Nay' ? `<div class="line"><span>MY REP</span><b>${rep === 'Yea' ? 'YES' : 'NO'}</b></div>` : ''}
-      <div class="line tear"><span>Parts I'd keep</span><b>${answered.length ? `${kept} of ${answered.length}` : 'Skipped'}</b></div>`;
+      <div class="line tear"><span>Parts I support</span><b>${answered.length ? `${kept} of ${answered.length}` : 'Skipped'}</b></div>`;
   }
 }
 
@@ -195,7 +313,7 @@ function drawShare() {
   ctx.fillStyle = '#ffffff'; ctx.fillRect(60, 60, W - 120, W - 120);
   ctx.textBaseline = 'top';
   ctx.font = '600 30px system-ui, sans-serif'; ctx.fillStyle = RED;
-  ctx.fillText('BILL RECEIPT', P + 20, P + 20);
+  ctx.fillText('OUR CIVICS · BILL RECEIPT', P + 20, P + 20);
   ctx.fillStyle = INK; ctx.font = '700 60px system-ui, sans-serif';
   let y = wrap(ctx, R.question, P + 20, P + 70, W - 2 * P - 40, 68);
   ctx.setLineDash([14, 10]); ctx.strokeStyle = '#d7dde8'; ctx.lineWidth = 3;
@@ -212,7 +330,7 @@ function drawShare() {
   const riderVotes = R.riders.filter((r) => myVotes[r.id] === 'yea' || myVotes[r.id] === 'nay').slice(0, 5);
   if (riderVotes.length) {
     ctx.font = '600 26px system-ui, sans-serif'; ctx.fillStyle = MUTED;
-    ctx.fillText("PARTS INSIDE IT: I'D KEEP OR CUT", P + 20, y + 10); y += 56;
+    ctx.fillText('PARTS OF THE BILL: I SUPPORT OR OPPOSE', P + 20, y + 10); y += 56;
     for (const r of riderVotes) {
       ctx.font = '30px system-ui, sans-serif'; ctx.fillStyle = INK;
       let t = r.short_title; while (ctx.measureText(t).width > W - 2 * P - 220) t = t.slice(0, -2);
@@ -253,3 +371,13 @@ $('#restart').addEventListener('click', () => { partIndex = 0; districts = null;
 
 fetch('/api/tally?bill=' + R.id).then((r) => (r.ok ? r.json() : {})).then((t) => { tallies = t; }).catch(() => {});
 track('screen_0');
+
+// ---------- Where visitors came from (tracked links from our own posts) ----------
+{
+  const u = new URLSearchParams(location.search).get('utm_source');
+  if (u && !sessionStorage.getItem('src')) {
+    const s = ['x', 'bluesky', 'reddit', 'creator', 'email'].includes(u) ? u : 'other';
+    sessionStorage.setItem('src', s);
+    track('from_' + s);
+  }
+}
