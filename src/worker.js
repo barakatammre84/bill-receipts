@@ -150,6 +150,6 @@ export default {
 
   // Automatic government data feeds. The schedule is "triggers" in wrangler.jsonc.
   async scheduled(controller, env, ctx) {
-    ctx.waitUntil(engineScheduled(controller.cron, env));
+    ctx.waitUntil(engineScheduled(controller.cron, controller.scheduledTime, env));
   },
 };

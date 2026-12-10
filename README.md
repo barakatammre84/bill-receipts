@@ -10,14 +10,14 @@ Runs on Cloudflare Workers (static files + a small API) with a Cloudflare D1 dat
 
 ## Automatic government data feeds (free plan)
 
-The same Worker also keeps its own copy of the official record, refreshed on a schedule (see `triggers` in wrangler.jsonc):
+The same Worker also keeps its own copy of the official record. One schedule runs every 5 minutes and takes turns between these jobs (see `jobForTime` in engine/src/lite/index.ts):
 
 | Every | What | Official source |
 |---|---|---|
 | 10 min | New House votes, with how every member voted (newest first; older ones fill in over a few days) | House Clerk, clerk.house.gov |
-| 10 min | New Senate votes, with how every senator voted | Senate, senate.gov |
+| 20 min | New Senate votes, with how every senator voted | Senate, senate.gov |
 | hour | The House's plan for this week and next | House floor schedule, docs.house.gov |
-| 15 min | Title, status, sponsor and the nonpartisan CRS summary for bills on the schedule or voted on lately | Congress.gov API (needs the `CONGRESS_API_KEY` secret) |
+| 30 min | Title, status, sponsor and the nonpartisan CRS summary for bills on the schedule or voted on lately | Congress.gov API (needs the `CONGRESS_API_KEY` secret) |
 | day | Members of Congress | unitedstates/congress-legislators |
 
 Pages and data:
