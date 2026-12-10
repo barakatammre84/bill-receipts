@@ -768,7 +768,7 @@ function saveGlossaryGaps(): void {
 // ---------- Who lives in each district (Census American Community Survey), checked once a week ----------
 
 async function districtFamilies() {
-  const key = process.env.CENSUS_API_KEY;
+  const key = process.env.CENSUS_API_KEY?.trim();
   if (!key) { console.log("Census: no CENSUS_API_KEY, skipped"); return; }
   const file = join(OUT, "district-family.json");
   let old: any = null;
