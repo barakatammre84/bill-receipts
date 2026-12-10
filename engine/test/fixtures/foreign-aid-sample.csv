@@ -1,0 +1,10 @@
+"Country Code","Country Name","Region ID","Region Name","Income Group Acronym","Income Group Name","Transaction Type ID","Transaction Type Name","Fiscal Year","current_amount","constant_amount"
+UKR,Ukraine,2,Europe and Eurasia,LMIC,Lower Middle Income Country,3,Disbursements,2024,9000000000,9000000000
+UKR,Ukraine,2,Europe and Eurasia,LMIC,Lower Middle Income Country,3,Disbursements,2025,6752933185,6752933185
+UKR,Ukraine,2,Europe and Eurasia,LMIC,Lower Middle Income Country,3,Disbursements,2026,647301937,640000000
+ISR,Israel,3,Middle East and North Africa,HIC,High Income Country,3,Disbursements,2025,3310792558,3310792558
+ISR,Israel,3,Middle East and North Africa,HIC,High Income Country,18,President's Budget Requests,2025,3300000000,3300000000
+FSM,"Micronesia, Federated States of",1,East Asia and Oceania,LMIC,Lower Middle Income Country,3,Disbursements,2025,400599422,400599422
+WLD,World,7,World,NULL,NULL,3,Disbursements,2025,12653568487,12653568487
+EES,Europe and Eurasia Region,2,Europe and Eurasia,NULL,NULL,3,Disbursements,2025,423393699,423393699
+AFG,Afghanistan,4,South and Central Asia,LIC,Low Income Country,3,Disbursements,2026,-68682199,-66725481

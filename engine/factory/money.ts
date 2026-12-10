@@ -255,3 +255,61 @@ export function parseDebt(rows: { record_date: string; debt_held_public_amt: str
   const t = (s: string) => Math.round(parseFloat(s) / 1e10) / 100; // dollars → trillions, 2 decimals
   return { record_date: r.record_date, held_by_public: t(r.debt_held_public_amt), total: t(r.tot_pub_debt_out_amt) };
 }
+
+// ---------- ForeignAssistance.gov: U.S. foreign aid by country ----------
+
+/** The official U.S. foreign assistance dataset, country summary (all agencies, economic and military aid). Updated monthly. */
+export const FOREIGN_AID_CSV = "https://foreignassistance.gov/static/us_foreign_aid_country.csv";
+
+function csvRow(line: string): string[] {
+  const out: string[] = [];
+  let cur = "", q = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (q) { if (c === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (c === '"') q = false; else cur += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { out.push(cur); cur = ""; }
+    else cur += c;
+  }
+  out.push(cur);
+  return out;
+}
+
+const isRegional = (name: string) => name === "World" || /\bRegion$/.test(name);
+
+/** Money paid out (disbursements) by country for each budget year, plus the latest year that is fully reported. */
+export function parseForeignAid(csv: string, now = new Date(), top = 25) {
+  const lines = csv.replace(/\r/g, "").trim().split("\n");
+  const head = csvRow(lines[0]);
+  const col = (n: string) => head.indexOf(n);
+  const [cCode, cName, cRegion, cType, cYear, cAmt] = ["Country Code", "Country Name", "Region Name", "Transaction Type Name", "Fiscal Year", "current_amount"].map(col);
+  if ([cCode, cName, cType, cYear, cAmt].some((i) => i < 0)) throw new Error("ForeignAssistance.gov columns changed");
+  const years = new Map<number, { code: string; name: string; region: string; amount: number }[]>();
+  for (const l of lines.slice(1)) {
+    const r = csvRow(l);
+    if (r[cType] !== "Disbursements") continue;
+    const fy = Number(r[cYear]), amount = Number(r[cAmt]);
+    if (!fy || !Number.isFinite(amount)) continue;
+    if (!years.has(fy)) years.set(fy, []);
+    years.get(fy)!.push({ code: r[cCode], name: r[cName], region: r[cRegion], amount });
+  }
+  const summary = (fy: number) => {
+    const rows = years.get(fy) ?? [];
+    const countries = rows.filter((r) => !isRegional(r.name)).sort((a, b) => b.amount - a.amount);
+    const regional = rows.filter((r) => isRegional(r.name)).reduce((s, r) => s + r.amount, 0);
+    const total = rows.reduce((s, r) => s + r.amount, 0);
+    const shown = countries.slice(0, top);
+    return {
+      fiscal_year: fy, total: Math.round(total), countries_count: countries.filter((c) => c.amount > 0).length,
+      top: shown.map((c) => ({ code: c.code, name: c.name, region: c.region, amount: Math.round(c.amount) })),
+      other_countries: Math.round(countries.slice(top).reduce((s, c) => s + c.amount, 0)),
+      regional_and_worldwide: Math.round(regional),
+    };
+  };
+  const fys = [...years.keys()].sort((a, b) => a - b);
+  // Agencies report with a lag, so a budget year counts as complete once it ended (Sept 30) a full year ago.
+  const nowFy = now.getUTCMonth() >= 9 ? now.getUTCFullYear() + 1 : now.getUTCFullYear();
+  const complete = [...fys].reverse().find((fy) => fy <= nowFy - 2) ?? fys[0];
+  const latest = fys[fys.length - 1];
+  return { latest_complete: summary(complete), ...(latest > complete ? { so_far: summary(latest) } : {}) };
+}

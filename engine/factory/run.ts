@@ -23,6 +23,7 @@ import { findDebates, houseVotes, pickBothSides } from "./debate";
 import { compareVersions, districtSpendingRequest, mergeDistrictSpending, parseSapIndex, reportCitations, reportUrl, reportViews, SAP_INDEX, sapPosition, type Sap, AWARD_GROUPS } from "./sources";
 import { cboFeedUrl, cboSection, cboStatus, parseCboFeed, priceEffects, priceTag, categoryRequest, districtDetail, DETAIL_AWARD_TYPES, type CboListing } from "./money";
 import { familyLine, familyMoney } from "./household";
+import { FOREIGN_AID_CSV, parseForeignAid } from "./money";
 import { DEBT_URL, fiscalYearOf, MTS_LATEST_URL, mtsTable9Url, parseDebt, parseMtsTable9 } from "./money";
 import { checkBalance, checkFreshness, checkNumbers, checkSources, checkWording, type CheckResult } from "./checks";
 
@@ -471,10 +472,37 @@ async function priceTagBackfill(max = 25) {
   console.log(`Price tags: ${Object.keys(P.bills).length} bills with a CBO figure; looked up ${todo.length} of ${ids.size} voted bills this run`);
 }
 
+// ---------- Foreign aid by country (ForeignAssistance.gov), once a day ----------
+
+async function foreignAid() {
+  const file = join(OUT, "foreign-aid.json");
+  const today = new Date().toISOString().slice(0, 10);
+  let old: any = null;
+  try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
+  if (old?.checked_on === today) return;
+  try {
+    const res = await fetch(FOREIGN_AID_CSV, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(120_000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const csv = await res.text();
+    if (!csv.startsWith('"Country Code"')) throw new Error("not the expected file");
+    const A = parseForeignAid(csv);
+    const lm = res.headers.get("last-modified");
+    save(file, {
+      note: "U.S. foreign aid paid out (disbursed), by country, from ForeignAssistance.gov, the official U.S. government foreign assistance dataset kept by the State Department. Covers economic and military aid from all agencies. Filled in automatically.",
+      source: { label: "official_record", src: "https://foreignassistance.gov/data", where: "ForeignAssistance.gov, U.S. foreign aid by country" },
+      data_updated: lm ? new Date(lm).toISOString().slice(0, 10) : null,
+      checked_on: today,
+      latest_complete: A.latest_complete,
+      ...(A.so_far ? { so_far: { fiscal_year: A.so_far.fiscal_year, total: A.so_far.total } } : {}),
+    });
+    console.log(`Foreign aid: FY${A.latest_complete.fiscal_year} $${(A.latest_complete.total / 1e9).toFixed(1)}B across ${A.latest_complete.countries_count} countries`);
+  } catch (e) { console.warn(`  Foreign aid not updated: ${String(e)}`); }
+}
+
 // ---------- Main ----------
 
 const only = process.argv[2];
 const tracked: TrackedReceipt[] = JSON.parse(readFileSync(join(HERE, "receipts.json"), "utf8"));
 for (const t of tracked) await runReceipt(t);
-if (only !== "receipts") { await federalBudget(); await runFloor(); await priceTagBackfill(); await districtSpending(); }
+if (only !== "receipts") { await federalBudget(); await foreignAid(); await runFloor(); await priceTagBackfill(); await districtSpending(); }
 if (priceStore) save(PRICE_FILE, priceStore);

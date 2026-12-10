@@ -37,6 +37,22 @@ function taxes() {
   return estimateTaxes(B.taxes_2026, { status: $('#status').value, wages1: num($('#wages1')), wages2: num($('#wages2')), kids: Math.min(20, num($('#kids'))) });
 }
 
+// Foreign aid by country (ForeignAssistance.gov), refreshed daily by the fact engine.
+const AID = await fetch('/data/engine/foreign-aid.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+const bn = (n) => (Math.abs(n) >= 1e9 ? `$${(n / 1e9).toFixed(2)} billion` : `$${Math.round(n / 1e6).toLocaleString('en-US')} million`);
+const POP = 341_800_000; // Census Bureau, Vintage 2025
+const perPerson = (n) => { const p = n / POP; return p >= 1 ? `$${p.toFixed(2)}` : `${Math.max(1, Math.round(p * 100))}¢`; };
+function aidHtml() {
+  const A = AID?.latest_complete;
+  if (!A) return '';
+  const li = (c) => `<li><span>${esc(c.name)}</span><span>${bn(c.amount)} <small>(${perPerson(c.amount)} a person)</small></span></li>`;
+  return `<div class="aid"><p class="rdetail"><b>U.S. foreign aid by country, budget year ${A.fiscal_year}</b>: ${bn(A.total)} paid out in all, to ${A.countries_count} countries plus worldwide programs.</p>
+    <ol class="aidlist">${A.top.slice(0, 10).map(li).join('')}</ol>
+    ${A.top.length > 10 ? `<details class="more"><summary>Next ${A.top.length - 10} countries</summary><ol class="aidlist" start="11">${A.top.slice(10).map(li).join('')}</ol></details>` : ''}
+    <p class="rdetail">${A.countries_count - A.top.length} other countries: ${bn(A.other_countries)}. Worldwide and regional programs that don't name one country (such as global health and U.N. agencies): ${bn(A.regional_and_worldwide)}.</p>
+    <p class="rdetail fine">"A person" is the amount divided by everyone in the U.S. This list counts economic and military aid from all agencies, including some paid from the defense budget, so it does not add up to the International affairs line above.${AID.so_far ? ` Budget year ${AID.so_far.fiscal_year} is still being reported by agencies (${bn(AID.so_far.total)} so far).` : ''} <a class="src" href="${esc(AID.source.src)}" target="_blank" rel="noopener">${esc(AID.source.where)}</a></p></div>`;
+}
+
 function render() {
   $('#w2box').hidden = $('#status').value !== 'married';
   const x = taxes();
@@ -47,7 +63,7 @@ function render() {
   const head = track === 'income' ? 'YOUR FEDERAL INCOME TAX' : 'YOUR PAYROLL TAXES (SOCIAL SECURITY AND MEDICARE)';
   const detail = Object.fromEntries(B.spending.map((x) => [x.id, x.detail]));
   detail.medicare_hi = 'Hospital, nursing facility and hospice care for people on Medicare, paid from the Medicare payroll tax.';
-  const row = (l) => `<details class="rline"><summary class="line"><span>${esc(l.name)}<small>${esc(words[l.set_by] || '')}</small></span><span>${usd(l.amount)}</span></summary><p class="rdetail">${esc(detail[l.id] || '')}</p></details>`;
+  const row = (l) => `<details class="rline"><summary class="line"><span>${esc(l.name)}<small>${esc(words[l.set_by] || '')}</small></span><span>${usd(l.amount)}</span></summary><p class="rdetail">${esc(detail[l.id] || '')}</p>${l.id === 'international' ? aidHtml() : ''}</details>`;
   const TOP = 6;
   const rest = lines.slice(TOP);
   $('#receipt').innerHTML = `<div class="head">${head} · BUDGET YEAR ${B.fiscal_year} · TAP A LINE FOR DETAILS</div>
