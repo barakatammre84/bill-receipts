@@ -35,6 +35,7 @@ const UA = "OurCivics/0.1 (nonpartisan civic fact engine; https://github.com/bar
 interface TrackedReceipt {
   id: string;
   receipt: string; // path from the repo root
+  page?: string; // the receipt page on the site
   bill: { congress: number; type: string; number: number };
   text_url: string; // the official text the receipt was checked against
   text_date?: string; // YYYY-MM-DD the voted text was posted (CBO estimates before this are for an older version)
@@ -455,11 +456,8 @@ async function priceTagBackfill(max = 25) {
   const P = prices();
   const ids = new Set<string>();
   for (const chamber of ["house", "senate"]) {
-    try {
-      const res = await fetch(`https://ourcivics.us/api/votes?chamber=${chamber}&limit=100`, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30_000) });
-      if (!res.ok) { console.warn(`  votes list ${chamber}: ${res.status}`); continue; }
-      for (const v of ((await res.json()) as any).votes ?? []) if (v.bill_id && /^\d+-(hr|s)-\d+$/.test(v.bill_id)) ids.add(v.bill_id);
-    } catch (e) { console.warn(`  votes list ${chamber}: ${String(e)}`); }
+    try { for (const v of await recentVotes(chamber)) if (v.bill_id && /^\d+-(hr|s|hjres|sjres)-\d+$/.test(v.bill_id)) ids.add(v.bill_id); }
+    catch (e) { console.warn(`  votes list ${chamber}: ${String(e)}`); }
   }
   const monthAgo = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
   const todo = [...ids].filter((id) => !P.bills[id] && !(P.checked[id] && P.checked[id] > monthAgo)).slice(0, max);
@@ -499,10 +497,121 @@ async function foreignAid() {
   } catch (e) { console.warn(`  Foreign aid not updated: ${String(e)}`); }
 }
 
+// ---------- Bills that could become law: passed one chamber (or both) but not signed yet ----------
+
+const WAITING: Record<string, { label: string; next: string }> = {
+  passed_house: { label: "Passed the House", next: "Waiting on the Senate" },
+  passed_senate: { label: "Passed the Senate", next: "Waiting on the House" },
+  passed_both: { label: "Passed the House and Senate", next: "Waiting on the President (or final agreement between the chambers)" },
+};
+
+/** A vote on passing a bill (not a procedural vote about it). House: "On Passage", "Suspend the Rules and Pass". Senate: "On the Joint Resolution H.J.Res. 213". */
+const isPassageVote = (q: string) => /\bpass|conference report|concur|^On the (Joint )?Resolution\b|^On the Bill\b/i.test(q) && !/recommit|table|cloture|proceed|previous question|reconsider/i.test(q);
+
+/** The latest roll calls from the site's public vote feed (or a saved copy, for local runs: VOTES_JSON=file). */
+async function recentVotes(chamber: string): Promise<any[]> {
+  if (process.env.VOTES_JSON) return JSON.parse(readFileSync(process.env.VOTES_JSON, "utf8"))[chamber] ?? [];
+  const res = await fetch(`https://ourcivics.us/api/votes?chamber=${chamber}&limit=100`, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30_000) });
+  if (!res.ok) { console.warn(`  votes list ${chamber}: ${res.status}`); return []; }
+  return ((await res.json()) as any).votes ?? [];
+}
+
+async function couldBecomeLaw(max = 60) {
+  const file = join(OUT, "could-become-law.json");
+  let old: any = null;
+  try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
+  const today = new Date().toISOString().slice(0, 10);
+  const prev = new Map<string, any>((old?.bills ?? []).map((b: any) => [b.id, b]));
+  const ids = new Set<string>();
+  const passedBy = new Map<string, { house: string | null; senate: string | null }>();
+  // Our own receipts: a House vote on a rule or amendment can carry the bill (e.g. H.Res. 1689 for H.R. 1520).
+  for (const t of tracked) {
+    const id = `${t.bill.congress}-${t.bill.type}-${t.bill.number}`;
+    ids.add(id);
+    if (t.house_roll && t.vote_date) passedBy.set(id, { house: t.vote_date, senate: passedBy.get(id)?.senate ?? null });
+  }
+  for (const chamber of ["house", "senate"]) {
+    try {
+      const votes = await recentVotes(chamber);
+      for (const v of votes) {
+        if (!v.bill_id || !/^\d+-(hr|s|hjres|sjres)-\d+$/.test(v.bill_id)) continue;
+        ids.add(v.bill_id);
+        // The official status file can lag a few days behind the roll call, so trust a recorded passage vote too.
+        if (isPassageVote(v.question ?? "") && /passed|agreed/i.test(v.result ?? "") && !/rejected|failed/i.test(v.result ?? "")) {
+          const k = passedBy.get(v.bill_id) ?? { house: null, senate: null };
+          if (!k[chamber as "house" | "senate"] || v.vote_date > k[chamber as "house" | "senate"]!) k[chamber as "house" | "senate"] = v.vote_date;
+          passedBy.set(v.bill_id, k);
+        }
+      }
+    } catch (e) { console.warn(`  votes list ${chamber}: ${String(e)}`); }
+  }
+  try { for (const b of JSON.parse(readFileSync(join(OUT, "week.json"), "utf8")).bills ?? []) if (/^\d+-(hr|s|hjres|sjres)-\d+$/.test(b.bill)) ids.add(b.bill); } catch {}
+  if (!ids.size) return;
+  const out: any[] = [];
+  let looked = 0;
+  for (const id of ids) {
+    const p = prev.get(id);
+    if (p?.checked_on === today || looked >= max) { if (p) out.push(p); continue; }
+    looked++;
+    const [congress, type, number] = id.split("-");
+    const bill = await billStatus(Number(congress), type, Number(number));
+    if (!bill) { if (p) out.push(p); continue; }
+    const pv = passedBy.get(id);
+    // A receipt's bill can be a reused "vehicle" number whose official history belongs to an older bill.
+    const isReceipt = tracked.some((t) => `${t.bill.congress}-${t.bill.type}-${t.bill.number}` === id);
+    let status = isReceipt ? "introduced" : bill.status;
+    if (status !== "became_law" && status !== "vetoed" && pv) {
+      const h = status === "passed_house" || status === "passed_both" || !!pv.house;
+      const se = status === "passed_senate" || status === "passed_both" || !!pv.senate;
+      status = h && se ? "passed_both" : h ? "passed_house" : se ? "passed_senate" : status;
+    }
+    const w = WAITING[status];
+    if (!w) continue; // became law, vetoed, or not passed by either chamber
+    const latestText = [...bill.textVersions].filter((x) => x.url).sort((a, b) => a.date.localeCompare(b.date)).pop();
+    let family: string | null = p?.family ?? null;
+    if (latestText && latestText.url !== p?.text_url) {
+      const raw = await fetchBillText(htmlOf(latestText.url));
+      if (raw) family = familyLine(familyMoney(splitSections(cleanBillText(raw))));
+    }
+    const tag = prices().bills[id] ?? null;
+    const entry: any = {
+      id, label: bill.label, title: bill.title, status, status_label: w.label, next: w.next,
+      latest_action: { date: bill.latestActionDate, text: bill.latestActionText },
+      ...(pv ? { recorded_passage: pv } : {}),
+      price: tag ? { headline: tag.headline, what: tag.what, period: tag.period, per_person: tag.per_person, effects: tag.effects, source: tag.source } : null,
+      cbo_on_file: bill.cbo.map((c) => ({ date: c.date, url: c.url })).slice(0, 2),
+      family, text_url: latestText?.url ?? null, congress_gov: bill.congressGovUrl, checked_on: today,
+    };
+    if (isReceipt) {
+      // Use our checked receipt (the voted text, its name, its CBO status), not the old bill's history.
+      const t = tracked.find((x) => `${x.bill.congress}-${x.bill.type}-${x.bill.number}` === id)!;
+      try {
+        const R = JSON.parse(readFileSync(join(ROOT, t.receipt), "utf8"));
+        const E = JSON.parse(readFileSync(join(OUT, `${t.id}.json`), "utf8"));
+        Object.assign(entry, {
+          title: R.official_name ?? R.title, receipt_url: t.page ?? null,
+          latest_action: { date: t.vote_date, text: "Passed the House in a recorded vote." },
+          price: E.price_tag ? entry.price : null, cbo_on_file: [], cbo_note: E.cbo_list?.headline ?? null,
+          family: E.family_line ?? null, text_url: t.text_url,
+        });
+      } catch {}
+    }
+    out.push(entry);
+  }
+  out.sort((a, b) => String(b.latest_action.date).localeCompare(String(a.latest_action.date)));
+  save(file, {
+    note: "Bills with a recorded vote that passed one chamber, or both, and are not law yet. From official bill status records (GovInfo BILLSTATUS). Cost from CBO's own sentences where we have them.",
+    congress_ends: "2027-01-03",
+    bills: out,
+  });
+  console.log(`Could become law: ${out.length} bills (${out.filter((b) => b.price).length} with a CBO figure); looked up ${looked}`);
+}
+
 // ---------- Main ----------
 
 const only = process.argv[2];
 const tracked: TrackedReceipt[] = JSON.parse(readFileSync(join(HERE, "receipts.json"), "utf8"));
-for (const t of tracked) await runReceipt(t);
-if (only !== "receipts") { await federalBudget(); await foreignAid(); await runFloor(); await priceTagBackfill(); await districtSpending(); }
+if (only !== "pending") for (const t of tracked) await runReceipt(t);
+if (only === "pending") { await priceTagBackfill(40); await couldBecomeLaw(); }
+if (only !== "receipts" && only !== "pending") { await federalBudget(); await foreignAid(); await runFloor(); await priceTagBackfill(); await couldBecomeLaw(); await districtSpending(); }
 if (priceStore) save(PRICE_FILE, priceStore);

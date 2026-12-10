@@ -2,6 +2,7 @@
   {
     "id": "hr1520-cr-dec2026",
     "receipt": "public/data/receipt.json",
+    "page": "/bill/stopgap-dec-2026",
     "bill": {
       "congress": 119,
       "type": "hr",

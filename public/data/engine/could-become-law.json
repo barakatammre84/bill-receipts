@@ -1,0 +1,1181 @@
+{
+  "note": "Bills with a recorded vote that passed one chamber, or both, and are not law yet. From official bill status records (GovInfo BILLSTATUS). Cost from CBO's own sentences where we have them.",
+  "congress_ends": "2027-01-03",
+  "bills": [
+    {
+      "id": "119-hr-1520",
+      "label": "H.R. 1520",
+      "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 (House amendment to H.R. 1520, via H.Res. 1689)",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-09",
+        "text": "Passed the House in a recorded vote."
+      },
+      "recorded_passage": {
+        "house": "2026-12-09",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": "Health care (Medicare, Telehealth) · Veterans' benefits (Veterans' disability pay and pensions, Veterans' health care, GI Bill and readjustment)",
+      "text_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "checked_on": "2026-12-10",
+      "receipt_url": "/bill/stopgap-dec-2026",
+      "cbo_note": "No CBO cost estimate on CBO's list as of the vote."
+    },
+    {
+      "id": "119-hr-11235",
+      "label": "H.R. 11235",
+      "title": "Stop Insider Trading Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-04",
+        "text": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      },
+      "recorded_passage": {
+        "house": "2026-12-09",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11235ih/xml/BILLS-119hr11235ih.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11235",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-185",
+      "label": "H.R. 185",
+      "title": "Epstein Files Transparency Act II",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-04",
+        "text": "Presented to President."
+      },
+      "recorded_passage": {
+        "house": "2026-12-01",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr185rds/xml/BILLS-119hr185rds.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/185",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-3495",
+      "label": "H.R. 3495",
+      "title": "Direct Seller and Real Estate Agent Harmonization Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-03",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
+      },
+      "recorded_passage": {
+        "house": "2026-12-03",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-02-03T16:03:00Z",
+          "url": "https://www.cbo.gov/publication/62060"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3495eh/xml/BILLS-119hr3495eh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3495",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-4382",
+      "label": "H.R. 4382",
+      "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-03",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
+      },
+      "recorded_passage": {
+        "house": "2026-12-02",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4382eh/xml/BILLS-119hr4382eh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/4382",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-5267",
+      "label": "H.R. 5267",
+      "title": "American Franchise Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-03",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
+      },
+      "recorded_passage": {
+        "house": "2026-12-02",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-10-07T17:57:00Z",
+          "url": "https://www.cbo.gov/publication/62842"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5267eh/xml/BILLS-119hr5267eh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/5267",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hjres-213",
+      "label": "H.J.Res. 213",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-03",
+        "text": "Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291. (consideration: CR S5949)"
+      },
+      "recorded_passage": {
+        "house": "2026-09-16",
+        "senate": "2026-12-03"
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres213eh/xml/BILLS-119hjres213eh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hjres-210",
+      "label": "H.J.Res. 210",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-03",
+        "text": "Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288. (consideration: CR S5939)"
+      },
+      "recorded_passage": {
+        "house": "2026-09-15",
+        "senate": "2026-12-03"
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres210eh/xml/BILLS-119hjres210eh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-2913",
+      "label": "H.R. 2913",
+      "title": "Ukraine Support Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-03",
+        "text": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S5932)"
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2913pcs/xml/BILLS-119hr2913pcs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-162",
+      "label": "S. 162",
+      "title": "Recruiting Families Using Data Act of 2025",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-02",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
+      },
+      "recorded_passage": {
+        "house": "2026-12-02",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s162es/xml/BILLS-119s162es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/162",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-3100",
+      "label": "H.R. 3100",
+      "title": "CHILD Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-01",
+        "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary."
+      },
+      "recorded_passage": {
+        "house": "2026-11-30",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3100rfs/xml/BILLS-119hr3100rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-4394",
+      "label": "S. 4394",
+      "title": "Promoting Police Leadership Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-11-30",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
+      },
+      "recorded_passage": {
+        "house": "2026-11-30",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4394es/xml/BILLS-119s4394es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4394",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-4464",
+      "label": "H.R. 4464",
+      "title": "Preventive Health Savings Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-11-19",
+        "text": "Received in the Senate and Read twice and referred to the Committee on the Budget."
+      },
+      "recorded_passage": {
+        "house": "2026-11-19",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-10-20T18:12:00Z",
+          "url": "https://www.cbo.gov/publication/62871"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4464rfs/xml/BILLS-119hr4464rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/4464",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-9640",
+      "label": "H.R. 9640",
+      "title": "Earth MRI Reauthorization Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-11-19",
+        "text": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 721."
+      },
+      "recorded_passage": {
+        "house": "2026-11-18",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-10-30T19:44:00Z",
+          "url": "https://www.cbo.gov/publication/62857"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9640pcs/xml/BILLS-119hr9640pcs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9640",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-9600",
+      "label": "H.R. 9600",
+      "title": "Common Sense 250 Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-11-18",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources."
+      },
+      "recorded_passage": {
+        "house": "2026-11-17",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9600rfs/xml/BILLS-119hr9600rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9600",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-8483",
+      "label": "H.R. 8483",
+      "title": "Barona Group of Capitan Grande Band of Mission Indians Land Transfer Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-11-18",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Indian Affairs."
+      },
+      "recorded_passage": {
+        "house": "2026-11-17",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8483rfs/xml/BILLS-119hr8483rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8483",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-1377",
+      "label": "S. 1377",
+      "title": "Theodore Roosevelt National Park Wild Horses Protection Act",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-11-18",
+        "text": "Ordered to be Reported by Unanimous Consent."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-02-17T21:30:00Z",
+          "url": "https://www.cbo.gov/publication/62138"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1377rfh/xml/BILLS-119s1377rfh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1377",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-1051",
+      "label": "S. 1051",
+      "title": "Historic Greenwood District—Black Wall Street National Monument Establishment Act",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-11-18",
+        "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051rfh/xml/BILLS-119s1051rfh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1051",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-432",
+      "label": "S. 432",
+      "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-11-17",
+        "text": "Held at the desk."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s432es/xml/BILLS-119s432es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/432",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-2887",
+      "label": "S. 2887",
+      "title": "Route 66 National Historic Trail Designation Act",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-11-17",
+        "text": "Held at the desk."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-11-24T19:36:00Z",
+          "url": "https://www.cbo.gov/publication/62930"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2887es/xml/BILLS-119s2887es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2887",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-2102",
+      "label": "H.R. 2102",
+      "title": "Major Richard Star Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-11-12",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Armed Services."
+      },
+      "recorded_passage": {
+        "house": "2026-11-12",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-03-23T18:03:00Z",
+          "url": "https://www.cbo.gov/publication/62237"
+        },
+        {
+          "date": "2026-10-27T17:03:00Z",
+          "url": "https://www.cbo.gov/publication/62877"
+        }
+      ],
+      "family": "Veterans' benefits (Veterans' disability pay and pensions)",
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2102eh/xml/BILLS-119hr2102eh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2102",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-1013",
+      "label": "H.R. 1013",
+      "title": "Retirement Fairness for Charities and Educational Institutions Act of 2025",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-11-12",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
+      },
+      "recorded_passage": {
+        "house": "2026-11-11",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1013rfs/xml/BILLS-119hr1013rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/1013",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-9612",
+      "label": "H.R. 9612",
+      "title": "American Enrichment Deployment Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-11-10",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works."
+      },
+      "recorded_passage": {
+        "house": "2026-11-09",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9612rfs/xml/BILLS-119hr9612rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9612",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-3978",
+      "label": "H.R. 3978",
+      "title": "Nuclear REFUEL (Recycling Efficient Fuels Utilizing Expedited Licensing) Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-11-10",
+        "text": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 695."
+      },
+      "recorded_passage": {
+        "house": "2026-11-09",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3978pcs/xml/BILLS-119hr3978pcs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3978",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-675",
+      "label": "S. 675",
+      "title": "Theodore Roosevelt Presidential Library Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-10-29",
+        "text": "Placed on the Union Calendar, Calendar No. 763."
+      },
+      "recorded_passage": {
+        "house": "2026-12-09",
+        "senate": null
+      },
+      "price": {
+        "headline": "+$50 million",
+        "what": "in spending, if Congress provides the money in funding bills",
+        "period": "2027-2031",
+        "per_person": "15 cents",
+        "effects": [
+          {
+            "what": "spending subject to appropriation",
+            "change": "increase",
+            "amount": 50000000,
+            "period": "2027-2031"
+          }
+        ],
+        "source": {
+          "label": "cbo",
+          "src": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt866/html/CRPT-119hrpt866.htm",
+          "where": "as printed in H. Rept. 119-866"
+        }
+      },
+      "cbo_on_file": [
+        {
+          "date": "2026-10-08T18:21:00Z",
+          "url": "https://www.cbo.gov/publication/62845"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s675rh/xml/BILLS-119s675rh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/675",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-4395",
+      "label": "S. 4395",
+      "title": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-10-05",
+        "text": "Held at the desk."
+      },
+      "recorded_passage": {
+        "house": "2026-12-08",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4395es/xml/BILLS-119s4395es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4395",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-2754",
+      "label": "S. 2754",
+      "title": "Crystal Reservoir Conveyance Act",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-10-05",
+        "text": "Held at the desk."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2754es/xml/BILLS-119s2754es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2754",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-3257",
+      "label": "S. 3257",
+      "title": "John A. Hauser Mental Health in Aviation Act",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-10-01",
+        "text": "Held at the desk."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-05-26T20:25:00Z",
+          "url": "https://www.cbo.gov/publication/62475"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257es/xml/BILLS-119s3257es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3257",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-3258",
+      "label": "S. 3258",
+      "title": "Aviation Medication Transparency Act of 2026",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-10-01",
+        "text": "Held at the desk."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-08-18T16:00:00Z",
+          "url": "https://www.cbo.gov/publication/62702"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258es/xml/BILLS-119s3258es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3258",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-9340",
+      "label": "H.R. 9340",
+      "title": "Ratepayer Protection Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-30",
+        "text": "Motion to proceed to consideration of measure withdrawn in Senate. (CR S5199)"
+      },
+      "recorded_passage": {
+        "house": "2026-09-16",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-09-09T16:39:00Z",
+          "url": "https://www.cbo.gov/publication/62762"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9340pcs/xml/BILLS-119hr9340pcs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9340",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-9576",
+      "label": "H.R. 9576",
+      "title": "National Fraud Enforcement Division Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-22",
+        "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 679."
+      },
+      "recorded_passage": {
+        "house": "2026-09-16",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9576pcs/xml/BILLS-119hr9576pcs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9576",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-9497",
+      "label": "H.R. 9497",
+      "title": "Water Resources Development Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-17",
+        "text": "Received in the Senate."
+      },
+      "recorded_passage": {
+        "house": "2026-09-16",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9497eh/xml/BILLS-119hr9497eh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9497",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-10326",
+      "label": "H.R. 10326",
+      "title": "PROOF Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-17",
+        "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary."
+      },
+      "recorded_passage": {
+        "house": "2026-09-16",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": "Food help (SNAP) · Health care (Medicaid) · Paychecks and jobs (Unemployment benefits)",
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10326rfs/xml/BILLS-119hr10326rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/10326",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-9500",
+      "label": "H.R. 9500",
+      "title": "Tax Relief for Fraud Victims Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-16",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Finance."
+      },
+      "recorded_passage": {
+        "house": "2026-09-15",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-08-20T21:21:00Z",
+          "url": "https://www.cbo.gov/publication/62714"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9500rfs/xml/BILLS-119hr9500rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9500",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-2140",
+      "label": "H.R. 2140",
+      "title": "Diesel Emissions Reduction Act of 2025",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-16",
+        "text": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 624."
+      },
+      "recorded_passage": {
+        "house": "2026-09-15",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2140pcs/xml/BILLS-119hr2140pcs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2140",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-4646",
+      "label": "H.R. 4646",
+      "title": "Whistleblower Protection Act of 2025",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-16",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
+      },
+      "recorded_passage": {
+        "house": "2026-09-15",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-04-13T13:49:00Z",
+          "url": "https://www.cbo.gov/publication/62326"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4646rfs/xml/BILLS-119hr4646rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/4646",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-8278",
+      "label": "H.R. 8278",
+      "title": "Fostering the Use of Technology to Uphold Regulatory Effectiveness in Supervision Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-16",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
+      },
+      "recorded_passage": {
+        "house": "2026-09-15",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-08-27T19:59:00Z",
+          "url": "https://www.cbo.gov/publication/62736"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8278rfs/xml/BILLS-119hr8278rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8278",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-2978",
+      "label": "H.R. 2978",
+      "title": "GUARD Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-16",
+        "text": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 627."
+      },
+      "recorded_passage": {
+        "house": "2026-09-15",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-06-18T14:51:00Z",
+          "url": "https://www.cbo.gov/publication/62536"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2978pcs/xml/BILLS-119hr2978pcs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2978",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-3276",
+      "label": "H.R. 3276",
+      "title": "Local Communities & Bird Habitat Stewardship Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-15",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works."
+      },
+      "recorded_passage": {
+        "house": "2026-09-14",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-09-28T16:31:00Z",
+          "url": "https://www.cbo.gov/publication/62806"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3276rfs/xml/BILLS-119hr3276rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3276",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-4219",
+      "label": "H.R. 4219",
+      "title": "National Wildlife Refuge System Invasive Species Strike Team Act of 2025",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-15",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works."
+      },
+      "recorded_passage": {
+        "house": "2026-09-14",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-09-09T16:57:00Z",
+          "url": "https://www.cbo.gov/publication/62768"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4219rfs/xml/BILLS-119hr4219rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/4219",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-hr-4795",
+      "label": "H.R. 4795",
+      "title": "Protect Economic and Academic Freedom Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-09-14",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
+      },
+      "recorded_passage": {
+        "house": "2026-09-03",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-08-31T16:59:29Z",
+          "url": "https://www.cbo.gov/publication/62739"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4795rfs/xml/BILLS-119hr4795rfs.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/4795",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-3897",
+      "label": "S. 3897",
+      "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-08-10",
+        "text": "Held at the desk."
+      },
+      "recorded_passage": {
+        "house": "2026-12-08",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-10-22T18:50:00Z",
+          "url": "https://www.cbo.gov/publication/62875"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3897es/xml/BILLS-119s3897es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3897",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-289",
+      "label": "S. 289",
+      "title": "Youth Poisoning Protection Act",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-08-10",
+        "text": "Held at the desk."
+      },
+      "price": {
+        "headline": "+$2 million",
+        "what": "in spending, if Congress provides the money in funding bills",
+        "period": "2025-2030",
+        "per_person": "1 cents",
+        "effects": [
+          {
+            "what": "spending subject to appropriation",
+            "change": "increase",
+            "amount": 2000000,
+            "period": "2025-2030"
+          }
+        ],
+        "source": {
+          "label": "cbo",
+          "src": "https://www.govinfo.gov/content/pkg/CRPT-119srpt49/html/CRPT-119srpt49.htm",
+          "where": "as printed in S. Rept. 119-49"
+        }
+      },
+      "cbo_on_file": [
+        {
+          "date": "2025-07-29T18:38:00Z",
+          "url": "https://www.cbo.gov/publication/61597"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s289es/xml/BILLS-119s289es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/289",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-4460",
+      "label": "S. 4460",
+      "title": "Rural Community Hospital Demonstration Program Reauthorization",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-05-21",
+        "text": "Held at the desk."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": "Health care (Medicare)",
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4460es/xml/BILLS-119s4460es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4460",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-257",
+      "label": "S. 257",
+      "title": "Promoting Resilient Supply Chains Act of 2025",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-03-26",
+        "text": "Committee on Banking, Housing, and Urban Affairs. Hearings held."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2025-02-19T14:32:00Z",
+          "url": "https://www.cbo.gov/publication/61206"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s257es/xml/BILLS-119s257es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/257",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-2563",
+      "label": "S. 2563",
+      "title": "Global Investment in American Jobs Act of 2025",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-03-24",
+        "text": "Held at the desk."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-01-13T22:01:00Z",
+          "url": "https://www.cbo.gov/publication/62017"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2563es/xml/BILLS-119s2563es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2563",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-861",
+      "label": "S. 861",
+      "title": "Disaster Assistance Simplification Act",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2025-12-17",
+        "text": "Held at the desk."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-04-13T13:49:00Z",
+          "url": "https://www.cbo.gov/publication/62325"
+        }
+      ],
+      "family": "Food help (SNAP)",
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s861es/xml/BILLS-119s861es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/861",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-2682",
+      "label": "S. 2682",
+      "title": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2025-08-08",
+        "text": "Held at the desk."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2682es/xml/BILLS-119s2682es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2682",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "119-s-1112",
+      "label": "S. 1112",
+      "title": "Big Bend National Park Boundary Adjustment Act",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2025-06-23",
+        "text": "Held at the desk."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1112es/xml/BILLS-119s1112es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1112",
+      "checked_on": "2026-12-10"
+    }
+  ]
+}

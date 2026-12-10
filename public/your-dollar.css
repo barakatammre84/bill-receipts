@@ -19,3 +19,5 @@
 .aidlist li{margin:2px 0}
 .aidlist li span:first-child{margin-right:6px}
 .aid .fine{font-size:12px}
+.remember{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--muted)}
+.remember input{margin-top:3px}

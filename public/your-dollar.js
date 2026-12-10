@@ -57,6 +57,10 @@ function render() {
   $('#w2box').hidden = $('#status').value !== 'married';
   const x = taxes();
   const r = taxReceipt(B, x);
+  // Only the tax total is kept, and only on this device, so bill pages can show "your share" (could-become-law.js).
+  const total = (x.income_tax || 0) + (x.social_security || 0) + (x.medicare || 0);
+  if ($('#remember')?.checked && total > 0) localStorage.setItem('yd:taxes', JSON.stringify({ total: Math.round(total), receipts_billions: B.totals.receipts, fy: B.fiscal_year }));
+  else localStorage.removeItem('yd:taxes');
   const words = B.set_by_words;
   const lines = (track === 'income' ? r.income : r.payroll);
   const paid = track === 'income' ? x.income_tax : x.social_security + x.medicare;
@@ -80,6 +84,7 @@ function render() {
     + `<p>${B.totals.sources.map(chip).join(' ')} ${chip(B.debt_held_by_public.sources[0])}</p>`;
 }
 
+$('#remember')?.addEventListener('change', render);
 $$('[data-mode]').forEach((b) => b.addEventListener('click', () => {
   mode = b.dataset.mode;
   $$('[data-mode]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
