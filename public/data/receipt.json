@@ -204,16 +204,16 @@
       "label": "own_words"
     },
     {
-      "text": "Said he would support it because Rep. Rosa DeLauro, the top Democrat on the Appropriations Committee, approved the deal.",
-      "who": "House Democratic Leader Hakeem Jeffries (D-NY)",
-      "src": "https://gazette.com/2026/12/09/house-passes-funding-plan-as-senate-megabill-stalls-ahead-of-shutdown/",
-      "label": "news"
+      "text": "Supports it \"with cautious optimism\": it runs only to March 19 so the new Congress can pass full-year budgets, and it keeps ICE and Border Protection funding on hold.",
+      "who": "Rep. Betty McCollum (D-MN), voted Yes",
+      "src": "https://mccollum.house.gov/media/statements-record/rep-mccollum-statement-short-term-bipartisan-continuing-resolution",
+      "label": "own_words"
     },
     {
-      "text": "Voted yes after the Speaker promised a House vote on a full farm bill.",
-      "who": "Rep. Glenn Thompson (R-PA), Agriculture Committee chairman",
-      "src": "https://gazette.com/2026/12/09/house-passes-funding-plan-as-senate-megabill-stalls-ahead-of-shutdown/",
-      "label": "news"
+      "text": "Voted yes to avoid a shutdown over the holidays and to give Whiteman Air Force Base, Fort Leonard Wood and Missouri veterans a full year of funding, though he dislikes short-term bills.",
+      "who": "Rep. Mark Alford (R-MO), voted Yes",
+      "src": "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1971",
+      "label": "own_words"
     }
   ],
   "why_no": [

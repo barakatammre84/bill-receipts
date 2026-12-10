@@ -4,6 +4,14 @@
     {
       "date": "2026-12-10",
       "page": "December stopgap receipt",
+      "kind": "Source",
+      "was": "Two \"Why some voted Yes\" reasons (Rep. Hakeem Jeffries and Rep. Glenn Thompson) came from a newspaper's account.",
+      "now": "Replaced with two members' own statements on their House websites: Rep. Betty McCollum (D-MN) and Rep. Mark Alford (R-MO). Both voted Yes on roll call 343.",
+      "src": "https://clerk.house.gov/evs/2026/roll343.xml"
+    },
+    {
+      "date": "2026-12-10",
+      "page": "December stopgap receipt",
       "kind": "Missing amounts",
       "was": "\"Everything else in this bill\" said the extra money in Division A had no amounts listed, and named only some of the programs.",
       "now": "Lists the amounts written in the bill text, including $22.0 billion more for Navy shipbuilding, $2 billion for Defense Department cybersecurity and AI, $805 million for State Department diplomatic programs, $325 million for the Tijuana-area wastewater plant and a higher wildfire-fighting cap.",
