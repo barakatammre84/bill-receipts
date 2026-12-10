@@ -65,7 +65,7 @@ export function splitPrompt(n) {
     <div class="row"><input id="splitaddr" autocomplete="street-address" placeholder="Street address, city, state" required>
     <button type="submit" class="btn primary small">Find mine</button></div>
     <p class="err" hidden></p>
-    <p class="fine">Your address goes to the U.S. Census Bureau's free lookup to find your district. We don't save it.</p>
+    <p class="fine">Your address goes to the U.S. Census Bureau's free lookup to find your district. We don't save it. You can also <a href="https://ziplook.house.gov/" target="_blank" rel="noopener">confirm your district on house.gov</a>.</p>
   </form>`;
 }
 export function wireSplitPrompt(root, zip, onFound) {
