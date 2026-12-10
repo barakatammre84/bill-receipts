@@ -25,8 +25,28 @@ function xIntent(m) {
   const url = `${location.origin}${location.pathname}?utm_source=x&utm_medium=tag&utm_campaign=${R.id}`;
   return `https://x.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
 }
-const srcLabel = (x) => (x.checked ? 'Source: bill text' : 'Source: committee summary');
-const srcLink = (x) => `<a class="src" href="${esc(x.src)}" target="_blank" rel="noopener">${srcLabel(x)}${x.where ? ', ' + esc(x.where) : ''}</a>`;
+// ---------- Fact labels ----------
+// Every fact says what kind of source it comes from, strongest first. Tapping a label opens the source.
+const LABELS = {
+  bill_text: 'Bill text',
+  vote_count: 'Official vote count',
+  cbo: 'CBO estimate',
+  crs: 'CRS summary',
+  official_record: 'Official record',
+  committee: 'Committee summary (majority party staff)',
+  committee_release: 'Committee press release',
+  own_words: 'In their own words',
+  news: 'News report',
+};
+// A fact's sources: the new list form, or the older single src/where/checked form.
+const sourcesOf = (x) => x.sources || [{ label: x.label || (x.checked ? 'bill_text' : 'committee'), src: x.src, where: x.where }];
+const chip = (s) => `<a class="src tag tag-${esc(s.label)}" href="${esc(s.src)}" target="_blank" rel="noopener">${esc(LABELS[s.label] || 'Source')}${s.where ? ' · ' + esc(s.where) : ''}</a>`;
+const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const reportLink = (what) => `<a class="report" href="mailto:corrections@ourcivics.us?subject=${encodeURIComponent(`Problem with: ${what} (${R.title})`)}">Report a problem</a>`;
+const srcLink = (x) => `<span class="facts">${sourcesOf(x).map(chip).join(' ')}${x.checked_on ? ` <span class="checked-on">Checked ${fmtDate(x.checked_on)}</span>` : ''} ${reportLink(x.short_title || x.text.slice(0, 60))}</span>`;
+// Only facts that have been checked are shown (checked: false hides them).
+const shown = (list) => list.filter((x) => x.checked !== false);
+R.riders = shown(R.riders);
 
 // ---------- Answer order ----------
 // Online, people pick the first choice a little more often. So half of visitors see No (and Oppose)
@@ -44,17 +64,17 @@ $('#kicker').textContent = `The House voted ${R.house.date} · Updated ${R.as_of
 $('#question').textContent = R.question;
 $('#summary').textContent = R.summary;
 $('#yeslabel').textContent = R.yes_label;
-const bulletsHtml = R.bullets.map((b) => `<li>${esc(b.text)}<br>${srcLink(b)}</li>`).join('');
+const bulletsHtml = shown(R.bullets).map((b) => `<li>${esc(b.text)}<br>${srcLink(b)}</li>`).join('');
 $('#bullets').innerHTML = bulletsHtml;
 $('#bullets2').innerHTML = bulletsHtml;
-$('#process').innerHTML = R.process.map((p) => `<li><a href="${esc(p.src)}" target="_blank" rel="noopener">${esc(p.text)}</a></li>`).join('');
+$('#process').innerHTML = R.process.map((p) => `<li>${esc(p.text)}<br>${chip({ label: p.label, src: p.src })}</li>`).join('');
 $('#official').textContent = R.official_name;
-const whyList = (items) => items.map((w) => `<li>${esc(w.text)}<br><small>${esc(w.who)}</small> <a class="src" href="${esc(w.src)}" target="_blank" rel="noopener">Source</a></li>`).join('');
+const whyList = (items) => items.map((w) => `<li>${esc(w.text)}<br><small>${esc(w.who)}</small> ${chip({ label: w.label || 'own_words', src: w.src })}</li>`).join('');
 const whyHtml = `<h3>Why some voted Yes</h3><ul class="bullets">${whyList(R.why_yes)}</ul>
   <h3>Why some voted No</h3><ul class="bullets">${whyList(R.why_no)}</ul><p class="fine">${esc(R.why_note)}</p>`;
 $('#why').innerHTML = whyHtml;
 $('#why2').innerHTML = whyHtml;
-$('#alsoin').innerHTML = R.also_in_bill.map((b) => `<li>${esc(b.text)}<br>${srcLink(b)}</li>`).join('');
+$('#alsoin').innerHTML = shown(R.also_in_bill).map((b) => `<li>${esc(b.text)}<br>${srcLink(b)}</li>`).join('');
 $('#partrule').textContent = R.part_rule;
 $('#partsheadline').textContent = `${R.riders.length} more parts of this bill`;
 $('#asof').textContent = `Facts on this page were last checked ${R.as_of_label}.`;
@@ -307,10 +327,10 @@ function render() {
     $('#dots').innerHTML = R.riders.map((_, i) => `<i class="${i <= partIndex ? 'on' : ''}"></i>`).join('');
     $('#parttitle').textContent = r.short_title;
     $('#parttext').textContent = r.short_text;
-    $('#partsides').innerHTML = (r.sides || []).map((x) => `<p><b>${esc(x.label)}:</b> ${esc(x.text)} <a class="src" href="${esc(x.src)}" target="_blank" rel="noopener">Source</a></p>`).join('');
+    $('#partsides').innerHTML = (r.sides || []).map((x) => `<p><b>${esc(x.label)}:</b> ${esc(x.text)} ${chip({ label: x.label_kind || 'own_words', src: x.src })}</p>`).join('');
     $('#partfull').textContent = `${r.text}${r.where ? ` (${r.where})` : ''}`;
     $('#partfull').closest('details').open = false;
-    $('#partsrc').href = r.src; $('#partsrc').textContent = srcLabel(r);
+    $('#partsrc').innerHTML = srcLink(r);
   }
   if (screen === 5) renderSend();
   if (screen === 4) {
