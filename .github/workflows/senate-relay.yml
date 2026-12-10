@@ -1,0 +1,27 @@
+# Senate votes relay. senate.gov's firewall often turns away downloads from Cloudflare's servers,
+# so this job downloads the official Senate vote files from GitHub's servers and hands them, unchanged,
+# to the site (engine/src/lite/relay.ts). The site checks a GitHub-signed token, so only this workflow
+# on main can post. Free: public repositories get GitHub Actions minutes at no cost.
+name: senate-relay
+on:
+  schedule:
+    - cron: "12,32,52 * * * *" # every 20 minutes
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write # lets the site confirm the request really comes from this workflow
+concurrency:
+  group: senate-relay
+  cancel-in-progress: false
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+      - name: Relay new Senate votes
+        run: node .github/scripts/senate-relay.mjs
+        env:
+          SITE: https://ourcivics.us

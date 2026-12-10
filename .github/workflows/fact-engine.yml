@@ -43,7 +43,7 @@ jobs:
         run: npx tsx factory/run.ts $ONLY
       - name: Save results
         run: |
-          git add public/data/engine
+          git add public/data/engine public/data/glossary-senate.json
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi
           git config user.name "fact-engine[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
