@@ -16,6 +16,15 @@ let tallies = {};
 
 const post = (path, data) => fetch(path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });
 const track = (name) => post('/api/event', { name, bill: R.id, sid }).catch(() => {});
+
+// One-tap "Tag on X": opens the visitor's own X app with a prefilled post to the lawmaker's official account.
+// Free public share link; we never post anything ourselves.
+function xIntent(m) {
+  const mine = myVotes.bill && myVotes.bill !== 'unsure' ? `I'd vote ${WORD[myVotes.bill]} on ${R.title.replace(/^The /, 'the ')}.` : `I'm following ${R.title.replace(/^The /, 'the ')}.`;
+  const text = `@${m.x} As your constituent: ${mine} Receipt with sources:`;
+  const url = `${location.origin}${location.pathname}?utm_source=x&utm_medium=tag&utm_campaign=${R.id}`;
+  return `https://x.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
+}
 const srcLabel = (x) => (x.checked ? 'Source: bill text' : 'Source: committee summary');
 const srcLink = (x) => `<a class="src" href="${esc(x.src)}" target="_blank" rel="noopener">${srcLabel(x)}${x.where ? ', ' + esc(x.where) : ''}</a>`;
 
@@ -243,6 +252,7 @@ async function renderSend() {
       <details><summary>See or edit the message</summary><textarea aria-label="Message to ${esc(m.n)}"></textarea></details>
       <button type="button" class="btn primary copyopen">Copy and open their page</button>
       ${m.ph ? `<a class="btn outline callbtn" href="tel:+1${esc(m.ph.replace(/\D/g, ''))}">Call ${esc(m.ph)}</a>` : ''}
+      ${m.x ? `<a class="btn outline xbtn" href="${esc(xIntent(m))}" target="_blank" rel="noopener">Tag @${esc(m.x)} on X</a>` : ''}
       <p class="done" hidden></p>
     </div>`).join('');
   $$('#recipients .recip').forEach((el) => {
@@ -262,6 +272,7 @@ async function renderSend() {
       window.open(m.cf || m.url || (chamber === 'house' ? 'https://www.house.gov/representatives/find-your-representative' : 'https://www.senate.gov/senators/senators-contact.htm'), '_blank', 'noopener');
     });
     $('.callbtn', el)?.addEventListener('click', () => track('send_call'));
+    $('.xbtn', el)?.addEventListener('click', () => track('send_x'));
   });
   $('#profileline').textContent = `Sending as ${profile.first} ${profile.last}, ${profile.city} ${profile.zip}.`;
 }
@@ -325,42 +336,49 @@ function wrap(ctx, text, x, y, maxW, lh) {
   ctx.fillText(line, x, y); return y + lh;
 }
 function drawShare() {
-  const c = $('#sharecanvas'), ctx = c.getContext('2d'), W = 1080, P = 80;
+  const c = $('#sharecanvas'), ctx = c.getContext('2d'), W = 1080, H = 1350, P = 80;
   const NAVY = '#3C3B6E', RED = '#B22234', INK = '#132238', MUTED = '#4b5563';
-  ctx.fillStyle = '#f4f6fa'; ctx.fillRect(0, 0, W, W);
+  ctx.fillStyle = '#f4f6fa'; ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = RED; ctx.fillRect(0, 0, W, 16);
-  ctx.fillStyle = '#ffffff'; ctx.fillRect(60, 60, W - 120, W - 120);
+  ctx.fillStyle = '#ffffff'; ctx.fillRect(60, 60, W - 120, H - 120);
   ctx.textBaseline = 'top';
   ctx.font = '600 30px system-ui, sans-serif'; ctx.fillStyle = RED;
   ctx.fillText('OUR CIVICS · BILL RECEIPT', P + 20, P + 20);
-  ctx.fillStyle = INK; ctx.font = '700 60px system-ui, sans-serif';
-  let y = wrap(ctx, R.question, P + 20, P + 70, W - 2 * P - 40, 68);
+  ctx.fillStyle = INK; ctx.font = '700 64px system-ui, sans-serif';
+  let y = wrap(ctx, R.question, P + 20, P + 80, W - 2 * P - 40, 74);
   ctx.setLineDash([14, 10]); ctx.strokeStyle = '#d7dde8'; ctx.lineWidth = 3;
   ctx.beginPath(); ctx.moveTo(60, y + 24); ctx.lineTo(W - 60, y + 24); ctx.stroke(); ctx.setLineDash([]);
   y += 70;
   const line = (label, value, color = INK) => {
-    ctx.font = '40px ui-monospace, Menlo, monospace'; ctx.fillStyle = INK; ctx.fillText(label, P + 20, y);
-    ctx.font = '700 40px ui-monospace, Menlo, monospace'; ctx.fillStyle = color;
-    const w = ctx.measureText(value).width; ctx.fillText(value, W - P - 20 - w, y); y += 66;
+    ctx.font = '44px ui-monospace, Menlo, monospace'; ctx.fillStyle = INK; ctx.fillText(label, P + 20, y);
+    ctx.font = '700 44px ui-monospace, Menlo, monospace'; ctx.fillStyle = color;
+    const w = ctx.measureText(value).width; ctx.fillText(value, W - P - 20 - w, y); y += 84;
   };
   line('MY VOTE', WORD[myVotes.bill].toUpperCase(), NAVY);
+  // How the visitor's own House member(s) voted, by last name (a ZIP can span two districts).
+  for (const { m } of houseMembers().filter(({ m }) => m.b).slice(0, 2))
+    line(`REP. ${(m.ln || m.n.split(' ').pop()).toUpperCase()}`.slice(0, 20), m.v === 'Yea' ? 'YES' : m.v === 'Nay' ? 'NO' : 'DID NOT VOTE', NAVY);
   line('HOUSE', houseLine());
   line('SENATE', R.senate_status.toUpperCase(), MUTED);
   const riderVotes = R.riders.filter((r) => myVotes[r.id] === 'yea' || myVotes[r.id] === 'nay').slice(0, 5);
   if (riderVotes.length) {
     ctx.font = '600 26px system-ui, sans-serif'; ctx.fillStyle = MUTED;
-    ctx.fillText('PARTS OF THE BILL: I SUPPORT OR OPPOSE', P + 20, y + 10); y += 56;
+    ctx.fillText('PARTS OF THE BILL: I SUPPORT OR OPPOSE', P + 20, y + 20); y += 76;
     for (const r of riderVotes) {
       ctx.font = '30px system-ui, sans-serif'; ctx.fillStyle = INK;
       let t = r.short_title; while (ctx.measureText(t).width > W - 2 * P - 220) t = t.slice(0, -2);
       ctx.fillText(t === r.short_title ? t : t + '…', P + 20, y);
       ctx.font = '700 30px ui-monospace, Menlo, monospace'; ctx.fillStyle = NAVY;
-      const v = PART_WORD[myVotes[r.id]].toUpperCase(); ctx.fillText(v, W - P - 20 - ctx.measureText(v).width, y); y += 46;
+      const v = PART_WORD[myVotes[r.id]].toUpperCase(); ctx.fillText(v, W - P - 20 - ctx.measureText(v).width, y); y += 56;
     }
   }
   ctx.font = '24px system-ui, sans-serif'; ctx.fillStyle = MUTED;
-  ctx.fillText(`Source: House Clerk roll call 343, ${R.house.date}, 2026 (clerk.house.gov)`, P + 20, W - P - 70);
-  ctx.fillText('Vote on it yourself: ' + location.host, P + 20, W - P - 36);
+  ctx.fillText(`Source: House Clerk roll call 343, ${R.house.date}, 2026 (clerk.house.gov)`, P + 20, H - 250);
+  ctx.fillText('Independent and nonpartisan. Not affiliated with any government entity.', P + 20, H - 214);
+  ctx.fillStyle = NAVY; ctx.fillRect(60, H - 170, W - 120, 100);
+  ctx.font = '700 40px system-ui, sans-serif'; ctx.fillStyle = '#fff';
+  const cta = 'Vote on it yourself: ' + location.host;
+  ctx.fillText(cta, (W - ctx.measureText(cta).width) / 2, H - 142);
   return c;
 }
 $$('.sharebtn').forEach((btn) => btn.addEventListener('click', async () => {
