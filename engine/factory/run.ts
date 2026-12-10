@@ -776,7 +776,7 @@ async function districtFamilies() {
   if (old?.checked_on && Date.now() - Date.parse(old.checked_on) < 6.5 * 864e5) return;
   const getRows = async (url: string) => {
     const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(120_000), redirect: "manual" });
-    if (!res.ok) return null; // 404 when a year is not published yet; a redirect means the key was refused
+    if (!res.ok) { console.warn(`  Census ${url.split("?")[0]}: HTTP ${res.status}${res.headers.get("location") ? ` -> ${res.headers.get("location")}` : ""}`); return null; } // 404: year not out yet; redirect: key refused
     return (await res.json()) as unknown[][];
   };
   const detail = Object.values(DETAIL_VARS) as string[], subject = Object.values(SUBJECT_VARS) as string[];
