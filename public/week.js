@@ -107,7 +107,9 @@ async function showMine(r) {
       votes.set(v.vote_id, prev ? { ...prev, positions: { ...prev.positions, ...v.positions } } : v);
     }
   }
-  mine = { members: [...members.values()], votes: [...votes.values()], split: !r.exact, districts: r.districts, zip: r.zip, note: r.note };
+  // House members first, then senators, so a split ZIP code doesn't list them mixed together.
+  const ordered = [...members.values()].sort((a, b) => (a.chamber === 'senate') - (b.chamber === 'senate'));
+  mine = { members: ordered, votes: [...votes.values()], split: !r.exact, districts: r.districts, zip: r.zip, note: r.note };
   renderMine();
   render();
 }
