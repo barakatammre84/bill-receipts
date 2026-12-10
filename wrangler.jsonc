@@ -36,5 +36,7 @@
   },
   // Lets the Worker read engine/migrations so it can set up its own tables.
   "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
+  // Public Turnstile site key (widget "Our Civics"). The secret is TURNSTILE_SECRET, set as a Worker secret in the dashboard.
+  "vars": { "TURNSTILE_SITE_KEY": "0x4AAAAAAGonIqiMaX0kZ6gp" },
   "observability": { "enabled": true }
 }
