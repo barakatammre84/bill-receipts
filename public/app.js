@@ -371,3 +371,13 @@ $('#restart').addEventListener('click', () => { partIndex = 0; districts = null;
 
 fetch('/api/tally?bill=' + R.id).then((r) => (r.ok ? r.json() : {})).then((t) => { tallies = t; }).catch(() => {});
 track('screen_0');
+
+// ---------- Where visitors came from (tracked links from our own posts) ----------
+{
+  const u = new URLSearchParams(location.search).get('utm_source');
+  if (u && !sessionStorage.getItem('src')) {
+    const s = ['x', 'bluesky', 'reddit', 'creator', 'email'].includes(u) ? u : 'other';
+    sessionStorage.setItem('src', s);
+    track('from_' + s);
+  }
+}

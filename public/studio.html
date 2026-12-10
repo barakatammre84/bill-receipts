@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social studio (private)</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+  .doc{max-width:720px}
+  .kit{display:flex;flex-direction:column;gap:14px}
+  .box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+  .box h2{font-size:17px;margin:0}
+  .box pre{white-space:pre-wrap;font:15px/1.45 system-ui,sans-serif;margin:0;background:var(--bg);padding:10px 12px;border-radius:8px}
+  .box .btn{flex:0 0 auto;align-self:flex-start;min-height:44px;font-size:15px}
+  .warn{background:#fde68a;border-radius:8px;padding:8px 12px;font-size:14px;margin:0}
+  select{font:inherit;font-size:17px;min-height:48px;padding:0 10px;border:2px solid var(--line);border-radius:10px;width:100%}
+  #preview{width:100%;max-width:432px;border:1px solid var(--line);border-radius:8px}
+  .count{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top" style="max-width:720px">
+  <span class="logo">Social <b>studio</b></span>
+  <a class="link" href="/">Open the app</a>
+</header>
+<main class="doc">
+  <p class="fine">Not linked from the app. Everything here is built from the published receipt, so there's nothing secret on this page.</p>
+  <div class="kit">
+    <div class="box">
+      <label for="pick">What are you posting about?</label>
+      <select id="pick"></select>
+      <p class="warn" id="unchecked" hidden>This part is from the committee summary and hasn't been checked against the bill text yet. Check it before you post.</p>
+    </div>
+
+    <div class="box">
+      <h2>1. Image (attach to the main post)</h2>
+      <img id="preview" alt="Receipt image preview">
+      <button type="button" class="btn primary" id="download">Download image</button>
+    </div>
+
+    <div class="box">
+      <h2>2. Main post (no link)</h2>
+      <pre id="post"></pre>
+      <span class="count" id="postcount"></span>
+      <button type="button" class="btn outline" data-copy="post">Copy</button>
+    </div>
+
+    <div class="box">
+      <h2>3. Poll (reply to your main post, 24 hours)</h2>
+      <pre id="poll"></pre>
+      <button type="button" class="btn outline" data-copy="poll">Copy</button>
+    </div>
+
+    <div class="box">
+      <h2>4. Link (reply to your poll)</h2>
+      <pre id="reply"></pre>
+      <button type="button" class="btn outline" data-copy="reply">Copy for X</button>
+      <button type="button" class="btn outline" id="copybsky">Copy for Bluesky</button>
+    </div>
+
+    <div class="box">
+      <h2>How to post (about 60 seconds)</h2>
+      <ol class="bullets">
+        <li>New post on X: paste the main post and attach the image.</li>
+        <li>Reply to it with a poll: paste each option on its own line, set 24 hours.</li>
+        <li>Reply to the poll with the link.</li>
+        <li>For the next 15 minutes, answer early replies with a source link. Don't argue.</li>
+      </ol>
+    </div>
+  </div>
+</main>
+<canvas id="c" width="1080" height="1350" hidden></canvas>
+<script src="studio.js" type="module"></script>
+</body>
+</html>
