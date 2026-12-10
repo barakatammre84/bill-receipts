@@ -1,7 +1,7 @@
 // Social studio: builds a ready-to-post kit (image, post text, poll, tracked link) from the published receipt.
 const $ = (s) => document.querySelector(s);
 const SITE = 'https://ourcivics.us';
-const NAVY = '#0A3161', RED = '#B31942', INK = '#14213d', MUTED = '#4b5563', LINE = '#d7dde8';
+const NAVY = '#3C3B6E', RED = '#B22234', INK = '#132238', MUTED = '#4b5563', LINE = '#d7dde8';
 const R = await (await fetch('/data/receipt.json')).json();
 
 const items = [{ id: 'bill', label: `The whole bill: ${R.title}` },
