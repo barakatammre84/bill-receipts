@@ -196,3 +196,17 @@ describe("free-plan jobs", () => {
     expect(h.counts.member_votes).toBeGreaterThan(400);
   });
 });
+
+import { jobForTime } from "../src/lite/schedule";
+describe("one 5-minute schedule takes turns between the jobs", () => {
+  it("runs each job often enough", () => {
+    const day: Record<string, number> = {};
+    for (let i = 0; i < 288; i++) {
+      const job = jobForTime(new Date(Date.UTC(2026, 11, 10, 0, i * 5)));
+      day[job] = (day[job] ?? 0) + 1;
+    }
+    expect(day).toEqual({ house_votes: 144, senate_votes: 72, floor_schedule: 24, bill_details: 47, legislators: 1 });
+    expect(jobForTime(new Date("2026-12-10T09:55:00Z"))).toBe("legislators");
+    expect(jobForTime(new Date("2026-12-10T10:00:30Z"))).toBe("house_votes");
+  });
+});
