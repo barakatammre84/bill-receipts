@@ -1,0 +1,20 @@
+/* Sign-in page */
+.signin{display:flex;flex-direction:column;gap:20px;padding-top:12px}
+.signcard{align-items:center;text-align:center;padding:28px 22px;gap:14px}
+.signcard .mark{width:64px;height:64px}
+.signcard h1{font-size:26px}
+.signcard .lead{font-size:16px}
+.signcard .btn{width:100%;flex:none;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.providers{width:100%;display:flex;flex-direction:column;gap:12px;margin-top:6px}
+/* Google's official light button: white, #747775 border, #1F1F1F Roboto Medium text, full-color G */
+.sso{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:48px;padding:0 16px;border-radius:24px;text-decoration:none;font-family:Roboto,system-ui,sans-serif;font-weight:500;font-size:16px;letter-spacing:.25px}
+.sso.google{background:#fff;border:1px solid #747775;color:#1F1F1F}
+.sso.google:hover{background:#f8faff}
+/* LinkedIn: LinkedIn blue #0A66C2 with the white "in" logo */
+.sso.linkedin{background:#0A66C2;border:1px solid #0A66C2;color:#fff}
+.sso.linkedin:hover{background:#004182}
+.sso:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.skip{font-size:16px}
+.keep{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;font-size:15px}
+.keep h2{font-size:18px;margin:0 0 8px}
+.keep ul{margin:0 0 10px;padding-left:20px;display:flex;flex-direction:column;gap:6px}

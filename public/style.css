@@ -75,3 +75,4 @@ a.btn{display:flex;align-items:center;justify-content:center;text-decoration:non
 .foot a{color:var(--muted)}
 
 .account-wrap{display:flex;align-items:center;gap:6px}#account{display:flex;align-items:center;gap:6px;font-size:14px}.account-link{font-size:14px;color:var(--navy);display:inline-flex;align-items:center}.account-name{color:var(--muted)}
+.logo img{display:block;height:34px;width:auto}
