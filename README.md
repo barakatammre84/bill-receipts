@@ -50,6 +50,15 @@ Lines marked `"checked": false` come from the House Appropriations Committee sum
 ## Privacy
 Votes are anonymous: a random id kept in the visitor's browser, plus only the first 3 digits of a ZIP code if given. Emails are stored only for the "next receipt" signup.
 
+**Optional "Sign in with LinkedIn"** (`src/auth.js`). Everything works without signing in. When someone does sign in, we keep only what LinkedIn shares for sign-in: their LinkedIn member id, name, email and photo link (tables `users` and `sessions`). Signing in is **not linked to any vote**. Session cookies are random and only a hash of each is stored; LinkedIn's access token is never stored.
+
+## LinkedIn sign-in setup
+- LinkedIn developer app: **OurCivics.us** (Client ID `86b1u8oqshtax7`, in `wrangler.jsonc`), product "Sign In with LinkedIn using OpenID Connect" (scopes `openid profile email`).
+- Registered return addresses: `https://ourcivics.us/auth/linkedin/callback` and `http://localhost:8787/auth/linkedin/callback`. Sign-in only works on those two addresses.
+- The **client secret** must be added once in Cloudflare: Workers & Pages → bill-receipts → Settings → Variables and Secrets → Add → type **Secret**, name `LINKEDIN_CLIENT_SECRET`, value from the LinkedIn app's Auth tab. Until then the sign-in link shows "Sign-in is not set up yet".
+- To test on a computer, put `LINKEDIN_CLIENT_SECRET=...` in a `.dev.vars` file (never committed) and run `npx wrangler dev`.
+- Tests: `npm test` (sign-in flow with LinkedIn replaced by a stand-in).
+
 ## Hosting
 - Cloudflare D1 database "bill-receipts" in Ammre's account. The Worker creates its tables on first use (same as schema.sql).
 - Deploys through Cloudflare's "Connect to Git": every push to `main` runs `npx wrangler deploy`.
