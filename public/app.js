@@ -81,7 +81,17 @@ $('#asof').textContent = `Facts on this page were last checked ${R.as_of_label}.
 
 // ---------- Easy to miss: what the automatic scan of the bill text found (engine/factory) ----------
 fetch(`/data/engine/${R.id}.json`).then((r) => (r.ok ? r.json() : null)).then((E) => {
-  if (!E || !E.findings?.length) return;
+  if (!E) return;
+  // Reasons from the House floor, picked by rule from the Congressional Record (engine/factory/debate.ts).
+  const D = E.debate;
+  if (D && D.yes?.length) {
+    const q = (x) => `<li>"${esc(x.quote)}"<br><small>${esc(x.name)} (${esc(x.party)}-${esc(x.state)}), voted ${x.vote === 'Yea' || x.vote === 'Aye' ? 'Yes' : 'No'}</small> ${chip({ label: 'official_record', src: x.src, where: 'Congressional Record' })}</li>`;
+    const floor = `<h3>On the House floor</h3><p class="fine">${esc(D.note)}</p>
+      <h3>Voted Yes</h3><ul class="bullets">${D.yes.map(q).join('')}</ul><h3>Voted No</h3><ul class="bullets">${D.no.map(q).join('')}</ul>`;
+    $('#why').insertAdjacentHTML('beforeend', floor);
+    $('#why2').insertAdjacentHTML('beforeend', floor);
+  }
+  if (!E.findings?.length) return;
   const textUrl = E.checked_against?.text_url;
   const groups = E.findings_summary.map((g) => {
     const items = E.findings.filter((f) => f.kind === g.kind);

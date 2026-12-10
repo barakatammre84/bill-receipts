@@ -19,6 +19,7 @@ import { billStatusUrl, parseBillStatus, type ParsedBill } from "../src/sources/
 import { floorScheduleUrl, mondayOf, parseFloorSchedule } from "../src/sources/floor";
 import { cleanBillText, extractAmounts, extractPercents, findHidden, splitSections, summarize, vehicleFinding, type Section } from "./textscan";
 import { openTextUrl } from "./run-helpers";
+import { findDebates, houseVotes, pickBothSides } from "./debate";
 import { checkBalance, checkFreshness, checkNumbers, checkSources, checkWording, type CheckResult } from "./checks";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -31,6 +32,8 @@ interface TrackedReceipt {
   receipt: string; // path from the repo root
   bill: { congress: number; type: string; number: number };
   text_url: string; // the official text the receipt was checked against
+  house_roll?: string; // House Clerk roll call XML for the vote
+  debate_dates?: string[]; // days of floor debate (YYYY-MM-DD) to read in the Congressional Record
 }
 
 // ---------- Downloads ----------
@@ -110,6 +113,30 @@ function save(path: string, data: unknown): boolean {
   return true;
 }
 
+// ---------- Floor debate (Congressional Record) ----------
+
+async function floorDebate(t: TrackedReceipt) {
+  if (!t.house_roll || !t.debate_dates?.length) return null;
+  const roll = await get(t.house_roll);
+  if (!roll) return null;
+  const votes = houseVotes(await roll.text());
+  const pages: { granule: ReturnType<typeof findDebates>[number]; html: string }[] = [];
+  const found: string[] = [];
+  for (const day of t.debate_dates) {
+    const mods = await get(`https://www.govinfo.gov/metadata/pkg/CREC-${day}/mods.xml`);
+    const xml = mods ? await mods.text() : "";
+    // GovInfo sends a missing day to an error page, so check that this really is the Record's index.
+    if (!/<mods[\s>]/.test(xml)) continue; // the Record is usually posted a day or two after the debate
+    found.push(day);
+    for (const g of findDebates(xml, t.bill.type, t.bill.number)) {
+      const html = await get(g.htm);
+      if (html) pages.push({ granule: g, html: await html.text() });
+    }
+  }
+  if (!found.length) return { record_posted: false, note: "The Congressional Record for the debate has not been posted yet.", yes: [], no: [], pages: [] };
+  return { record_posted: true, ...pickBothSides(pages, votes), pages: pages.map((p) => ({ title: p.granule.title, src: p.granule.htm, speakers: p.granule.speakers.length })) };
+}
+
 // ---------- Receipts ----------
 
 async function runReceipt(t: TrackedReceipt): Promise<void> {
@@ -133,6 +160,7 @@ async function runReceipt(t: TrackedReceipt): Promise<void> {
     ]),
     ...(bill ? checkFreshness(R.as_of, bill.latestActionDate, bill.latestActionText, bill.textVersions) : []),
   ];
+  const debate = await floorDebate(t);
   const failed = checks.filter((c) => !c.ok);
   const changed = save(join(OUT, `${t.id}.json`), {
     receipt: t.id,
@@ -144,6 +172,7 @@ async function runReceipt(t: TrackedReceipt): Promise<void> {
     findings,
     checks: { passed: checks.length - failed.length, failed: failed.length, results: checks },
     stale: checks.some((c) => c.check === "freshness" && !c.ok),
+    debate,
   });
   console.log(`  ${sections.length} sections, ${findings.length} findings, ${failed.length} of ${checks.length} checks need a look${changed ? "" : " (no change)"}`);
 }

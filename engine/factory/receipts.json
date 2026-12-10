@@ -2,7 +2,15 @@
   {
     "id": "hr1520-cr-dec2026",
     "receipt": "public/data/receipt.json",
-    "bill": { "congress": 119, "type": "hr", "number": 1520 },
-    "text_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf"
+    "bill": {
+      "congress": 119,
+      "type": "hr",
+      "number": 1520
+    },
+    "text_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf",
+    "house_roll": "https://clerk.house.gov/evs/2026/roll343.xml",
+    "debate_dates": [
+      "2026-12-09"
+    ]
   }
 ]
