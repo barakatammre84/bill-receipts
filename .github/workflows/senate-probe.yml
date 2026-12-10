@@ -1,0 +1,20 @@
+# Temporary test: can GitHub's servers download senate.gov's vote list? (Removed before merge.)
+name: senate-probe
+on:
+  push:
+    branches: [claude/project-thread-z6oqq1]
+    paths: [.github/workflows/senate-probe.yml]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch the Senate vote list 3 times with an honest User-Agent
+        run: |
+          for n in 1 2 3; do
+            curl -s -o /tmp/menu.xml -w "try $n: HTTP %{http_code}, %{size_download} bytes\n" \
+              -A "BillReceipts/0.1 (nonpartisan civic data engine; github.com/barakatammre84/bill-receipts)" \
+              https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.xml
+            head -c 200 /tmp/menu.xml; echo; sleep 5
+          done
+          curl -s -o /dev/null -w "vote 300: HTTP %{http_code}\n" -A "BillReceipts/0.1 (nonpartisan civic data engine; github.com/barakatammre84/bill-receipts)" \
+            https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.xml
