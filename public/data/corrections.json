@@ -4,6 +4,46 @@
     {
       "date": "2026-12-10",
       "page": "December stopgap receipt",
+      "kind": "Source",
+      "was": "Two \"Why some voted Yes\" reasons (Rep. Hakeem Jeffries and Rep. Glenn Thompson) came from a newspaper's account.",
+      "now": "Replaced with two members' own statements on their House websites: Rep. Betty McCollum (D-MN) and Rep. Mark Alford (R-MO). Both voted Yes on roll call 343.",
+      "src": "https://clerk.house.gov/evs/2026/roll343.xml"
+    },
+    {
+      "date": "2026-12-10",
+      "page": "December stopgap receipt",
+      "kind": "Missing amounts",
+      "was": "\"Everything else in this bill\" said the extra money in Division A had no amounts listed, and named only some of the programs.",
+      "now": "Lists the amounts written in the bill text, including $22.0 billion more for Navy shipbuilding, $2 billion for Defense Department cybersecurity and AI, $805 million for State Department diplomatic programs, $325 million for the Tijuana-area wastewater plant and a higher wildfire-fighting cap.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "page": "December stopgap receipt",
+      "kind": "Wording",
+      "was": "Veterans' gun background checks: \"unless a judge agrees\".",
+      "now": "\"Unless a judge or magistrate finds the person is a danger to themselves or others\", for the 2027 budget year only, as written in Division C, Sec. 412.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "page": "December stopgap receipt",
+      "kind": "Wording",
+      "was": "Organ transplants: hospitals can't refuse a transplant \"just because\" of a disability.",
+      "now": "Adds the exception in the bill: doctors may still weigh a disability after an individual medical assessment (Division G, Sec. 104(b)).",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "page": "December stopgap receipt",
+      "kind": "Source label",
+      "was": "Four bill parts (veterans and military bases, veterans' gun background checks, health programs, organ transplants) were based on the committee's summary.",
+      "now": "All four were checked against the bill text. The health card now lists the dollar amounts in the bill ($1.13 billion for community health centers). The $173.2 billion and $123.4 billion veterans totals are still credited to the committee summary, because the bill does not state them as one number. The $8.3 billion total for Congress's budget was removed because we could not link to its source.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "page": "December stopgap receipt",
       "kind": "Wording",
       "was": "The question read \"Should the government stay open until March 19?\" with the button \"Yes, keep it open\". That made No sound like a vote for a shutdown.",
       "now": "\"Would you have voted for this stopgap spending bill?\" with plain Yes and No buttons, plus the reasons members on each side gave, quoted with links.",

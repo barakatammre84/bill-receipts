@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fact engine report</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+  .doc{max-width:760px}
+  .box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+  .box h2{font-size:18px;margin:0 0 6px}
+  .ok{color:#166534}.bad{color:#B22234;font-weight:600}
+  .stale{background:#fde68a;border-radius:8px;padding:8px 12px;font-size:15px}
+  table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<header class="top" style="max-width:760px">
+  <span class="logo">Fact <b>engine</b></span>
+  <a class="link" href="/">Open the app</a>
+</header>
+<main class="doc">
+  <p class="fine">Built automatically from official government records by the daily fact engine. It checks each published receipt against the bill text and lists what is easy to miss in this week's House bills. Nothing here is written by hand.</p>
+  <div id="receipts"></div>
+  <h2>Bills on the House floor this week</h2>
+  <div id="week"><p class="fine">Not run yet.</p></div>
+</main>
+<script src="engine.js" type="module"></script>
+</body>
+</html>
