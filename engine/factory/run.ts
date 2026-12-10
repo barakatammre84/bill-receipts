@@ -5,6 +5,7 @@
 //   1. downloads the official bill status (GovInfo) and the official bill text,
 //   2. finds the details that are easy to miss (textscan.ts),
 //   3. checks the receipt's numbers, sources, balance and wording, and whether it is out of date (checks.ts),
+//      and checks the plain-language explainers (glossary.ts),
 //   4. saves small JSON files under public/data/engine/ that the website reads.
 //
 // Usage (from engine/):  npx tsx factory/run.ts            all receipts + this week's floor
@@ -22,6 +23,7 @@ import { openTextUrl } from "./run-helpers";
 import { findDebates, houseVotes, pickBothSides } from "./debate";
 import { compareVersions, districtSpendingRequest, mergeDistrictSpending, parseSapIndex, reportCitations, reportUrl, reportViews, SAP_INDEX, sapPosition, type Sap, AWARD_GROUPS } from "./sources";
 import { checkBalance, checkFreshness, checkNumbers, checkSources, checkWording, type CheckResult } from "./checks";
+import { checkGlossary, type Glossary } from "./glossary";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, "../..");
@@ -300,4 +302,11 @@ async function runFloor(): Promise<void> {
 const only = process.argv[2];
 const tracked: TrackedReceipt[] = JSON.parse(readFileSync(join(HERE, "receipts.json"), "utf8"));
 for (const t of tracked) await runReceipt(t);
+{ // The plain-language explainers (public/data/glossary.json): same rules every run.
+  const g: Glossary = JSON.parse(readFileSync(join(ROOT, "public/data/glossary.json"), "utf8"));
+  const results = checkGlossary(g);
+  const failed = results.filter((c) => !c.ok);
+  save(join(OUT, "glossary-checks.json"), { terms: g.terms.length, checks: { passed: results.length - failed.length, failed: failed.length, results: failed } });
+  console.log(`Explainers: ${failed.length} of ${results.length} checks need a look`);
+}
 if (only !== "receipts") { await runFloor(); await districtSpending(); }

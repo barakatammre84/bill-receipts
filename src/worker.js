@@ -136,7 +136,9 @@ export default {
       const b = await body(req);
       // from_x, from_bluesky, ...: a visitor arrived from one of our own posts (tracked link).
       const fromPost = typeof b?.name === 'string' && /^from_(x|bluesky|reddit|creator|email|other)$/.test(b.name);
-      if (!b || !(EVENTS.has(b.name) || fromPost)) return json({ error: 'bad request' }, 400);
+      // explain_<term>: someone opened a plain-language explainer (public/explain.js). Counts only.
+      const explain = typeof b?.name === 'string' && /^explain_[a-z0-9-]{1,40}$/.test(b.name);
+      if (!b || !(EVENTS.has(b.name) || fromPost || explain)) return json({ error: 'bad request' }, 400);
       await env.DB.prepare('INSERT INTO events (name, bill, sid) VALUES (?, ?, ?)')
         .bind(b.name, BILLS.has(b.bill) ? b.bill : null, validSid(b.sid) ? b.sid : null).run();
       return json({ ok: true });
