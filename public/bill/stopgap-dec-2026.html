@@ -25,7 +25,6 @@
 <link rel="stylesheet" href="/home.css">
 </head>
 <body>
-<div class="banner">Private test version. Not public yet.</div>
 <header class="top">
   <a class="logo" href="/" style="text-decoration:none"><img src="/brand/horizontal-color.svg" alt="Our Civics" height="34"></a>
   <span class="account-wrap"><button type="button" id="back" class="link" hidden>Back</button><span id="account"></span></span>
@@ -57,6 +56,7 @@
   <section class="screen" data-screen="1" hidden>
     <h1 id="compare"></h1>
     <div class="receipt" id="minireceipt"></div>
+    <div id="cheer1"></div>
     <form id="zipform" class="card">
       <label for="zip">Did your representative agree with you?</label>
       <div class="row">
@@ -71,10 +71,12 @@
 
   <!-- Screen 2: your lawmakers + share -->
   <section class="screen" data-screen="2" hidden>
-    <h1 id="repheadline"></h1>
+    <h1 id="repheadline" class="verdict"></h1>
+    <div id="cheer2"></div>
+    <button type="button" class="btn primary sharebtn">Share my receipt</button>
+    <button type="button" class="btn outline gosend">Send my vote to my lawmakers</button>
     <div id="zipresult"></div>
-    <button type="button" class="btn primary gosend">Send my vote to my lawmakers</button>
-    <button type="button" class="btn outline sharebtn">Share my receipt</button>
+    <a class="next" href="/record" style="text-decoration:none"><b>My record</b><span>Every vote you cast, and how often your lawmakers vote your way</span></a>
     <button type="button" class="next" id="goparts">
       <b id="partsheadline">More parts of this bill</b>
       <span>Support or oppose each one. Takes about a minute.</span>
@@ -108,6 +110,7 @@
     <div class="receipt" id="finalreceipt"></div>
     <button type="button" class="btn primary gosend">Send my vote to my lawmakers</button>
     <button type="button" class="btn outline sharebtn">Share my receipt</button>
+    <a class="btn outline yd-link" href="/record">See my record</a>
     <a class="btn outline yd-link" href="/your-dollar.html">Where did my federal taxes go?</a>
     <form id="signup" class="card">
       <label for="email">Get the next receipt before Congress votes</label>
@@ -181,8 +184,6 @@
     </div>
   </section>
 
-  <canvas id="sharecanvas" width="1080" height="1350" hidden></canvas>
-  <img id="shareimg" alt="Your bill receipt image" hidden>
   <section class="money-strip" id="moneystrip" data-money-strip hidden aria-label="Follow the money"></section>
 </main>
 <div class="bill-more"><a class="next" href="/#week" style="text-decoration:none">

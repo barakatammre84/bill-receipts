@@ -4,6 +4,9 @@ import { renderMoneyStrip } from '/money-strip.js';
 import { moneyRecordsHtml } from '/money-record.js';
 import { getLobbying, lobbyingHtml } from './influence.js';
 import { districtFamilyHtml, getDistrictFamily } from './district-family.js';
+import { saveToRecord, getRecord } from '/record-store.js';
+import { openShareSheet } from '/share-sheet.js';
+import { cheer, cheerHtml } from '/plain.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -14,6 +17,10 @@ const MIN_TALLY = 100; // don't show visitor totals until there are enough votes
 
 const sid = localStorage.getItem('sid') || (() => { const s = crypto.randomUUID(); localStorage.setItem('sid', s); return s; })();
 const R = await (await fetch('/data/receipt.json')).json();
+// The official roll call id ("house-2026-343"), the same id /api/lawmakers uses, so "My record" can match lawmakers.
+const RECORD_ID = (() => { const m = String(R.house_vote_src || '').match(/evs\/(\d{4})\/roll0*(\d+)/); return m ? `house-${m[1]}-${m[2]}` : R.id; })();
+const recordEntry = (choice) => ({ id: RECORD_ID, title: R.title, label: (R.official_name.match(/H\.R\. \d+/) || [''])[0], chamber: 'house',
+  date: R.house.date, result: `${R.house.result} ${R.house.yes}-${R.house.no}`, choice, url: location.pathname });
 const myVotes = JSON.parse(localStorage.getItem('votes:' + R.id) || '{}');
 let zip = localStorage.getItem('zip') || '';
 let tallies = {};
@@ -167,11 +174,13 @@ function renderPriceTag(E) {
       <p class="fine">About ${esc(T.per_year)} a year. ${esc(T.per_person_note)}</p>
       <span class="facts">${chip(T.source)} ${chip({ label: 'official_record', src: T.population.src, where: T.population.label })}</span>`;
   } else if (L) {
-    html += `<p><b>${esc(L.headline)}</b></p>`;
+    const est = (L.estimates || [])[0];
+    html += `<p><b>${esc(L.headline)}</b>${est ? ` <a href="${esc(est.url)}" target="_blank" rel="noopener">Read CBO's estimate</a>` : ''}</p>`;
+    html += '<details class="more"><summary>Why there isn\'t one number here yet</summary>';
     if (L.weekly_summary) html += `<p class="fine">${chip({ label: 'cbo', src: L.weekly_summary.url, where: L.weekly_summary.title })}</p>`;
     for (const x of L.estimates || []) html += `<p class="fine">${chip({ label: 'cbo', src: x.url, where: `${x.date}: ${x.description}` })}</p>`;
     if (E.price_tag_note) html += `<p class="fine">${esc(E.price_tag_note)}</p>`;
-    html += `<p class="fine">The Congressional Budget Office (CBO) estimates what most bills cost before Congress votes, but not always. Checked automatically against <a href="${esc(L.list_url)}" target="_blank" rel="noopener">CBO's list of cost estimates</a>${L.checked_on ? ` on ${fmtDate(L.checked_on)}` : ''}.</p>`;
+    html += `<p class="fine">The Congressional Budget Office (CBO) estimates what most bills cost before Congress votes, but not always. Checked automatically against <a href="${esc(L.list_url)}" target="_blank" rel="noopener">CBO's list of cost estimates</a>${L.checked_on ? ` on ${fmtDate(L.checked_on)}` : ''}.</p></details>`;
   } else return;
   box.innerHTML = html;
   box.hidden = false;
@@ -219,6 +228,7 @@ async function sendVote(item, choice) {
 function saveVote(item, choice) {
   if (choice) myVotes[item] = choice; else delete myVotes[item];
   localStorage.setItem('votes:' + R.id, JSON.stringify(myVotes));
+  if (item === 'bill' && choice) saveToRecord(recordEntry(choice));
   if (!choice) return;
   sendVote(item, choice)
     .then((t) => { if (t) { tallies = t; render(); } })
@@ -265,12 +275,18 @@ function houseMembers() {
 function repHeadline() {
   if (!districts) return 'Share your receipt';
   const reps = houseMembers();
-  if (reps.length > 1) return `Your ZIP code has ${reps.length} House members. Here's how each voted.`;
+  if (reps.length > 1) {
+    const mine = myVotes.bill;
+    const parts = reps.filter(({ m }) => m.v === 'Yea' || m.v === 'Nay').map(({ m }) => `Rep. ${m.ln || m.n.split(' ').pop()} voted ${m.v === 'Yea' ? 'Yes' : 'No'}`);
+    const you = mine === 'unsure' ? "You're still deciding." : `You said ${WORD[mine]}.`;
+    return parts.length ? `${parts.join(', ')}. ${you} Which one is yours?` : `Your ZIP code has ${reps.length} House members.`;
+  }
   if (!members.house[reps[0].d]) return 'That House seat was empty at the time of the vote.';
   const rv = reps[0].m.v, mine = myVotes.bill;
-  if (rv !== 'Yea' && rv !== 'Nay') return 'Your representative did not vote on this bill.';
-  if (mine === 'unsure') return `Your representative voted ${WORD[rv === 'Yea' ? 'yea' : 'nay']}.`;
-  return (rv === 'Yea') === (mine === 'yea') ? 'Your representative agreed with you.' : 'Your representative voted the other way.';
+  const who = `Rep. ${reps[0].m.ln || reps[0].m.n.split(' ').pop()}`;
+  if (rv !== 'Yea' && rv !== 'Nay') return `${who} did not vote on this bill.`;
+  if (mine === 'unsure') return `${who} voted ${WORD[rv === 'Yea' ? 'yea' : 'nay']}. You're still deciding.`;
+  return (rv === 'Yea') === (mine === 'yea') ? `You and ${who} agreed.` : `You and ${who} disagreed.`;
 }
 // Federal money spent in each district last budget year (USAspending.gov, written by the fact engine).
 let spending = null, spendDetail = null;
@@ -308,7 +324,8 @@ function renderZip() {
   const sen = states.flatMap((s) => (members.senate[s] || []).map((m) => memberRow(m, `Senate, ${s}`))).join('');
   const split = districts.length > 1 ? splitPrompt(districts.length) : '';
   const note = foundNote ? `<p class="hint">${esc(foundNote)}</p>` : '';
-  out.innerHTML = `${note}<div class="card">${house}${sen}</div>${split}${spendingNote()}<div id="whohere"></div><div id="moneyrecord"></div><p class="fine">House votes from <a href="${esc(R.house_vote_src)}" target="_blank" rel="noopener">House Clerk roll call 343</a>.</p>`;
+  out.innerHTML = `${note}<div class="card">${house}${sen}</div>${split}<p class="fine">House votes from <a href="${esc(R.house_vote_src)}" target="_blank" rel="noopener">House Clerk roll call 343</a>.</p>
+    <details class="more" id="districtmore"><summary>More about your district: federal money, who lives here, your lawmakers' money</summary>${spendingNote()}<div id="whohere"></div><div id="moneyrecord"></div></details>`;
   // Each lawmaker's money record (money-record.js). The receipt's own member list has no IDs, so look them up.
   const asked = districts;
   Promise.all(districts.map((d) => { const [st, n] = d.split('-'); return fetch(`/api/lawmakers?state=${st}&district=${n}`).then((r) => (r.ok ? r.json() : { members: [] })); }))
@@ -455,13 +472,17 @@ $$('.gosend').forEach((b) => b.addEventListener('click', () => show(5)));
 function render() {
   if (screen === 1) {
     $('#compare').textContent = compareHeadline();
+    $('#cheer1').innerHTML = cheerHtml(cheer(0), esc);
     $('#minireceipt').innerHTML = `
       <div class="line"><span>YOU</span><b>${WORD[myVotes.bill].toUpperCase()}</b></div>
       <div class="line"><span>HOUSE</span><b>${houseLine()}</b></div>
       <div class="line muted"><span>SENATE</span><b>${esc(R.senate_status.toUpperCase())}</b></div>${tallyLine()}`;
     if (zip && !$('#zip').value) $('#zip').value = zip;
   }
-  if (screen === 2) { $('#repheadline').textContent = repHeadline(); renderZip(); }
+  if (screen === 2) {
+    $('#repheadline').textContent = repHeadline(); renderZip();
+    $('#cheer2').innerHTML = cheerHtml(cheer(), esc);
+  }
   if (screen === 3) {
     const r = R.riders[partIndex];
     $('#partcount').textContent = `Also in this bill · ${partIndex + 1} of ${R.riders.length}`;
@@ -487,72 +508,48 @@ function render() {
   }
 }
 
-// ---------- Share image ----------
-function wrap(ctx, text, x, y, maxW, lh) {
-  const words = text.split(' '); let line = '';
-  for (const w of words) {
-    const t = line ? line + ' ' + w : w;
-    if (ctx.measureText(t).width > maxW && line) { ctx.fillText(line, x, y); y += lh; line = w; } else line = t;
-  }
-  ctx.fillText(line, x, y); return y + lh;
+// ---------- Share (share-sheet.js): result first, the person's own take and words, facts kept sourced ----------
+function partyAgreement() {
+  if (!members?.house) return '';
+  const c = { D: { y: 0, n: 0 }, R: { y: 0, n: 0 } };
+  for (const m of Object.values(members.house)) { const k = c[m.p]; if (!k) continue; if (m.v === 'Yea') k.y++; else if (m.v === 'Nay') k.n++; }
+  const side = (k) => (k.y > k.n ? 'Yes' : 'No');
+  if (!(c.D.y + c.D.n) || !(c.R.y + c.R.n) || side(c.D) !== side(c.R)) return '';
+  const s = side(c.D), pick = (k) => (s === 'Yes' ? k.y : k.n);
+  return `Most House Democrats (${pick(c.D)} of ${c.D.y + c.D.n}) and most House Republicans (${pick(c.R)} of ${c.R.y + c.R.n}) voted ${s}.`;
 }
-function drawShare() {
-  const c = $('#sharecanvas'), ctx = c.getContext('2d'), W = 1080, H = 1350, P = 80;
-  const NAVY = '#3C3B6E', RED = '#B22234', INK = '#132238', MUTED = '#4b5563';
-  ctx.fillStyle = '#f4f6fa'; ctx.fillRect(0, 0, W, H);
-  ctx.fillStyle = RED; ctx.fillRect(0, 0, W, 16);
-  ctx.fillStyle = '#ffffff'; ctx.fillRect(60, 60, W - 120, H - 120);
-  ctx.textBaseline = 'top';
-  ctx.font = '600 30px system-ui, sans-serif'; ctx.fillStyle = RED;
-  ctx.fillText('OUR CIVICS · BILL RECEIPT', P + 20, P + 20);
-  ctx.fillStyle = INK; ctx.font = '700 64px system-ui, sans-serif';
-  let y = wrap(ctx, R.question, P + 20, P + 80, W - 2 * P - 40, 74);
-  ctx.setLineDash([14, 10]); ctx.strokeStyle = '#d7dde8'; ctx.lineWidth = 3;
-  ctx.beginPath(); ctx.moveTo(60, y + 24); ctx.lineTo(W - 60, y + 24); ctx.stroke(); ctx.setLineDash([]);
-  y += 70;
-  const line = (label, value, color = INK) => {
-    ctx.font = '44px ui-monospace, Menlo, monospace'; ctx.fillStyle = INK; ctx.fillText(label, P + 20, y);
-    ctx.font = '700 44px ui-monospace, Menlo, monospace'; ctx.fillStyle = color;
-    const w = ctx.measureText(value).width; ctx.fillText(value, W - P - 20 - w, y); y += 84;
-  };
-  line('MY VOTE', WORD[myVotes.bill].toUpperCase(), NAVY);
-  // How the visitor's own House member(s) voted, by last name (a ZIP can span two districts).
-  for (const { m } of houseMembers().filter(({ m }) => m.b).slice(0, 2))
-    line(`REP. ${(m.ln || m.n.split(' ').pop()).toUpperCase()}`.slice(0, 20), m.v === 'Yea' ? 'YES' : m.v === 'Nay' ? 'NO' : 'DID NOT VOTE', NAVY);
-  line('HOUSE', houseLine());
-  line('SENATE', R.senate_status.toUpperCase(), MUTED);
-  const riderVotes = R.riders.filter((r) => myVotes[r.id] === 'yea' || myVotes[r.id] === 'nay').slice(0, 5);
-  if (riderVotes.length) {
-    ctx.font = '600 26px system-ui, sans-serif'; ctx.fillStyle = MUTED;
-    ctx.fillText('PARTS OF THE BILL: I SUPPORT OR OPPOSE', P + 20, y + 20); y += 76;
-    for (const r of riderVotes) {
-      ctx.font = '30px system-ui, sans-serif'; ctx.fillStyle = INK;
-      let t = r.short_title; while (ctx.measureText(t).width > W - 2 * P - 220) t = t.slice(0, -2);
-      ctx.fillText(t === r.short_title ? t : t + '…', P + 20, y);
-      ctx.font = '700 30px ui-monospace, Menlo, monospace'; ctx.fillStyle = NAVY;
-      const v = PART_WORD[myVotes[r.id]].toUpperCase(); ctx.fillText(v, W - P - 20 - ctx.measureText(v).width, y); y += 56;
-    }
-  }
-  ctx.font = '24px system-ui, sans-serif'; ctx.fillStyle = MUTED;
-  ctx.fillText(`Source: House Clerk roll call 343, ${R.house.date}, 2026 (clerk.house.gov)`, P + 20, H - 250);
-  ctx.fillText('Independent and nonpartisan. Not affiliated with any government entity.', P + 20, H - 214);
-  ctx.fillStyle = NAVY; ctx.fillRect(60, H - 170, W - 120, 100);
-  ctx.font = '700 40px system-ui, sans-serif'; ctx.fillStyle = '#fff';
-  const cta = 'Vote on it yourself: ' + location.host;
-  ctx.fillText(cta, (W - ctx.measureText(cta).width) / 2, H - 142);
-  return c;
+function shareSpec() {
+  const mine = myVotes.bill || 'unsure';
+  const title = R.title.replace(/^The /, 'the ');
+  const reps = districts ? houseMembers().filter(({ m }) => m.b) : [];
+  const one = reps.length === 1 && (reps[0].m.v === 'Yea' || reps[0].m.v === 'Nay') ? reps[0].m : null;
+  const who = one ? `Rep. ${one.ln || one.n.split(' ').pop()}` : '';
+  let headline;
+  if (one && mine !== 'unsure') headline = `My rep and I ${(one.v === 'Yea') === (mine === 'yea') ? 'agreed' : 'disagreed'} on ${title}`;
+  else if (mine === 'unsure') headline = `I'm still deciding on ${title}`;
+  else headline = `I'd vote ${WORD[mine]} on ${title}`;
+  const rows = [['My vote', WORD[mine]]];
+  for (const { m } of reps.slice(0, 2)) rows.push([`Rep. ${m.ln || m.n.split(' ').pop()}`, m.v === 'Yea' ? 'Yes' : m.v === 'Nay' ? 'No' : 'Did not vote']);
+  rows.push(['House', houseLine()], ['Senate', R.senate_status, true]);
+  const answered = R.riders.filter((r) => myVotes[r.id] === 'yea' || myVotes[r.id] === 'nay');
+  if (answered.length) rows.push(['Parts I support', `${answered.filter((r) => myVotes[r.id] === 'yea').length} of ${answered.length}`]);
+  const caption = one && mine !== 'unsure'
+    ? `I'd vote ${WORD[mine]} on ${title}. ${who} voted ${one.v === 'Yea' ? 'Yes' : 'No'}. The receipt, with official sources:`
+    : `${headline}. The receipt, with official sources:`;
+  return { headline, rows, caption };
 }
 $$('.sharebtn').forEach((btn) => btn.addEventListener('click', async () => {
-  const c = drawShare();
-  const blob = await new Promise((r) => c.toBlob(r, 'image/png'));
-  const file = new File([blob], 'bill-receipt.png', { type: 'image/png' });
-  track('share');
-  if (navigator.canShare?.({ files: [file] })) {
-    try { await navigator.share({ files: [file], title: 'My bill receipt', url: location.href }); return; } catch { /* cancelled */ }
-  }
-  const img = $('#shareimg'); img.src = URL.createObjectURL(blob); img.hidden = false;
-  btn.after(img);
-  const a = document.createElement('a'); a.href = img.src; a.download = 'bill-receipt.png'; a.click();
+  await ensureMembers().catch(() => {});
+  const spec = shareSpec();
+  const agree = partyAgreement();
+  openShareSheet({
+    card: () => ({ kicker: 'BILL RECEIPT', headline: spec.headline, rows: spec.rows, agree, source: `House Clerk roll call 343, ${R.house.date}, 2026 (clerk.house.gov)` }),
+    caption: spec.caption,
+    url: `${location.origin}${location.pathname}?utm_source=share&utm_medium=receipt`,
+    onSend: () => show(5),
+    event: 'share',
+    track,
+  });
 }));
 
 // ---------- Signup and pre-order ----------
@@ -569,6 +566,8 @@ $('#restart').addEventListener('click', () => { partIndex = 0; districts = null;
 
 fetch('/api/tally?bill=' + R.id).then((r) => (r.ok ? r.json() : {})).then((t) => { tallies = t; }).catch(() => {});
 track('screen_0');
+// Votes cast before "My record" existed join the record too.
+if (myVotes.bill && !getRecord().some((x) => x.id === RECORD_ID)) saveToRecord(recordEntry(myVotes.bill));
 
 // ---------- Where visitors came from (tracked links from our own posts) ----------
 {

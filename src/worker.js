@@ -6,9 +6,13 @@ import { handleAuth } from './auth.js';
 
 const ITEMS = new Set(['bill', 'milcon-va', 'leg-branch', 'va-nics', 'health', 'organ']);
 const BILLS = new Set(['hr1520-cr-dec2026']);
+// Any bill with an official roll call can also be voted on from the weekly list, by its roll call id
+// ("house-2026-343", "senate-119-2-310"). Only the whole-bill item applies to these.
+const ROLLCALL = /^(house-\d{4}-\d{1,4}|senate-\d{2,3}-\d-\d{1,4})$/;
+const knownBill = (bill, item) => BILLS.has(bill) || (typeof bill === 'string' && ROLLCALL.test(bill) && item === 'bill');
 const CHOICES = new Set(['yea', 'nay', 'unsure']);
 // screen_0..screen_4 count how many visitors reach each step, to see where people drop off.
-const EVENTS = new Set(['share', 'preorder_click', 'zip_lookup', 'screen_0', 'screen_1', 'screen_2', 'screen_3', 'screen_4', 'screen_5', 'send_copy_open', 'send_call', 'send_x', 'screen_home']);
+const EVENTS = new Set(['week_vote', 'record_view', 'share', 'preorder_click', 'zip_lookup', 'screen_0', 'screen_1', 'screen_2', 'screen_3', 'screen_4', 'screen_5', 'send_copy_open', 'send_call', 'send_x', 'screen_home']);
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
@@ -88,14 +92,14 @@ export default {
 
     if (p === '/api/tally' && req.method === 'GET') {
       const bill = url.searchParams.get('bill');
-      if (!BILLS.has(bill)) return json({ error: 'unknown bill' }, 400);
+      if (!knownBill(bill, 'bill')) return json({ error: 'unknown bill' }, 400);
       return json(await tally(env, bill));
     }
 
     if (p === '/api/vote' && req.method === 'POST') {
       if (await tooFast(env, req, 'vote')) return slowDown();
       const b = await body(req);
-      if (!b || !BILLS.has(b.bill) || !ITEMS.has(b.item) || !CHOICES.has(b.choice) || !validSid(b.sid))
+      if (!b || !knownBill(b.bill, b.item) || !ITEMS.has(b.item) || !CHOICES.has(b.choice) || !validSid(b.sid))
         return json({ error: 'bad request' }, 400);
       if (!(await humanChecked(env, req, b.sid, b.ts))) return json({ error: 'bot check needed' }, 403);
       const zip3 = typeof b.zip === 'string' && /^\d{5}$/.test(b.zip) ? b.zip.slice(0, 3) : null;
@@ -140,9 +144,11 @@ export default {
       const fromPost = typeof b?.name === 'string' && /^from_(x|bluesky|reddit|creator|email|other)$/.test(b.name);
       // explain_<term>: someone opened a plain-language explainer (public/explain.js). Counts only.
       const explain = typeof b?.name === 'string' && /^explain_[a-z0-9-]{1,40}$/.test(b.name);
-      if (!b || !(EVENTS.has(b.name) || fromPost || explain)) return json({ error: 'bad request' }, 400);
+      // share_<take> / share_week_<take> / share_match_<take>: a share, with the reaction the person picked (if any).
+      const share = typeof b?.name === 'string' && /^share(_week|_match)?(_(agree|proud|hopeful|undecided|frustrated|outraged))?$/.test(b.name);
+      if (!b || !(EVENTS.has(b.name) || fromPost || explain || share)) return json({ error: 'bad request' }, 400);
       await env.DB.prepare('INSERT INTO events (name, bill, sid) VALUES (?, ?, ?)')
-        .bind(b.name, BILLS.has(b.bill) ? b.bill : null, validSid(b.sid) ? b.sid : null).run();
+        .bind(b.name, knownBill(b.bill, 'bill') ? b.bill : null, validSid(b.sid) ? b.sid : null).run();
       return json({ ok: true });
     }
 

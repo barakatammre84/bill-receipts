@@ -26,7 +26,6 @@
 <link rel="stylesheet" href="/home.css">
 </head>
 <body class="home">
-<div class="banner">Private test version. Not public yet.</div>
 <header class="top">
   <a class="logo" href="/" style="text-decoration:none"><img src="/brand/horizontal-color.svg" alt="Our Civics" height="34"></a>
   <span class="account-wrap"><a class="link account-link" href="/trust.html">About</a><span id="account"></span></span>
@@ -41,7 +40,7 @@
       <label for="zip">Who represents you?</label>
       <div class="row">
         <input id="zip" autocomplete="street-address" placeholder="ZIP code or street address" required>
-        <button type="submit" class="btn primary small">Show me</button>
+        <button type="submit" class="btn primary small">See their votes</button>
       </div>
       <p class="err" id="ziperr" hidden></p>
       <p class="fine" id="ziphint">Don't know your district? Type your street address. It goes to the U.S. Census Bureau's free lookup to find your district, and we don't save it. No sign-up.</p>
@@ -51,6 +50,7 @@
 
 <main class="stack-l">
   <div id="mine" hidden></div>
+  <a class="next" id="recordlink" href="/record" hidden style="text-decoration:none"><b id="recordcount">My record</b><span>How often your lawmakers vote your way</span></a>
 
   <section class="stack">
     <p class="kicker">Our first bill receipt</p>
@@ -69,7 +69,7 @@
       <p class="kicker" id="weeklabel">This week in Congress</p>
       <h2>This week in Congress</h2>
     </div>
-    <p class="hint">Filled in automatically from the House floor schedule, the House Clerk, the Senate and Congress.gov. Bills on the schedule may not come up, and bills can be added during the week.</p>
+    <p class="hint">Tap Yes or No on any bill that got a recorded vote, then see if your lawmakers agreed. Filled in automatically from official House, Senate and Congress.gov records.</p>
     <div id="status" class="card" hidden></div>
     <div id="bills" class="stack"></div>
     <details class="more" id="othersbox" hidden>
@@ -101,9 +101,9 @@
   </section>
 
   <section class="card soon">
-    <p class="kicker muted">Coming in 2027</p>
-    <h2>Your track record</h2>
-    <p>Follow each bill from the vote, to becoming law, to the money that actually reaches your district.</p>
+    <p class="kicker muted">Coming soon</p>
+    <h2>Get your week in Congress</h2>
+    <p>One short email a week: the bills that got a vote, how your lawmakers voted, and one tap to weigh in. Nothing on quiet weeks.</p>
     <form id="signup" class="row">
       <label for="email" class="sr">Email</label>
       <input id="email" type="email" placeholder="Your email" autocomplete="email" required>

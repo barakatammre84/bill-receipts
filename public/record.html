@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My record | Our Civics</title>
+<meta name="description" content="Every vote you cast on Our Civics, and how often your lawmakers voted your way. Saved only on your device.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#132238">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="/" style="text-decoration:none"><img src="/brand/horizontal-color.svg" alt="Our Civics" height="34"></a>
+  <span class="account-wrap"><a class="link account-link" href="/#week">This week</a><span id="account"></span></span>
+</header>
+<main>
+  <section class="screen">
+    <p class="kicker">My record</p>
+    <h1 id="rec-title">Your votes, and how your lawmakers matched them</h1>
+    <div id="rec-cheer"></div>
+
+    <div id="rec-empty" class="card" hidden>
+      <p>You haven't weighed in on a vote yet. It takes a few seconds per bill.</p>
+      <a class="btn primary" href="/#week">Vote on this week's bills</a>
+    </div>
+
+    <form id="zipform" class="card" hidden>
+      <label for="zip">Add your ZIP code to see your match with your lawmakers</label>
+      <div class="row">
+        <input id="zip" autocomplete="street-address" placeholder="ZIP code or street address" required>
+        <button type="submit" class="btn primary small">Show</button>
+      </div>
+      <p class="err" id="ziperr" hidden></p>
+      <p class="fine">Your ZIP code stays on this device. A street address goes only to the U.S. Census Bureau's free lookup, and we don't save it.</p>
+    </form>
+
+    <section id="matches" class="stack" hidden></section>
+
+    <section class="stack" id="list-wrap" hidden>
+      <h2>Every vote you cast</h2>
+      <div id="list" class="stack"></div>
+    </section>
+
+    <div class="notice">
+      <b>Private by design.</b> Your record is saved only in this browser on this device. We don't keep it on our servers and it isn't tied to your sign-in. Your individual votes still count anonymously in each bill's totals, as before.
+      <br><button type="button" class="link" id="clear">Clear my record from this device</button>
+      <p class="ok" id="cleared" hidden>Cleared.</p>
+    </div>
+    <p class="fine">Match scores count only votes where you said Yes or No and your lawmaker voted Yes or No. Missed votes are shown separately. Lawmakers' votes come from the House Clerk and the Senate's official vote records.</p>
+  </section>
+</main>
+<footer class="foot">Independent and nonpartisan. Not affiliated with Congress or any government entity. <a href="/glossary">Glossary</a> · <a href="/trust.html">Trust and privacy</a></footer>
+<script src="/record.js" type="module"></script>
+<script src="/account.js" type="module"></script>
+<script src="/sw-register.js" defer></script>
+</body>
+</html>

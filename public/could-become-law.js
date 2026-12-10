@@ -57,7 +57,7 @@ export async function renderCouldBecomeLaw(box) {
   let mine = null;
   try { mine = JSON.parse(localStorage.getItem('yd:taxes') || 'null'); } catch {}
   const bills = D.bills;
-  const first = bills.slice(0, 6), rest = bills.slice(6);
+  const first = bills.slice(0, 3), rest = bills.slice(3);
   const ends = D.congress_ends ? `Bills that don't pass both the House and the Senate in the same form by ${day(D.congress_ends)}, when this Congress ends, have to start over.` : '';
   box.innerHTML = `<div><p class="kicker">Could become law</p><h2>Bills one vote or one signature away</h2></div>
     <p class="hint">${bills.length} bills have passed the House, the Senate, or both, and are not law yet. ${ends} ${mine ? '' : '<a href="/your-dollar.html">Add your taxes</a> to see your share of each cost (it stays on your device).'}</p>
