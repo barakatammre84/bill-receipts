@@ -1,0 +1,35 @@
+{
+  "name": "bill-receipts-engine",
+  "version": "0.1.0",
+  "description": "Bill Receipts data engine: official Congress bills, votes and plain-English \"receipts\" flags, on Cloudflare Workers + D1",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc",
+    "local:run": "NODE_USE_ENV_PROXY=1 tsx scripts/local-run.ts",
+    "db:create": "wrangler d1 create bill-receipts-engine",
+    "db:migrate": "wrangler d1 migrations apply bill-receipts-engine --remote",
+    "deploy": "wrangler deploy",
+    "logs": "wrangler tail"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/barakatammre84/bill-receipts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/barakatammre84/bill-receipts/issues"
+  },
+  "homepage": "https://github.com/barakatammre84/bill-receipts#readme",
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261208.1",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.172.1"
+  },
+  "private": true,
+  "type": "module"
+}

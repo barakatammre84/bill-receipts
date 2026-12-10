@@ -1,3 +1,6 @@
+// The data engine (official bills, votes, the House schedule) runs inside this Worker on the free plan.
+import { ENGINE_API_PATHS, engineFetch, engineScheduled } from '../engine/src/lite/index.ts';
+
 const ITEMS = new Set(['bill', 'milcon-va', 'leg-branch', 'va-nics', 'health', 'organ']);
 const BILLS = new Set(['hr1520-cr-dec2026']);
 const CHOICES = new Set(['yea', 'nay', 'unsure']);
@@ -89,7 +92,14 @@ export default {
       return json({ ok: true });
     }
 
+    if (ENGINE_API_PATHS.test(p) && (req.method === 'GET' || req.method === 'HEAD')) return engineFetch(req, env);
+
     if (p.startsWith('/api/')) return json({ error: 'not found' }, 404);
     return env.ASSETS.fetch(req);
+  },
+
+  // Automatic government data feeds. The schedule is "triggers" in wrangler.jsonc.
+  async scheduled(controller, env, ctx) {
+    ctx.waitUntil(engineScheduled(controller.cron, env));
   },
 };
