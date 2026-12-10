@@ -1564,8 +1564,16 @@
   ],
   "cbo_list": {
     "estimated_before_vote": false,
-    "headline": "No CBO cost estimate on CBO's list as of the vote.",
-    "estimates": [],
+    "headline": "CBO published its cost estimate after the vote.",
+    "estimates": [
+      {
+        "billId": "119-hr-1520",
+        "title": "H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+        "date": "2026-12-10",
+        "url": "https://www.cbo.gov/publication/63017",
+        "description": "As Passed by the House of Representatives on December 9, 2026"
+      }
+    ],
     "earlier_versions": [],
     "weekly_summary": null,
     "list_url": "https://www.cbo.gov/rss/119congress-cost-estimates.xml",

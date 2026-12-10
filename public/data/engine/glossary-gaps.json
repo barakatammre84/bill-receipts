@@ -2,31 +2,6 @@
   "about": "Words from the Senate glossary that appear in the bills the engine read, but have no full plain-language explainer yet. Write the top ones next.",
   "next_to_write": [
     {
-      "term": "session",
-      "count": 54,
-      "bills": 41
-    },
-    {
-      "term": "committee",
-      "count": 139,
-      "bills": 33
-    },
-    {
-      "term": "act",
-      "count": 623,
-      "bills": 30
-    },
-    {
-      "term": "bill",
-      "count": 80,
-      "bills": 29
-    },
-    {
-      "term": "amendment",
-      "count": 26,
-      "bills": 12
-    },
-    {
       "term": "oversight",
       "count": 14,
       "bills": 12
@@ -45,11 +20,6 @@
       "term": "public law",
       "count": 76,
       "bills": 6
-    },
-    {
-      "term": "class",
-      "count": 10,
-      "bills": 4
     },
     {
       "term": "subcommittee",
@@ -124,6 +94,36 @@
     {
       "term": "floor leader",
       "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "majority leader",
+      "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "parliamentarian",
+      "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "policy committees",
+      "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "quorum",
+      "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "concurrent resolution",
+      "count": 1,
+      "bills": 1
+    },
+    {
+      "term": "hold",
+      "count": 1,
       "bills": 1
     }
   ],
