@@ -1,9 +1,8 @@
 // Small "Sign in" / "Sign out" link in the page header. "Sign in" opens /signin (Google or LinkedIn).
 // Signing in is optional: everything on the site works without it.
-// Sign-in is tester-only for now (Cloudflare Access locks /signin and /auth/*), so the
-// public header shows no "Sign in" link; testers past the Access gate still see it.
-// Set to true when sign-in opens to everyone.
-const SIGNIN_OPEN = false;
+// Sign-in is open to everyone (opened Dec 10, 2026). Set SIGNIN_OPEN to false to hide the
+// header "Sign in" link again; testers past a Cloudflare Access gate would still see it.
+const SIGNIN_OPEN = true;
 const slot = document.getElementById('account');
 if (slot) {
   const here = location.pathname + location.search;
