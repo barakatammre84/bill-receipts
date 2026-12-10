@@ -37,6 +37,8 @@ const LABELS = {
   committee_release: 'Committee press release',
   own_words: 'In their own words',
   news: 'News report',
+  white_house: 'White House statement',
+  committee_report: 'Committee report',
 };
 // A fact's sources: the new list form, or the older single src/where/checked form.
 const sourcesOf = (x) => x.sources || [{ label: x.label || (x.checked ? 'bill_text' : 'committee'), src: x.src, where: x.where }];
@@ -91,6 +93,18 @@ fetch(`/data/engine/${R.id}.json`).then((r) => (r.ok ? r.json() : null)).then((E
     $('#why').insertAdjacentHTML('beforeend', floor);
     $('#why2').insertAdjacentHTML('beforeend', floor);
   }
+  // Other official positions, quoted word for word: the White House, and the committee report's
+  // minority or additional views and CBO's estimate as printed there (engine/factory/sources.ts).
+  const pos = [];
+  for (const w of E.white_house || []) pos.push(`<li><b>White House: ${esc(w.stance)}</b><br>"${esc(w.quote)}" ${chip({ label: 'white_house', src: w.url, where: w.date || '' })}</li>`);
+  for (const c of E.committee_reports || []) {
+    for (const v of c.views || []) pos.push(`<li><b>${esc(v.heading.charAt(0) + v.heading.slice(1).toLowerCase())}, ${esc(c.citation)}</b><br>"${esc(v.quote)}" ${chip({ label: 'committee_report', src: c.url, where: c.citation })}</li>`);
+    if (c.cbo?.length) pos.push(`<li><b>Congressional Budget Office, as printed in ${esc(c.citation)}</b><br>"${esc(c.cbo[0])}" ${chip({ label: 'cbo', src: c.url, where: c.citation })}</li>`);
+  }
+  if (pos.length) {
+    $('#hiddenlist').insertAdjacentHTML('beforebegin', `<h3>Other official positions</h3><ul class="bullets">${pos.join('')}</ul>`);
+    $('#hidden').hidden = false;
+  }
   if (!E.findings?.length) return;
   const textUrl = E.checked_against?.text_url;
   const groups = E.findings_summary.map((g) => {
@@ -99,7 +113,7 @@ fetch(`/data/engine/${R.id}.json`).then((r) => (r.ok ? r.json() : null)).then((E
     return `<details class="more"><summary>${esc(g.label)} (${g.count})</summary><p class="fine">${esc(items[0].explanation)}</p><ul class="bullets">${li}</ul>
       ${textUrl ? chip({ label: 'bill_text', src: textUrl, where: 'search for the section number' }) : ''}</details>`;
   }).join('');
-  $('#hiddenlist').innerHTML = groups;
+  $('#hiddenlist').insertAdjacentHTML('beforeend', groups);
   $('#hidden').hidden = false;
 }).catch(() => {});
 
@@ -189,6 +203,24 @@ function repHeadline() {
   if (mine === 'unsure') return `Your representative voted ${WORD[rv === 'Yea' ? 'yea' : 'nay']}.`;
   return (rv === 'Yea') === (mine === 'yea') ? 'Your representative agreed with you.' : 'Your representative voted the other way.';
 }
+// Federal money spent in each district last budget year (USAspending.gov, written by the fact engine).
+let spending = null;
+fetch('/data/engine/district-spending.json').then((r) => (r.ok ? r.json() : null)).then((x) => { spending = x; if (districts) render(); }).catch(() => {});
+const money = (n) => (n >= 1e9 ? `$${(n / 1e9).toFixed(1)} billion` : n >= 1e6 ? `$${Math.round(n / 1e6)} million` : `$${Math.round(n || 0).toLocaleString('en-US')}`);
+function spendingNote() {
+  if (!spending || !districts) return '';
+  const rows = districts.map((d) => {
+    const [st, n] = d.split('-');
+    const key = n === '0' ? [`${st}-00`, `${st}-98`].find((k) => spending.districts[k]) : `${st}-${n.padStart(2, '0')}`;
+    const x = spending.districts[key];
+    if (!x) return '';
+    const where = n === '0' ? `${st} at-large` : `${st} district ${n}`;
+    return `<li><b>${esc(where)}:</b> ${money(x.direct_payments)} in direct payments (such as Social Security and farm payments), ${money(x.grants)} in grants, ${money(x.contracts)} in contracts</li>`;
+  }).join('');
+  if (!rows) return '';
+  return `<h3>Federal money spent where you live</h3><p class="fine">Budget year ${spending.fiscal_year} (Oct 1, ${spending.fiscal_year - 1} to Sept 30, ${spending.fiscal_year}), counted where the work is done. Loans are not included.</p>
+    <ul class="bullets">${rows}</ul><p class="fine"><a class="src tag tag-vote_count" href="${esc(spending.source)}" target="_blank" rel="noopener">USAspending.gov (U.S. Treasury)</a></p>`;
+}
 function renderZip() {
   const out = $('#zipresult');
   if (!districts) { out.innerHTML = ''; return; }
@@ -197,7 +229,7 @@ function renderZip() {
   const sen = states.flatMap((s) => (members.senate[s] || []).map((m) => memberRow(m, `Senate, ${s}`))).join('');
   const split = districts.length > 1 ? splitPrompt(districts.length) : '';
   const note = foundNote ? `<p class="hint">${esc(foundNote)}</p>` : '';
-  out.innerHTML = `${note}<div class="card">${house}${sen}</div>${split}<p class="fine">House votes from <a href="${esc(R.house_vote_src)}" target="_blank" rel="noopener">House Clerk roll call 343</a>.</p>`;
+  out.innerHTML = `${note}<div class="card">${house}${sen}</div>${split}${spendingNote()}<p class="fine">House votes from <a href="${esc(R.house_vote_src)}" target="_blank" rel="noopener">House Clerk roll call 343</a>.</p>`;
   wireSplitPrompt(out, zip, (r) => { districts = r.districts; foundNote = ''; render(); });
 }
 $('#zipform').addEventListener('submit', async (e) => {

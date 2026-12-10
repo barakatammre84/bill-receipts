@@ -47,5 +47,30 @@
   },
   "sections": 4,
   "findings_summary": [],
-  "findings": []
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-116",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt116/html/CRPT-119srpt116.htm",
+      "views": [],
+      "cbo": [
+        "2563 would cost $2 million over the 2026-2030 period."
+      ]
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-03-12",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2563rs/html/BILLS-119s2563rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-03-22",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2563es/html/BILLS-119s2563es.htm"
+    },
+    "changes": [],
+    "total": 0
+  }
 }

@@ -47,5 +47,32 @@
   },
   "sections": 2,
   "findings_summary": [],
-  "findings": []
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-49",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt49/html/CRPT-119srpt49.htm",
+      "views": [],
+      "cbo": [
+        "Because there is only a small market for consumer products containing that much sodium nitrite and some states already have curtailed the sale of products containing sodium nitrite, CBO estimates that the cost of the mandate would not exceed the private- sector threshold established in UMRA ($206 million in 2025, adjusted annually for inflation).",
+        "Based on voluntary compliance with the specified standard by domestic manufacturers and current state and local laws requiring compliance, CBO estimates that the cost of the mandate would not exceed the annual private-sector threshold established in UMRA ($206 million in 2025, adjusted annually for inflation).",
+        "289 would cost $2 million over the 2025-2030 period; any related spending would be subject to the availability of appropriated funds."
+      ]
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2025-07-29",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s289rs/html/BILLS-119s289rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-08-03",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s289es/html/BILLS-119s289es.htm"
+    },
+    "changes": [],
+    "total": 0
+  }
 }

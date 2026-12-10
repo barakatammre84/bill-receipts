@@ -35,5 +35,21 @@
   },
   "sections": 2,
   "findings_summary": [],
-  "findings": []
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Introduced in Senate",
+      "date": "2026-04-30",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4460is/html/BILLS-119s4460is.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-05-20",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4460es/html/BILLS-119s4460es.htm"
+    },
+    "changes": [],
+    "total": 0
+  }
 }

@@ -35,5 +35,21 @@
   },
   "sections": 3,
   "findings_summary": [],
-  "findings": []
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Introduced in Senate",
+      "date": "2025-03-25",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1112is/html/BILLS-119s1112is.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2025-06-18",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1112es/html/BILLS-119s1112es.htm"
+    },
+    "changes": [],
+    "total": 0
+  }
 }

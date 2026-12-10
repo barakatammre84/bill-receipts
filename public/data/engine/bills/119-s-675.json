@@ -52,5 +52,28 @@
   },
   "sections": 3,
   "findings_summary": [],
-  "findings": []
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "H. Rept. 119-866",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt866/html/CRPT-119hrpt866.htm",
+      "views": [],
+      "cbo": []
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Referred in House",
+      "date": "2026-08-27",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s675rfh/html/BILLS-119s675rfh.htm"
+    },
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-10-29",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s675rh/html/BILLS-119s675rh.htm"
+    },
+    "changes": [],
+    "total": 0
+  }
 }

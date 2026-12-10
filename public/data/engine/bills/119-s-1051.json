@@ -40,5 +40,21 @@
   },
   "sections": 5,
   "findings_summary": [],
-  "findings": []
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Engrossed in Senate",
+      "date": "2025-05-22",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051es/html/BILLS-119s1051es.htm"
+    },
+    "to": {
+      "type": "Referred in House",
+      "date": "2026-09-10",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051rfh/html/BILLS-119s1051rfh.htm"
+    },
+    "changes": [],
+    "total": 0
+  }
 }

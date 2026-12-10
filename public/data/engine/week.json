@@ -9,7 +9,10 @@
       "title": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-1964",
@@ -17,7 +20,10 @@
       "title": "Las Cruces Bataan Memorial Clinic Act",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8597",
@@ -25,7 +31,10 @@
       "title": "Air Traffic Situational Awareness Enhancement Act, as amended",
       "cbo": 0,
       "findings": 1,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-3257",
@@ -33,7 +42,10 @@
       "title": "John A. Hauser Mental Health in Aviation Act",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 2
     },
     {
       "bill": "119-s-3258",
@@ -41,7 +53,10 @@
       "title": "Aviation Medication Transparency Act of 2026",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-5645",
@@ -49,7 +64,10 @@
       "title": "Pray Safe Act of 2025, as amended",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8225",
@@ -57,7 +75,10 @@
       "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-6099",
@@ -65,7 +86,10 @@
       "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-2488",
@@ -73,7 +97,10 @@
       "title": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-9026",
@@ -81,7 +108,10 @@
       "title": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8359",
@@ -89,7 +119,10 @@
       "title": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8945",
@@ -97,7 +130,10 @@
       "title": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-4283",
@@ -105,7 +141,10 @@
       "title": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8419",
@@ -113,7 +152,10 @@
       "title": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8326",
@@ -121,7 +163,10 @@
       "title": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8999",
@@ -129,7 +174,10 @@
       "title": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-675",
@@ -137,7 +185,10 @@
       "title": "Theodore Roosevelt Presidential Library Act",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-257",
@@ -145,7 +196,10 @@
       "title": "Promoting Resilient Supply Chains Act of 2025",
       "cbo": 1,
       "findings": 1,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 1
     },
     {
       "bill": "119-s-289",
@@ -153,7 +207,10 @@
       "title": "Youth Poisoning Protection Act",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-2563",
@@ -161,7 +218,10 @@
       "title": "Global Investment in American Jobs Act of 2025",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8730",
@@ -169,7 +229,10 @@
       "title": "Connected Vehicle Security Act of 2026, as amended",
       "cbo": 0,
       "findings": 1,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-4460",
@@ -177,7 +240,10 @@
       "title": "Rural Community Hospital Demonstration Program Reauthorization",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8409",
@@ -185,7 +251,10 @@
       "title": "Post-Disaster Protection Act",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-10443",
@@ -193,7 +262,10 @@
       "title": "American Procurement Improvement Act of 2026",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-861",
@@ -201,7 +273,10 @@
       "title": "Disaster Assistance Simplification Act",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-3286",
@@ -209,7 +284,10 @@
       "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025, as amended",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-432",
@@ -217,7 +295,10 @@
       "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act, as amended",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-2887",
@@ -225,7 +306,10 @@
       "title": "Route 66 National Historic Trail Designation Act",
       "cbo": 1,
       "findings": 1,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8674",
@@ -233,7 +317,10 @@
       "title": "Geese House Site Conveyance Act",
       "cbo": 1,
       "findings": 1,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-7031",
@@ -241,7 +328,10 @@
       "title": "Making National Parks Safer Act, as amended",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-9416",
@@ -249,7 +339,10 @@
       "title": "Ocmulgee Mounds National Park Redesignation Act, as amended",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-7882",
@@ -257,7 +350,10 @@
       "title": "To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico, as amended",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-1112",
@@ -265,7 +361,10 @@
       "title": "Big Bend National Park Boundary Adjustment Act",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-2754",
@@ -273,7 +372,10 @@
       "title": "Crystal Reservoir Conveyance Act",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8546",
@@ -281,7 +383,10 @@
       "title": "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-1377",
@@ -289,7 +394,10 @@
       "title": "Theodore Roosevelt National Park Wild Horses Protection Act",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-s-1051",
@@ -297,7 +405,10 @@
       "title": "Historic Greenwood District—Black Wall Street National Monument Establishment Act, as amended",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-9148",
@@ -305,7 +416,10 @@
       "title": "Scipio Jones House Assessment Act, as amended",
       "cbo": 0,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-7495",
@@ -313,7 +427,10 @@
       "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes, as amended",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     },
     {
       "bill": "119-hr-8276",
@@ -321,7 +438,10 @@
       "title": "Quindaro Townsite National Historic Landmark Act, as amended",
       "cbo": 1,
       "findings": 0,
-      "text": true
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0
     }
   ]
 }

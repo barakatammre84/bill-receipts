@@ -47,5 +47,28 @@
   },
   "sections": 2,
   "findings_summary": [],
-  "findings": []
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-140",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt140/html/CRPT-119srpt140.htm",
+      "views": [],
+      "cbo": []
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-09-14",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258rs/html/BILLS-119s3258rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-09-24",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258es/html/BILLS-119s3258es.htm"
+    },
+    "changes": [],
+    "total": 0
+  }
 }

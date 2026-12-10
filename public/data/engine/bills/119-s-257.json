@@ -62,5 +62,35 @@
       "heading": "CRITICAL SUPPLY CHAIN RESILIENCE AND CRISIS RESPONSE WORKING GROUP",
       "quote": "… Notwithstanding any other provision of law, critical supply chain information (including the identity of the submitting person or entity) that is voluntarily submitted under this section to the Department of Commerce for use by the Department for purposes of …"
     }
-  ]
+  ],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-16",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt16/html/CRPT-119srpt16.htm",
+      "views": [],
+      "cbo": []
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2025-04-28",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s257rs/html/BILLS-119s257rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2025-06-26",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s257es/html/BILLS-119s257es.htm"
+    },
+    "changes": [
+      {
+        "kind": "reworded",
+        "where": "Sec. 2",
+        "heading": "ADDITIONAL RESPONSIBILITIES OF ASSISTANT SECRETARY OF COMMERCE",
+        "detail": "was: …the following responsibilities: (1) Promote In consultation with the Secretary of Homeland Security, promote the stability and resilience of critical…; now: …the following responsibilities: (1) In consultation with the Secretary of Homeland Security, promote the stability and resilience of critical supply chains…"
+      }
+    ],
+    "total": 1
+  }
 }

@@ -1550,5 +1550,14 @@
     "yes": [],
     "no": [],
     "pages": []
-  }
+  },
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "H. Rept. 119-159",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt159/html/CRPT-119hrpt159.htm",
+      "views": [],
+      "cbo": []
+    }
+  ]
 }

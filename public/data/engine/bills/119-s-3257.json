@@ -47,5 +47,45 @@
   },
   "sections": 7,
   "findings_summary": [],
-  "findings": []
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-139",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt139/html/CRPT-119srpt139.htm",
+      "views": [],
+      "cbo": [
+        "Based on historical spending for the other activities under the bill, CBO estimates that implementing the public awareness campaign and the regulatory and reporting requirements would cost $4 million over the 2026-2031 period.",
+        "Lastly, the bill would set aside $15 million each year from 2026 through 2028 from amounts already authorized to be appropriated for those years for the FAA for the purpose of hiring and training additional medical examiners.",
+        "Because the $15 million set aside each year for hiring and training would come from an existing authorization of appropriations, CBO does not attribute an increase in spending subject to appropriation to that provision."
+      ]
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-09-14",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257rs/html/BILLS-119s3257rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-09-24",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257es/html/BILLS-119s3257es.htm"
+    },
+    "changes": [
+      {
+        "kind": "reworded",
+        "where": "Sec. 3",
+        "heading": "REGULATIONS FOR INDIVIDUALS CARRYING OUT AVIATION ACTIVITIES",
+        "detail": "cut: \"to\" (after \"…of mental health conditions; and (2)\")"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 5",
+        "heading": "IMPROVING CAPACITY FOR THE OFFICE OF AEROSPACE MEDICINE",
+        "detail": "was: …OFFICE OF AEROSPACE MEDICINE. Of the amounts made available pursuant to section 106(k)(1) of title 49, United States Code, the Administrator shall…; now: …OFFICE OF AEROSPACE MEDICINE. Section 106(k)(2) of title 49, United States Code, is amended by adding at the end the following new subparagraph: (E) Not…"
+      }
+    ],
+    "total": 2
+  }
 }

@@ -35,5 +35,21 @@
   },
   "sections": 3,
   "findings_summary": [],
-  "findings": []
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Considered and Passed Senate",
+      "date": "2025-08-02",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2682cps/html/BILLS-119s2682cps.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2025-08-02",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2682es/html/BILLS-119s2682es.htm"
+    },
+    "changes": [],
+    "total": 0
+  }
 }
