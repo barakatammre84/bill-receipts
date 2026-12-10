@@ -1,6 +1,5 @@
 import { findDistricts, savedDistricts, splitPrompt, wireSplitPrompt } from '/district.js';
 import { humanToken } from '/human.js';
-import { loadGlossary, explainWords } from '/glossary.js';
 import { renderMoneyStrip } from '/money-strip.js';
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -11,7 +10,7 @@ const PART_WORD = { yea: 'Support', nay: 'Oppose' };
 const MIN_TALLY = 100; // don't show visitor totals until there are enough votes to mean anything
 
 const sid = localStorage.getItem('sid') || (() => { const s = crypto.randomUUID(); localStorage.setItem('sid', s); return s; })();
-const [R] = await Promise.all([fetch('/data/receipt.json').then((r) => r.json()), loadGlossary()]);
+const R = await (await fetch('/data/receipt.json')).json();
 const myVotes = JSON.parse(localStorage.getItem('votes:' + R.id) || '{}');
 let zip = localStorage.getItem('zip') || '';
 let tallies = {};
@@ -102,14 +101,6 @@ $('#asof').textContent = `Facts on this page were last checked ${R.as_of_label}.
     .join('');
 }
 
-// ---------- Tap-to-explain words ----------
-// Each word is underlined once per screen, at its first use.
-{
-  const s0 = new Set();
-  for (const id of ['#question', '#summary', '#stepper', '#bullets', '#why']) explainWords($(id), s0);
-  const s4 = new Set();
-  for (const id of ['#bullets2', '#why2', '#alsoin', '#partrule', '#process']) explainWords($(id), s4);
-}
 
 // ---------- Easy to miss: what the automatic scan of the bill text found (engine/factory) ----------
 fetch(`/data/engine/${R.id}.json`).then((r) => (r.ok ? r.json() : null)).then((E) => {
@@ -467,7 +458,6 @@ function render() {
     $('#partsides').innerHTML = (r.sides || []).map((x) => `<p><b>${esc(x.label)}:</b> ${esc(x.text)} ${chip({ label: x.label_kind || 'own_words', src: x.src })}</p>`).join('');
     $('#partfull').textContent = `${r.text}${r.where ? ` (${r.where})` : ''}`;
     $('#partfull').closest('details').open = false;
-    { const seen = new Set(); for (const id of ['#parttitle', '#parttext', '#partsides', '#partfull']) explainWords($(id), seen); }
     $('#partsrc').innerHTML = srcLink(r);
   }
   if (screen === 5) renderSend();

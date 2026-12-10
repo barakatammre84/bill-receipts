@@ -1,5 +1,5 @@
 // The data engine (official bills, votes, the House schedule) runs inside this Worker on the free plan.
-import { ENGINE_API_PATHS, engineFetch, engineScheduled } from '../engine/src/lite/index.ts';
+import { ENGINE_API_PATHS, RELAY_PATH, engineFetch, engineRelay, engineScheduled } from '../engine/src/lite/index.ts';
 import { districtForAddress } from './district.js';
 // Optional "Sign in with LinkedIn". Votes stay anonymous either way.
 import { handleAuth } from './auth.js';
@@ -82,6 +82,8 @@ export default {
       const res = await handleAuth(req, env);
       if (res) return res;
     }
+    // Official Senate vote files relayed by our GitHub Action (senate.gov often refuses Cloudflare's servers).
+    if (p === RELAY_PATH && req.method === 'POST') return engineRelay(req, env);
     if (p.startsWith('/api/')) await ensureSchema(env);
 
     if (p === '/api/tally' && req.method === 'GET') {
@@ -136,7 +138,9 @@ export default {
       const b = await body(req);
       // from_x, from_bluesky, ...: a visitor arrived from one of our own posts (tracked link).
       const fromPost = typeof b?.name === 'string' && /^from_(x|bluesky|reddit|creator|email|other)$/.test(b.name);
-      if (!b || !(EVENTS.has(b.name) || fromPost)) return json({ error: 'bad request' }, 400);
+      // explain_<term>: someone opened a plain-language explainer (public/explain.js). Counts only.
+      const explain = typeof b?.name === 'string' && /^explain_[a-z0-9-]{1,40}$/.test(b.name);
+      if (!b || !(EVENTS.has(b.name) || fromPost || explain)) return json({ error: 'bad request' }, 400);
       await env.DB.prepare('INSERT INTO events (name, bill, sid) VALUES (?, ?, ?)')
         .bind(b.name, BILLS.has(b.bill) ? b.bill : null, validSid(b.sid) ? b.sid : null).run();
       return json({ ok: true });

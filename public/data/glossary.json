@@ -1,276 +1,655 @@
 {
-  "_about": "Plain-language definitions shown when a reader taps an underlined word. Rules: neutral (never says whether something is good or bad), about a high-school reading level, 45 words or fewer. 'match' lists the exact words to underline (case-sensitive unless 'anycase' is true). 'learn' is an optional official page for more.",
+  "about": "Plain-language explainers for words Congress uses. Each card links to its government source. Read by public/explain.js; checked by engine/factory/glossary.ts.",
+  "updated": "2026-12-10",
   "terms": [
     {
-      "id": "congress",
-      "term": "Congress",
+      "id": "continuing-resolution",
+      "term": "Continuing resolution",
       "match": [
-        "Congress"
+        "continuing resolution",
+        "stopgap"
       ],
-      "def": "The part of the federal government that writes laws. It has two halves: the House and the Senate. A bill must pass both before it goes to the president.",
-      "learn": "https://www.congress.gov/help/learn-about-the-legislative-process"
-    },
-    {
-      "id": "house",
-      "term": "House of Representatives",
-      "match": [
-        "House"
-      ],
-      "def": "One half of Congress. It has 435 voting members, called representatives. Each one represents a district of about 760,000 people and is elected every 2 years.",
-      "learn": "https://www.house.gov/the-house-explained"
-    },
-    {
-      "id": "senate",
-      "term": "Senate",
-      "match": [
-        "Senate"
-      ],
-      "def": "The other half of Congress. It has 100 senators, 2 from each state, elected for 6-year terms. A bill has to pass the Senate too before the president can sign it.",
-      "learn": "https://www.senate.gov/about/origins-foundations/senate-and-constitution.htm"
-    },
-    {
-      "id": "stopgap",
-      "term": "Stopgap bill",
-      "match": [
-        "stopgap",
-        "Stopgap"
-      ],
-      "def": "A short-term funding bill. It keeps the government running at about the same spending as now until a set date, which gives Congress more time to agree on a full-year budget. Its official name is a \"continuing resolution.\"",
-      "learn": "https://www.congress.gov/help/legislative-glossary"
+      "short": "A short-term spending law that keeps agencies open while Congress finishes full-year budgets.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What is a continuing resolution?",
+          "text": "It is a temporary spending law, often called a stopgap or CR. It keeps agencies open when Congress has not finished its full-year budgets.",
+          "diagram": [
+            "Old budget runs out",
+            "Stopgap keeps agencies open",
+            "Full-year budget passes"
+          ],
+          "sources": [
+            {
+              "label": "senate_ref",
+              "src": "https://www.senate.gov/about/research-tools/glossary.htm",
+              "where": "Glossary: continuing resolution"
+            },
+            {
+              "label": "gao",
+              "src": "https://www.gao.gov/blog/what-continuing-resolution-how-does-it-impact-government-operations",
+              "where": "Nov 2022"
+            }
+          ]
+        },
+        {
+          "kind": "matters",
+          "title": "How it works",
+          "points": [
+            "Recent stopgaps fund agencies by a formula tied to last year's level, not by new dollar amounts.",
+            "Agencies generally can't start new projects with stopgap money. These are called \"new starts.\"",
+            "Congress passed at least one stopgap in all but three budget years since 1977.",
+            "All full-year budgets were done on time only four times in that period: 1977, 1989, 1995 and 1997."
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R46595",
+              "where": "R46595, Mar 2025"
+            }
+          ]
+        },
+        {
+          "kind": "debate",
+          "title": "Are stopgaps a good way to fund the government?",
+          "for": {
+            "who": "What it prevents",
+            "text": "Without a stopgap or a full-year budget, funding lapses and agencies must shut down.",
+            "source": {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/RS20348",
+              "where": "RS20348"
+            }
+          },
+          "against": {
+            "who": "What it costs",
+            "text": "Federal auditors found stopgaps slow hiring, limit travel and pull staff into shutdown planning.",
+            "source": {
+              "label": "gao",
+              "src": "https://www.gao.gov/blog/what-continuing-resolution-how-does-it-impact-government-operations",
+              "where": "Nov 2022"
+            }
+          },
+          "note": "A stopgap is a tool, not a position. Both parties have voted for and against them."
+        }
+      ]
     },
     {
       "id": "shutdown",
       "term": "Government shutdown",
       "match": [
-        "shutdown"
+        "government shutdown",
+        "shutdown",
+        "funding gap",
+        "lapse in appropriations"
       ],
-      "def": "What happens when government funding runs out before Congress passes more. Many federal offices close or slow down. Some workers stay home and others keep working, and by law both are paid once funding passes."
+      "short": "What happens when Congress has not passed funding in time.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What is a government shutdown?",
+          "text": "A shutdown starts when an agency's funding runs out. Federal law generally bars spending money that Congress has not approved.",
+          "diagram": [
+            "Funding runs out",
+            "Most work stops",
+            "Funding passes, work restarts"
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/RS20348",
+              "where": "RS20348, May 2026"
+            }
+          ]
+        },
+        {
+          "kind": "matters",
+          "title": "What really happens",
+          "points": [
+            "Work that protects life or property keeps going. Other staff are sent home without pay, called a furlough.",
+            "Since a 2019 law, furloughed federal employees get back pay after the shutdown ends.",
+            "There have been 23 funding gaps since 1977.",
+            "The longest government-wide shutdown ran from Oct. 1 to Nov. 12, 2025: 42 full days.",
+            "A gap for the Department of Homeland Security alone lasted 75 full days in 2026."
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/RS20348",
+              "where": "RS20348, May 2026"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "fullyear",
-      "term": "Full-year budget",
+      "id": "appropriations",
+      "term": "Appropriations",
       "match": [
+        "appropriations",
         "full-year budgets",
         "full-year budget",
-        "full 2027 budget",
-        "full budget for the year"
+        "spending bill"
       ],
-      "def": "Money for the whole federal budget year, called the fiscal year. It runs from Oct. 1 to Sept. 30, so the \"2027\" budget covers Oct. 1, 2026, to Sept. 30, 2027."
+      "short": "The yearly laws that give agencies money to spend.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What are appropriations?",
+          "text": "Appropriations are laws that let agencies spend money from the Treasury for set purposes. Congress passes them every year.",
+          "diagram": [
+            "Committees write 12 bills",
+            "House and Senate pass them",
+            "President signs"
+          ],
+          "sources": [
+            {
+              "label": "senate_ref",
+              "src": "https://www.senate.gov/about/research-tools/glossary.htm",
+              "where": "Glossary: appropriation"
+            },
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R46595",
+              "where": "R46595"
+            }
+          ]
+        },
+        {
+          "kind": "matters",
+          "title": "Why it matters",
+          "points": [
+            "Congress now splits the yearly budget into 12 regular appropriations bills.",
+            "They are due before the budget year starts on Oct. 1.",
+            "When they are late, Congress uses a stopgap or risks a shutdown."
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R46595",
+              "where": "R46595"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "rollcall",
+      "id": "fiscal-year",
+      "term": "Fiscal year",
+      "match": [
+        "fiscal year",
+        "budget year"
+      ],
+      "short": "The government's budget year. It starts Oct. 1.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What is a fiscal year?",
+          "text": "It is the federal government's budget year. It starts Oct. 1 and is named for the year it ends in. Fiscal year 2027 runs Oct. 1, 2026 to Sept. 30, 2027.",
+          "diagram": [
+            "Oct. 1: year starts",
+            "Budgets due by then",
+            "Sept. 30: year ends"
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R46595",
+              "where": "R46595"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspension",
+      "term": "Suspension of the rules",
+      "match": [
+        "suspension of the rules",
+        "fast-track vote",
+        "under suspension"
+      ],
+      "short": "A House fast track: short debate, no changes allowed, and two-thirds must vote yes.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What is a fast-track (suspension) vote?",
+          "text": "The House can set aside its normal rules to pass a bill quickly. The trade-off is a higher bar: two-thirds of members voting must say yes.",
+          "diagram": [
+            "Up to 40 minutes of debate",
+            "No changes allowed",
+            "Two-thirds must vote yes"
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/98-314",
+              "where": "98-314, Jan 2025"
+            }
+          ]
+        },
+        {
+          "kind": "matters",
+          "title": "What to know",
+          "points": [
+            "Debate is capped at 40 minutes in total.",
+            "No member can offer a change on the floor. It is a single yes or no on the whole bill.",
+            "All procedural objections are waived automatically.",
+            "Bills usually get here when both parties on the committee agree to it."
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/98-314",
+              "where": "98-314, Jan 2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roll-call",
       "term": "Roll call vote",
       "match": [
         "roll call vote",
-        "roll call"
+        "roll call",
+        "recorded vote"
       ],
-      "def": "A vote where each member's Yes or No is recorded by name. That is how we can show you exactly how your own lawmakers voted.",
-      "learn": "https://www.congress.gov/help/legislative-glossary"
+      "short": "A vote where each member's yes or no is made public.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What is a roll call vote?",
+          "text": "It is a vote where each member's yes or no is recorded by name. In the House, members usually vote on an electronic system.",
+          "diagram": [
+            "Members ask for a recorded vote",
+            "At least 15 minutes to vote",
+            "Every name and vote is published"
+          ],
+          "sources": [
+            {
+              "label": "senate_ref",
+              "src": "https://www.senate.gov/about/research-tools/glossary.htm",
+              "where": "Glossary: roll call vote"
+            },
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/98-228",
+              "where": "98-228"
+            }
+          ]
+        },
+        {
+          "kind": "matters",
+          "title": "Why it matters",
+          "points": [
+            "Most questions start with a voice vote, where no names are recorded.",
+            "In the House, 44 members can force a recorded vote.",
+            "Bills passed by voice vote have no public record of who voted which way.",
+            "The Constitution requires a recorded vote to override a veto."
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/98-228",
+              "where": "98-228"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "voicevote",
-      "term": "Voice vote",
+      "id": "special-rule",
+      "term": "Special rule",
       "match": [
-        "voice vote"
+        "special rule"
       ],
-      "def": "Members call out \"yes\" or \"no\" together, and whoever sounds louder wins. No names are written down, so the public can't see how each member voted."
+      "short": "A House resolution that sets the terms of debate for a bill.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What is a special rule?",
+          "text": "It is a short House resolution, numbered H.Res., from the Rules Committee. It sets how long a bill is debated and which changes can be offered.",
+          "diagram": [
+            "Rules Committee writes the rule",
+            "House votes on the rule",
+            "House debates and votes on the bill"
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R48308",
+              "where": "R48308, Dec 2024"
+            }
+          ]
+        },
+        {
+          "kind": "matters",
+          "title": "Why it matters",
+          "points": [
+            "A rule needs a simple majority, and it almost always passes, usually along party lines.",
+            "A closed rule allows no changes. A structured rule allows only the changes it lists.",
+            "Fully open rules are rare today.",
+            "The rule decides which changes, if any, members may vote on."
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R48308",
+              "where": "R48308, Dec 2024"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "twothirds",
-      "term": "Two-thirds",
+      "id": "rider",
+      "term": "Rider",
       "match": [
-        "two-thirds"
+        "policy rider",
+        "riders",
+        "rider"
       ],
-      "def": "Two out of every three members who vote. Most votes only need more than half, but some, like fast-track votes and veto overrides, need this bigger share."
+      "short": "A policy change attached to a bill, often a spending bill.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What is a rider?",
+          "text": "A rider is a provision added to a bill about something else. On spending bills, it often says no money may be used for a certain purpose.",
+          "diagram": [
+            "Spending bill",
+            "+ policy provision",
+            "One vote on both"
+          ],
+          "sources": [
+            {
+              "label": "senate_ref",
+              "src": "https://www.senate.gov/about/research-tools/glossary.htm",
+              "where": "Glossary: rider"
+            },
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R41634",
+              "where": "R41634, May 2023"
+            }
+          ]
+        },
+        {
+          "kind": "debate",
+          "title": "Are riders a good idea?",
+          "for": {
+            "who": "Senate Republican Policy Committee",
+            "text": "Riders let Congress limit how money is spent, as a check on the executive branch.",
+            "source": {
+              "label": "party_committee",
+              "src": "https://www.rpc.senate.gov/policy-papers/appropriations-riders-are-good-governance",
+              "where": "Nov 2015"
+            }
+          },
+          "against": {
+            "who": "House and Senate rules",
+            "text": "Both chambers have rules meant to keep policy out of spending bills, because policy fights can delay funding.",
+            "source": {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R41634",
+              "where": "R41634, May 2023"
+            }
+          }
+        }
+      ]
     },
     {
-      "id": "fasttrack",
-      "term": "Fast-track vote",
+      "id": "cloture",
+      "term": "Cloture and the filibuster",
       "match": [
-        "Fast-track vote",
-        "fast-track vote",
-        "Fast-track",
-        "fast-track"
+        "cloture",
+        "filibuster",
+        "60 votes"
       ],
-      "def": "A House shortcut, officially called \"suspension of the rules.\" Debate is capped at 40 minutes. No one can change the bill. It passes only if two-thirds vote yes.",
-      "learn": "https://www.congress.gov/help/legislative-glossary"
+      "short": "The Senate vote to end debate. It usually takes 60 senators.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What are cloture and the filibuster?",
+          "text": "A filibuster is using long debate to delay or block a Senate vote. Cloture is the vote that ends debate. For most bills it takes 60 senators.",
+          "diagram": [
+            "Senators debate",
+            "60 vote for cloture",
+            "Debate ends, final vote"
+          ],
+          "sources": [
+            {
+              "label": "senate_ref",
+              "src": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/overview.htm",
+              "where": "Senate: filibuster and cloture"
+            },
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/98-425",
+              "where": "98-425"
+            }
+          ]
+        },
+        {
+          "kind": "matters",
+          "title": "What to know",
+          "points": [
+            "The Senate first allowed cloture in 1917, with a two-thirds vote.",
+            "In 1975 it lowered the bar to three-fifths of senators, which is 60 today.",
+            "Since the 2010s, a simple majority can end debate on nominations.",
+            "Ending debate on a change to the Senate's own rules still needs two-thirds of senators voting."
+          ],
+          "sources": [
+            {
+              "label": "senate_ref",
+              "src": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/overview.htm",
+              "where": "Senate: filibuster and cloture"
+            },
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/98-425",
+              "where": "98-425"
+            }
+          ]
+        },
+        {
+          "kind": "debate",
+          "title": "Should the Senate keep the filibuster?",
+          "for": {
+            "who": "Supporters",
+            "text": "They call it the protector of political minorities from the tyranny of the majority.",
+            "source": {
+              "label": "senate_ref",
+              "src": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/overview.htm",
+              "where": "Senate Historical Office"
+            }
+          },
+          "against": {
+            "who": "Critics",
+            "text": "They call unlimited debate a tool of partisan obstruction.",
+            "source": {
+              "label": "senate_ref",
+              "src": "https://www.senate.gov/about/powers-procedures/filibusters-cloture/overview.htm",
+              "where": "Senate Historical Office"
+            }
+          }
+        }
+      ]
     },
     {
-      "id": "72hour",
-      "term": "72-hour reading rule",
+      "id": "reconciliation",
+      "term": "Budget reconciliation",
       "match": [
-        "72-hour reading rule"
+        "budget reconciliation",
+        "reconciliation"
       ],
-      "def": "A House rule that most bills must be posted publicly for about 3 days before a vote, so members and the public can read them. Fast-track votes don't have to follow it."
+      "short": "A budget fast track that can pass the Senate with a simple majority.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What is budget reconciliation?",
+          "text": "It is a fast-track process set up by a 1974 law. It lets Congress change taxes, spending or the debt limit to match its budget plan.",
+          "diagram": [
+            "Budget plan gives instructions",
+            "Committees write the bill",
+            "Senate passes it by simple majority"
+          ],
+          "sources": [
+            {
+              "label": "senate_ref",
+              "src": "https://www.senate.gov/about/research-tools/glossary.htm",
+              "where": "Glossary: reconciliation"
+            },
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R48444",
+              "where": "R48444, Feb 2026"
+            }
+          ]
+        },
+        {
+          "kind": "matters",
+          "title": "What to know",
+          "points": [
+            "Senate debate is capped at 20 hours, so a filibuster can't block it.",
+            "That means a simple majority can pass it, instead of 60 senators.",
+            "The Byrd rule removes anything not tied to the budget goal.",
+            "Since 1980, Congress has considered 29 reconciliation bills and passed 24 into law."
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R48444",
+              "where": "R48444, Feb 2026"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "veto",
       "term": "Veto",
       "match": [
-        "veto",
-        "vetoes"
+        "veto override",
+        "pocket veto",
+        "vetoed",
+        "vetoes",
+        "veto"
       ],
-      "def": "When the president refuses to sign a bill. It does not become law, unless two-thirds of both the House and the Senate vote to override the veto."
+      "short": "When the president rejects a bill. Congress can override with two-thirds of each chamber.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What is a veto?",
+          "text": "A veto is how the president stops a bill from becoming law. The president sends it back to Congress with reasons.",
+          "diagram": [
+            "Congress passes a bill",
+            "President vetoes it",
+            "Two-thirds of each chamber can override"
+          ],
+          "sources": [
+            {
+              "label": "senate_ref",
+              "src": "https://www.senate.gov/about/research-tools/glossary.htm",
+              "where": "Glossary: veto"
+            },
+            {
+              "label": "constitution",
+              "src": "https://constitution.congress.gov/browse/article-1/section-7/",
+              "where": "Article I, Section 7"
+            }
+          ]
+        },
+        {
+          "kind": "matters",
+          "title": "What to know",
+          "points": [
+            "The president has 10 days, not counting Sundays, to sign or veto a bill.",
+            "If Congress has adjourned and the president doesn't sign, the bill dies. That is a pocket veto, and it can't be overridden.",
+            "Presidents have issued 1,533 regular vetoes. Congress has overridden 112."
+          ],
+          "sources": [
+            {
+              "label": "constitution",
+              "src": "https://constitution.congress.gov/browse/article-1/section-7/",
+              "where": "Article I, Section 7"
+            },
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/RS21750",
+              "where": "RS21750"
+            },
+            {
+              "label": "senate_ref",
+              "src": "https://www.senate.gov/legislative/vetoes/vetoCounts.htm",
+              "where": "Senate: veto counts"
+            }
+          ]
+        }
+      ]
     },
     {
-      "id": "speaker",
-      "term": "Speaker of the House",
+      "id": "paygo",
+      "term": "Pay-as-you-go (PAYGO)",
       "match": [
-        "Speaker"
+        "pay-as-you-go",
+        "paygo"
       ],
-      "def": "The leader of the House, chosen by its members. The Speaker has a big say in which bills come up for a vote and when."
-    },
-    {
-      "id": "approps",
-      "term": "Appropriations Committee",
-      "match": [
-        "Appropriations Committee"
-      ],
-      "def": "A committee that writes the bills deciding how much money each federal agency gets. The House has one, and so does the Senate."
-    },
-    {
-      "id": "division",
-      "term": "Division",
-      "match": [
-        "Division A",
-        "Division B",
-        "Division C",
-        "Division D",
-        "Division E",
-        "Division F",
-        "Division G"
-      ],
-      "def": "Big bills are split into large sections called divisions, labeled A, B, C and so on. Each division usually covers a different topic, almost like a separate bill inside the bill."
-    },
-    {
-      "id": "committeesummary",
-      "term": "Committee summary",
-      "match": [
-        "committee summary"
-      ],
-      "def": "A summary written by the House committee that wrote the bill. It is helpful, but it is written by the side that controls the committee, so we check its claims against the bill text itself."
-    },
-    {
-      "id": "medicare",
-      "term": "Medicare",
-      "match": [
-        "Medicare"
-      ],
-      "def": "Health insurance run by the federal government. It covers people 65 and older, and some younger people with disabilities.",
-      "learn": "https://www.medicare.gov/basics/get-started-with-medicare"
-    },
-    {
-      "id": "sequestration",
-      "term": "Across-the-board Medicare cut",
-      "match": [
-        "2% cut to Medicare payments",
-        "2% across-the-board cut to Medicare payments",
-        "sequestration"
-      ],
-      "def": "An automatic cut set by an earlier law, also called \"sequestration.\" It lowers what Medicare pays doctors and hospitals by 2%. It does not change what patients pay."
-    },
-    {
-      "id": "healthcenters",
-      "term": "Community health centers",
-      "match": [
-        "community health centers",
-        "Community Health Center Fund"
-      ],
-      "def": "Local clinics that treat anyone, charging based on what the patient can afford. Many depend on federal money to stay open."
-    },
-    {
-      "id": "va",
-      "term": "VA",
-      "match": [
-        "VA"
-      ],
-      "def": "The Department of Veterans Affairs. It runs hospitals and pays benefits for people who served in the military.",
-      "learn": "https://www.va.gov/"
-    },
-    {
-      "id": "nics",
-      "term": "Gun background-check system",
-      "match": [
-        "gun background-check system",
-        "background-check system",
-        "FBI gun background-check system"
-      ],
-      "def": "The FBI's national database, known as NICS. Gun stores must check it before a sale to see whether the buyer is barred by law from owning a gun."
-    },
-    {
-      "id": "capitolpolice",
-      "term": "Capitol Police",
-      "match": [
-        "Capitol Police"
-      ],
-      "def": "The police force that protects Congress, its members and the U.S. Capitol buildings in Washington, D.C."
-    },
-    {
-      "id": "farmbill",
-      "term": "Farm bill",
-      "match": [
-        "farm bill",
-        "Farm bill"
-      ],
-      "def": "A large law, usually renewed about every five years, that sets federal farm programs and food aid such as SNAP (food stamps)."
-    },
-    {
-      "id": "dpa",
-      "term": "Defense Production Act",
-      "match": [
-        "Defense Production Act"
-      ],
-      "def": "A law from 1950. It lets the president tell companies to make things the country needs for defense or in an emergency."
-    },
-    {
-      "id": "wic",
-      "term": "WIC",
-      "match": [
-        "WIC"
-      ],
-      "def": "A federal food program. It helps lower-income pregnant women, new moms, babies and kids under 5 get healthy food."
-    },
-    {
-      "id": "hud",
-      "term": "HUD",
-      "match": [
-        "HUD"
-      ],
-      "def": "The Department of Housing and Urban Development. It runs federal housing programs, including help for people who are homeless."
-    },
-    {
-      "id": "highwayfund",
-      "term": "Highway Trust Fund",
-      "match": [
-        "Highway Trust Fund"
-      ],
-      "def": "A federal account filled mostly by the gas tax. It pays for building and repairing highways and for public transit."
-    },
-    {
-      "id": "lobbying",
-      "term": "Lobbying",
-      "match": [
-        "Lobbying",
-        "lobbying",
-        "lobbied"
-      ],
-      "def": "When people or groups are paid to try to influence lawmakers. Lobbyists must file public reports saying who paid them and which bills they worked on."
-    },
-    {
-      "id": "district",
-      "term": "District",
-      "match": [
-        "district"
-      ],
-      "def": "The area a House member represents. Each state is divided into districts with about the same number of people. Your ZIP code or address tells us which district is yours."
-    },
-    {
-      "id": "independent",
-      "term": "Independent",
-      "match": [
-        "independent"
-      ],
-      "def": "A lawmaker who belongs to neither of the two big parties, the Democrats or the Republicans."
+      "short": "A 2010 law meant to stop new laws from adding to the deficit.",
+      "checked_on": "2026-12-10",
+      "cards": [
+        {
+          "kind": "what",
+          "title": "What is pay-as-you-go?",
+          "text": "A 2010 law says new tax and benefit laws generally should not add to the deficit. The White House budget office keeps a running score of their costs.",
+          "diagram": [
+            "New law adds cost",
+            "Cost goes on the scorecard",
+            "Cost left over triggers automatic cuts"
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R41157",
+              "where": "R41157"
+            }
+          ]
+        },
+        {
+          "kind": "matters",
+          "title": "Easy to miss",
+          "points": [
+            "If costs are left on the scorecard, automatic cuts hit many programs whose spending is set by law.",
+            "Social Security, veterans' benefits and some others are exempt from those cuts.",
+            "Congress often writes a line into bills that keeps their costs off the scorecard.",
+            "CRS counts about $10.2 trillion kept off the 10-year scorecard this way. The automatic cuts have never been ordered."
+          ],
+          "sources": [
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R41157",
+              "where": "R41157"
+            },
+            {
+              "label": "crs_report",
+              "src": "https://www.congress.gov/crs-product/R49340",
+              "where": "R49340, Sept 2026"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
