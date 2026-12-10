@@ -146,3 +146,29 @@ dialog.explain::backdrop{background:rgba(19,34,56,.5)}
 .district-family .fam th,.district-family .fam td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
 .district-family .fam th[scope=row]{text-align:left;font-weight:400}
 .district-family .fam thead th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+
+/* Engagement (record, share sheet, verdicts, encouragement) */
+.verdict{font-size:32px;line-height:1.15}
+.cheer{margin:0;font-size:15px;color:var(--navy);background:#eef0f8;border-radius:10px;padding:10px 12px}
+.cheer a{font-size:13px;color:var(--muted)}
+.wkvote{border-top:1px solid var(--line);padding-top:10px;display:flex;flex-direction:column;gap:8px}
+.wkvote .ask{margin:0}
+.wkvote p{margin:0}
+.wkvote.done{background:#f6f7fb;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.agree{margin:0;padding-left:20px;font-size:15px}
+.chipbtn{font:inherit;font-size:15px;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.chipbtn[aria-pressed=true]{border-color:var(--navy);background:var(--navy);color:#fff}
+.ss-takes{display:flex;flex-wrap:wrap;gap:8px}
+.ss-preview{width:100%;max-width:340px;align-self:center;border:1px solid var(--line);border-radius:8px}
+.ss-words{font:inherit;font-size:16px;width:100%;border:2px solid var(--line);border-radius:10px;padding:10px 12px;resize:vertical}
+.ss-size .btn{flex:1}
+.match .match-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.match small{display:block;color:var(--muted);font-size:14px}
+.match-num{white-space:nowrap;color:var(--navy)}
+.bar{height:12px;background:#e3e7ef;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--navy)}
+.rec-item b{font-size:16px}
+.rec-item .meta{font-size:13px;color:var(--muted);display:flex;gap:6px}
+.rec-mine{margin:0;font-size:15px}
+.rec-theirs{display:flex;flex-wrap:wrap;gap:6px}
+.rec-theirs .pill{font-size:13px;padding:3px 10px}
