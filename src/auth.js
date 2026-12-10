@@ -11,7 +11,7 @@
 //   GET  /auth/{linkedin|google}/login?returnTo=/  -> sends the visitor to LinkedIn or Google
 //   GET  /auth/{linkedin|google}/callback          -> they send the visitor back here
 //   POST /auth/logout                             -> signs out
-//   GET  /api/me                                  -> { signedIn, name, picture, providers } for the page header
+//   GET  /api/me                                  -> { signedIn, name, picture, tester, providers } for the page header
 
 const PROVIDERS = {
   linkedin: {
@@ -124,6 +124,10 @@ export async function handleAuth(req, env, fetcher = fetch) {
     return new Response(
       JSON.stringify({
         ...(u ? { signedIn: true, name: u.name, firstName: u.given_name, picture: u.picture } : { signedIn: false }),
+        // True for testers already past the Cloudflare Access gate (it sets CF_Authorization), so the
+        // header can show "Sign in" to them while sign-in is closed to the public. Only changes what
+        // the header shows; Access itself still guards /signin and /auth/*.
+        tester: readCookie(req, 'CF_Authorization') !== null,
         providers: Object.fromEntries(Object.entries(PROVIDERS).map(([k, v]) => [k, configured(v, env)])),
       }),
       { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } },
