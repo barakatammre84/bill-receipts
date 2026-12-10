@@ -1,0 +1,44 @@
+# The fact engine's daily job: reads official bill text and status, checks published receipts,
+# and saves the results in public/data/engine/. Free for public repositories on GitHub.
+# Cloudflare redeploys the site whenever these files change on main.
+name: Fact engine
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours (UTC)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fact-engine
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: engine/package-lock.json
+      - name: Install PDF reader
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      - name: Install
+        working-directory: engine
+        run: npm ci
+      - name: Run the fact engine
+        working-directory: engine
+        run: npx tsx factory/run.ts
+      - name: Save results
+        run: |
+          git add public/data/engine
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git config user.name "fact-engine[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Fact engine: update checks and findings"
+          git push

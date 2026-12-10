@@ -1,0 +1,1554 @@
+{
+  "receipt": "hr1520-cr-dec2026",
+  "receipt_title": "The December stopgap",
+  "checked_against": {
+    "text_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf",
+    "receipt_as_of": "2026-12-10"
+  },
+  "bill": {
+    "id": "119-hr-1520",
+    "label": "H.R. 1520",
+    "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+    "status": "passed_both",
+    "latest_action": {
+      "date": "2026-11-20",
+      "text": "Message on Senate action sent to the House."
+    },
+    "sponsor": "Rep. Cammack, Kat [R-FL-3]",
+    "crs_summary": "Charlotte Woodward Organ Transplant Discrimination Prevention Act\nThis bill expressly prohibits organ transplant service providers that receive federal funds and state and local government programs from denying or restricting an individual's access to organ transplants on the basis of the individual's disability, except in limited circumstances.\nSpecifically, these entities may not take into account an individual's disability when providing transplant services, including with respect to eligibility, referrals for services, and placement on waiting lists. Entities must provide reasonable modifications to policies or appropriate auxiliary equipment and services unless doing so changes the fundamental nature of the program or activity involved. Any consideration of an individual's disability must be based on an individualized assessment and comply with the Americans with Disabilities Act of 1990 and other applicable laws.\nThe Office for Civil Rights of the Department of Health and Human Services (HHS) must consider for expedited resolution complaints alleging discrimination on the basis of disability with respect to organ transplant services. HHS must annually report to Congress on complaints received and recommendations to improve enforcement of the bill.\nIn addition, the bill prohibits discrimination on the basis of disability in the Organ Procurement and Transplantation Network's policies regarding allocating organs. This network is a public-private partnership linking profes",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed Amendment Senate",
+        "date": "2026-11-19T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eas/xml/BILLS-119hr1520eas.xml"
+      },
+      {
+        "type": "Referred in Senate",
+        "date": "2025-06-24T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520rfs/xml/BILLS-119hr1520rfs.xml"
+      },
+      {
+        "type": "Engrossed in House",
+        "date": "2025-06-23T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eh/xml/BILLS-119hr1520eh.xml"
+      },
+      {
+        "type": "Reported in House",
+        "date": "2025-06-12T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520rh/xml/BILLS-119hr1520rh.xml"
+      },
+      {
+        "type": "Introduced in House",
+        "date": "2025-02-24T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520ih/xml/BILLS-119hr1520ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml",
+    "source_updated": "2026-11-25T20:16:19Z"
+  },
+  "sections": 244,
+  "findings_summary": [
+    {
+      "kind": "vehicle",
+      "label": "Uses another bill's number",
+      "count": 1
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "count": 4
+    },
+    {
+      "kind": "add_on",
+      "label": "A separate measure added to the bill",
+      "count": 1
+    },
+    {
+      "kind": "classified",
+      "label": "Spending for secret (classified) programs",
+      "count": 1
+    },
+    {
+      "kind": "rescission",
+      "label": "Takes back money already approved",
+      "count": 1
+    },
+    {
+      "kind": "budget_rules",
+      "label": "Kept off budget scorecards",
+      "count": 1
+    },
+    {
+      "kind": "future_money",
+      "label": "Money for a future year",
+      "count": 2
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "count": 44
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 18
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "count": 43
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "count": 20
+    }
+  ],
+  "findings": [
+    {
+      "kind": "vehicle",
+      "label": "Uses another bill's number",
+      "explanation": "H.R. 1520 was introduced as a different bill. Its text was replaced with this one, so older records filed under H.R. 1520 describe the original bill, not this one.",
+      "where": "H.R. 1520",
+      "heading": "",
+      "quote": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+      "detail": "Introduced as: Charlotte Woodward Organ Transplant Discrimination Prevention Act"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 101",
+      "heading": "",
+      "quote": "… striking ‘‘December 11, 2026’’ each place it appears and inserting ‘‘March 19, …",
+      "detail": "December 11, 2026 → March 19, 2027"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 158",
+      "heading": "",
+      "quote": "Notwithstanding section 101, amounts are provided to the Department of Agriculture for ‘Rural Housing Service—Rural Housing Voucher Account’ at a rate for operations of $78,000,000: Provided, That such amounts may be apportioned up to the rate for …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 162",
+      "heading": "",
+      "quote": "Notwithstanding section 101, the matter under the heading ‘National Aeronautics and Space Administration—Exploration’ in division A of Public Law 119–74 shall be applied as if the following were inserted before the period at the end: ‘: Provided …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 164",
+      "heading": "",
+      "quote": "… Notwithstanding section 102 and 104, amounts made available by section 101 to the Department of Defense for ‘‘Procurement—Missile Procurement, Army’’ shall be available to procure Terminal High Altitude Area Defense interceptors, launcher equipment, and …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division A, Sec. 165",
+      "heading": "",
+      "quote": "… September 30, 2027, for cybersecurity and artificial intelligence: Provided, That the amount provided by this section may be transferred to accounts under the headings ‘Operation and Maintenance’, ‘Procurement’, and ‘Research, Development, Test and …"
+    },
+    {
+      "kind": "classified",
+      "label": "Spending for secret (classified) programs",
+      "explanation": "Money for activities whose details are classified, so the public text does not say what it buys.",
+      "where": "Division A, Sec. 166",
+      "heading": "",
+      "quote": "… Procurement, Air Force’, there is appropriated $300,000,000, for an additional amount for fiscal year 2027, to remain available until September 30, 2028, for classified activities"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 167",
+      "heading": "",
+      "quote": "… substituting ‘$920,929,000’ for …",
+      "detail": "$892 million → $920.9 million"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 167",
+      "heading": "",
+      "quote": "… Notwithstanding section 101, amounts are provided for the Judiciary for— ‘‘(1) ‘Courts of Appeals, District Courts, and Other Judicial Services—Defender Services’ at a rate for operations of $1,785,846,000; and ‘‘(2) ‘Courts of Appeals, District …"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 168",
+      "heading": "",
+      "quote": "… substituting ‘$5,150,000,000’ for …",
+      "detail": "$2.95 billion → $5.15 billion"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 168",
+      "heading": "",
+      "quote": "Notwithstanding section 106, during fiscal year 2027, section 251(b)(2)(F)(i)(VIII) of the Balanced Budget and Emergency Deficit Control Act of 1985 (2 U"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 170",
+      "heading": "",
+      "quote": "… substituting ‘$10,163,236,000’ for …",
+      "detail": "$9.36 billion → $10.16 billion"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 170",
+      "heading": "",
+      "quote": "… Notwithstanding section 101, the matter under the heading ‘Department of State—Administration of Foreign Affairs—Diplomatic Programs’ in title I of division F of Public Law 119–75 shall be applied by substituting ‘$10,163,236,000’ for …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 172",
+      "heading": "",
+      "quote": "… striking ‘December 31, 2026’ and inserting ‘December 31, …",
+      "detail": "December 31, 2026 → December 31, 2027"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 175",
+      "heading": "",
+      "quote": "… Notwithstanding section 101, section 244 of title II of division D of Public Law 119–75 shall not apply to amounts available for fiscal year 2026 awards under section 231 of division H of Public Law 116–94, except as described in subsection (b)"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 101",
+      "heading": "",
+      "quote": "Notwithstanding any other provision of law, any amounts appropriated under this Act under the heading ‘‘SENATE—CONTINGENT EXPENSES OF THE SENATE—SENATORS’ OFFICIAL PERSONNEL AND OFFICE EXPENSE ACCOUNT’’ shall be available for obligation only during the fiscal …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division B, Sec. 102",
+      "heading": "",
+      "quote": "None of the funds provided under the heading ‘‘Senate’’ in this or any prior Act that are used to provide personal protective services to a Senator shall result in the designation or deputization of individuals as agents of the Federal …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 103",
+      "heading": "",
+      "quote": "Notwithstanding section 101, unobligated balances of funds appropriated under the heading ‘‘SEN- ATE—CONTINGENT EXPENSES OF THE SENATE—SEN- ATORS’ OFFICIAL PERSONNEL AND OFFICE EXPENSE AC- COUNT’’ for this or any succeeding fiscal year that are …"
+    },
+    {
+      "kind": "future_money",
+      "label": "Money for a future year",
+      "explanation": "Approves money now that only becomes available in a later budget year (an advance appropriation).",
+      "where": "Division B, Sec. 103",
+      "heading": "",
+      "quote": "… $463,000, except that such amount made available to the Committee on Appropriations shall become available on October 1, …",
+      "detail": "$463,000 available October 1, 2026"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 110",
+      "heading": "",
+      "quote": "… Notwithstanding any other provision of law, any amounts appropriated under this Act for ‘‘HOUSE OF REPRESENTATIVES—SALARIES AND EXPENSES—Members’ Representational Allowances’’ shall be available only until December 31, 2028"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division B, Sec. 111",
+      "heading": "",
+      "quote": "None of the funds made available in this Act may be used by the Chief Administrative Officer of the House of Representatives to make any payments from any Members’ Representational Allowance for the leasing of a vehicle, excluding …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division B, Sec. 113",
+      "heading": "",
+      "quote": "… None of the funds appropriated by this Act or otherwise made available for fiscal year 2027 for a Member, committee, officer, or employee of the House of Representatives may be obligated, awarded, or expended to procure or purchase …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division B, Sec. 120",
+      "heading": "",
+      "quote": "Of the amounts made available under the heading ‘‘Capitol Police’’ in this Act, up to $10,000,000 may be transferred to ‘‘Capitol Police—United States Capitol Police Mutual Aid Reimbursements’’ on September 30, 2027, and, once …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division B, Sec. 130",
+      "heading": "",
+      "quote": "None of the funds made available in this Act for the Architect of the Capitol may be used to make incentive or award payments to contractors for work on contracts or programs for which the contractor is behind schedule or over budget, …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division B, Sec. 140",
+      "heading": "",
+      "quote": "… unexpended balances of expired discretionary funds made available under this heading in this Act for this fiscal year may be transferred to, and merged with, funds under the heading ‘‘GOVERNMENT PUBLISHING OFFICE BUSINESS OPERATIONS REVOLVING FUND’’ no …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division B, Sec. 206",
+      "heading": "",
+      "quote": "None of the funds made available in this Act may be transferred to any department, agency, or instrumentality of the United States Government, except pursuant to a transfer made by, or transfer authority provided in, this Act or any …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division B, Sec. 206",
+      "heading": "",
+      "quote": "None of the funds made available in this Act may be transferred to any department, agency, or instrumentality of the United States Government, except pursuant to a transfer made by, …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division B, Sec. 208",
+      "heading": "",
+      "quote": "… None of the funds appropriated or otherwise made available under this Act may be used to acquire telecommunications or video surveillance equipment produced by— (1) Huawei Technologies Company, ZTE Corporation, Hytera Communications …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division B, Sec. 209",
+      "heading": "",
+      "quote": "… None of the funds made available in this Act may be used to maintain or establish a computer network unless such network blocks the viewing, downloading, and exchanging of pornography"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 210",
+      "heading": "",
+      "quote": "Notwithstanding any other provision of law, no adjustment shall be made under section 601(a) of the Legislative Reorganization Act of 1946 (2 U"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C",
+      "heading": "",
+      "quote": "… September 30, 2031: Provided, That such amounts of this appropriation as may be determined by the Secretary of Defense may be transferred to such appropriations of the Department of Defense available for military construction or family housing as the …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 101",
+      "heading": "",
+      "quote": "None of the funds made available in this title shall be expended for payments under a cost-plus-afixed-fee contract for construction, where cost estimates exceed $25,000, to be performed within the United States, except Alaska, without …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 104",
+      "heading": "",
+      "quote": "None of the funds made available in this title may be used to begin construction of new bases in the United States for which specific appropriations have not been made"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 105",
+      "heading": "",
+      "quote": "None of the funds made available in this title shall be used for purchase of land or land easements in excess of 100 percent of the value as determined by the Army Corps of Engineers or the Naval Facilities Engineering Command, except: …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 106",
+      "heading": "",
+      "quote": "None of the funds made available in this title shall be used to: (1) acquire land; (2) provide for site preparation; or (3) install utilities for any family housing, except housing for which funds have been made available in annual Acts …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 107",
+      "heading": "",
+      "quote": "None of the funds made available in this title for minor construction may be used to transfer or relocate any activity from one base or installation to another, without prior notification to the Committees on Appropriations of both …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 108",
+      "heading": "",
+      "quote": "None of the funds made available in this title may be used for the procurement of steel for any construction project or activity for which American steel producers, fabricators, and manufacturers have been denied the opportunity to …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 109",
+      "heading": "",
+      "quote": "None of the funds available to the Department of Defense for military construction or family housing during the current fiscal year may be used to pay real property taxes in any foreign nation"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 110",
+      "heading": "",
+      "quote": "None of the funds made available in this title may be used to initiate a new installation overseas without prior notification to the Committees on Appropriations of both Houses of Congress"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 111",
+      "heading": "",
+      "quote": "None of the funds made available in this title may be obligated for architect and engineer contracts estimated by the Government to exceed $500,000 for projects to be accomplished in Japan, in any North Atlantic Treaty Organization …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 112",
+      "heading": "",
+      "quote": "None of the funds made available in this title for military construction in the United States territories and possessions in the Pacific and on Kwajalein Atoll, or in countries bordering the Arabian Gulf, may be used to award any …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division C, Sec. 116",
+      "heading": "",
+      "quote": "Notwithstanding any other provision of law, any funds made available to a military department or defense agency for the construction of military projects may be obligated for a military construction project or contract, or for any portion of such a project or …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 117",
+      "heading": "",
+      "quote": "… on Appropriations of both Houses of Congress, such additional amounts as may be determined by the Secretary of Defense may be transferred to: (1) the Department of Defense Family Housing Improvement Fund from amounts appropriated for construction in …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 118",
+      "heading": "",
+      "quote": "In addition to any other transfer authority available to the Department of Defense, amounts may be transferred from the Department of Defense Base Closure Account to the fund established by section 1013(d) of the Demonstration …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division C, Sec. 119",
+      "heading": "",
+      "quote": "Notwithstanding any other provision of law, funds made available in this title for operation and maintenance of family housing shall be the exclusive source of funds for repair and maintenance of all family housing units, including general or flag officer …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 121",
+      "heading": "",
+      "quote": "… incurred during the period of availability of such appropriations, unobligated balances of such appropriations may be transferred into the appropriation ‘‘Foreign Currency Fluctuations, Construction, Defense’’, to be merged with and to be available …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 122",
+      "heading": "",
+      "quote": "Amounts appropriated or otherwise made available in an account funded under the headings in this title may be transferred among projects and activities within the account in accordance with the reprogramming guidelines for military …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 123",
+      "heading": "",
+      "quote": "None of the funds made available in this title may be obligated or expended for planning and design and construction of projects at Arlington National Cemetery"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division C, Sec. 126",
+      "heading": "",
+      "quote": "Notwithstanding section 116 of this Act, funds made available in this Act or any available unobligated balances from prior appropriations Acts may be obligated before October 1, 2028 for fiscal year 2017, 2018, 2019, and 2020 military construction …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 134",
+      "heading": "",
+      "quote": "None of the funds made available by this Act may be used to carry out the closure or realignment of the United States Naval Station, Guantánamo Bay, Cuba"
+    },
+    {
+      "kind": "rescission",
+      "label": "Takes back money already approved",
+      "explanation": "Cancels (rescinds) money Congress approved earlier, often to offset new spending.",
+      "where": "Division C, Sec. 135",
+      "heading": "",
+      "quote": "… this heading in the Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026 (division D of Public Law 119–37), $950,000,000 is hereby rescinded"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 135",
+      "heading": "",
+      "quote": "… for each such office shall remain available until September 30, 2028: Provided, That funds provided under this heading may be transferred to ‘‘General Operating Expenses, Veterans Benefits Administration’’: Provided further, That none of the funds …"
+    },
+    {
+      "kind": "future_money",
+      "label": "Money for a future year",
+      "explanation": "Approves money now that only becomes available in a later budget year (an advance appropriation).",
+      "where": "Division C, Sec. 135",
+      "heading": "",
+      "quote": "… $283,806,848,000, which shall become available on October 1, …",
+      "detail": "$283.81 billion available October 1, 2027; $23.57 billion available October 1, 2027; $90.9 million available October 1, 2027; $70.7 billion available October 1, 2027; $42 billion available October 1, 2027; $12 billion available October 1, 2027; and 1 more"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 201",
+      "heading": "",
+      "quote": "… year 2027 for ‘‘Compensation and Pensions’’, ‘‘Readjustment Benefits’’, and ‘‘Veterans Insurance and Indemnities’’ may be transferred as necessary to any other of the mentioned appropriations: Provided, That, before a transfer may take place, the …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 202",
+      "heading": "",
+      "quote": "… Medical Services’’, ‘‘Medical Community Care’’, ‘‘Medical Support and Compliance’’, and ‘‘Medical Facilities’’ accounts may be transferred among the accounts: Provided, That no such account shall be increased by more than 1 percent, in this or any other …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division C, Sec. 208",
+      "heading": "",
+      "quote": "Notwithstanding any other provision of law, during fiscal year 2027, the Secretary of Veterans Affairs shall, from the National Service Life Insurance Fund under section 1920 of title 38, United States Code, the Veterans’ Special Life Insurance Fund under …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division C, Sec. 212",
+      "heading": "",
+      "quote": "Notwithstanding any other provision of law, proceeds or revenues derived from enhanced-use leasing activities (including disposal) may be deposited into the ‘‘Construction, Major Projects’’ and ‘‘Construction, Minor Projects’’ accounts and be used for …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 214",
+      "heading": "",
+      "quote": "… as may be deposited into the Medical Care Collections Fund pursuant to section 1729A of title 38, United States Code, may be transferred to the ‘‘Medical Services’’ and ‘‘Medical Community Care’’ accounts to remain available until expended for the …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 216",
+      "heading": "",
+      "quote": "… into the Department of Veterans Affairs Capital Asset Fund pursuant to section 8118 of title 38, United States Code, may be transferred to the ‘‘Construction, Major Projects’’ and ‘‘Construction, Minor Projects’’ accounts, to remain available until …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 218",
+      "heading": "",
+      "quote": "… Veterans Appeals’’, ‘‘General Administration’’, and ‘‘National Cemetery Administration’’ accounts for fiscal year 2027 may be transferred to or from the ‘‘Information Technology Systems’’ account: Provided, That such transfers may not result in a more than …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 219",
+      "heading": "",
+      "quote": "… ‘‘Construction, Minor Projects’’, and ‘‘Information Technology Systems’’, up to $710,778,000, plus reimbursements, may be transferred to the Joint Department of Defense—Department of Veterans Affairs Medical Facility Demonstration Fund, established by …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 220",
+      "heading": "",
+      "quote": "… Care’’, ‘‘Medical Support and Compliance’’, and ‘‘Medical Facilities’’, up to $760,767,000, plus reimbursements, may be transferred to the Joint Department of Defense—Department of Veterans Affairs Medical Facility Demonstration Fund, established by …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 223",
+      "heading": "",
+      "quote": "None of the funds available to the Department of Veterans Affairs, in this or any other Act, may be used to replace the current system by which the Veterans Integrated Service Networks select and contract for diabetes monitoring …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 225",
+      "heading": "",
+      "quote": "None of the funds made available for ‘‘Construction, Major Projects’’ may be used for a project in excess of the scope specified for that project in the original justification data provided to the Congress as part of the request for …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 229",
+      "heading": "",
+      "quote": "… in this section is in addition to any other transfer authority provided by law: Provided further, That no amounts may be transferred from amounts that were designated by Congress as an emergency requirement pursuant to a concurrent resolution on the …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 230",
+      "heading": "",
+      "quote": "… the ‘‘Board of Veterans Appeals’’ and the ‘‘General Operating Expenses, Veterans Benefits Administration’’ accounts may be transferred between such accounts: Provided, That before a transfer may take place, the Secretary of Veterans Affairs shall …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 232",
+      "heading": "",
+      "quote": "… None of the funds made available by this Act may be used to enforce or otherwise carry out any Executive action that prohibits the Secretary of Veterans Affairs from appointing an individual to occupy a vacant civil service position, or …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division C, Sec. 234",
+      "heading": "",
+      "quote": "… Notwithstanding any other provision of law, the amounts appropriated or otherwise made available to the Department of Veterans Affairs for the ‘‘Medical Services’’ account may be used to provide— (1) fertility counseling and treatment using assisted …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 235",
+      "heading": "",
+      "quote": "None of the funds appropriated or otherwise made available by this Act or any other Act for the Department of Veterans Affairs may be used in a manner that is inconsistent with: (1) section 842 of the Transportation, Treasury, Housing …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 239",
+      "heading": "",
+      "quote": "None of the funds appropriated in this or prior appropriations Acts or otherwise made available to the Department of Veterans Affairs may be used to transfer any amounts from the Filipino Veterans Equity Compensation Fund to any other …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 241",
+      "heading": "",
+      "quote": "None of the funds appropriated or otherwise made available in this title may be used by the Secretary of Veterans Affairs to enter into an agreement, including those related to resolving a dispute or claim with an individual, that would …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 243",
+      "heading": "",
+      "quote": "… None of the funds appropriated or otherwise made available by this Act may be used to deny an Inspector General funded under this Act timely access to any records, documents, or other materials available to the department or agency over …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 244",
+      "heading": "",
+      "quote": "None of the funds made available in this Act may be used in a manner that would increase wait times for veterans who seek care at medical facilities of the Department of Veterans Affairs"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 245",
+      "heading": "",
+      "quote": "None of the funds appropriated or otherwise made available by this Act to the Veterans Health Administration may be used in fiscal year 2027 to convert any program which received specific purpose funds in fiscal year 2026 to a general …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 247",
+      "heading": "",
+      "quote": "… None of the funds appropriated or otherwise made available by this Act may be used to conduct research commencing on or after July 1, 2025, that uses any canine, feline, or non-human primate unless the Secretary of Veterans Affairs …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 255",
+      "heading": "",
+      "quote": "None of the funds in this or any other Act may be used to close Department of Veterans Affairs hospitals, domiciliaries, or clinics, conduct an environmental assessment, or to diminish healthcare services at existing Veterans Health …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 257",
+      "heading": "",
+      "quote": "… None of the funds appropriated by this Act or otherwise made available for fiscal year 2027 for the Department of Veterans Affairs may be obligated, awarded, or expended to procure or purchase covered information technology equipment in …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 259",
+      "heading": "",
+      "quote": "None of the funds appropriated or otherwise made available by this Act may be used to pay award or incentive fees for contractors whose performance has been judged to be below satisfactory, behind schedule, over budget, or has failed to …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 262",
+      "heading": "",
+      "quote": "None of the funds made available by this Act may be used to reduce the staffing, hours of operation, or services of the Veterans Crisis Line or any other suicide prevention program of the Department of Veterans Affairs"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 402",
+      "heading": "",
+      "quote": "None of the funds made available in this Act may be used for any program, project, or activity, when it is made known to the Federal entity or official to which the funds are made available that the program, project, or activity is not …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 405",
+      "heading": "",
+      "quote": "None of the funds made available in this Act may be transferred to any department, agency, or instrumentality of the United States Government except pursuant to a transfer made by, or transfer authority provided in, this or any other …"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division C, Sec. 405",
+      "heading": "",
+      "quote": "None of the funds made available in this Act may be transferred to any department, agency, or instrumentality of the United States Government except pursuant to a transfer made by, …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 407",
+      "heading": "",
+      "quote": "… None of the funds made available in this Act may be used to maintain or establish a computer network unless such network blocks the viewing, downloading, and exchanging of pornography"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 408",
+      "heading": "",
+      "quote": "None of the funds made available in this Act may be used by an agency of the executive branch to pay for first-class travel by an employee of the agency in contravention of sections 301–10"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 409",
+      "heading": "",
+      "quote": "None of the funds made available in this Act may be used to execute a contract for goods or services, including construction services, where the contractor has not complied with Executive Order No"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 410",
+      "heading": "",
+      "quote": "None of the funds made available by this Act may be used in contravention of section 101(e)(8) of title 10, United States Code"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 411",
+      "heading": "",
+      "quote": "… None of the funds appropriated or otherwise made available to the Department of Defense in this Act may be used to construct, renovate, or expand any facility in the United States, its territories, or possessions to house any individual …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 412",
+      "heading": "",
+      "quote": "None of the funds made available by this Act may be used by the Secretary of Veterans Affairs under section 5502 of title 38, United States Code, in any case arising out of the administration by the Secretary of laws and benefits under …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 413",
+      "heading": "",
+      "quote": "None of the funds appropriated by this Act may be used in any way, directly or indirectly, to influence congressional action on any legislation or appropriation matter pending before Congress, other than to communicate to Members of …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 416",
+      "heading": "",
+      "quote": "None of the funds made available in this Act may be used for a project or program named for an individual serving as a Member, Delegate, or Resident Commissioner of the United States House of Representatives"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division D, Sec. 103",
+      "heading": "EXTENSION OF NATIONAL HEALTH SECURITY PROGRAMS",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘March 31, …",
+      "detail": "December 31, 2026 → March 31, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division D, Sec. 201",
+      "heading": "SEXUAL RISK AVOIDANCE EDUCATION EXTENSION",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘March 31, …",
+      "detail": "December 31, 2026 → March 31, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division D, Sec. 202",
+      "heading": "PERSONAL RESPONSIBILITY EDUCATION EXTENSION",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘March 31, …",
+      "detail": "December 31, 2026 → March 31, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division D, Sec. 203",
+      "heading": "EXTENSION OF FUNDING FOR FAMILY-TO-FAMILY HEALTH INFORMATION CENTERS",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘March 31, …",
+      "detail": "December 31, 2026 → March 31, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division D, Sec. 301",
+      "heading": "EXTENSION OF THE WORK GEOGRAPHIC INDEX FLOOR",
+      "quote": "… striking ‘‘January 1, 2027’’ and inserting ‘‘April 1, …",
+      "detail": "January 1, 2027 → April 1, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division D, Sec. 302",
+      "heading": "EXTENSION OF TEMPORARY INCLUSION OF AUTHORIZED ORAL ANTIVIRAL DRUGS AS COVERED PART D DRUGS",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘March 31, …",
+      "detail": "December 31, 2026 → March 31, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division D, Sec. 305",
+      "heading": "PROVIDING ADDITIONAL IMPLEMENTATION FUNDING FOR NO SURPRISES ACT PROVISIONS",
+      "quote": "… striking ‘‘December 31, 2026; and’’ and inserting ‘‘March 31, …",
+      "detail": "December 31, 2026 → March 31, 2027"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division D, Sec. 306",
+      "heading": "EXTENSION OF INCREASED INPATIENT HOSPITAL PAYMENT ADJUSTMENT FOR CERTAIN LOWVOLUME HOSPITALS",
+      "quote": "… Notwithstanding any other provision of law, the Secretary of Health and Human Services may implement the amendments made by this section by program instruction or otherwise"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division D, Sec. 307",
+      "heading": "EXTENSION OF THE MEDICARE-DEPENDENT HOSPITAL (MDH) PROGRAM",
+      "quote": "… striking ‘‘January 1, 2027’’ and inserting ‘‘April 1, …",
+      "detail": "January 1, 2027 → April 1, 2027"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division D, Sec. 309",
+      "heading": "MEDICARE IMPROVEMENT FUND",
+      "quote": "… striking ‘‘$2,041,000,000’’ and inserting …",
+      "detail": "$2.04 billion → $1.01 billion"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 101",
+      "heading": "UNITED STATES GRAIN STANDARDS ACT EXTENSION",
+      "quote": "… substituting ‘‘September 30, 2027’’ for ‘‘September 30, …",
+      "detail": "September 30, 2025 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 102",
+      "heading": "EXTENSION OF AGRICULTURAL PROGRAMS",
+      "quote": "… striking ‘‘September 30, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "September 30, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 103",
+      "heading": "EXTENSION OF REGISTRATION REVIEW DEADLINE",
+      "quote": "… striking ‘‘October 1, 2026’’ each place it appears and inserting ‘‘September 30, …",
+      "detail": "October 1, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 104",
+      "heading": "PORT OF ENTRY DONATION AUTHORITY AUTHORIZATION",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘March 19, …",
+      "detail": "December 31, 2026 → March 19, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 105",
+      "heading": "CYBERSECURITY INFORMATION SHARING ACT OF 2015",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘March 19, …",
+      "detail": "December 11, 2026 → March 19, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 106",
+      "heading": "JOINT TASK FORCES",
+      "quote": "… striking ‘‘September 30, 2026’’ and inserting ‘‘March 19, …",
+      "detail": "September 30, 2026 → March 19, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 107",
+      "heading": "FEDERAL CYBERSECURITY ENHANCEMENT ACT OF 2015",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘March 19, …",
+      "detail": "December 11, 2026 → March 19, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 111",
+      "heading": "EXTENSION OF THE TECHNOLOGY MODERNIZATION FUND AND BOARD",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘March 19, …",
+      "detail": "December 11, 2026 → March 19, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 112",
+      "heading": "FEE SETTING AUTHORITY OF THE UNITED STATES PATENT AND TRADEMARK OFFICE",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘March 19, …",
+      "detail": "December 11, 2026 → March 19, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 113",
+      "heading": "EXTENSION OF TOXIC SUBSTANCES CONTROL ACT FEE AUTHORITY",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘March 19, …",
+      "detail": "December 11, 2026 → March 19, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 114",
+      "heading": "PUBLIC BUILDINGS REFORM BOARD",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘March 19, …",
+      "detail": "December 31, 2026 → March 19, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division F, Sec. 106",
+      "heading": "EXTENSION OF EXPENDITURE AUTHORITY FOR HIGHWAY TRUST FUND, SPORT FISH RESTORATION AND BOATING TRUST FUND, AND LEAKING UNDERGROUND STORAGE TANK TRUST FUND",
+      "quote": "… striking ‘‘December 12, 2026’’ in subsection (d)(2) and inserting ‘‘March 20, …",
+      "detail": "December 12, 2026 → March 20, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 101",
+      "heading": "EXTENSION OF AUTHORITY FOR COLLECTION OF COPAYMENTS FOR HOSPITAL CARE AND NURSING HOME CARE",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘October 1, …",
+      "detail": "December 11, 2026 → October 1, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 102",
+      "heading": "EXTENSION OF REQUIREMENT TO PROVIDE NURSING HOME CARE TO CERTAIN VETERANS WITH SERVICE-CONNECTED DISABILITIES",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "December 11, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 104",
+      "heading": "EXTENSION OF STAFF SERGEANT PARKER GORDON FOX SUICIDE PREVENTION GRANT PROGRAM",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "December 11, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 107",
+      "heading": "EXTENSION OF REQUIREMENT FOR REIMBURSEMENT FOR AMBULANCE COST FOR CARE FOR CERTAIN RURAL VETERANS",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘October 1, …",
+      "detail": "December 11, 2026 → October 1, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 108",
+      "heading": "EXTENSION OF INCENTIVE PROGRAM FOR SHARING OF HEALTH CARE RESOURCES OF DEPARTMENT OF VETERANS AFFAIRS AND DEPARTMENT OF DEFENSE",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘October 1, …",
+      "detail": "December 11, 2026 → October 1, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 201",
+      "heading": "EXTENSION OF REQUIREMENT FOR QUARTERLY BRIEFINGS ON ADMINISTRATION OF AUTHORITIES RELATING TO DETERMINATIONS REGARDING PRESUMPTIONS OF SERVICE CONNECTION BASED ON TOXIC EXPOSURE",
+      "quote": "… striking ‘‘December 31, 2026,’’ and inserting ‘‘September 30, …",
+      "detail": "December 31, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 204",
+      "heading": "EXTENSION OF REQUIREMENT RELATING TO RESTORATION OF ENTITLEMENT TO EDUCATIONAL ASSISTANCE IN CASES OF CLOSURE OR DISAPPROVAL OF EDUCATIONAL INSTITUTIONS",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "December 11, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 302",
+      "heading": "EXTENSION OF AUTHORITY FOR TREATMENT AND REHABILITATION FOR SERIOUSLY MENTALLY ILL AND HOMELESS VETERANS",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "December 11, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 303",
+      "heading": "EXTENSION OF AUTHORITY FOR HOUSING ASSISTANCE FOR HOMELESS VETERANS",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "December 11, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 306",
+      "heading": "EXTENSION OF AUTHORITY FOR ADVISORY COMMITTEE ON HOMELESS VETERANS",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘October 1, …",
+      "detail": "December 11, 2026 → October 1, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 307",
+      "heading": "EXTENSION OF AUTHORITY TO PROVIDE ASSISTANCE FOR SPECIALLY ADAPTED HOUSING FOR DISABLED VETERANS RESIDING TEMPORARILY IN HOUSING OWNED BY A FAMILY MEMBER",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "December 11, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 308",
+      "heading": "EXTENSION OF AUTHORITY FOR SPECIALLY ADAPTED HOUSING ASSISTIVE TECHNOLOGY GRANT PROGRAM",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "December 11, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 401",
+      "heading": "EXTENSION OF AUTHORITY FOR SECRETARY OF VETERANS AFFAIRS TO TRANSPORT INDIVIDUALS TO AND FROM FACILITIES OF DEPARTMENT OF VETERANS AFFAIRS",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘October 1, …",
+      "detail": "December 11, 2026 → October 1, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 402",
+      "heading": "EXTENSION OF SUBPOENA AUTHORITY OF INSPECTOR GENERAL OF DEPARTMENT OF VETERANS AFFAIRS",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘October 1, …",
+      "detail": "December 11, 2026 → October 1, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 403",
+      "heading": "EXTENSION OF REQUIREMENT FOR ANNUAL REPORT ON USE OF AUTHORITY TO PROVIDE EQUITABLE RELIEF",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "December 31, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 404",
+      "heading": "EXTENSION OF FUNDING FOR ADAPTIVE SPORTS PROGRAMS FOR DISABLED VETERANS AND MEMBERS OF THE ARMED FORCES",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "December 11, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 405",
+      "heading": "EXTENSION OF AUTHORITY FOR ADVISORY COMMITTEE ON MINORITY VETERANS",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘October 1, …",
+      "detail": "December 11, 2026 → October 1, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 406",
+      "heading": "EXTENSION OF AUTHORITY RELATING TO PLOT ALLOWANCES",
+      "quote": "… striking ‘‘December 12, 2026’’ and inserting ‘‘October 1, …",
+      "detail": "December 12, 2026 → October 1, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 407",
+      "heading": "EXTENSION OF AUTHORITY RELATING TO VENDEE LOAN PROGRAM",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "December 11, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 408",
+      "heading": "EXTENSION OF AUTHORITY FOR TRANSFER OF REAL PROPERTY",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘October 1, …",
+      "detail": "December 11, 2026 → October 1, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division H, Sec. 409",
+      "heading": "EXTENSION OF PILOT PROGRAM ON ACCEPTANCE BY DEPARTMENT OF VETERANS AFFAIRS OF DONATED FACILITIES AND RELATED IMPROVEMENTS",
+      "quote": "… striking ‘‘December 16, 2026’’ and inserting ‘‘September 30, …",
+      "detail": "December 16, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "budget_rules",
+      "label": "Kept off budget scorecards",
+      "explanation": "Tells budget officials not to count these costs on the \"pay-as-you-go\" scorecards, or labels them emergency spending, so they don't trigger automatic cuts or count against limits.",
+      "where": "Division I, Sec. 101",
+      "heading": "BUDGETARY EFFECTS",
+      "quote": "… The budgetary effects of division D and each succeeding division shall not be entered on either PAYGO scorecard maintained pursuant to section 4(d) of the Statutory Pay-As- You-Go Act of 2010"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division I, Sec. 102",
+      "heading": "WESTERN HEMISPHERE TRAVEL INITIATIVE PASSPORT FEES",
+      "quote": "… striking ‘‘December 11, 2026’’ and inserting ‘‘March 19, …",
+      "detail": "December 11, 2026 → March 19, 2027"
+    },
+    {
+      "kind": "add_on",
+      "label": "A separate measure added to the bill",
+      "explanation": "This whole division is about a subject that is not in the bill's official name. Separate bills are often attached to must-pass bills this way.",
+      "where": "Division G",
+      "heading": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+      "quote": "DIVISION G—CHARLOTTE WOODWARD ORGAN TRANSPLANT DISCRIMINATION PREVENTION ACT"
+    }
+  ],
+  "checks": {
+    "passed": 46,
+    "failed": 3,
+    "results": [
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Veterans and military bases",
+        "message": "$54.6 billion is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Veterans and military bases",
+        "message": "$2.19 billion matches a total or difference of amounts in one section of the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Veterans and military bases",
+        "message": "$54.6 billion is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Congress's own budget",
+        "message": "$1.08 billion is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Congress's own budget",
+        "message": "$720 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Congress's own budget",
+        "message": "$1.08 billion is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Congress's own budget",
+        "message": "$720 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Health programs",
+        "message": "$1.13 billion is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Health programs",
+        "message": "$86.3 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Health programs",
+        "message": "$49.3 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Health programs",
+        "message": "$1.13 billion is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Health programs",
+        "message": "2.365% is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Health programs",
+        "message": "1.864% is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Health programs",
+        "message": "1.864% is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Health programs",
+        "message": "2.365% is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extra money or flexibility for specific programs d",
+        "message": "$22.0 billion matches a total or difference of amounts in one section of the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extra money or flexibility for specific programs d",
+        "message": "$2 billion is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extra money or flexibility for specific programs d",
+        "message": "$300 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extra money or flexibility for specific programs d",
+        "message": "$805 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extra money or flexibility for specific programs d",
+        "message": "$325 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extra money or flexibility for specific programs d",
+        "message": "$1.79 billion is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extra money or flexibility for specific programs d",
+        "message": "$78 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extra money or flexibility for specific programs d",
+        "message": "$5.15 billion is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extra money or flexibility for specific programs d",
+        "message": "$2.95 billion is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Other Medicare changes through March 31, 2027: del",
+        "message": "$9.91 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Other Medicare changes through March 31, 2027: del",
+        "message": "$2.57 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extends 31 VA programs, most to Sept. 30, 2027, in",
+        "message": "$529.8 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extends 31 VA programs, most to Sept. 30, 2027, in",
+        "message": "$12.8 million is in the bill text."
+      },
+      {
+        "check": "numbers",
+        "ok": true,
+        "fact": "Extends 31 VA programs, most to Sept. 30, 2027, in",
+        "message": "$8.0 million is in the bill text."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Keeps most of the federal government running at to",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Settles the full 2027 budget for two areas now ins",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Extends dozens of expiring programs. Most run to M",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Veterans and military bases",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Congress's own budget",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Veterans' gun background checks",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Health programs",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Organ transplants and disability",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Extra money or flexibility for specific programs d",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Extends sex education programs (Sexual Risk Avoida",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Other Medicare changes through March 31, 2027: del",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Extends farm bill programs, grain standards and th",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Extends highway, transit and other surface transpo",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Extends 31 VA programs, most to Sept. 30, 2027, in",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "sources",
+        "ok": true,
+        "fact": "Keeps the costs of Divisions D through I off the \"",
+        "message": "Has a source link and label."
+      },
+      {
+        "check": "balance",
+        "ok": false,
+        "message": "3 reasons for Yes, 2 for No."
+      },
+      {
+        "check": "balance",
+        "ok": false,
+        "message": "Yes reasons use 494 characters, No reasons 221."
+      },
+      {
+        "check": "balance",
+        "ok": false,
+        "message": "1 reason(s) come from a news report, not a government page."
+      },
+      {
+        "check": "wording",
+        "ok": true,
+        "message": "No judging words found."
+      },
+      {
+        "check": "freshness",
+        "ok": true,
+        "message": "No new action or bill text since 2026-12-10."
+      }
+    ]
+  },
+  "stale": false,
+  "debate": {
+    "record_posted": false,
+    "note": "The Congressional Record for the debate has not been posted yet.",
+    "yes": [],
+    "no": [],
+    "pages": []
+  }
+}
