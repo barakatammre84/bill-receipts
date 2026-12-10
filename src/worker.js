@@ -68,7 +68,9 @@ export default {
 
     if (p === '/api/event' && req.method === 'POST') {
       const b = await body(req);
-      if (!b || !EVENTS.has(b.name)) return json({ error: 'bad request' }, 400);
+      // from_x, from_bluesky, ...: a visitor arrived from one of our own posts (tracked link).
+      const fromPost = typeof b?.name === 'string' && /^from_(x|bluesky|reddit|creator|email|other)$/.test(b.name);
+      if (!b || !(EVENTS.has(b.name) || fromPost)) return json({ error: 'bad request' }, 400);
       await env.DB.prepare('INSERT INTO events (name, bill, sid) VALUES (?, ?, ?)')
         .bind(b.name, BILLS.has(b.bill) ? b.bill : null, validSid(b.sid) ? b.sid : null).run();
       return json({ ok: true });

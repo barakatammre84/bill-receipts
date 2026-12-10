@@ -57,3 +57,7 @@ input{font:inherit;font-size:18px;flex:1;min-width:0;min-height:52px;padding:0 1
 .ok{color:var(--navy);font-size:15px;margin:0}
 .err{color:var(--red);font-size:15px;margin:0}
 #shareimg{width:100%;border-radius:8px;border:1px solid var(--line)}
+.doc{display:block}.doc h1{margin:8px 0 16px}.doc h2{font-size:20px;margin:28px 0 8px}.doc p{margin:0 0 12px}
+.notice{background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy);border-radius:8px;padding:12px 14px;font-size:15px}
+.foot{max-width:520px;margin:0 auto;padding:0 20px 32px;font-size:13px;color:var(--muted);text-align:center}
+.foot a{color:var(--muted)}
