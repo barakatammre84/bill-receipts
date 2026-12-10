@@ -1,0 +1,180 @@
+{
+  "about": "Words from the Senate glossary that appear in the bills the engine read, but have no full plain-language explainer yet. Write the top ones next.",
+  "next_to_write": [
+    {
+      "term": "session",
+      "count": 54,
+      "bills": 41
+    },
+    {
+      "term": "committee",
+      "count": 139,
+      "bills": 33
+    },
+    {
+      "term": "act",
+      "count": 623,
+      "bills": 30
+    },
+    {
+      "term": "bill",
+      "count": 80,
+      "bills": 29
+    },
+    {
+      "term": "amendment",
+      "count": 26,
+      "bills": 12
+    },
+    {
+      "term": "oversight",
+      "count": 14,
+      "bills": 12
+    },
+    {
+      "term": "United States Code",
+      "count": 143,
+      "bills": 11
+    },
+    {
+      "term": "authorization",
+      "count": 55,
+      "bills": 9
+    },
+    {
+      "term": "public law",
+      "count": 76,
+      "bills": 6
+    },
+    {
+      "term": "class",
+      "count": 10,
+      "bills": 4
+    },
+    {
+      "term": "subcommittee",
+      "count": 5,
+      "bills": 2
+    },
+    {
+      "term": "joint committee",
+      "count": 4,
+      "bills": 2
+    },
+    {
+      "term": "joint resolution",
+      "count": 4,
+      "bills": 2
+    },
+    {
+      "term": "measure",
+      "count": 2,
+      "bills": 2
+    },
+    {
+      "term": "appropriation",
+      "count": 34,
+      "bills": 1
+    },
+    {
+      "term": "sergeant at arms",
+      "count": 8,
+      "bills": 1
+    },
+    {
+      "term": "whip",
+      "count": 8,
+      "bills": 1
+    },
+    {
+      "term": "president pro tempore",
+      "count": 6,
+      "bills": 1
+    },
+    {
+      "term": "senator",
+      "count": 4,
+      "bills": 1
+    },
+    {
+      "term": "caucus",
+      "count": 3,
+      "bills": 1
+    },
+    {
+      "term": "floor",
+      "count": 3,
+      "bills": 1
+    },
+    {
+      "term": "joint explanatory statement",
+      "count": 3,
+      "bills": 1
+    },
+    {
+      "term": "secretary of the Senate",
+      "count": 3,
+      "bills": 1
+    },
+    {
+      "term": "Congressional Record",
+      "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "floor leader",
+      "count": 2,
+      "bills": 1
+    }
+  ],
+  "full_explainers_seen": [
+    {
+      "term": "Fiscal year",
+      "count": 220
+    },
+    {
+      "term": "Appropriations",
+      "count": 129
+    },
+    {
+      "term": "Pay-as-you-go (PAYGO)",
+      "count": 8
+    },
+    {
+      "term": "Budget reconciliation",
+      "count": 3
+    },
+    {
+      "term": "Continuing resolution",
+      "count": 0
+    },
+    {
+      "term": "Government shutdown",
+      "count": 0
+    },
+    {
+      "term": "Suspension of the rules",
+      "count": 0
+    },
+    {
+      "term": "Roll call vote",
+      "count": 0
+    },
+    {
+      "term": "Special rule",
+      "count": 0
+    },
+    {
+      "term": "Rider",
+      "count": 0
+    },
+    {
+      "term": "Cloture and the filibuster",
+      "count": 0
+    },
+    {
+      "term": "Veto",
+      "count": 0
+    }
+  ]
+}
