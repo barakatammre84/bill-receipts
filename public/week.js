@@ -46,7 +46,10 @@ const lastName = (n) => String(n || '').replace(/,?\s+(Jr\.|Sr\.|II|III|IV|V)$/,
 const title = (m) => (m.chamber === 'senate' ? 'Sen.' : 'Rep.');
 
 // The vote a person weighs in on: the bill's passage vote if there is one, else its newest recorded vote.
+// Rules ("Providing for consideration of ...") only set debate terms for other bills, so they get no Yes/No box.
+const isRule = (b) => /^providing for (the )?consideration/i.test(b.title || b.schedule_title || '');
 function mainVote(b) {
+  if (isRule(b)) return null;
   return b.votes.find((v) => /pass|suspend|agreeing to the resolution|concur|conference report/i.test(v.question || '')) || b.votes[0];
 }
 async function sendVote(vid, choice) {
@@ -179,7 +182,10 @@ function render() {
     status.innerHTML = `<p>We're loading this week's schedule from the House. Check back in about an hour.</p>`;
   } else status.hidden = true;
   // Three bills up front; the rest one tap away, so the page stays short.
-  const first = week.bills.slice(0, 3), rest = week.bills.slice(3);
+  // Bills people can weigh in on come first; procedural rules and not-yet-voted bills follow.
+  const canVote = (b) => b.votes.length > 0 && !isRule(b);
+  const sorted = [...week.bills.filter(canVote), ...week.bills.filter((b) => !canVote(b))];
+  const first = sorted.slice(0, 3), rest = sorted.slice(3);
   const wasOpen = document.querySelector('#morebills')?.open;
   $('#bills').innerHTML = first.map(billCard).join('')
     + (rest.length ? `<details class="more" id="morebills"${wasOpen ? ' open' : ''}><summary>${rest.length} more bill${rest.length === 1 ? '' : 's'} this week</summary><div class="stack">${rest.map(billCard).join('')}</div></details>` : '');
