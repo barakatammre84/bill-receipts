@@ -1,0 +1,66 @@
+{
+  "bill": "119-s-257",
+  "legis_num": "S. 257",
+  "title": "Promoting Resilient Supply Chains Act of 2025",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s257es.pdf",
+  "summary": {
+    "id": "119-s-257",
+    "label": "S. 257",
+    "title": "Promoting Resilient Supply Chains Act of 2025",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-03-26",
+      "text": "Committee on Banking, Housing, and Urban Affairs. Hearings held."
+    },
+    "sponsor": "Sen. Cantwell, Maria [D-WA]",
+    "crs_summary": "Promoting Resilient Supply Chains Act of 2025\nThis bill requires the Industry and Analysis office of the International Trade Administration of the Department of Commerce to promote the resilience of critical industries and supply chains and respond to disruptions.\nSpecifically, the office must (1) establish the Supply Chain Resilience Working Group; (2) assess, map, and model critical supply chains; (3) identify high-priority supply chain gaps and vulnerabilities in critical industries; (4) identify and evaluate the effect of potential supply chain disruptions on market stability; and (5) collaborate with other governmental bodies and key international partners to identify opportunities to reduce supply chain gaps and vulnerabilities. The working group must include representatives from specified agencies, including the Department of Homeland Security, Department of Defense, and Department of State.\nAdditionally, the office, in consultation with the working group and specified nongovernmental entities, must make recommendations and develop a strategy to improve the security and resiliency of manufacturing capacity and supply chains for critical industries (including critical industries for emerging technologies).\nThe bill includes various reporting requirements.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2025-02-19T14:32:00Z",
+        "title": "S. 257, Promoting Resilient Supply Chains Act of 2025",
+        "url": "https://www.cbo.gov/publication/61206",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on February 5, 2025"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2025-06-26T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s257es/xml/BILLS-119s257es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2025-04-28T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s257rs/xml/BILLS-119s257rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-01-27T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s257is/xml/BILLS-119s257is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/257",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s257.xml",
+    "source_updated": "2026-12-03T17:13:16Z"
+  },
+  "sections": 7,
+  "findings_summary": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 3",
+      "heading": "CRITICAL SUPPLY CHAIN RESILIENCE AND CRISIS RESPONSE WORKING GROUP",
+      "quote": "… Notwithstanding any other provision of law, critical supply chain information (including the identity of the submitting person or entity) that is voluntarily submitted under this section to the Department of Commerce for use by the Department for purposes of …"
+    }
+  ]
+}

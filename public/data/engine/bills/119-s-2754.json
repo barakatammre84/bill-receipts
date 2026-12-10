@@ -1,0 +1,44 @@
+{
+  "bill": "119-s-2754",
+  "legis_num": "S. 2754",
+  "title": "Crystal Reservoir Conveyance Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2754es/html/BILLS-119s2754es.htm",
+  "summary": {
+    "id": "119-s-2754",
+    "label": "S. 2754",
+    "title": "Crystal Reservoir Conveyance Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-10-05",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Bennet, Michael F. [D-CO]",
+    "crs_summary": "Crystal Reservoir Conveyance Act\nThis bill directs the Forest Service to convey specified property and water rights in Ouray County, Colorado, to the City of Ouray, Colorado, for use as open space for recreational activities (such as fishing) at no cost to the public.\nThe property and water rights include the site known as Crystal Reservoir and the associated lake and infrastructure, Full Moon Dam and the associated facilities, and the approximately 45-acre parcel of land underlying and surrounding Crystal Reservoir.\nThe conveyance must (1) convey fee simple title to the land; (2) be subject to existing valid rights and easements; and (3) be completed at no cost to the city, except for costs related to necessary surveys.\nThe conveyance must also be subject to a reversionary interest whereby if the land is used in a manner that violates the conveyance, the land shall revert to the United States, subject to the discretion of the Forest Service. \nIn addition to holding the land open to the public for recreational purposes, the city must assume responsibility for Full Moon Dam and must not conduct unneeded development or commercial operations, nor alter Crystal Reservoir in a manner that would harm wetlands located upstream, subject to certain conditions. \nAfter the completion of this conveyance, the Forest Service must recognize a perpetual easement for the site known as Red Mountain Ditch for use by the city for specified activities related to Crystal Reservoir.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-09-30T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2754es/xml/BILLS-119s2754es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-09-17T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2754rs/xml/BILLS-119s2754rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-09-10T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2754is/xml/BILLS-119s2754is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2754",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2754.xml",
+    "source_updated": "2026-12-04T11:52:55Z"
+  },
+  "sections": 2,
+  "findings_summary": [],
+  "findings": []
+}

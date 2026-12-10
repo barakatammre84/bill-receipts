@@ -1,0 +1,41 @@
+{
+  "bill": "119-hr-6099",
+  "legis_num": "H.R. 6099",
+  "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6099ih/html/BILLS-119hr6099ih.htm",
+  "summary": {
+    "id": "119-hr-6099",
+    "label": "H.R. 6099",
+    "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-04-29",
+      "text": "Ordered to be Reported by Voice Vote."
+    },
+    "sponsor": "Rep. Mannion, John W. [D-NY-22]",
+    "crs_summary": "This bill designates the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [
+      {
+        "date": "2026-05-14T19:08:00Z",
+        "title": "H. R. 6099, a bill to designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the “Wallie Howard Jr. Post Office Building”",
+        "url": "https://www.cbo.gov/publication/62430",
+        "description": "As ordered reported by the House Committee on Oversight and Government Reform on April 29, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2025-11-18T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6099ih/xml/BILLS-119hr6099ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/6099",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6099.xml",
+    "source_updated": "2026-09-19T23:26:31Z"
+  },
+  "sections": 1,
+  "findings_summary": [],
+  "findings": []
+}

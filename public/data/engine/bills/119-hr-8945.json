@@ -1,0 +1,41 @@
+{
+  "bill": "119-hr-8945",
+  "legis_num": "H.R. 8945",
+  "title": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8945ih/html/BILLS-119hr8945ih.htm",
+  "summary": {
+    "id": "119-hr-8945",
+    "label": "H.R. 8945",
+    "title": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-07-22",
+      "text": "Ordered to be Reported by Voice Vote."
+    },
+    "sponsor": "Rep. Tokuda, Jill N. [D-HI-2]",
+    "crs_summary": "This bill designates the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S Representative Colleen Hanabusa Post Office Building\".",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [
+      {
+        "date": "2026-08-04T15:18:00Z",
+        "title": "H.R. 8945, a bill to designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai’anae, Hawai’i, as the &quot;U.S. Representative Colleen Hanabusa Post Office Building&quot;",
+        "url": "https://www.cbo.gov/publication/62623",
+        "description": "As ordered reported by the House Committee on Oversight and Government Reform on July 22, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-05-20T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8945ih/xml/BILLS-119hr8945ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8945",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8945.xml",
+    "source_updated": "2026-11-06T20:43:00Z"
+  },
+  "sections": 1,
+  "findings_summary": [],
+  "findings": []
+}

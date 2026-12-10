@@ -1,0 +1,66 @@
+{
+  "bill": "119-s-2887",
+  "legis_num": "S. 2887",
+  "title": "Route 66 National Historic Trail Designation Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2887es/html/BILLS-119s2887es.htm",
+  "summary": {
+    "id": "119-s-2887",
+    "label": "S. 2887",
+    "title": "Route 66 National Historic Trail Designation Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-11-17",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Cruz, Ted [R-TX]",
+    "crs_summary": "Route 66 National Historic Trail Designation Act\nThis bill designates a trail of approximately 2,400 miles extending from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail. The trail must be administered by the Department of the Interior in a manner that respects and maintains its idiosyncratic nature. Interior must also consult with affected Indian tribes prior to undertaking an activity that would have substantial direct impacts on the tribes. Interior may not use eminent domain or condemnation in carrying out this bill.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2026-11-24T19:36:00Z",
+        "title": "S. 2887, Route 66 National Historic Trail Designation Act",
+        "url": "https://www.cbo.gov/publication/62930",
+        "description": "As passed by the Senate on November 12, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-11-12T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2887es/xml/BILLS-119s2887es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-09-17T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2887rs/xml/BILLS-119s2887rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-09-18T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2887is/xml/BILLS-119s2887is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2887",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2887.xml",
+    "source_updated": "2026-12-03T20:45:03Z"
+  },
+  "sections": 2,
+  "findings_summary": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 2",
+      "heading": "DESIGNATION OF THE ROUTE 66 NATIONAL HISTORIC TRAIL",
+      "quote": "… Notwithstanding any other provision of law, the designation of the Route 66 National Historic Trail by this paragraph shall not have the effect of designating the Route 66 National Historic Trail or any land on which the Route 66 National Historic Trail is …"
+    }
+  ]
+}

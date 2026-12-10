@@ -1,0 +1,56 @@
+{
+  "bill": "119-s-675",
+  "legis_num": "S. 675",
+  "title": "Theodore Roosevelt Presidential Library Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s675es.pdf",
+  "summary": {
+    "id": "119-s-675",
+    "label": "S. 675",
+    "title": "Theodore Roosevelt Presidential Library Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-10-29",
+      "text": "Placed on the Union Calendar, Calendar No. 763."
+    },
+    "sponsor": "Sen. Hoeven, John [R-ND]",
+    "crs_summary": "Theodore Roosevelt Presidential Library Act\nThis bill authorizes the Department of the Interior to provide grants and loan objects to the Theodore Roosevelt Presidential Library Foundation to establish a presidential library.\nSpecifically, Interior may provide grants to the foundation for establishing the Theodore Roosevelt Presidential Library in Medora, North Dakota, to provide materials and educational services to the public regarding the life of Theodore Roosevelt. The foundation must receive certain matching funds from North Dakota or other nonfederal sources before Interior may provide the grants.\nThe bill prohibits the use of these grants for the maintenance or operations of the presidential library.\nThe bill also authorizes Interior to loan from its agencies to the foundation federal museum artifacts and objects relating to Theodore Roosevelt.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2026-10-08T18:21:00Z",
+        "title": "S. 675, Theodore Roosevelt Presidential Library Act",
+        "url": "https://www.cbo.gov/publication/62845",
+        "description": "As ordered reported by the House Committee on Natural Resources on September 15, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-10-29T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s675rh/xml/BILLS-119s675rh.xml"
+      },
+      {
+        "type": "Referred in House",
+        "date": "2026-08-27T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s675rfh/xml/BILLS-119s675rfh.xml"
+      },
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-06-22T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s675es/xml/BILLS-119s675es.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-02-20T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s675is/xml/BILLS-119s675is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/675",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s675.xml",
+    "source_updated": "2026-12-03T13:52:40Z"
+  },
+  "sections": 3,
+  "findings_summary": [],
+  "findings": []
+}

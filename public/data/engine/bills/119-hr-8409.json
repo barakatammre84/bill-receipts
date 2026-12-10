@@ -1,0 +1,34 @@
+{
+  "bill": "119-hr-8409",
+  "legis_num": "H.R. 8409",
+  "title": "Post-Disaster Protection Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/H8409_RH_xml.pdf",
+  "summary": {
+    "id": "119-hr-8409",
+    "label": "H.R. 8409",
+    "title": "Post-Disaster Protection Act",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-09-15",
+      "text": "Ordered to be Reported by Voice Vote."
+    },
+    "sponsor": "Rep. Frost, Maxwell [D-FL-10]",
+    "crs_summary": "Post-Disaster Protection Act\nThis bill extends from 60 days to 90 days the period during which an applicant for federal disaster assistance may appeal a decision relating to such assistance (e.g., eligibility or funding amounts). The period begins on the day the applicant receives notice of the decision. This administrative appeals process generally applies to public entities, individuals, households, and certain eligible nonprofits that apply for assistance from the Federal Emergency Management Agency (FEMA) pursuant to a major disaster or emergency declaration.",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-04-21T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8409ih/xml/BILLS-119hr8409ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8409",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8409.xml",
+    "source_updated": "2026-12-03T17:14:50Z"
+  },
+  "sections": 2,
+  "findings_summary": [],
+  "findings": []
+}

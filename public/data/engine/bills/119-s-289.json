@@ -1,0 +1,51 @@
+{
+  "bill": "119-s-289",
+  "legis_num": "S. 289",
+  "title": "Youth Poisoning Protection Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s289es.pdf",
+  "summary": {
+    "id": "119-s-289",
+    "label": "S. 289",
+    "title": "Youth Poisoning Protection Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-08-10",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Duckworth, Tammy [D-IL]",
+    "crs_summary": "Youth Poisoning Protection Act\nThis bill makes a consumer product with a concentration of sodium nitrite of 10% or greater a banned hazardous product. The restriction does not apply to specified drugs, medical devices, cosmetics, or food products.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2025-07-29T18:38:00Z",
+        "title": "S. 289, Youth Poisoning Protection Act",
+        "url": "https://www.cbo.gov/publication/61597",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on March 12, 2025"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-08-03T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s289es/xml/BILLS-119s289es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2025-07-29T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s289rs/xml/BILLS-119s289rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-01-29T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s289is/xml/BILLS-119s289is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/289",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s289.xml",
+    "source_updated": "2026-12-03T15:10:30Z"
+  },
+  "sections": 2,
+  "findings_summary": [],
+  "findings": []
+}
