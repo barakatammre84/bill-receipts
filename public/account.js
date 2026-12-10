@@ -1,4 +1,4 @@
-// Small "Sign in with LinkedIn" / "Sign out" link in the page header.
+// Small "Sign in" / "Sign out" link in the page header. "Sign in" opens /signin (Google or LinkedIn).
 // Signing in is optional: everything on the site works without it.
 const slot = document.getElementById('account');
 if (slot) {
@@ -6,8 +6,8 @@ if (slot) {
   const signInLink = () => {
     const a = document.createElement('a');
     a.className = 'link account-link';
-    a.href = '/auth/linkedin/login?returnTo=' + encodeURIComponent(here);
-    a.textContent = 'Sign in with LinkedIn';
+    a.href = '/signin?returnTo=' + encodeURIComponent(here);
+    a.textContent = 'Sign in';
     return a;
   };
   fetch('/api/me', { credentials: 'same-origin' })

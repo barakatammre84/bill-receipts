@@ -1,0 +1,28 @@
+/* Home page (ourcivics.us) */
+.hero{background:var(--navy);color:#fff;padding:28px 0 26px}
+.hero .wrap{max-width:520px;margin:0 auto;padding:0 20px;display:flex;flex-direction:column;gap:14px}
+.hero .kicker{color:#f3c5d1}
+.hero h1{color:#fff;font-size:30px;line-height:1.15}
+.hero .lead{color:#dbe3f0}
+.hero .card{color:var(--ink);margin-top:6px}
+.hero label{color:var(--navy)}
+.stack-l{display:flex;flex-direction:column;gap:32px;padding-top:24px}
+.feature{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink);box-shadow:0 2px 8px rgba(10,49,97,.08)}
+.feature .f-title{font-size:23px;line-height:1.2;color:var(--navy)}
+.feature .f-sub{font-size:16px;color:#374151}
+.feature .f-status{display:flex;flex-direction:column;gap:4px;font-size:15px}
+.feature .f-go{display:flex;align-items:center;justify-content:center;margin-top:6px;font-size:17px;text-align:center}
+.how h2,.soon h2{font-size:21px}
+.steps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;font-size:16px}
+.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:16px}
+.checks li{padding-left:30px;position:relative}
+.checks li::before{content:"";position:absolute;left:4px;top:4px;width:8px;height:14px;border:solid var(--navy);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.soon{border-style:dashed}
+.soon p{margin:0}
+.kicker.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.homefoot{background:var(--navy);color:#dbe3f0;margin-top:40px;padding:24px 20px 36px;display:flex;flex-direction:column;gap:8px;font-size:13px;line-height:1.5}
+.homefoot>*{max-width:480px;width:100%;margin:0 auto}
+.homefoot b{color:#fff;font-size:17px}
+.homefoot a{color:#fff}
+.bill-more{max-width:520px;margin:0 auto 24px;padding:0 20px}

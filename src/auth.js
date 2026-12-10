@@ -1,24 +1,42 @@
-// Optional "Sign in with LinkedIn" (OpenID Connect).
+// Optional "Sign in with Google" and "Sign in with LinkedIn" (OpenID Connect).
 //
 // Privacy rules for this file:
 //  - Signing in is optional. Reading, voting and ZIP lookups work without an account.
-//  - We keep only what LinkedIn shares for sign-in: LinkedIn's member id, name, email, photo link.
+//  - We keep only what Google or LinkedIn shares for sign-in: their account id, name, email, photo link.
 //  - Votes stay anonymous. Nothing here links an account to any vote.
-//  - The client secret lives only in the LINKEDIN_CLIENT_SECRET secret, never in code or logs.
+//  - Client secrets live only in the LINKEDIN_CLIENT_SECRET and GOOGLE_CLIENT_SECRET secrets, never in code or logs.
 //  - Session tokens are random; only a SHA-256 hash of each one is stored.
 //
 // Routes:
-//   GET  /auth/linkedin/login?returnTo=/week.html  -> sends the visitor to LinkedIn
-//   GET  /auth/linkedin/callback                  -> LinkedIn sends them back here
+//   GET  /auth/{linkedin|google}/login?returnTo=/  -> sends the visitor to LinkedIn or Google
+//   GET  /auth/{linkedin|google}/callback          -> they send the visitor back here
 //   POST /auth/logout                             -> signs out
-//   GET  /api/me                                  -> { signedIn, name, picture } for the page header
+//   GET  /api/me                                  -> { signedIn, name, picture, providers } for the page header
 
-const LINKEDIN_AUTHORIZE = 'https://www.linkedin.com/oauth/v2/authorization';
-const LINKEDIN_TOKEN = 'https://www.linkedin.com/oauth/v2/accessToken';
-const LINKEDIN_USERINFO = 'https://api.linkedin.com/v2/userinfo';
-const SCOPES = 'openid profile email';
+const PROVIDERS = {
+  linkedin: {
+    label: 'LinkedIn',
+    authorize: 'https://www.linkedin.com/oauth/v2/authorization',
+    token: 'https://www.linkedin.com/oauth/v2/accessToken',
+    userinfo: 'https://api.linkedin.com/v2/userinfo',
+    scope: 'openid profile email',
+    stateCookie: 'oc_li_state',
+    id: (env) => env.LINKEDIN_CLIENT_ID,
+    secret: (env) => env.LINKEDIN_CLIENT_SECRET,
+  },
+  google: {
+    label: 'Google',
+    authorize: 'https://accounts.google.com/o/oauth2/v2/auth',
+    token: 'https://oauth2.googleapis.com/token',
+    userinfo: 'https://openidconnect.googleapis.com/v1/userinfo',
+    scope: 'openid profile email',
+    stateCookie: 'oc_g_state',
+    id: (env) => env.GOOGLE_CLIENT_ID,
+    secret: (env) => env.GOOGLE_CLIENT_SECRET,
+  },
+};
+const configured = (prov, env) => Boolean(prov.id(env) && prov.secret(env));
 
-const STATE_COOKIE = 'oc_li_state';
 const SESSION_COOKIE = 'oc_session';
 const SESSION_DAYS = 30;
 
@@ -62,7 +80,7 @@ function page(title, message, status) {
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   return new Response(
     `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title>` +
-      `<link rel="stylesheet" href="/style.css"><main><h1>${esc(title)}</h1><p>${esc(message)}</p><p><a href="/">Back to Bill Receipt</a></p></main>`,
+      `<link rel="stylesheet" href="/style.css"><main><h1>${esc(title)}</h1><p>${esc(message)}</p><p><a href="/signin">Back to sign-in</a> · <a href="/">Our Civics home</a></p></main>`,
     { status, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } },
   );
 }
@@ -73,7 +91,7 @@ export function ensureAuthSchema(env) {
   if (authSchemaReady.has(env.DB)) return authSchemaReady.get(env.DB);
   const ready = env.DB.batch([
     env.DB.prepare(`CREATE TABLE IF NOT EXISTS users (
-      id TEXT PRIMARY KEY,               -- 'linkedin:' + LinkedIn's member id ("sub")
+      id TEXT PRIMARY KEY,               -- 'linkedin:' or 'google:' + that service's account id ("sub")
       name TEXT, given_name TEXT, email TEXT, email_verified INTEGER, picture TEXT,
       created_at TEXT NOT NULL DEFAULT (datetime('now')), last_login_at TEXT NOT NULL DEFAULT (datetime('now')))`),
     env.DB.prepare(`CREATE TABLE IF NOT EXISTS sessions (
@@ -100,76 +118,83 @@ export async function currentUser(req, env) {
 export async function handleAuth(req, env, fetcher = fetch) {
   const url = new URL(req.url);
   const p = url.pathname;
-  const redirectUri = `${url.origin}/auth/linkedin/callback`;
 
   if (p === '/api/me' && req.method === 'GET') {
     const u = await currentUser(req, env);
     return new Response(
-      JSON.stringify(u ? { signedIn: true, name: u.name, firstName: u.given_name, picture: u.picture } : { signedIn: false }),
+      JSON.stringify({
+        ...(u ? { signedIn: true, name: u.name, firstName: u.given_name, picture: u.picture } : { signedIn: false }),
+        providers: Object.fromEntries(Object.entries(PROVIDERS).map(([k, v]) => [k, configured(v, env)])),
+      }),
       { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } },
     );
   }
 
-  if (p === '/auth/linkedin/login' && req.method === 'GET') {
-    if (!env.LINKEDIN_CLIENT_ID || !env.LINKEDIN_CLIENT_SECRET)
-      return page('Sign-in is not set up yet', 'LinkedIn sign-in needs its keys added in Cloudflare first.', 503);
+  const m = p.match(/^\/auth\/(linkedin|google)\/(login|callback)$/);
+  const prov = m && PROVIDERS[m[1]];
+  const redirectUri = m ? `${url.origin}/auth/${m[1]}/callback` : '';
+  const STATE_COOKIE = prov?.stateCookie;
+
+  if (m && m[2] === 'login' && req.method === 'GET') {
+    if (!configured(prov, env))
+      return page('Sign-in is not set up yet', `${prov.label} sign-in needs its keys added in Cloudflare first.`, 503);
     const state = randomToken(24);
     const returnTo = safeReturnTo(url.searchParams.get('returnTo'));
-    const to = new URL(LINKEDIN_AUTHORIZE);
+    const to = new URL(prov.authorize);
     to.search = new URLSearchParams({
       response_type: 'code',
-      client_id: env.LINKEDIN_CLIENT_ID,
+      client_id: prov.id(env),
       redirect_uri: redirectUri,
       state,
-      scope: SCOPES,
+      scope: prov.scope,
     }).toString();
     return redirect(to.toString(), [cookie(STATE_COOKIE, `${state}|${returnTo}`, { maxAge: 600, path: '/auth' })]);
   }
 
-  if (p === '/auth/linkedin/callback' && req.method === 'GET') {
+  if (m && m[2] === 'callback' && req.method === 'GET') {
     const clearState = cookie(STATE_COOKIE, '', { maxAge: 0, path: '/auth' });
     const saved = readCookie(req, STATE_COOKIE) || '';
     const [savedState, savedReturn] = saved.split('|');
     const state = url.searchParams.get('state');
     if (url.searchParams.get('error')) {
-      // e.g. the visitor pressed "Cancel" on LinkedIn
+      // e.g. the visitor pressed "Cancel"
       return redirect(safeReturnTo(savedReturn), [clearState]);
     }
     if (!savedState || !state || savedState !== state)
       return page('Sign-in expired', 'Please try signing in again.', 400);
     const code = url.searchParams.get('code');
-    if (!code) return page('Sign-in failed', 'LinkedIn did not send a sign-in code. Please try again.', 400);
+    if (!code) return page('Sign-in failed', `${prov.label} did not send a sign-in code. Please try again.`, 400);
 
     // 1. Trade the one-time code for an access token (server to server)
-    const tokenRes = await fetcher(LINKEDIN_TOKEN, {
+    const tokenRes = await fetcher(prov.token, {
       method: 'POST',
       headers: { 'content-type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams({
         grant_type: 'authorization_code',
         code,
         redirect_uri: redirectUri,
-        client_id: env.LINKEDIN_CLIENT_ID,
-        client_secret: env.LINKEDIN_CLIENT_SECRET,
+        client_id: prov.id(env),
+        client_secret: prov.secret(env),
       }),
     });
     if (!tokenRes.ok) {
-      console.warn('LinkedIn token exchange failed', tokenRes.status);
-      return page('Sign-in failed', 'LinkedIn did not accept the sign-in. Please try again.', 502);
+      console.warn(`${prov.label} token exchange failed`, tokenRes.status);
+      return page('Sign-in failed', `${prov.label} did not accept the sign-in. Please try again.`, 502);
     }
     const { access_token: accessToken } = await tokenRes.json();
 
-    // 2. Ask LinkedIn who this is (name, email, photo)
-    const infoRes = await fetcher(LINKEDIN_USERINFO, { headers: { authorization: `Bearer ${accessToken}` } });
+    // 2. Ask the service who this is (name, email, photo)
+    const infoRes = await fetcher(prov.userinfo, { headers: { authorization: `Bearer ${accessToken}` } });
     if (!infoRes.ok) {
-      console.warn('LinkedIn userinfo failed', infoRes.status);
-      return page('Sign-in failed', 'Could not read your LinkedIn profile. Please try again.', 502);
+      console.warn(`${prov.label} userinfo failed`, infoRes.status);
+      return page('Sign-in failed', `Could not read your ${prov.label} profile. Please try again.`, 502);
     }
     const info = await infoRes.json();
-    if (!info?.sub) return page('Sign-in failed', 'LinkedIn did not identify the account. Please try again.', 502);
+    if (!info?.sub) return page('Sign-in failed', `${prov.label} did not identify the account. Please try again.`, 502);
 
-    // 3. Save the account and start a session. The LinkedIn access token is not stored.
+    // 3. Save the account and start a session. The service's access token is not stored.
     await ensureAuthSchema(env);
-    const userId = `linkedin:${info.sub}`;
+    const userId = `${m[1]}:${info.sub}`;
     const sessionToken = randomToken(32);
     await env.DB.batch([
       env.DB.prepare(

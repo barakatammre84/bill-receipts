@@ -2,16 +2,16 @@
   "id": "hr1520-cr-dec2026",
   "title": "The December stopgap",
   "subtitle": "Keeps the government open until March 19, 2027",
-  "question": "Should the government stay open until March 19?",
-  "summary": "Its money runs out this Friday, Dec 11. This bill keeps most of it running at today's budget for three more months, so there's no shutdown.",
-  "yes_label": "Yes, keep it open",
+  "question": "Would you have voted for this stopgap spending bill?",
+  "summary": "Government funding runs out Friday, Dec 11. This bill keeps most agencies running at today's budget until March 19, 2027. It also sets full-year budgets for veterans and for Congress, and extends some expiring programs. The House passed it. The Senate hasn't voted on it.",
+  "yes_label": "Yes",
   "house": {
     "result": "Passed",
     "yes": 344,
     "no": 74,
     "date": "Dec 9"
   },
-  "senate_status": "Not voted yet",
+  "senate_status": "Not voted",
   "official_name": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 (House amendment to H.R. 1520, via H.Res. 1689)",
   "status": [
     {
@@ -22,8 +22,8 @@
     },
     {
       "label": "Senate",
-      "value": "Has not voted yet (as of Dec 9)",
-      "src": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/",
+      "value": "Has not voted on this bill as of Dec 10. Senate leaders are negotiating a separate, larger package.",
+      "src": "https://www.senate.gov/legislative/floor_activity_pail.htm",
       "checked": false
     },
     {
@@ -35,7 +35,7 @@
   ],
   "bullets": [
     {
-      "text": "Keeps most of the federal government running at today's funding levels until March 19, 2027, so there is no shutdown this week.",
+      "text": "Keeps most of the federal government running at today's funding levels until March 19, 2027. If it becomes law before Dec 11, there is no shutdown this week.",
       "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf",
       "where": "Division A, Sec. 101 (bill text p. 4)",
       "checked": true
@@ -47,9 +47,9 @@
       "checked": false
     },
     {
-      "text": "Extends dozens of expiring programs for a few more months, including community health centers, Medicare payment rules, highway programs and farm bill programs.",
+      "text": "Extends dozens of expiring programs. Most run to March 19 or March 31, 2027, including community health centers, Medicare payment rules and highway programs. Farm bill programs and the Defense Production Act run to Sept. 30, 2027.",
       "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
-      "where": "Divisions D, E and F",
+      "where": "Divisions D, E, F and H",
       "checked": false
     }
   ],
@@ -73,7 +73,7 @@
       "title": "A full-year budget for veterans and military bases",
       "text": "$173.2 billion for 2027, including $123.4 billion for veterans' medical care and $2.2 billion for military family housing.",
       "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/final-fy27-milcon-va-cr-summary.pdf",
-      "where": "Division C, committee summary",
+      "where": "Division C. Military family housing total ($2.19 billion) checked in the bill text; other figures from the committee summary",
       "checked": false,
       "short_title": "Veterans and military bases",
       "short_text": "Sets the full budget for the year: $173 billion, including $123 billion for veterans' medical care."
@@ -81,12 +81,12 @@
     {
       "id": "leg-branch",
       "title": "Congress's own budget for the year",
-      "text": "$8.3 billion for Congress and its agencies, including $1.08 billion for House members' office budgets and $720 million for Capitol Police salaries. Office money members don't spend goes to paying down the debt.",
+      "text": "$1.08 billion for House members' office budgets and $720 million for Capitol Police salaries. Office money members don't spend goes to paying down the debt. The committee summary puts the total for Congress and its agencies at $8.3 billion.",
       "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf",
       "where": "Division B (bill text p. 24 and pp. 34-35); total from committee summary",
       "checked": true,
       "short_title": "Congress's own budget",
-      "short_text": "$8.3 billion for Congress this year, including $1.08 billion for House members' offices."
+      "short_text": "$1.08 billion for House members' office budgets and $720 million for Capitol Police salaries. Unspent office money goes to paying down the debt."
     },
     {
       "id": "va-nics",
@@ -96,17 +96,29 @@
       "where": "Division C, committee summary",
       "checked": false,
       "short_title": "Veterans' gun background checks",
-      "short_text": "The VA can't send a veteran's name to the gun background-check system unless a judge agrees."
+      "short_text": "The VA can't send a veteran's name to the gun background-check system unless a judge agrees.",
+      "sides": [
+        {
+          "label": "Supporters say",
+          "text": "A judge, not a benefits office, should decide whether a veteran loses gun rights.",
+          "src": "https://www.veterans.senate.gov/2025/2/chairmen-moran-bost-sen-kennedy-introduce-legislation-to-protect-veterans-second-amendment-rights"
+        },
+        {
+          "label": "Opponents say",
+          "text": "It lets veterans the VA found unable to manage their own money buy guns.",
+          "src": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-to-oppose-minibus-appropriations-package"
+        }
+      ]
     },
     {
       "id": "health",
       "title": "Health program extensions",
-      "text": "Keeps community health centers and diabetes programs funded through March 31, 2027, gives doctors a small Medicare pay increase for that period, and extends a 2% Medicare spending cut by one month.",
+      "text": "Keeps the Community Health Center Fund, the National Health Service Corps and diabetes programs funded through March 31, 2027. Raises Medicare doctor payments by 1.864% (2.365% for doctors not in advanced payment models) through March 31, 2027. Extends the 2% across-the-board cut to Medicare payments (sequestration) by one month. The summary gives no dollar amounts.",
       "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
       "where": "Division D, Secs. 101-102, 304, 308",
       "checked": false,
       "short_title": "Health programs",
-      "short_text": "Keeps community health centers funded through March 31 and gives doctors a small Medicare raise."
+      "short_text": "Keeps community health centers funded through March 31, 2027. Medicare doctors get a 1.864% to 2.365% pay increase for that period. It also extends the 2% cut to Medicare payments by one month."
     },
     {
       "id": "organ",
@@ -121,5 +133,81 @@
   ],
   "money": "Lobbying reports for October to December are due Jan 20, 2027. We will add who lobbied on this bill, with links to each filing, after they are published.",
   "house_vote_src": "https://clerk.house.gov/evs/2026/roll343.xml",
-  "as_of": "2026-12-09"
+  "as_of": "2026-12-10",
+  "as_of_label": "Dec 10, 2026",
+  "why_yes": [
+    {
+      "text": "Avoids a shutdown on Dec 11 without a giant year-end spending package, and settles full-year budgets for veterans, military bases and Congress.",
+      "who": "Rep. Tom Cole (R-OK), Appropriations Committee chairman",
+      "src": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year"
+    },
+    {
+      "text": "Said he would support it because Rep. Rosa DeLauro, the top Democrat on the Appropriations Committee, approved the deal.",
+      "who": "House Democratic Leader Hakeem Jeffries (D-NY)",
+      "src": "https://gazette.com/2026/12/09/house-passes-funding-plan-as-senate-megabill-stalls-ahead-of-shutdown/"
+    },
+    {
+      "text": "Voted yes after the Speaker promised a House vote on a full farm bill.",
+      "who": "Rep. Glenn Thompson (R-PA), Agriculture Committee chairman",
+      "src": "https://gazette.com/2026/12/09/house-passes-funding-plan-as-senate-megabill-stalls-ahead-of-shutdown/"
+    }
+  ],
+  "why_no": [
+    {
+      "text": "Keeps paying for military action against Iran that Congress has not authorized. Some members wanted that money cut first.",
+      "who": "Rep. Pat Ryan (D-NY), voted No",
+      "src": "https://patryan.house.gov/media/press-releases/not-dollar-more-congressman-ryan-introduces-amendment-cutting-funding-trumps"
+    },
+    {
+      "text": "Said a short-term patch that runs out in March would \"tee up Democrats\" for the next spending fight.",
+      "who": "Rep. Chip Roy (R-TX), voted No",
+      "src": "https://gazette.com/2026/12/09/house-passes-funding-plan-as-senate-megabill-stalls-ahead-of-shutdown/"
+    }
+  ],
+  "why_note": "The House vote was 344 to 74. Yes and No votes both came from both parties: 183 Republicans, 160 Democrats and 1 independent voted Yes; 50 Democrats and 24 Republicans voted No. These are examples of reasons members gave publicly, not a full list.",
+  "part_rule": "How we chose the 5 parts: the two full-year budgets, the biggest health changes, and the two parts that change the law beyond funding (gun records and organ transplants). Everything else is listed above, by division.",
+  "also_in_bill": [
+    {
+      "text": "Extra money or flexibility for specific programs during the stopgap, including Navy shipbuilding, NASA's Artemis program, wildfire suppression, federal public defenders, WIC remote services, rural housing vouchers and HUD homelessness grant renewals. The summary gives no amounts.",
+      "where": "Division A, Secs. 158-175",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+      "checked": false
+    },
+    {
+      "text": "Extends sex education programs (Sexual Risk Avoidance Education and the Personal Responsibility Education Program) and Family-to-Family Health Information Centers through March 31, 2027, and adds Chafee foster care funding.",
+      "where": "Division D, Title II",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+      "checked": false
+    },
+    {
+      "text": "Other Medicare changes through March 31, 2027: delays lab payment cuts, keeps Part D coverage of certain oral antivirals, and extends payment programs for low-volume and Medicare-dependent hospitals. Adds $9.91 million to HHS and $2.57 million to the Labor Department to carry out the No Surprises Act.",
+      "where": "Division D, Title III",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+      "checked": false
+    },
+    {
+      "text": "Extends farm bill programs, grain standards and the Defense Production Act through Sept. 30, 2027, and cybersecurity information-sharing protections, DHS joint task forces, FirstNet and fentanyl sanctions through March 19, 2027.",
+      "where": "Division E",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+      "checked": false
+    },
+    {
+      "text": "Extends highway, transit and other surface transportation programs, and spending from the Highway Trust Fund, through March 19, 2027.",
+      "where": "Division F",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+      "checked": false
+    },
+    {
+      "text": "Extends about 30 VA programs to about Sept. 30, 2027, including $529.8 million for Supportive Services for Veteran Families (homeless veterans), $12.8 million for adaptive sports and $8.0 million for caregiver mental health grants.",
+      "where": "Division H",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+      "checked": false
+    },
+    {
+      "text": "Standard budget-scoring language.",
+      "where": "Division I",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+      "checked": false
+    }
+  ]
 }

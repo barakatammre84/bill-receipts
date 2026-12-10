@@ -98,7 +98,7 @@ test('full sign-in: creates the account, a session, and /api/me knows who it is'
   assert.ok(!dump.includes('li-token'));
 
   const me = await handleAuth(new Request(`${ORIGIN}/api/me`, { headers: { cookie: `oc_session=${token}` } }), e);
-  assert.deepEqual(await me.json(), { signedIn: true, name: 'Ammre Barakat', firstName: 'Ammre', picture: 'https://media.licdn.com/x.jpg' });
+  assert.deepEqual(await me.json(), { signedIn: true, name: 'Ammre Barakat', firstName: 'Ammre', picture: 'https://media.licdn.com/x.jpg', providers: { linkedin: true, google: false } });
 });
 
 test('signing in again updates the same account instead of making a new one', async () => {
@@ -144,7 +144,7 @@ test('sign out ends the session', async () => {
   const out = await handleAuth(new Request(`${ORIGIN}/auth/logout`, { method: 'POST', headers: { cookie: `oc_session=${token}` } }), e);
   assert.match(cookiesOf(out)[0], /Max-Age=0/);
   const me = await handleAuth(new Request(`${ORIGIN}/api/me`, { headers: { cookie: `oc_session=${token}` } }), e);
-  assert.deepEqual(await me.json(), { signedIn: false });
+  assert.deepEqual(await me.json(), { signedIn: false, providers: { linkedin: true, google: false } });
 });
 
 test('without the secret, sign-in explains it is not set up instead of breaking', async () => {
@@ -163,4 +163,46 @@ test('only returns to pages on this site', () => {
 
 test('other paths are left alone', async () => {
   assert.equal(await handleAuth(new Request(`${ORIGIN}/api/tally?bill=x`), env()), null);
+});
+
+// ---------- Google ----------
+function fakeGoogle() {
+  const calls = [];
+  const f = async (url, init = {}) => {
+    calls.push({ url: String(url), init });
+    if (String(url) === 'https://oauth2.googleapis.com/token') return Response.json({ access_token: 'g-token', id_token: 'x' });
+    if (String(url) === 'https://openidconnect.googleapis.com/v1/userinfo')
+      return Response.json({ sub: '1098', name: 'Pat Doe', given_name: 'Pat', email: 'pat@example.com', email_verified: true, picture: 'https://lh3.googleusercontent.com/p' });
+    return new Response('not found', { status: 404 });
+  };
+  f.calls = calls;
+  return f;
+}
+
+test('Google sign-in: same flow, its own state cookie, account saved as google:<id>', async () => {
+  const e = { ...env(), GOOGLE_CLIENT_ID: 'g-client', GOOGLE_CLIENT_SECRET: 'g-secret' };
+  const g = fakeGoogle();
+  const start = await handleAuth(new Request(`${ORIGIN}/auth/google/login?returnTo=/`), e, g);
+  const to = new URL(start.headers.get('location'));
+  assert.equal(to.origin + to.pathname, 'https://accounts.google.com/o/oauth2/v2/auth');
+  assert.equal(to.searchParams.get('redirect_uri'), `${ORIGIN}/auth/google/callback`);
+  assert.equal(to.searchParams.get('client_id'), 'g-client');
+  const stateCookie = cookieValue(start, 'oc_g_state');
+  const cb = await handleAuth(
+    new Request(`${ORIGIN}/auth/google/callback?code=c&state=${to.searchParams.get('state')}`, {
+      headers: { cookie: `oc_g_state=${encodeURIComponent(stateCookie)}` },
+    }), e, g);
+  assert.equal(cb.status, 302);
+  assert.equal(cb.headers.get('location'), '/');
+  const tokenCall = g.calls.find((c) => c.url === 'https://oauth2.googleapis.com/token');
+  assert.equal(new URLSearchParams(tokenCall.init.body).get('client_secret'), 'g-secret');
+  assert.equal(e.DB.raw.prepare('SELECT id FROM users').get().id, 'google:1098');
+  const me = await handleAuth(new Request(`${ORIGIN}/api/me`, { headers: { cookie: `oc_session=${cookieValue(cb, 'oc_session')}` } }), e);
+  assert.deepEqual(await me.json(), { signedIn: true, name: 'Pat Doe', firstName: 'Pat', picture: 'https://lh3.googleusercontent.com/p', providers: { linkedin: true, google: true } });
+});
+
+test('Google sign-in without its keys shows a friendly "not set up yet" page', async () => {
+  const res = await handleAuth(new Request(`${ORIGIN}/auth/google/login`), env());
+  assert.equal(res.status, 503);
+  assert.match(await res.text(), /Google sign-in needs its keys/);
 });

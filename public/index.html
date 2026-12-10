@@ -3,122 +3,122 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bill Receipt: The December stopgap</title>
-<meta name="description" content="Congress just voted to keep the government open until March 19. Would you have? See how your representative voted, in 15 seconds.">
+<title>Our Civics: what Congress voted on, and how your lawmakers voted</title>
+<meta name="description" content="Plain-language receipts for bills in Congress: what each bill does, what it costs, and both sides' reasons. See how your own lawmakers voted. Independent and nonpartisan.">
 <meta name="robots" content="noindex">
+<link rel="canonical" href="https://ourcivics.us/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Our Civics">
+<meta property="og:url" content="https://ourcivics.us/">
+<meta property="og:title" content="Our Civics: what Congress voted on, and how your lawmakers voted">
+<meta property="og:description" content="Plain-language receipts for bills in Congress: what each bill does, what it costs, and both sides' reasons. Independent and nonpartisan.">
+<meta property="og:image" content="https://ourcivics.us/brand/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Our Civics: See what Congress voted on, and how your lawmakers voted.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A3161">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-title" content="Bill Receipt">
-<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Our Civics">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/week.css">
+<link rel="stylesheet" href="/home.css">
 </head>
-<body>
+<body class="home">
 <div class="banner">Private test version. Not public yet.</div>
 <header class="top">
-  <span class="logo">Bill <b>Receipt</b></span>
-  <span class="account-wrap"><button type="button" id="back" class="link" hidden>Back</button><span id="account"></span></span>
+  <a class="logo" href="/" style="text-decoration:none"><img src="/brand/horizontal-color.svg" alt="Our Civics" height="34"></a>
+  <span class="account-wrap"><a class="link account-link" href="/trust.html">About</a><span id="account"></span></span>
 </header>
 
-<main>
-  <!-- Screen 0: the question -->
-  <section class="screen" data-screen="0">
-    <p class="kicker" id="kicker"></p>
-    <h1 id="question"></h1>
-    <p class="lead" id="summary"></p>
-    <p class="ask">What would you have voted?</p>
-    <div class="stack" id="billvote">
-      <button type="button" class="btn primary" data-c="yea" id="yeslabel">Yes</button>
-      <button type="button" class="btn outline" data-c="nay">No</button>
-      <button type="button" class="link big" data-c="unsure">Not sure</button>
-    </div>
-    <p class="fine">Free. No sign-up. Every fact links to the government source.</p>
-    <details class="more">
-      <summary>Read the details first</summary>
-      <ol class="bullets" id="bullets"></ol>
-    </details>
-  </section>
-
-  <!-- Screen 1: you vs. Congress, then ZIP -->
-  <section class="screen" data-screen="1" hidden>
-    <h1 id="compare"></h1>
-    <div class="receipt" id="minireceipt"></div>
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Independent · Nonpartisan · Free</p>
+    <h1>See what Congress voted on, and how your lawmakers voted.</h1>
+    <p class="lead">Every bill gets a plain-language receipt: what it does, what it costs, and the reasons each side gave. Every line links to its source.</p>
     <form id="zipform" class="card" autocomplete="postal-code">
-      <label for="zip">Did your representative agree with you?</label>
+      <label for="zip">Who represents you?</label>
       <div class="row">
         <input id="zip" inputmode="numeric" pattern="\d{5}" maxlength="5" placeholder="Your ZIP code" required>
-        <button type="submit" class="btn primary small">Check</button>
+        <button type="submit" class="btn primary small">Show me</button>
       </div>
       <p class="err" id="ziperr" hidden></p>
-      <p class="fine">We only keep the first 3 digits, never with your name.</p>
+      <p class="fine" id="ziphint">Your ZIP code stays on this device. No sign-up.</p>
     </form>
-    <button type="button" class="link" id="skipzip">Skip this</button>
+  </div>
+</section>
+
+<main class="stack-l">
+  <div id="mine" hidden></div>
+
+  <section class="stack">
+    <p class="kicker">Start here · 15 seconds</p>
+    <a class="feature" id="feature" href="/bill/stopgap-dec-2026">
+      <span class="fine" id="f-kind">Bill receipt</span>
+      <b class="f-title" id="f-title">The December stopgap</b>
+      <span class="f-sub" id="f-sub"></span>
+      <span class="f-status" id="f-status"></span>
+      <span class="btn primary f-go">Read the receipt and cast your vote</span>
+    </a>
+    <p class="fine" id="f-asof"></p>
   </section>
 
-  <!-- Screen 2: your lawmakers + share -->
-  <section class="screen" data-screen="2" hidden>
-    <h1 id="repheadline"></h1>
-    <div id="zipresult"></div>
-    <button type="button" class="btn primary sharebtn">Share my receipt</button>
-    <button type="button" class="next" id="goparts">
-      <b>5 other things are tucked inside this bill</b>
-      <span>Keep or cut each one. Takes about a minute.</span>
-    </button>
-  </section>
-
-  <!-- Screen 3: the parts, one at a time -->
-  <section class="screen" data-screen="3" hidden>
-    <div class="progress">
-      <span class="kicker" id="partcount"></span>
-      <span class="dots" id="dots" aria-hidden="true"></span>
+  <section class="stack" id="week">
+    <div>
+      <p class="kicker" id="weeklabel">This week in Congress</p>
+      <h2>This week in Congress</h2>
     </div>
-    <article class="part">
-      <h2 id="parttitle"></h2>
-      <p id="parttext"></p>
-      <a id="partsrc" class="src" target="_blank" rel="noopener">Source</a>
-    </article>
-    <div class="row" id="partvote">
-      <button type="button" class="btn primary" data-c="yea">Keep it</button>
-      <button type="button" class="btn outline" data-c="nay">Cut it</button>
-    </div>
-    <button type="button" class="link big" id="skippart">Skip</button>
-  </section>
-
-  <!-- Screen 4: done -->
-  <section class="screen" data-screen="4" hidden>
-    <h1>Your receipt is ready</h1>
-    <div class="receipt" id="finalreceipt"></div>
-    <button type="button" class="btn primary sharebtn">Share my receipt</button>
-    <form id="signup" class="card">
-      <label for="email">Get the next receipt before Congress votes</label>
-      <div class="row"><input type="email" id="email" placeholder="you@example.com" required><button type="submit" class="btn primary small">Notify me</button></div>
-      <p id="signupmsg" class="ok" hidden></p>
-    </form>
-    <div class="card">
-      <p class="pro"><b>Would you pay $4.99 a month</b> for an alert whenever your representative votes, plus a running score of how often they vote your way?</p>
-      <button type="button" class="btn outline small" id="preorder">Yes, I'd pay for that</button>
-      <p id="preordermsg" class="ok" hidden>Thanks. It isn't available yet. Leave your email above and you'll hear first.</p>
-    </div>
-    <details class="more">
-      <summary>More details and sources</summary>
-      <h3>What the bill does</h3>
-      <ol class="bullets" id="bullets2"></ol>
-      <h3>How the vote happened</h3>
-      <ul class="process" id="process"></ul>
-      <h3>Official name</h3>
-      <p id="official"></p>
-      <h3>How we check</h3>
-      <p>Every line links to its source. "Bill text" means we compared it with the bill itself. "Committee summary" means it comes from the official House committee summary and is still being checked against the bill text.</p>
-      <p>We don't tell you how to vote, and we don't support or oppose any candidate.</p>
+    <p class="hint">Filled in automatically from the House floor schedule, the House Clerk, the Senate and Congress.gov. Bills on the schedule may not come up, and bills can be added during the week.</p>
+    <div id="status" class="card" hidden></div>
+    <div id="bills" class="stack"></div>
+    <details class="more" id="othersbox" hidden>
+      <summary id="otherstitle">Other votes this week</summary>
+      <div id="others"></div>
     </details>
-    <button type="button" class="link" id="restart">Start over</button>
   </section>
 
-  <canvas id="sharecanvas" width="1080" height="1080" hidden></canvas>
-  <img id="shareimg" alt="Your bill receipt image" hidden>
+  <section class="card how">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><b>Read the receipt.</b> What the bill does, what it costs, and both sides' reasons in their own words.</li>
+      <li><b>Cast your own vote.</b> Yes, No or Not sure on the whole bill and on the parts tucked inside it.</li>
+      <li><b>Compare and speak up.</b> See how your lawmakers voted, then send them your view if you want to.</li>
+    </ol>
+  </section>
+
+  <section class="stack" id="trust">
+    <h2>Why you can trust it</h2>
+    <ul class="checks">
+      <li>Every line links to its source, almost always an official government page, so you can check it yourself.</li>
+      <li>Both sides' reasons, quoted from what lawmakers said. We never tell you how to vote.</li>
+      <li>Not affiliated with any party, candidate or government. No money from parties, campaigns or PACs.</li>
+    </ul>
+    <a href="/trust.html">How we make each receipt, and what we keep about you</a>
+  </section>
+
+  <section class="card soon">
+    <p class="kicker muted">Coming in 2027</p>
+    <h2>Your track record</h2>
+    <p>Follow each bill from the vote, to becoming law, to the money that actually reaches your district.</p>
+    <form id="signup" class="row">
+      <label for="email" class="sr">Email</label>
+      <input id="email" type="email" placeholder="Your email" autocomplete="email" required>
+      <button type="submit" class="btn outline small">Tell me</button>
+    </form>
+    <p id="signupmsg" hidden></p>
+  </section>
 </main>
-<footer class="foot">Independent and nonpartisan. Not affiliated with Congress or any government entity. <a href="trust.html">Trust and privacy</a></footer>
-<script src="app.js" type="module"></script>
-<script type="module" src="account.js"></script>
+
+<footer class="homefoot">
+  <b>Our Civics</b>
+  <span>Independent and nonpartisan. Not affiliated with Congress, any party or candidate, or any government entity.</span>
+  <span>Visitor vote totals show what people on this site chose. They are not a scientific poll.</span>
+  <a href="/trust.html">Trust and privacy</a>
+</footer>
+<script src="/week.js" type="module"></script>
+<script src="/home.js" type="module"></script>
+<script src="/account.js" type="module"></script>
 </body>
 </html>

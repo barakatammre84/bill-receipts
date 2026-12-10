@@ -32,7 +32,7 @@ const parseJsonCols = (row: Record<string, unknown>, cols: string[]) => {
 };
 
 export const DISCLAIMER =
-  "Bill Receipts is an independent, nonpartisan project. It is not affiliated with or endorsed by the U.S. Congress or any government agency. All data comes from official public sources: govinfo.gov, congress.gov, clerk.house.gov and senate.gov.";
+  "Our Civics is an independent, nonpartisan project. It is not affiliated with or endorsed by the U.S. Congress or any government agency. All data comes from official public sources: govinfo.gov, congress.gov, clerk.house.gov and senate.gov.";
 
 export async function handleApi(req: Request, db: DB): Promise<Response> {
   const url = new URL(req.url);
@@ -41,7 +41,7 @@ export async function handleApi(req: Request, db: DB): Promise<Response> {
 
   if (path === "/") {
     return json({
-      name: "Bill Receipts data engine",
+      name: "Our Civics data engine",
       disclaimer: DISCLAIMER,
       endpoints: [
         "/api/health",

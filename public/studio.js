@@ -2,7 +2,7 @@
 const $ = (s) => document.querySelector(s);
 const SITE = 'https://ourcivics.us';
 const NAVY = '#0A3161', RED = '#B31942', INK = '#14213d', MUTED = '#4b5563', LINE = '#d7dde8';
-const R = await (await fetch('data/receipt.json')).json();
+const R = await (await fetch('/data/receipt.json')).json();
 
 const items = [{ id: 'bill', label: `The whole bill: ${R.title}` },
   ...R.riders.map((r) => ({ id: r.id, label: `Part inside it: ${r.short_title}`, rider: r }))];
@@ -13,7 +13,7 @@ const house = `${R.house.result} ${R.house.yes}-${R.house.no}`;
 
 function kit(item) {
   const r = item.rider;
-  const link = (src) => `${SITE}/?utm_source=${src}&utm_medium=reply&utm_campaign=${R.id}${r ? '-' + r.id : ''}`;
+  const link = (src) => `${SITE}/bill/stopgap-dec-2026?utm_source=${src}&utm_medium=reply&utm_campaign=${R.id}${r ? '-' + r.id : ''}`;
   if (!r) {
     return {
       checked: true,
@@ -51,7 +51,7 @@ function draw(k) {
   ctx.fillStyle = RED; ctx.fillRect(0, 0, W, 18);
   ctx.fillStyle = '#fff'; ctx.fillRect(60, 70, W - 120, H - 140);
   ctx.textBaseline = 'top';
-  ctx.font = '700 32px system-ui, sans-serif'; ctx.fillStyle = RED; ctx.fillText('BILL RECEIPT', P, 120);
+  ctx.font = '700 32px system-ui, sans-serif'; ctx.fillStyle = RED; ctx.fillText('OUR CIVICS · BILL RECEIPT', P, 120);
   ctx.font = '700 66px system-ui, sans-serif'; ctx.fillStyle = INK;
   let y = wrap(ctx, k.head, P, 180, TW, 76);
   ctx.font = '36px system-ui, sans-serif'; ctx.fillStyle = '#374151';
