@@ -1,0 +1,37 @@
+{
+  "note": "Every fix to a published receipt, newest first. 'was' is what the page said; 'now' is what it says after the fix.",
+  "items": [
+    {
+      "date": "2026-12-10",
+      "page": "December stopgap receipt",
+      "kind": "Wording",
+      "was": "The question read \"Should the government stay open until March 19?\" with the button \"Yes, keep it open\". That made No sound like a vote for a shutdown.",
+      "now": "\"Would you have voted for this stopgap spending bill?\" with plain Yes and No buttons, plus the reasons members on each side gave, quoted with links.",
+      "src": "https://clerk.house.gov/evs/2026/roll343.xml"
+    },
+    {
+      "date": "2026-12-10",
+      "page": "December stopgap receipt",
+      "kind": "Source label",
+      "was": "The Congress funding card said \"$8.3 billion for Congress this year\" and was labeled as checked against the bill text. The $8.3 billion total comes from the committee summary, not the bill text.",
+      "now": "The card leads with the two figures checked in the bill text: $1.08 billion for House members' offices ($1,075,250,000) and $720 million for Capitol Police salaries ($720,084,000). The $8.3 billion total is credited to the committee summary.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "page": "December stopgap receipt",
+      "kind": "Missing fact",
+      "was": "The health card said the bill \"gives doctors a small Medicare raise\" and left out that it also extends the 2% cut to Medicare payments.",
+      "now": "The card gives the raise (1.864% to 2.365%) and says the 2% Medicare payment cut is extended by one month.",
+      "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf"
+    },
+    {
+      "date": "2026-12-10",
+      "page": "December stopgap receipt",
+      "kind": "Source",
+      "was": "The Senate status line linked to a news article.",
+      "now": "It links to the Senate's own floor activity page.",
+      "src": "https://www.senate.gov/legislative/floor_activity_pail.htm"
+    }
+  ]
+}

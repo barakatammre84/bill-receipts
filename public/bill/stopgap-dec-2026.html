@@ -35,24 +35,24 @@
     <p class="ask">What would you have voted?</p>
     <div class="stack" id="billvote">
       <button type="button" class="btn primary" data-c="yea" id="yeslabel">Yes</button>
-      <button type="button" class="btn outline" data-c="nay">No</button>
+      <button type="button" class="btn primary" data-c="nay">No</button>
       <button type="button" class="link big" data-c="unsure">Not sure</button>
     </div>
-    <p class="fine">Free. No sign-up. Every fact links to its source.</p>
+    <p class="fine">Free. No sign-up. Every fact links to its source. <a href="mailto:corrections@ourcivics.us?subject=Mistake%20on%20the%20December%20stopgap%20receipt">Spot a mistake?</a></p>
   </section>
 
   <!-- Screen 1: you vs. Congress, then ZIP -->
   <section class="screen" data-screen="1" hidden>
     <h1 id="compare"></h1>
     <div class="receipt" id="minireceipt"></div>
-    <form id="zipform" class="card" autocomplete="postal-code">
+    <form id="zipform" class="card">
       <label for="zip">Did your representative agree with you?</label>
       <div class="row">
-        <input id="zip" inputmode="numeric" pattern="\d{5}" maxlength="5" placeholder="Your ZIP code" required>
+        <input id="zip" autocomplete="street-address" placeholder="ZIP code or street address" required>
         <button type="submit" class="btn primary small">Check</button>
       </div>
       <p class="err" id="ziperr" hidden></p>
-      <p class="fine">We only keep the first 3 digits, never with your name.</p>
+      <p class="fine">Don't know your district? Type your street address. It goes to the U.S. Census Bureau's free lookup and we don't save it. With your vote we keep only the first 3 digits of your ZIP code.</p>
     </form>
     <button type="button" class="link" id="skipzip">Skip this</button>
   </section>
@@ -85,7 +85,7 @@
     </article>
     <div class="row" id="partvote">
       <button type="button" class="btn primary" data-c="yea">Support</button>
-      <button type="button" class="btn outline" data-c="nay">Oppose</button>
+      <button type="button" class="btn primary" data-c="nay">Oppose</button>
     </div>
     <button type="button" class="link big" id="skippart">Skip</button>
   </section>
@@ -120,7 +120,9 @@
       <p id="official"></p>
       <h3>How we check</h3>
       <p>Every line links to its source. "Bill text" means a person compared it with the bill itself. "Committee summary" means it comes from the House Appropriations Committee's summary (the committee is led by the majority party) and is still being checked against the bill text.</p>
-      <p>Visitor totals count votes from people who used this site. They are not a scientific poll.</p>
+      <p>Visitor totals count votes from people who used this site. They are not a scientific poll. <a href="/trust.html#totals">How these totals work</a>.</p>
+      <p>Half of visitors see "No" first and half see "Yes" first, so the order of the buttons doesn't tilt the totals.</p>
+      <p>Found a mistake? Email <a href="mailto:corrections@ourcivics.us">corrections@ourcivics.us</a> with a link to the official source. Every fix is dated in our <a href="/trust.html#corrections">corrections log</a>.</p>
       <p id="asof"></p>
       <p>We don't tell you how to vote, and we don't support or oppose any candidate.</p>
     </details>
