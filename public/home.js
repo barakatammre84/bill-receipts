@@ -23,7 +23,7 @@ track('screen_home');
 {
   const u = new URLSearchParams(location.search).get('utm_source');
   if (u && !sessionStorage.getItem('src')) {
-    const s = ['x', 'bluesky', 'reddit', 'creator', 'email', 'alert'].includes(u) ? u : 'other';
+    const s = ['x', 'bluesky', 'reddit', 'creator', 'email', 'alert', 'calendar'].includes(u) ? u : 'other';
     sessionStorage.setItem('src', s);
     track('from_' + s);
   }

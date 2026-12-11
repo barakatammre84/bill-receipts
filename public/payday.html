@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your payday receipt | Our Civics</title>
+<meta name="description" content="Every payday: the federal taxes on your paycheck, where that money goes, and what Congress did since your last payday. Free. Nothing you type leaves your device.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Our Civics">
+<meta property="og:title" content="Your payday receipt">
+<meta property="og:description" content="The federal taxes on your paycheck, where they go, and what Congress did since payday.">
+<meta property="og:image" content="https://ourcivics.us/brand/og-image.png">
+<meta name="theme-color" content="#3C3B6E">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home.css">
+<link rel="stylesheet" href="/your-dollar.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="/" style="text-decoration:none"><img src="/brand/horizontal-color.svg" alt="Our Civics" height="34"></a>
+  <span class="account-wrap"><a class="link account-link" href="/record">My report card</a><span id="account"></span></span>
+</header>
+<main>
+  <section class="stack">
+    <p class="kicker">Your Money, Your Vote</p>
+    <h1>Your payday receipt</h1>
+    <p class="lead">What this paycheck paid in federal taxes, where that money goes, and what Congress did with it since your last payday.</p>
+    <p class="fine private">🔒 What you type stays on this device. It is never sent to us.</p>
+    <button type="button" class="btn outline" id="sample">Try it with a sample paycheck</button>
+
+    <form id="payform" class="card" autocomplete="off">
+      <div class="row">
+        <div class="field grow"><label for="gross">Pay before taxes, per paycheck</label><input id="gross" inputmode="decimal" placeholder="$2,400"></div>
+        <div class="field grow"><label for="every">Paid</label>
+          <select id="every"><option value="weekly">Weekly</option><option value="biweekly" selected>Every 2 weeks</option><option value="semimonthly">Twice a month</option><option value="monthly">Monthly</option></select></div>
+      </div>
+      <div class="row">
+        <div class="field grow"><label for="status">Filing as</label>
+          <select id="status"><option value="single">Single</option><option value="married">Married, filing jointly</option><option value="head">Head of household</option></select></div>
+        <div class="field grow"><label for="kids">Children under 17</label><input id="kids" inputmode="numeric" value="0"></div>
+      </div>
+      <div class="field"><label for="last">Your last payday</label><input id="last" type="date"></div>
+      <label class="remember"><input type="checkbox" id="remember"> Remember this on this device, so next payday it's one tap.</label>
+      <p class="fine">An estimate for wages, using the IRS's 2026 tax tables and the standard deduction. If you're married, it counts only this paycheck's pay. The tax your employer actually holds back depends on your W-4, so your pay stub may differ. Not tax advice.</p>
+    </form>
+
+    <div id="result" class="stack" hidden>
+      <div class="receipt" id="taxlines" aria-live="polite"></div>
+      <section id="where" class="stack"></section>
+      <section id="since" class="stack card"></section>
+      <p class="hint" id="next"></p>
+      <section id="remind" class="card stack"></section>
+    </div>
+    <div id="alerts"></div>
+    <p class="fine">Tax rates: <a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill" target="_blank" rel="noopener">IRS 2026 tax year adjustments</a> and the <a href="https://www.ssa.gov/cola/factsheets/2026.html" target="_blank" rel="noopener">Social Security Administration</a>. Spending split: U.S. Treasury and CBO, as on <a href="/your-dollar">Where your federal taxes went</a>. Votes: House Clerk and Senate records.</p>
+  </section>
+</main>
+<footer class="homefoot">
+  <b>Our Civics</b>
+  <span>Independent and nonpartisan. Not affiliated with Congress, any party or candidate, or any government entity.</span>
+  <a href="/privacy">Privacy</a>
+</footer>
+<script src="/payday.js" type="module"></script>
+<script src="/account.js" type="module"></script>
+<script src="/sw-register.js" defer></script>
+</body>
+</html>

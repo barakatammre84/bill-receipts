@@ -14,7 +14,7 @@ const ROLLCALL = /^(house-\d{4}-\d{1,4}|senate-\d{2,3}-\d-\d{1,4})$/;
 const knownBill = (bill, item) => BILLS.has(bill) || (typeof bill === 'string' && ROLLCALL.test(bill) && item === 'bill');
 const CHOICES = new Set(['yea', 'nay', 'unsure']);
 // screen_0..screen_4 count how many visitors reach each step, to see where people drop off.
-const EVENTS = new Set(['week_vote', 'record_view', 'share', 'preorder_click', 'zip_lookup', 'screen_0', 'screen_1', 'screen_2', 'screen_3', 'screen_4', 'screen_5', 'send_copy_open', 'send_call', 'send_x', 'screen_home', 'alerts_view', 'alerts_push_on', 'alerts_email', 'alert_open', 'email_open']);
+const EVENTS = new Set(['week_vote', 'record_view', 'share', 'preorder_click', 'zip_lookup', 'screen_0', 'screen_1', 'screen_2', 'screen_3', 'screen_4', 'screen_5', 'send_copy_open', 'send_call', 'send_x', 'screen_home', 'alerts_view', 'alerts_push_on', 'alerts_email', 'alert_open', 'email_open', 'payday_view', 'payday_sample', 'payday_alert_on', 'payday_calendar']);
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
@@ -143,7 +143,7 @@ export default {
     if (p === '/api/event' && req.method === 'POST') {
       const b = await body(req);
       // from_x, from_bluesky, ...: a visitor arrived from one of our own posts (tracked link).
-      const fromPost = typeof b?.name === 'string' && /^from_(x|bluesky|reddit|creator|email|alert|other)$/.test(b.name);
+      const fromPost = typeof b?.name === 'string' && /^from_(x|bluesky|reddit|creator|email|alert|calendar|other)$/.test(b.name);
       // explain_<term>: someone opened a plain-language explainer (public/explain.js). Counts only.
       const explain = typeof b?.name === 'string' && /^explain_[a-z0-9-]{1,40}$/.test(b.name);
       // share_<take> / share_week_<take> / share_match_<take>: a share, with the reaction the person picked (if any).

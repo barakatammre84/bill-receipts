@@ -25,7 +25,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const validDistrict = (st, d) => /^[A-Z]{2}$/.test(st || '') && Number.isInteger(d) && d >= 0 && d <= 60;
 const validEmail = (e) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e) && e.length <= 200;
 
-export const NOTIFY_PATHS = /^\/api\/(subscribe|confirm|unsubscribe|push\/(key|subscribe|unsubscribe|latest))$/;
+export const NOTIFY_PATHS = /^\/api\/(subscribe|confirm|unsubscribe|push\/(key|subscribe|unsubscribe|latest|payday))$/;
 
 let ready = null;
 export function ensureNotifySchema(env) {
@@ -34,7 +34,7 @@ export function ensureNotifySchema(env) {
       token TEXT NOT NULL UNIQUE, confirmed INTEGER NOT NULL DEFAULT 0, confirm_sent_at TEXT, last_week TEXT,
       created_at TEXT NOT NULL DEFAULT (datetime('now')))`),
     env.DB.prepare(`CREATE TABLE IF NOT EXISTS push_subs (endpoint TEXT PRIMARY KEY, state TEXT NOT NULL, district INTEGER NOT NULL,
-      seen_until TEXT NOT NULL DEFAULT '', last_push_at TEXT, pending TEXT,
+      seen_until TEXT NOT NULL DEFAULT '', last_push_at TEXT, pending TEXT, payday_next TEXT, payday_every TEXT,
       created_at TEXT NOT NULL DEFAULT (datetime('now')))`),
     env.DB.prepare(`CREATE TABLE IF NOT EXISTS app_settings (k TEXT PRIMARY KEY, v TEXT NOT NULL)`),
   ]).catch((e) => { ready = null; throw e; });
@@ -176,13 +176,47 @@ export async function notifyScheduled(env, now = new Date()) {
   if (budget > 0) await runWeeklyEmail(env, now, budget);
 }
 
+// Payday morning (from 9 am Eastern): "your payday receipt is ready". Counts as that person's one alert for the day.
+const EVERY_DAYS = { weekly: 7, biweekly: 14 };
+export function advancePayday(dayIso, every) {
+  const d = new Date(`${dayIso}T12:00:00Z`);
+  if (EVERY_DAYS[every]) d.setUTCDate(d.getUTCDate() + EVERY_DAYS[every]);
+  else if (every === 'semimonthly') { if (d.getUTCDate() < 15) d.setUTCDate(15); else { d.setUTCDate(1); d.setUTCMonth(d.getUTCMonth() + 1); } }
+  else { const want = d.getUTCDate(); d.setUTCDate(1); d.setUTCMonth(d.getUTCMonth() + 1); d.setUTCDate(Math.min(want, new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)).getUTCDate())); }
+  return d.toISOString().slice(0, 10);
+}
+const PAYDAY_MSG = { title: 'Your payday receipt is ready', body: "See the federal taxes on this paycheck, where they go, and what Congress did since your last payday.", url: '/payday?utm_source=alert' };
+
+async function runPayday(env, now, budget, keys, cache) {
+  if (now.getUTCHours() < 14 || now.getUTCHours() >= 23) return 0;
+  const todayIso = now.toISOString().slice(0, 10);
+  const { results } = await env.DB.prepare(
+    `SELECT endpoint, payday_next, payday_every FROM push_subs WHERE payday_next IS NOT NULL AND payday_next <= ? LIMIT ?`,
+  ).bind(todayIso, budget).all();
+  let sent = 0;
+  for (const s of results) {
+    let next = s.payday_next;
+    while (next <= todayIso) next = advancePayday(next, s.payday_every);
+    await env.DB.prepare(`UPDATE push_subs SET pending = ?, payday_next = ?, last_push_at = datetime('now') WHERE endpoint = ?`)
+      .bind(JSON.stringify(PAYDAY_MSG), next, s.endpoint).run();
+    // A payday that was missed by more than a day is skipped quietly; only today's gets an alert.
+    if (s.payday_next === todayIso) { await sendPush(env, keys, s.endpoint, cache).catch(() => false); sent++; }
+  }
+  if (sent) console.log(`payday alerts: sent ${sent}`);
+  return sent;
+}
+
 async function runAlerts(env, now, budget) {
   if (QUIET(now.getUTCHours())) return 0;
+  const paydayKeys = await vapidKeys(env), paydayCache = new Map();
+  const paid = await runPayday(env, now, budget, paydayKeys, paydayCache);
+  budget -= paid;
+  if (budget <= 0) return paid;
   const { results: subs } = await env.DB.prepare(
     `SELECT endpoint, state, district, seen_until FROM push_subs
      WHERE last_push_at IS NULL OR last_push_at < datetime('now', ?) ORDER BY last_push_at LIMIT 200`,
   ).bind(`-${ALERT_GAP_HOURS} hours`).all();
-  if (!subs.length) return 0;
+  if (!subs.length) return paid;
   const keys = await vapidKeys(env), cache = new Map(), byDistrict = new Map();
   let sent = 0;
   for (const s of subs) {
@@ -198,7 +232,7 @@ async function runAlerts(env, now, budget) {
     sent++;
   }
   if (sent) console.log(`alerts: sent ${sent}`);
-  return sent;
+  return sent + paid;
 }
 
 const mondayOf = (d) => { const x = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate())); x.setUTCDate(x.getUTCDate() - ((x.getUTCDay() + 6) % 7)); return x.toISOString().slice(0, 10); };
@@ -293,6 +327,16 @@ export async function notifyFetch(req, env, url, limited) {
     await env.DB.prepare(`INSERT INTO push_subs (endpoint, state, district) VALUES (?, ?, ?)
       ON CONFLICT (endpoint) DO UPDATE SET state = excluded.state, district = excluded.district`).bind(endpoint, state, district).run();
     return json({ ok: true });
+  }
+
+  // Payday reminder: only the next payday date and how often. Never the pay amount.
+  if (p === '/api/push/payday' && req.method === 'POST') {
+    const b = await body(req);
+    const next = String(b?.next || ''), every = String(b?.every || '');
+    if (typeof b?.endpoint !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(next) || !['weekly', 'biweekly', 'semimonthly', 'monthly'].includes(every))
+      return json({ error: 'bad request' }, 400);
+    const r = await env.DB.prepare('UPDATE push_subs SET payday_next = ?, payday_every = ? WHERE endpoint = ?').bind(next, every, b.endpoint).run();
+    return r.meta?.changes ? json({ ok: true }) : json({ error: 'turn on alerts first' }, 404);
   }
 
   if (p === '/api/push/unsubscribe' && req.method === 'POST') {
