@@ -24,7 +24,7 @@ import { findDebates, houseVotes, pickBothSides } from "./debate";
 import { compareVersions, districtSpendingRequest, mergeDistrictSpending, parseSapIndex, reportCitations, reportUrl, reportViews, SAP_INDEX, sapPosition, type Sap, AWARD_GROUPS } from "./sources";
 import { cboFeedUrl, cboSection, cboStatus, parseCboFeed, priceEffects, priceTag, categoryRequest, districtDetail, DETAIL_AWARD_TYPES, type CboListing } from "./money";
 import { familyLine, familyMoney } from "./household";
-import { FEC_BULK, fecCycle, lobbyingFor, lobbySummary, ldaSearchUrl, parseCandidates, parseCommittees, pickCandidateId, topCommitteeGivers } from "./influence";
+import { FEC_BULK, fecCycle, lobbyingFor, lobbySummary, ldaSearchUrl, parseCandidates, parseCommittees, pickCandidateId, topCommitteeGivers, candidateParties, ldaClientUrl, orgMatchName, orgSlug, orgYear, pacGivingByParty, parseCommitteeOrgs } from "./influence";
 import { LEGISLATORS_URL } from "../src/sources/legislators";
 import { acsUrl, DETAIL_VARS, familyFacts, parseAcs, SUBJECT_VARS } from "./census";
 import { billLabel, makeBillId } from "../src/lib/util";
@@ -631,7 +631,7 @@ async function campaignMoney() {
   const file = join(OUT, "campaign-money.json");
   let old: any = null;
   try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
-  if (old?.checked_on && Date.now() - Date.parse(old.checked_on) < 6.5 * 864e5) return;
+  if (old?.checked_on && Date.now() - Date.parse(old.checked_on) < 6.5 * 864e5 && existsSync(join(OUT, "organization-pacs.json"))) return;
   try {
     const cycle = fecCycle(new Date());
     const U = FEC_BULK(cycle);
@@ -647,9 +647,11 @@ async function campaignMoney() {
       const id = pickCandidateId(p.id?.fec ?? [], term?.type === "sen" ? "senate" : "house", cands);
       if (id && p.id?.bioguide) pick.set(p.id.bioguide, id);
     }
-    const names = parseCommittees((await unzipText(U.committees)) ?? "");
+    const cmText = (await unzipText(U.committees)) ?? "";
+    const names = parseCommittees(cmText);
     const gifts = await unzipText(U.pacGifts);
     const top = gifts ? topCommitteeGivers(gifts, names, new Set(pick.values())) : new Map();
+    if (gifts) organizationPacs(cmText, candText, gifts, cycle);
     const members: Record<string, any> = {};
     for (const [bio, cid] of pick) members[bio] = { ...cands.get(cid)!, top_committees: top.get(cid) ?? [] };
     save(file, {
@@ -660,6 +662,32 @@ async function campaignMoney() {
     });
     console.log(`Campaign money: ${Object.keys(members).length} members, cycle ${cycle}`);
   } catch (e) { console.warn(`  Campaign money not updated: ${String(e)}`); }
+}
+
+/**
+ * PACs connected to organizations that lobbied on a bill we track, matched by the organization name the FEC lists for
+ * the PAC, and what each PAC gave directly to candidates this cycle, by the candidate's party.
+ */
+function organizationPacs(cmText: string, candText: string, gifts: string, cycle: number) {
+  let lob: any = null;
+  try { lob = JSON.parse(readFileSync(join(OUT, "lobbying.json"), "utf8")); } catch { return; }
+  const clients = new Map<string, string>(); // match name → slug
+  for (const b of Object.values<any>(lob?.bills ?? {})) for (const o of b.top ?? []) { const m = orgMatchName(o.client); if (m) clients.set(m, orgSlug(o.client)); }
+  const cmtes = parseCommitteeOrgs(cmText).filter((c) => clients.has(orgMatchName(c.connected)));
+  const giving = pacGivingByParty(gifts, new Set(cmtes.map((c) => c.id)), candidateParties(candText));
+  const orgs: Record<string, any[]> = {};
+  for (const c of cmtes) {
+    const slug = clients.get(orgMatchName(c.connected))!;
+    const g = giving.get(c.id) ?? { dem: 0, rep: 0, other: 0, candidates: 0 };
+    (orgs[slug] ??= []).push({ id: c.id, name: c.name, connected: c.connected, ...g, url: `https://www.fec.gov/data/committee/${c.id}/?cycle=${cycle}` });
+  }
+  save(join(OUT, "organization-pacs.json"), {
+    note: "Political action committees that the Federal Election Commission lists as connected to an organization in our lobbying data, matched by name, and their direct gifts to candidates this cycle by the candidate's party.",
+    cycle, checked_on: new Date().toISOString().slice(0, 10),
+    source: { label: "official_record", src: "https://www.fec.gov/data/browse-data/?tab=bulk-data", where: `Federal Election Commission, ${cycle - 1}-${cycle} bulk data (committee master and committee-to-candidate files)` },
+    orgs,
+  });
+  console.log(`Organization PACs: ${Object.keys(orgs).length} organizations, ${cmtes.length} PACs`);
 }
 
 // ---------- Lobbying on each bill (lda.gov), each bill once a day ----------
@@ -706,6 +734,67 @@ async function lobbying() {
     bills,
   });
   console.log(`Lobbying: ${Object.keys(bills).length} bills, ${asked} lookups this run`);
+}
+
+// ---------- One fact page per organization that lobbied on a tracked bill ----------
+
+async function organizations(maxRequests = 50) {
+  const file = join(OUT, "organizations.json");
+  let old: any = null, lob: any = null, pacs: any = null;
+  try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
+  try { lob = JSON.parse(readFileSync(join(OUT, "lobbying.json"), "utf8")); } catch { return; }
+  try { pacs = JSON.parse(readFileSync(join(OUT, "organization-pacs.json"), "utf8")); } catch {}
+  const orgs: Record<string, any> = {};
+  for (const [id, b] of Object.entries<any>(lob?.bills ?? {})) {
+    for (const o of b.top ?? []) {
+      const slug = orgSlug(o.client);
+      if (!slug) continue;
+      const e = (orgs[slug] ??= { name: o.client, bills: [] });
+      e.bills.push({ id, label: b.label, reports: o.reports, issue: o.issue, latest_url: o.latest_url, latest_period: o.latest_period, hired: o.hired ?? [] });
+    }
+  }
+  const today = new Date().toISOString().slice(0, 10);
+  const year = new Date().getUTCFullYear();
+  for (const [slug, e] of Object.entries<any>(orgs)) {
+    const prev = old?.orgs?.[slug];
+    if (prev?.lobbying) { e.lobbying = prev.lobbying; e.checked_on = prev.checked_on; }
+    if (pacs?.orgs?.[slug]) e.pacs = pacs.orgs[slug];
+  }
+  // Refresh each organization's yearly lobbying totals about once a week, most-mentioned first.
+  const due = Object.entries<any>(orgs)
+    .filter(([, e]) => !e.checked_on || Date.now() - Date.parse(e.checked_on) > 6.5 * 864e5)
+    .sort((a, b) => b[1].bills.length - a[1].bills.length);
+  let asked = 0;
+  for (const [, e] of due) {
+    if (asked >= maxRequests) break;
+    const results: any[] = [];
+    let url: string | null = ldaClientUrl(e.name, year), ok = true;
+    for (let page = 0; url && page < 8; page++) {
+      asked++;
+      try {
+        const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(60_000) });
+        if (res.status === 429) { ok = false; asked = maxRequests; break; }
+        if (!res.ok) { ok = false; console.warn(`  lda.gov ${e.name}: ${res.status}`); break; }
+        const j = (await res.json()) as any;
+        results.push(...(j.results ?? []));
+        url = j.next ?? null;
+      } catch (err) { ok = false; console.warn(`  lda.gov ${e.name}: ${String(err)}`); }
+      await new Promise((r) => setTimeout(r, 4000));
+    }
+    if (!ok) continue;
+    e.lobbying = orgYear(results, e.name, year);
+    e.checked_on = today;
+  }
+  save(file, {
+    note: "Each organization named in lobbying reports on a bill we track: the bills, its lobbying reports this year, and political action committees the FEC lists as connected to it. Reports say an organization lobbied on a bill, not whether it was for or against it.",
+    sources: [
+      { label: "official_record", src: "https://lda.gov/", where: "Lobbying Disclosure Act reports (Senate and House)" },
+      { label: "official_record", src: "https://www.fec.gov/data/browse-data/?tab=bulk-data", where: "Federal Election Commission bulk data" },
+    ],
+    year, pacs_cycle: pacs?.cycle ?? null, pacs_checked_on: pacs?.checked_on ?? null,
+    orgs,
+  });
+  console.log(`Organizations: ${Object.keys(orgs).length}, ${asked} lookups this run`);
 }
 
 // ---------- Glossary: the Senate's official definitions, and which words still need a full explainer ----------
@@ -773,7 +862,7 @@ async function districtFamilies() {
   const file = join(OUT, "district-family.json");
   let old: any = null;
   try { old = JSON.parse(readFileSync(file, "utf8")); } catch {}
-  if (old?.checked_on && Date.now() - Date.parse(old.checked_on) < 6.5 * 864e5) return;
+  if (old?.checked_on && Date.now() - Date.parse(old.checked_on) < 6.5 * 864e5 && existsSync(join(OUT, "organization-pacs.json"))) return;
   const getRows = async (url: string) => {
     const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(120_000), redirect: "manual" });
     if (!res.ok) { console.warn(`  Census ${url.split("?")[0]}: HTTP ${res.status}${res.headers.get("location") ? ` -> ${res.headers.get("location")}` : ""}`); return null; } // 404: year not out yet; redirect: key refused
@@ -820,7 +909,7 @@ if (whole || only === "receipts") { // The plain-language explainers (public/dat
   console.log(`Explainers: ${failed.length} of ${results.length} checks need a look`);
 }
 if (only === "pending") { await priceTagBackfill(40); await couldBecomeLaw(); }
-if (only === "influence") { await lobbying(); await campaignMoney(); await districtFamilies(); }
-if (whole) { await federalBudget(); await foreignAid(); await runFloor(); await priceTagBackfill(); await couldBecomeLaw(); await lobbying(); await campaignMoney(); await districtFamilies(); await districtSpending(); }
+if (only === "influence") { await lobbying(); await campaignMoney(); await organizations(); await districtFamilies(); }
+if (whole) { await federalBudget(); await foreignAid(); await runFloor(); await priceTagBackfill(); await couldBecomeLaw(); await lobbying(); await campaignMoney(); await organizations(); await districtFamilies(); await districtSpending(); }
 if (whole || only === "receipts") saveGlossaryGaps();
 if (priceStore) save(PRICE_FILE, priceStore);

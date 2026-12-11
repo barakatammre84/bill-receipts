@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Who lobbied | Our Civics</title>
+<meta name="description" content="What one organization's lobbying reports and PAC filings show about the bills Congress is voting on, with links to every filing.">
+<meta name="theme-color" content="#132238">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="/" style="text-decoration:none"><img src="/brand/horizontal-color.svg" alt="Our Civics" height="34"></a>
+  <span class="account-wrap"><a class="link account-link" href="/#week">This week</a><span id="account"></span></span>
+</header>
+<main>
+  <section class="screen" id="org">
+    <p class="kicker">Who lobbied</p>
+    <h1 id="org-name">Loading…</h1>
+    <p class="lead" id="org-about"></p>
+
+    <section class="card stack" id="bills-card" hidden>
+      <h2>Bills it named in lobbying reports</h2>
+      <div id="bills"></div>
+      <form id="zipform" class="row" hidden>
+        <input id="zip" autocomplete="postal-code" placeholder="ZIP code or street address" aria-label="ZIP code or street address" required>
+        <button type="submit" class="btn primary small">Show my lawmakers' votes</button>
+      </form>
+      <p class="err" id="ziperr" hidden></p>
+      <p class="fine">Lobbying reports say an organization lobbied on a bill, not whether it was for or against it.</p>
+    </section>
+
+    <section class="card stack" id="lobby-card" hidden></section>
+    <section class="card stack" id="pac-card" hidden></section>
+
+    <section class="recip" id="write" hidden>
+      <h2>Write to this organization</h2>
+      <p class="fine" style="margin:0">Your message, your words. It opens in your own email and goes from you. We don't send it or keep a copy.</p>
+      <div class="row" role="radiogroup" aria-label="What kind of message">
+        <label class="check"><input type="radio" name="kind" value="thanks"> Thank you</label>
+        <label class="check"><input type="radio" name="kind" value="concern"> Concern</label>
+        <label class="check"><input type="radio" name="kind" value="question" checked> Question</label>
+      </div>
+      <textarea id="letter" aria-label="Your message"></textarea>
+      <div class="row">
+        <a class="btn primary" id="mailto" href="#">Open in my email</a>
+        <button type="button" class="btn" id="copy">Copy text</button>
+      </div>
+      <p class="ok" id="copied" hidden>Copied.</p>
+      <p class="fine" id="contact"></p>
+    </section>
+
+    <div class="notice" id="limits" hidden>
+      <b>What filings can't show.</b> Some political spending is legally allowed to keep its donors private, such as gifts to some nonprofits and trade groups. We only show what is filed, as filed, with a link to each filing. We don't rate organizations or tell anyone what to buy.
+    </div>
+    <p class="fine">Our Civics is not affiliated with any organization named here. Spotted a mistake? Email corrections@ourcivics.us.</p>
+  </section>
+</main>
+<footer class="foot">Independent and nonpartisan. Not affiliated with Congress or any government entity. <a href="/glossary">Glossary</a> · <a href="/trust.html">Trust and privacy</a></footer>
+<script src="/org.js" type="module"></script>
+<script src="/account.js" type="module"></script>
+<script src="/sw-register.js" defer></script>
+</body>
+</html>

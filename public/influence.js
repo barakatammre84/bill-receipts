@@ -7,6 +7,8 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
 const day = (iso) => { if (!iso) return ''; const [y, m, d] = iso.slice(0, 10).split('-').map(Number); return `${MONTHS[m - 1]} ${d}, ${y}`; };
 export const money = (n) => (n >= 1e6 ? `$${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)} million` : `$${Math.round(n).toLocaleString('en-US')}`);
+/** Same page id the fact engine uses (engine/factory/influence.ts orgSlug). */
+export const orgSlug = (name) => String(name ?? '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 export const key = (label) => String(label || '').replace(/[^a-z0-9]/gi, '').toLowerCase();
 
 const load = (url) => fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
@@ -39,10 +41,10 @@ export function campaignHtml(member, D) {
 export function lobbyingHtml(bill) {
   if (!bill?.organizations) return '';
   const top = bill.top || [];
-  const list = top.map((o) => `<li><a href="${esc(o.latest_url)}" target="_blank" rel="noopener">${esc(o.client)}</a>: ${o.reports} report${o.reports > 1 ? 's' : ''}${o.hired?.length ? `, through ${o.hired.map(esc).join(', ')}` : ''} <small>(${esc(o.issue)}, latest ${esc(o.latest_period)})</small></li>`).join('');
+  const list = top.map((o) => `<li><a href="/org?o=${encodeURIComponent(orgSlug(o.client))}">${esc(o.client)}</a>: ${o.reports} report${o.reports > 1 ? 's' : ''} (<a href="${esc(o.latest_url)}" target="_blank" rel="noopener">latest</a>)${o.hired?.length ? `, through ${o.hired.map(esc).join(', ')}` : ''} <small>(${esc(o.issue)}, latest ${esc(o.latest_period)})</small></li>`).join('');
   const more = bill.organizations > top.length ? `<li>and ${bill.organizations - top.length} more</li>` : '';
   return `<p class="money"><b>Lobbying:</b> ${bill.organizations} organization${bill.organizations > 1 ? 's' : ''} named this bill in ${bill.reports} lobbying report${bill.reports > 1 ? 's' : ''}${bill.counted_from ? ` since this version was posted on ${day(bill.counted_from)}` : ''}.</p>
-    <details class="more"><summary>Who lobbied</summary><ul class="bullets">${list}${more}</ul>
+    <details class="more"><summary>Who lobbied (tap a name for its filings and to write to it)</summary><ul class="bullets">${list}${more}</ul>
     <p class="fine">From reports filed with the Secretary of the Senate and the Clerk of the House under the Lobbying Disclosure Act. Reports say an organization lobbied on the bill, not whether it was for or against it. One report can cover many bills, so its dollar total is not shown as spent on this one. Reports are due 20 days after each quarter ends, so recent lobbying appears later. Checked ${day(bill.checked_on)}.</p></details>`;
 }
 
