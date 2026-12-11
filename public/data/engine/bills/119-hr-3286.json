@@ -7,17 +7,22 @@
   "summary": {
     "id": "119-hr-3286",
     "label": "H.R. 3286",
-    "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025",
-    "status": "introduced",
+    "title": "Mammoth Cave National Park Boundary Adjustment Act of 2026",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-11-18",
-      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+      "date": "2026-12-09",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Rep. Guthrie, Brett [R-KY-2]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nMammoth Cave National Park Boundary Adjustment Act of 2026\nThis bill authorizes the National Park Service (NPS) to expand the boundary of Mammoth Cave National Park in Kentucky. Specifically, the bill authorizes the NPS to acquire approximately 551.14 acres of land and land interests for the park. The NPS may only obtain such land and interests from a willing seller, donation, or exchange.",
     "crs_summary_version": "Introduced in House",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3286rh/xml/BILLS-119hr3286rh.xml"
+      },
       {
         "type": "Introduced in House",
         "date": "2025-05-08T04:00:00Z",
@@ -26,14 +31,36 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3286",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3286.xml",
-    "source_updated": "2026-12-03T23:12:51Z"
+    "source_updated": "2026-12-10T09:06:43Z"
   },
   "sections": 2,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2025-05-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3286ih/html/BILLS-119hr3286ih.htm"
+    },
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3286rh/html/BILLS-119hr3286rh.htm"
+    },
+    "changes": [
+      {
+        "kind": "amounts",
+        "where": "Sec. 2",
+        "heading": "MAMMOTH CAVE NATIONAL PARK BOUNDARY MODIFICATION",
+        "detail": "was $350,000"
+      }
+    ],
+    "total": 1
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

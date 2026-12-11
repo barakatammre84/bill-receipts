@@ -8,10 +8,10 @@
     "id": "119-hr-8730",
     "label": "H.R. 8730",
     "title": "Connected Vehicle Security Act of 2026",
-    "status": "introduced",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-05-11",
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      "date": "2026-12-09",
+      "text": "The title of the measure was amended. Agreed to without objection."
     },
     "sponsor": "Rep. Moolenaar, John R. [R-MI-2]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nConnected Vehicle Security Act of 2026\nThis bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea.\nCurrent regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia.\nThe bill expands the BIS regulatory framework, including by expanding the countries covered by the prohibition to include China, Russia, Iran, and North Korea. (Current BIS regulations apply only to China and Russia.) BIS must update its regulations in accordance with the bill.\nThe bill delays implementation of certain prohibitions, including by delaying the implementation of hardware prohibitions until 2032 for hardware that is covered by the bill but not covered by BIS regulations. It allows for delayed implementation until 2034 for electric vehicle battery hardware, subject to certification that the delay is necessary and not outweighed by any unacceptable national security risk.\nBy January 1, 2027,",
@@ -26,9 +26,11 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml",
-    "source_updated": "2026-12-05T09:06:16Z"
+    "source_updated": "2026-12-10T09:06:49Z"
   },
   "sections": 12,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [
     {
       "kind": "override",

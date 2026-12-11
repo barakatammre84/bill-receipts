@@ -8,16 +8,21 @@
     "id": "119-hr-8546",
     "label": "H.R. 8546",
     "title": "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act",
-    "status": "introduced",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-11-18",
-      "text": "Ordered to be Reported by Unanimous Consent."
+      "date": "2026-12-09",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Rep. Issa, Darrell [R-CA-48]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nPechanga Band of Indians Water Rights Settlement Technical Amendments Act\nThis bill revises a specified water rights settlement agreement entered into by the Pechanga Band of Luiseño Mission Indians (a Tribe with a reservation located near Temecula, California), the United States, and others.\nThe Pechanga Settlement Agreement, enacted in 2016, resolved the Tribe's claims to water rights in the Santa Margarita River Watershed in Riverside County, California. The settlement agreement became enforceable on October 1, 2020.\nFirst, the bill revises the definition of reservation under the settlement agreement to include (1) any contiguous land held in trust by the United States for the Tribe on the enforceability date, and (2) any contiguous land located within the Santa Margarita River Watershed and placed into trust by the United States for the Tribe after the enforceability date.\nSecond, the bill expands the allowable uses of the Pechanga Water Quality Account to include activities to address water quality issues within the Wolf Valley Basin. Currently, these funds must be used only for groundwater desalination activities within the basin.",
     "crs_summary_version": "Introduced in House",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8546rh/xml/BILLS-119hr8546rh.xml"
+      },
       {
         "type": "Introduced in House",
         "date": "2026-04-28T04:00:00Z",
@@ -26,14 +31,29 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8546",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8546.xml",
-    "source_updated": "2026-12-04T14:22:16Z"
+    "source_updated": "2026-12-10T09:06:35Z"
   },
   "sections": 2,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2026-04-28",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8546ih/html/BILLS-119hr8546ih.htm"
+    },
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8546rh/html/BILLS-119hr8546rh.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

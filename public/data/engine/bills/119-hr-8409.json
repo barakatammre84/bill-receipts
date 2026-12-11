@@ -8,16 +8,21 @@
     "id": "119-hr-8409",
     "label": "H.R. 8409",
     "title": "Post-Disaster Protection Act",
-    "status": "introduced",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-09-15",
-      "text": "Ordered to be Reported by Voice Vote."
+      "date": "2026-12-09",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Rep. Frost, Maxwell [D-FL-10]",
     "crs_summary": "Post-Disaster Protection Act\nThis bill extends from 60 days to 90 days the period during which an applicant for federal disaster assistance may appeal a decision relating to such assistance (e.g., eligibility or funding amounts). The period begins on the day the applicant receives notice of the decision. This administrative appeals process generally applies to public entities, individuals, households, and certain eligible nonprofits that apply for assistance from the Federal Emergency Management Agency (FEMA) pursuant to a major disaster or emergency declaration.",
     "crs_summary_version": "Introduced in House",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8409rh/xml/BILLS-119hr8409rh.xml"
+      },
       {
         "type": "Introduced in House",
         "date": "2026-04-21T04:00:00Z",
@@ -26,14 +31,29 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8409",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8409.xml",
-    "source_updated": "2026-12-03T17:14:50Z"
+    "source_updated": "2026-12-10T09:06:44Z"
   },
   "sections": 2,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2026-04-21",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8409ih/html/BILLS-119hr8409ih.htm"
+    },
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8409rh/html/BILLS-119hr8409rh.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

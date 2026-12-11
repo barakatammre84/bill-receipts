@@ -8,10 +8,10 @@
     "id": "119-hr-4283",
     "label": "H.R. 4283",
     "title": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
-    "status": "introduced",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-07-22",
-      "text": "Ordered to be Reported by Voice Vote."
+      "date": "2026-12-09",
+      "text": "Received in the Senate."
     },
     "sponsor": "Rep. Issa, Darrell [R-CA-48]",
     "crs_summary": "This bill designates the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Engrossed in House",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4283eh/xml/BILLS-119hr4283eh.xml"
+      },
+      {
         "type": "Introduced in House",
         "date": "2025-07-02T04:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4283ih/xml/BILLS-119hr4283ih.xml"
@@ -33,14 +38,29 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/4283",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4283.xml",
-    "source_updated": "2026-08-04T15:20:25Z"
+    "source_updated": "2026-12-10T11:56:40Z"
   },
   "sections": 1,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2025-07-02",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4283ih/html/BILLS-119hr4283ih.htm"
+    },
+    "to": {
+      "type": "Engrossed in House",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4283eh/html/BILLS-119hr4283eh.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
   "cbo_list": {
     "estimated_before_vote": true,
     "headline": "CBO has published a cost estimate.",

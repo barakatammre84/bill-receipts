@@ -35,49 +35,49 @@
     }
   },
   "year_to_date": {
-    "record_date": "2026-10-31",
+    "record_date": "2026-11-30",
     "fiscal_year": 2027,
-    "months": 1,
-    "outlays": 773,
-    "receipts": 368.9,
-    "deficit": 404.1,
+    "months": 2,
+    "outlays": 1312.7,
+    "receipts": 726,
+    "deficit": 586.6,
     "functions": {
-      "defense": 128.9,
-      "international": 4.5,
-      "science": 3.3,
-      "energy": 1.9,
-      "environment": 5.5,
-      "agriculture": 17.6,
-      "commerce": 0.5,
-      "transportation": 13,
-      "community": 3.6,
-      "education": 13.7,
-      "health": 93.5,
-      "medicare": 170,
-      "income_security": 58.5,
-      "social_security": 142.7,
-      "veterans": 54.3,
-      "justice": 8.7,
-      "government": 5,
-      "interest": 103.1,
-      "offsetting": -55.2
+      "defense": 205.6,
+      "international": 8,
+      "science": 6.8,
+      "energy": 4.1,
+      "environment": 11.3,
+      "agriculture": 23.1,
+      "commerce": 3,
+      "transportation": 24.5,
+      "community": 7,
+      "education": 22.7,
+      "health": 173,
+      "medicare": 201.1,
+      "income_security": 96.7,
+      "social_security": 284.8,
+      "veterans": 70.9,
+      "justice": 17.2,
+      "government": 7.1,
+      "interest": 210.2,
+      "offsetting": -64.4
     },
     "source": {
       "label": "official_record",
       "where": "U.S. Treasury, Monthly Treasury Statement (Table 9)",
-      "src": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2026-10-31&fields=record_date,classification_desc,line_code_nbr,current_fytd_rcpt_outly_amt&page[size]=100"
+      "src": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2026-11-30&fields=record_date,classification_desc,line_code_nbr,current_fytd_rcpt_outly_amt&page[size]=100"
     }
   },
-  "budget_checked_on": "2026-12-10",
+  "budget_checked_on": "2026-12-11",
   "debt": {
-    "record_date": "2026-12-08",
+    "record_date": "2026-12-09",
     "held_by_public": 33.04,
-    "total": 40.83,
+    "total": 40.79,
     "source": {
       "label": "official_record",
       "where": "U.S. Treasury, Debt to the Penny",
       "src": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page[size]=1"
     }
   },
-  "debt_checked_on": "2026-12-10"
+  "debt_checked_on": "2026-12-11"
 }

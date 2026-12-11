@@ -8,10 +8,10 @@
     "id": "119-s-3258",
     "label": "S. 3258",
     "title": "Aviation Medication Transparency Act of 2026",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-10-01",
-      "text": "Held at the desk."
+      "date": "2026-12-09",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Duckworth, Tammy [D-IL]",
     "crs_summary": "Aviation Medication Transparency Act of 2026\nThis bill directs the Federal Aviation Administration (FAA) to compile, publish, and annually update a list of medications that may be safely prescribed to or purchased over the counter by pilots and air traffic controllers for the purposes of issuing a medical certification or medical clearance. The list must be publicly available on the FAA website and distributed to those seeking a license and medical certification.\nCurrently, the FAA does not have a list of approved medications. However, the FAA does have lists for Aviation Medical Examiners of Do Not Issue medications and Do Not Fly medications.",
@@ -43,9 +43,11 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3258",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3258.xml",
-    "source_updated": "2026-12-03T21:27:58Z"
+    "source_updated": "2026-12-10T09:06:31Z"
   },
   "sections": 2,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],

@@ -8,16 +8,21 @@
     "id": "119-hr-9148",
     "label": "H.R. 9148",
     "title": "Scipio Jones House Assessment Act",
-    "status": "introduced",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-11-18",
-      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+      "date": "2026-12-09",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Rep. Hill, J. French [R-AR-2]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nScipio Jones House Assessment Act\nThis bill requires the Department of the Interior to study and determine the suitability and feasibility of (1) designating the Scipio A. Jones House in Little Rock, Arkansas, as a a National Historic Landmark or affiliated area of the National Park System; and (2) including the house as a part of the Little Rock Central High School National Historic Site. In conducting the study, Interior must evaluate the national significance of the house and consider alternatives for preservation.",
     "crs_summary_version": "Introduced in House",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9148rh/xml/BILLS-119hr9148rh.xml"
+      },
       {
         "type": "Introduced in House",
         "date": "2026-06-04T04:00:00Z",
@@ -26,14 +31,29 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9148",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9148.xml",
-    "source_updated": "2026-12-04T15:44:41Z"
+    "source_updated": "2026-12-10T09:06:32Z"
   },
   "sections": 3,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2026-06-04",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9148ih/html/BILLS-119hr9148ih.htm"
+    },
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9148rh/html/BILLS-119hr9148rh.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

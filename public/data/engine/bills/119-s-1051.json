@@ -8,16 +8,26 @@
     "id": "119-s-1051",
     "label": "S. 1051",
     "title": "Historic Greenwood District—Black Wall Street National Monument Establishment Act",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-11-18",
-      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+      "date": "2026-12-09",
+      "text": "Message on House action received in Senate and at desk: House amendment to Senate bill."
     },
     "sponsor": "Sen. Lankford, James [R-OK]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.\nHistoric Greenwood District—Black Wall Street National Monument Establishment Act\nThis bill establishes the Historic Greenwood District—Black Wall Street National Monument in Tulsa, Oklahoma, contingent on the acquisition of sufficient land by the Department of the Interior. The monument is established to preserve and interpret resources associated with Black Wall Street, the Historic Greenwood District, and the Tulsa Race Massacre of 1921. \n(The Tulsa Race Massacre of 1921 occurred in the neighborhood of Greenwood in Tulsa, Oklahoma, referred to as America's Black Wall Street. Racial violence resulted in the deaths of hundreds of Black residents and the displacement of thousands, in what came to be known as one of the worst racial attacks in U.S. history.)\nUnder the bill, Interior may acquire up to five acres of land within a specified area to constitute the monument.\nInterior may enter into cooperative agreements for the provision of interpretive and educational services, administrative support, and technical assistance related to the monument. Interior may also enter into agreements to mark or interpret significant resources or locations within the monument.\nThe bill temporarily establishes a commission to advise Interior on the development and management of the monument.",
     "crs_summary_version": "Passed Senate",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051rh/xml/BILLS-119s1051rh.xml"
+      },
+      {
+        "type": "Engrossed Amendment House",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051eah/xml/BILLS-119s1051eah.xml"
+      },
       {
         "type": "Referred in House",
         "date": "2026-09-10T04:00:00Z",
@@ -36,23 +46,25 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1051",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1051.xml",
-    "source_updated": "2026-12-04T16:18:51Z"
+    "source_updated": "2026-12-10T11:58:31Z"
   },
   "sections": 5,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],
   "committee_reports": [],
   "versions": {
     "from": {
-      "type": "Engrossed in Senate",
-      "date": "2025-05-22",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051es/html/BILLS-119s1051es.htm"
+      "type": "Reported in House",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051rh/html/BILLS-119s1051rh.htm"
     },
     "to": {
-      "type": "Referred in House",
-      "date": "2026-09-10",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051rfh/html/BILLS-119s1051rfh.htm"
+      "type": "Engrossed Amendment House",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051eah/html/BILLS-119s1051eah.htm"
     },
     "changes": [],
     "total": 0

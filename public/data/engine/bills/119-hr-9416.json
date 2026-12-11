@@ -8,16 +8,21 @@
     "id": "119-hr-9416",
     "label": "H.R. 9416",
     "title": "Ocmulgee Mounds National Park Redesignation Act",
-    "status": "introduced",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-11-18",
-      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+      "date": "2026-12-09",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Rep. Scott, Austin [R-GA-8]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nOcmulgee Mounds National Park Redesignation Act\nThis bill redesignates the Ocmulgee Mounds National Historical Park in Georgia as the Ocmulgee Mounds National Park. Additionally, the bill provides for land to be taken into trust for the benefit of the Muscogee (Creek) Nation.\nThe National Park Service (NPS) must allow fishing on the waters of the national park. However, the NPS may limit fishing in certain zones or periods for reasons of public safety, administration, fish or wildlife management, or emergencies.\nUpon the request of the Muscogee (Creek) Nation, the Department of the Interior must take into trust approximately 133.88 acres of land owned by the Tribe for the benefit of the Tribe. Land taken into trust must be considered part of the Muscogee Creek Indian Reservation. The bill prohibits the Tribe from conducting gaming activities on such land.",
     "crs_summary_version": "Introduced in House",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416rh/xml/BILLS-119hr9416rh.xml"
+      },
       {
         "type": "Introduced in House",
         "date": "2026-06-24T04:00:00Z",
@@ -26,14 +31,48 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9416",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9416.xml",
-    "source_updated": "2026-12-04T16:47:24Z"
+    "source_updated": "2026-12-10T09:06:35Z"
   },
   "sections": 6,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2026-06-24",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416ih/html/BILLS-119hr9416ih.htm"
+    },
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416rh/html/BILLS-119hr9416rh.htm"
+    },
+    "changes": [
+      {
+        "kind": "reworded",
+        "where": "Sec. 2",
+        "heading": "DEFINITIONS",
+        "detail": "was: …tribe. The term Indian tribe means an Indian tribe, as defined in section 4 of the Indian Self- Determination and Education Assistance Act (25 U.S.C.…; now: …tribe. The term Indian Tribe means an Indian Tribe, as defined in section 4 of the Indian Self- Determination and Education Assistance Act (25 U.S.C.…"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 4",
+        "heading": "ADMINISTRATION OF OCMULGEE MOUNDS NATIONAL PARK",
+        "detail": "was: …for members of Indian tribes in the Ocmulgee Mounds National Park. (d) Tribal Consultation. Nothing in this Act prevents continued consultation with Indian…; now: …for members of Indian Tribes in the Ocmulgee Mounds National Park. (d) Tribal Consultation. Nothing in this Act prevents continued consultation with Indian…"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 5",
+        "heading": "AGREEMENTS",
+        "detail": "was: …(Creek) Nation and other interested Indian tribes to address issues pertaining to the management, conservation, and preservation of natural and cultural…; now: …(Creek) Nation and other federally recognized Tribes that are culturally affiliated to address issues pertaining to the management, conservation, and…"
+      }
+    ],
+    "total": 3
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

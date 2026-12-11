@@ -8,10 +8,10 @@
     "id": "119-hr-8276",
     "label": "H.R. 8276",
     "title": "Quindaro Townsite National Historic Landmark Act",
-    "status": "introduced",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-11-18",
-      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+      "date": "2026-12-09",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Rep. Schmidt, Derek [R-KS-2]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nQuindaro Townsite National Historic Landmark Act\nThis bill designates the Quindaro Townsite in Kansas City, Kansas, as the Quindaro Townsite National Historic Landmark.\nThe Department of the Interior may enter into cooperative agreements with public or private entities for the purposes of (1) protecting historic resources at the landmark, and (2) providing educational and interpretive facilities and programs at the landmark for the public. Interior may provide technical and financial assistance to such entities.",
@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Reported in House",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8276rh/xml/BILLS-119hr8276rh.xml"
+      },
+      {
         "type": "Introduced in House",
         "date": "2026-04-14T04:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8276ih/xml/BILLS-119hr8276ih.xml"
@@ -33,14 +38,60 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8276",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8276.xml",
-    "source_updated": "2026-12-05T09:06:18Z"
+    "source_updated": "2026-12-10T09:06:34Z"
   },
   "sections": 3,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2026-04-14",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8276ih/html/BILLS-119hr8276ih.htm"
+    },
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8276rh/html/BILLS-119hr8276rh.htm"
+    },
+    "changes": [
+      {
+        "kind": "added",
+        "where": "Sec. 2",
+        "heading": "DEFINITIONS",
+        "detail": "DEFINITIONS. In this Act: (1) Landmark.--The term ``Landmark'' means the Quindaro Townsite National Historic Landmark designated by section 3(a). (2) Secretary.--The term ``Secretary'' means the …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 3",
+        "heading": "QUINDARO TOWNSITE NATIONAL HISTORIC LANDMARK",
+        "detail": "QUINDARO TOWNSITE NATIONAL HISTORIC LANDMARK. (a) Designation.--The Quindaro Townsite in Kansas City, Kansas, as listed on the National Register of Historic Places, is designated as the ``Quindaro …"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 2",
+        "heading": "FINDINGS",
+        "detail": "FINDINGS. Congress finds that-- (1) the town of Quindaro was founded in 1857, in the Territory of Kansas, with the specific intent of aiding the Free-State movement in the struggle over whether to …"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 3",
+        "heading": "DEFINITIONS",
+        "detail": "DEFINITIONS. In this Act: (1) Landmark.--The term ``Landmark'' means the Quindaro Townsite National Historic Landmark designated by section 4(a). (2) Secretary.--The term ``Secretary'' means the …"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 4",
+        "heading": "QUINDARO TOWNSITE NATIONAL HISTORIC LANDMARK",
+        "detail": "QUINDARO TOWNSITE NATIONAL HISTORIC LANDMARK. (a) Designation.--The Quindaro Townsite in Kansas City, Kansas, as listed on the National Register of Historic Places, is designated as the ``Quindaro …"
+      }
+    ],
+    "total": 5
+  },
   "cbo_list": {
     "estimated_before_vote": true,
     "headline": "CBO has published a cost estimate.",

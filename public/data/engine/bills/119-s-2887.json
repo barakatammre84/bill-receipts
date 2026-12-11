@@ -8,10 +8,10 @@
     "id": "119-s-2887",
     "label": "S. 2887",
     "title": "Route 66 National Historic Trail Designation Act",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-11-17",
-      "text": "Held at the desk."
+      "date": "2026-12-08",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Cruz, Ted [R-TX]",
     "crs_summary": "Route 66 National Historic Trail Designation Act\nThis bill designates a trail of approximately 2,400 miles extending from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail. The trail must be administered by the Department of the Interior in a manner that respects and maintains its idiosyncratic nature. Interior must also consult with affected Indian tribes prior to undertaking an activity that would have substantial direct impacts on the tribes. Interior may not use eminent domain or condemnation in carrying out this bill.",
@@ -25,6 +25,11 @@
       }
     ],
     "text_versions": [
+      {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2887enr/uslm/BILLS-119s2887enr.xml"
+      },
       {
         "type": "Engrossed in Senate",
         "date": "2026-11-12T05:00:00Z",
@@ -43,9 +48,11 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2887",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2887.xml",
-    "source_updated": "2026-12-03T20:45:03Z"
+    "source_updated": "2026-12-10T09:05:53Z"
   },
   "sections": 2,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [
     {
       "kind": "override",

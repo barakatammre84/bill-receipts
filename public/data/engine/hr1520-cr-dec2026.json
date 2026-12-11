@@ -8,17 +8,29 @@
   "bill": {
     "id": "119-hr-1520",
     "label": "H.R. 1520",
-    "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+    "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
     "status": "passed_both",
     "latest_action": {
-      "date": "2026-11-20",
-      "text": "Message on Senate action sent to the House."
+      "date": "2026-12-09",
+      "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate."
     },
     "sponsor": "Rep. Cammack, Kat [R-FL-3]",
-    "crs_summary": "Charlotte Woodward Organ Transplant Discrimination Prevention Act\nThis bill expressly prohibits organ transplant service providers that receive federal funds and state and local government programs from denying or restricting an individual's access to organ transplants on the basis of the individual's disability, except in limited circumstances.\nSpecifically, these entities may not take into account an individual's disability when providing transplant services, including with respect to eligibility, referrals for services, and placement on waiting lists. Entities must provide reasonable modifications to policies or appropriate auxiliary equipment and services unless doing so changes the fundamental nature of the program or activity involved. Any consideration of an individual's disability must be based on an individualized assessment and comply with the Americans with Disabilities Act of 1990 and other applicable laws.\nThe Office for Civil Rights of the Department of Health and Human Services (HHS) must consider for expedited resolution complaints alleging discrimination on the basis of disability with respect to organ transplant services. HHS must annually report to Congress on complaints received and recommendations to improve enforcement of the bill.\nIn addition, the bill prohibits discrimination on the basis of disability in the Organ Procurement and Transplantation Network's policies regarding allocating organs. This network is a public-private partnership linking profes",
-    "crs_summary_version": "Passed Senate",
-    "cbo": [],
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives.\nFurther Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027\nThis bill provides full-year FY2027 appropriations for the legislative branch, military construction, and veterans affairs; provides continuing FY2027 appropriations to other federal agencies through March 19, 2027; and extends various expiring programs and authorities. It also prohibits certain policies that deny or restrict access to organ transplants based on an individual’s disability.\nSpecifically, the bill provides appropriations through the remainder of FY2027 for the legislative branch, military construction, the Department of Veterans Affairs, and related agencies. The bill also includes the House-passed version of H.R.10204 (Legislative Branch Agencies Clarification Act), which revises the procedures for appointing and removing the Librarian of Congress, the Director of the Government Publishing Office, and the Register of Copyrights.\nThe bill provides continuing FY2027 appropriations to the other federal agencies through the earlier of March 19, 2027, or the enactment of the applicable appropriations act. This is known as a continuing resolution (CR) and prevents a partial government shutdown that would otherwise occur if the FY2027 appropriations bills that fund these agencies have not been enacted when the existing CR expires on Decemb",
+    "crs_summary_version": "Other Summary Version, House",
+    "cbo": [
+      {
+        "date": "2026-12-10T16:10:00Z",
+        "title": "H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+        "url": "https://www.cbo.gov/publication/63017",
+        "description": "As Passed by the House of Representatives on December 9, 2026"
+      }
+    ],
     "text_versions": [
+      {
+        "type": "Engrossed Amendment House",
+        "date": "2026-12-09T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eah/xml/BILLS-119hr1520eah.xml"
+      },
       {
         "type": "Engrossed Amendment Senate",
         "date": "2026-11-19T05:00:00Z",
@@ -47,7 +59,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml",
-    "source_updated": "2026-11-25T20:16:19Z"
+    "source_updated": "2026-12-10T17:51:06Z"
   },
   "sections": 244,
   "family_line": "Health care (Medicare, Telehealth) · Veterans' benefits (Veterans' disability pay and pensions, Veterans' health care, GI Bill and readjustment)",
@@ -1630,11 +1642,32 @@
   },
   "stale": false,
   "debate": {
-    "record_posted": false,
-    "note": "The Congressional Record for the debate has not been posted yet.",
+    "record_posted": true,
     "yes": [],
     "no": [],
-    "pages": []
+    "note": "Only members who voted Yes gave reasons on the floor, so no reasons are shown, to keep both sides equal.",
+    "pages": [
+      {
+        "title": "PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENT TO H.R. 1520, WITH AN AMENDMENT",
+        "src": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6616-6.htm",
+        "speakers": 8
+      },
+      {
+        "title": "PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENT TO H.R. 1520, WITH AN AMENDMENT",
+        "src": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6645.htm",
+        "speakers": 1
+      },
+      {
+        "title": "CHARLOTTE WOODWARD ORGAN TRANSPLANT DISCRIMINATION PREVENTION ACT",
+        "src": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgS6092.htm",
+        "speakers": 1
+      },
+      {
+        "title": "AMENDMENTS SUBMITTED AND PROPOSED",
+        "src": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgS6102.htm",
+        "speakers": 0
+      }
+    ]
   },
   "white_house": [],
   "committee_reports": [
@@ -1662,7 +1695,7 @@
     "earlier_versions": [],
     "weekly_summary": null,
     "list_url": "https://www.cbo.gov/rss/119congress-cost-estimates.xml",
-    "checked_on": "2026-12-10"
+    "checked_on": "2026-12-11"
   },
   "price_tag": null,
   "price_tag_note": "This bill number was reused for new text, so the committee report and any CBO figure under it describe the old text, not what was voted on."

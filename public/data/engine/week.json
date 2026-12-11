@@ -14,6 +14,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -27,6 +28,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -38,8 +40,9 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 0,
+      "version_changes": 1,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -53,6 +56,7 @@
       "minority_views": false,
       "version_changes": 2,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -66,6 +70,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -79,6 +84,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -92,6 +98,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -105,6 +112,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -118,6 +126,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -131,6 +140,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -144,6 +154,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -157,6 +168,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -170,6 +182,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -183,6 +196,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -196,6 +210,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -209,6 +224,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -222,6 +238,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": "+$50 million in spending, if Congress provides the money in funding bills (2027-2031)"
     },
     {
@@ -235,6 +252,7 @@
       "minority_views": false,
       "version_changes": 1,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -248,6 +266,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": "+$2 million in spending, if Congress provides the money in funding bills (2025-2030)"
     },
     {
@@ -261,6 +280,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -274,6 +294,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -287,6 +308,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": "Health care (Medicare)",
       "price": null
     },
     {
@@ -300,6 +322,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -313,6 +336,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": "Health care (Medicaid) · Social Security and disability (Supplemental Security Income)",
       "price": null
     },
     {
@@ -326,6 +350,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": "Food help (SNAP)",
       "price": null
     },
     {
@@ -337,8 +362,9 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 0,
+      "version_changes": 1,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -352,6 +378,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -365,6 +392,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -378,6 +406,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -389,8 +418,9 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 0,
+      "version_changes": 2,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -402,8 +432,9 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 0,
+      "version_changes": 3,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -417,6 +448,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -430,6 +462,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -443,6 +476,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -456,6 +490,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -469,6 +504,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -482,6 +518,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -495,6 +532,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {
@@ -508,6 +546,7 @@
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     },
     {
@@ -519,8 +558,9 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 0,
+      "version_changes": 5,
       "cbo_estimate": "CBO has published a cost estimate.",
+      "family": null,
       "price": null
     }
   ]

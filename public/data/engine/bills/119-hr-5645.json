@@ -8,16 +8,21 @@
     "id": "119-hr-5645",
     "label": "H.R. 5645",
     "title": "Pray Safe Act of 2025",
-    "status": "introduced",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-09-15",
-      "text": "Ordered to be Reported (Amended) by Voice Vote."
+      "date": "2026-12-09",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Rep. Meng, Grace [D-NY-6]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nPray Safe Act of 2025\nThis bill temporarily establishes within the Department of Homeland Security (DHS) a centralized federal clearinghouse to provide information and resources (e.g., best practices and grant information) on safety and security for nonprofit organizations, including faith-based organizations, and houses of worship regarding natural or manmade disasters, terrorist attacks, and other threats or incidents. DHS must annually update the clearinghouse and periodically report these updates to Congress.\nAdditionally, the bill requires the Government Accountability Office to report to Congress on the status of federal grants and other resources devoted to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship.\nThe bill's requirements sunset four years after the bill's enactment.",
     "crs_summary_version": "Introduced in House",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5645rh/xml/BILLS-119hr5645rh.xml"
+      },
       {
         "type": "Introduced in House",
         "date": "2025-09-30T04:00:00Z",
@@ -26,14 +31,29 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/5645",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5645.xml",
-    "source_updated": "2026-12-03T19:58:26Z"
+    "source_updated": "2026-12-10T09:06:38Z"
   },
   "sections": 4,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2025-09-30",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5645ih/html/BILLS-119hr5645ih.htm"
+    },
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5645rh/html/BILLS-119hr5645rh.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

@@ -8,16 +8,21 @@
     "id": "119-s-2682",
     "label": "S. 2682",
     "title": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2025-08-08",
-      "text": "Held at the desk."
+      "date": "2026-12-08",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Blumenthal, Richard [D-CT]",
     "crs_summary": "Captain Paul W. “Bud” Bucha VA Medical Center Act of 2025\nThis bill designates the medical center of the Department of Veterans Affairs in West Haven, Connecticut, as the Captain Paul W. “Bud” Bucha Department of Veterans Affairs Medical Center or the Captain Paul W. “Bud” Bucha VA Medical Center.",
     "crs_summary_version": "Introduced in Senate",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2682enr/uslm/BILLS-119s2682enr.xml"
+      },
       {
         "type": "Considered and Passed Senate",
         "date": "2025-08-02T04:00:00Z",
@@ -31,9 +36,11 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2682",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2682.xml",
-    "source_updated": "2026-07-21T20:17:46Z"
+    "source_updated": "2026-12-10T09:05:37Z"
   },
   "sections": 3,
+  "family_line": null,
+  "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],

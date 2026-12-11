@@ -8,14 +8,14 @@
   "bills": {
     "119-hr-11235": {
       "label": "H.R. 11235",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-185": {
       "label": "H.R. 185",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -31,7 +31,7 @@
     },
     "119-hr-3495": {
       "label": "H.R. 3495",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 4,
       "reports": 25,
       "top": [
@@ -73,7 +73,7 @@
     },
     "119-hr-4382": {
       "label": "H.R. 4382",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 1,
       "reports": 3,
       "top": [
@@ -91,9 +91,9 @@
     },
     "119-hr-5267": {
       "label": "H.R. 5267",
-      "checked_on": "2026-12-10",
-      "organizations": 18,
-      "reports": 59,
+      "checked_on": "2026-12-11",
+      "organizations": 19,
+      "reports": 60,
       "top": [
         {
           "client": "AMERICAN HOTEL & LODGING ASSOCIATION",
@@ -236,21 +236,21 @@
     },
     "119-s-162": {
       "label": "S. 162",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-675": {
       "label": "S. 675",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-1520": {
       "label": "H.R. 1520",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": [],
@@ -258,21 +258,21 @@
     },
     "119-s-2682": {
       "label": "S. 2682",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-1964": {
       "label": "H.R. 1964",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8597": {
       "label": "H.R. 8597",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 5,
       "reports": 9,
       "top": [
@@ -320,7 +320,7 @@
     },
     "119-s-3257": {
       "label": "S. 3257",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 5,
       "reports": 13,
       "top": [
@@ -372,7 +372,7 @@
     },
     "119-s-3258": {
       "label": "S. 3258",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 5,
       "reports": 10,
       "top": [
@@ -424,7 +424,7 @@
     },
     "119-hr-5645": {
       "label": "H.R. 5645",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 2,
       "reports": 7,
       "top": [
@@ -448,28 +448,28 @@
     },
     "119-hr-8225": {
       "label": "H.R. 8225",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-6099": {
       "label": "H.R. 6099",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-2488": {
       "label": "H.R. 2488",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-9026": {
       "label": "H.R. 9026",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 34,
       "reports": 61,
       "top": [
@@ -611,21 +611,21 @@
     },
     "119-hr-8359": {
       "label": "H.R. 8359",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8945": {
       "label": "H.R. 8945",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-4283": {
       "label": "H.R. 4283",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 1,
       "reports": 6,
       "top": [
@@ -641,21 +641,21 @@
     },
     "119-hr-8419": {
       "label": "H.R. 8419",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8326": {
       "label": "H.R. 8326",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8999": {
       "label": "H.R. 8999",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 1,
       "reports": 2,
       "top": [
@@ -673,7 +673,7 @@
     },
     "119-s-257": {
       "label": "S. 257",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 9,
       "reports": 42,
       "top": [
@@ -759,14 +759,14 @@
     },
     "119-s-289": {
       "label": "S. 289",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-2563": {
       "label": "S. 2563",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -782,7 +782,7 @@
     },
     "119-hr-8730": {
       "label": "H.R. 8730",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 14,
       "reports": 34,
       "top": [
@@ -909,7 +909,7 @@
     },
     "119-s-4460": {
       "label": "S. 4460",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 1,
       "reports": 2,
       "top": [
@@ -925,14 +925,14 @@
     },
     "119-hr-8409": {
       "label": "H.R. 8409",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-10443": {
       "label": "H.R. 10443",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 6,
       "reports": 7,
       "top": [
@@ -992,7 +992,7 @@
     },
     "119-s-861": {
       "label": "S. 861",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 2,
       "reports": 9,
       "top": [
@@ -1016,21 +1016,21 @@
     },
     "119-hr-3286": {
       "label": "H.R. 3286",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-432": {
       "label": "S. 432",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-2887": {
       "label": "S. 2887",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -1046,7 +1046,7 @@
     },
     "119-hr-8674": {
       "label": "H.R. 8674",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -1064,21 +1064,21 @@
     },
     "119-hr-7031": {
       "label": "H.R. 7031",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-9416": {
       "label": "H.R. 9416",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-7882": {
       "label": "H.R. 7882",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 3,
       "reports": 6,
       "top": [
@@ -1114,28 +1114,28 @@
     },
     "119-s-1112": {
       "label": "S. 1112",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-2754": {
       "label": "S. 2754",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8546": {
       "label": "H.R. 8546",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-1377": {
       "label": "S. 1377",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 2,
       "reports": 7,
       "top": [
@@ -1159,7 +1159,7 @@
     },
     "119-s-1051": {
       "label": "S. 1051",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 1,
       "reports": 6,
       "top": [
@@ -1175,28 +1175,28 @@
     },
     "119-hr-9148": {
       "label": "H.R. 9148",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-7495": {
       "label": "H.R. 7495",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8276": {
       "label": "H.R. 8276",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hjres-213": {
       "label": "H.J.Res. 213",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 4,
       "reports": 4,
       "top": [
@@ -1236,7 +1236,7 @@
     },
     "119-hjres-210": {
       "label": "H.J.Res. 210",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 4,
       "reports": 7,
       "top": [
@@ -1278,7 +1278,7 @@
     },
     "119-hr-2913": {
       "label": "H.R. 2913",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 1,
       "reports": 3,
       "top": [
@@ -1294,14 +1294,14 @@
     },
     "119-hr-3100": {
       "label": "H.R. 3100",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-4394": {
       "label": "S. 4394",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 2,
       "reports": 3,
       "top": [
@@ -1796,7 +1796,7 @@
     },
     "119-s-4395": {
       "label": "S. 4395",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 19,
       "reports": 32,
       "top": [
@@ -2601,7 +2601,7 @@
     },
     "119-s-3897": {
       "label": "S. 3897",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "organizations": 4,
       "reports": 12,
       "top": [
@@ -2641,6 +2641,153 @@
           ],
           "issue": "Government Issues",
           "latest_url": "https://lda.gov/filings/public/filing/18dc0482-925e-41f3-afb4-55b002bd505d/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        }
+      ]
+    },
+    "119-s-4668": {
+      "label": "S. 4668",
+      "checked_on": "2026-12-11",
+      "organizations": 54,
+      "reports": 110,
+      "top": [
+        {
+          "client": "DUKE UNIVERSITY",
+          "reports": 4,
+          "hired": [
+            "DLA PIPER LLP (US)"
+          ],
+          "issue": "Education",
+          "latest_url": "https://lda.gov/filings/public/filing/ba92f406-03f5-4531-b850-066e40a032df/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "SOUTHEASTERN CONFERENCE",
+          "reports": 4,
+          "hired": [
+            "KLEIN/JOHNSON GROUP"
+          ],
+          "issue": "Labor Issues/Antitrust/Workplace",
+          "latest_url": "https://lda.gov/filings/public/filing/0e7743dd-30e4-4bb7-ae9f-38da2ce1192c/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "UNIVERSITY OF COLORADO",
+          "reports": 4,
+          "hired": [
+            "MICHAEL BEST STRATEGIES LLC"
+          ],
+          "issue": "Health Issues",
+          "latest_url": "https://lda.gov/filings/public/filing/e942e275-1365-467a-b8b0-ef00514dff95/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "UNIVERSITY OF ILLINOIS",
+          "reports": 4,
+          "hired": [],
+          "issue": "Sports/Athletics",
+          "latest_url": "https://lda.gov/filings/public/filing/bc4dd363-24e8-4ede-88d0-ac9575e89987/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
+        },
+        {
+          "client": "UNIVERSITY OF SOUTHERN CALIFORNIA",
+          "reports": 4,
+          "hired": [
+            "MICHAEL BEST STRATEGIES LLC"
+          ],
+          "issue": "Science/Technology",
+          "latest_url": "https://lda.gov/filings/public/filing/90a51052-99b1-4f28-8d99-f296e31fec15/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+          "reports": 3,
+          "hired": [],
+          "issue": "Consumer Issues/Safety/Products",
+          "latest_url": "https://lda.gov/filings/public/filing/d75299ce-124f-430e-ade8-52130d1af3b8/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "NATIONAL ASSN OF INDEPENDENT COLLEGES & UNIVERSITIES",
+          "reports": 3,
+          "hired": [],
+          "issue": "Education",
+          "latest_url": "https://lda.gov/filings/public/filing/0707c516-1b5c-4b32-8dca-af2c57d2752d/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "NATIONAL BASKETBALL PLAYERS ASSOCIATION",
+          "reports": 3,
+          "hired": [
+            "ELEVATE GOVERNMENT AFFAIRS, LLC"
+          ],
+          "issue": "Labor Issues/Antitrust/Workplace",
+          "latest_url": "https://lda.gov/filings/public/filing/26d32e6e-f9a3-4a03-82c8-ef9409b3c2e5/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "NATIONAL HOCKEY LEAGUE",
+          "reports": 3,
+          "hired": [
+            "CORNERSTONE GOVERNMENT AFFAIRS, INC."
+          ],
+          "issue": "Sports/Athletics",
+          "latest_url": "https://lda.gov/filings/public/filing/8dd7c960-a130-42f1-9620-e7052e387ac2/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "NORTHWESTERN UNIV",
+          "reports": 3,
+          "hired": [],
+          "issue": "Sports/Athletics",
+          "latest_url": "https://lda.gov/filings/public/filing/ecc5da7a-a398-48c1-88f9-d9df200c3d1a/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "PARAMOUNT SKYDANCE CORPORATION",
+          "reports": 3,
+          "hired": [],
+          "issue": "Sports/Athletics",
+          "latest_url": "https://lda.gov/filings/public/filing/6045e588-26e4-45a0-a7ad-546700be281d/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "SAVING COLLEGE SPORTS",
+          "reports": 3,
+          "hired": [
+            "RESOLUTION PUBLIC AFFAIRS, LLC",
+            "JUDD LLC"
+          ],
+          "issue": "Sports/Athletics",
+          "latest_url": "https://lda.gov/filings/public/filing/5a643c63-4ce4-4319-8a66-b63d4a56dcd3/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "AMAZON.COM SERVICES LLC",
+          "reports": 2,
+          "hired": [],
+          "issue": "Consumer Issues/Safety/Products",
+          "latest_url": "https://lda.gov/filings/public/filing/f57759bc-7305-428e-83b4-7c4ce6195bbf/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "AMERICAN ASSOCIATION FOR JUSTICE",
+          "reports": 2,
+          "hired": [
+            "CUNEO GILBERT & LADUCA"
+          ],
+          "issue": "Labor Issues/Antitrust/Workplace",
+          "latest_url": "https://lda.gov/filings/public/filing/1cdaecde-2b13-409c-a292-e5e7b7a0bda4/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "ATLANTIC COAST CONFERENCE",
+          "reports": 2,
+          "hired": [
+            "DLA PIPER LLP (US)"
+          ],
+          "issue": "Sports/Athletics",
+          "latest_url": "https://lda.gov/filings/public/filing/23533c48-01a3-4828-9247-90955afd9660/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         }
       ]
