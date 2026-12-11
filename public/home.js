@@ -1,4 +1,4 @@
-// Home page: the featured receipt card, email signup and visit tracking.
+// Home page: the featured receipt card, alerts and weekly email sign-up, and visit tracking.
 // The weekly list and the ZIP lookup come from week.js.
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -16,19 +16,14 @@ fetch('/data/receipt.json').then((r) => r.json()).then((R) => {
   if (R.as_of_label) $('#f-asof').textContent = `Receipt last checked ${R.as_of_label}.`;
 }).catch(() => {});
 
-$('#signup').addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const msg = $('#signupmsg');
-  const res = await post('/api/signup', { email: $('#email').value }).catch(() => null);
-  msg.hidden = false; msg.className = res?.ok ? 'ok' : 'err';
-  msg.textContent = res?.ok ? "You're on the list. We'll email you when it's ready." : 'Something went wrong. Please try again.';
-});
+// Alerts when your lawmakers vote, and the weekly email (public/alerts.js).
+import('/alerts.js').then((m) => m.mountAlerts($('#home-alerts'))).catch(() => {});
 
 track('screen_home');
 {
   const u = new URLSearchParams(location.search).get('utm_source');
   if (u && !sessionStorage.getItem('src')) {
-    const s = ['x', 'bluesky', 'reddit', 'creator', 'email'].includes(u) ? u : 'other';
+    const s = ['x', 'bluesky', 'reddit', 'creator', 'email', 'alert'].includes(u) ? u : 'other';
     sessionStorage.setItem('src', s);
     track('from_' + s);
   }
