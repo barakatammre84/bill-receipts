@@ -1,7 +1,7 @@
 {
   "note": "Campaign money for each member of Congress in this two-year election cycle, from the Federal Election Commission's bulk data. Receipts are what the member's own campaign committee reported. Top committees are political action committees and other committees that gave directly to the campaign. Spending by outside groups for or against a member is not included.",
   "cycle": 2026,
-  "checked_on": "2026-12-10",
+  "checked_on": "2026-12-11",
   "source": {
     "label": "official_record",
     "src": "https://www.fec.gov/data/browse-data/?tab=bulk-data",
