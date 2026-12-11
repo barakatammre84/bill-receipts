@@ -45,7 +45,7 @@ function renderBills() {
     return `<li><b>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(b.label)}</a>` : esc(b.label)}</b>: named in ${b.reports} report${b.reports > 1 ? 's' : ''}${b.hired?.length ? `, through ${b.hired.map(esc).join(', ')}` : ''}.
       <small>${esc(b.issue)}. <a href="${esc(b.latest_url)}" target="_blank" rel="noopener">Latest report (${esc(b.latest_period)})</a></small>
       ${theirs ? `<br><small>Your lawmakers on "${esc(v.question)}" (${esc(day(v.vote_date))}): ${theirs}</small>` : ''}</li>`;
-  }).join('')}</ul>${members.length && !org.bills.some((b) => votesByBill.has(b.id)) ? '<p class="hint">None of these bills is among your lawmakers' recent recorded votes.</p>' : ''}`;
+  }).join('')}</ul>${members.length && !org.bills.some((b) => votesByBill.has(b.id)) ? '<p class="hint">None of these bills is among your lawmakers\' recent recorded votes.</p>' : ''}`;
 }
 
 function renderLobbying() {
@@ -73,12 +73,12 @@ function renderPacs() {
   }
   box.innerHTML = `<h2>PAC giving ${cyc}</h2>${org.pacs.map((p) => `<div class="stack">
       <p class="money"><b><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a></b> <small>(FEC lists it as connected to ${esc(p.connected)})</small></p>
-      <table style="width:100%;border-collapse:collapse;font-size:15px"><tbody>
+      ${p.dem + p.rep + Math.max(p.other, 0) <= 0 ? '<p class="hint">No direct gifts to candidates reported so far this cycle.</p>' : `<table style="width:100%;border-collapse:collapse;font-size:15px"><tbody>
         <tr><td>To Democratic candidates</td><td>${money(p.dem)}</td></tr>
         <tr><td>To Republican candidates</td><td>${money(p.rep)}</td></tr>
-        ${p.other ? `<tr><td>To other candidates</td><td>${money(p.other)}</td></tr>` : ''}
+        ${p.other > 0 ? `<tr><td>To other candidates</td><td>${money(p.other)}</td></tr>` : ''}
       </tbody></table>
-      <small>${p.candidates} candidate${p.candidates === 1 ? '' : 's'} in all.</small></div>`).join('')}
+      <small>${p.candidates} candidate${p.candidates === 1 ? '' : 's'} in all.</small>`}</div>`).join('')}
     ${why}<p class="fine">Matched by the organization name the FEC lists for each PAC. Checked ${esc(day(D.pacs_checked_on))}.</p>`;
 }
 
