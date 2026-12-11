@@ -3,6 +3,28 @@
   "congress_ends": "2027-01-03",
   "bills": [
     {
+      "id": "119-hr-11270",
+      "label": "H.R. 11270",
+      "title": "Farm, Food, and National Security Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-10",
+        "text": "Rule H. Res. 1693 passed House."
+      },
+      "recorded_passage": {
+        "house": "2026-12-11T10:53",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": "Food help (SNAP, WIC, School meals) · Health care (Medicare, Medicaid, Community health centers, Telehealth) · School and student loans (Student loans) · Child care and young children (Child care help) · Fees and charges (Government fees)",
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270ih/xml/BILLS-119hr11270ih.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "checked_on": "2026-12-11"
+    },
+    {
       "id": "119-hr-1520",
       "label": "H.R. 1520",
       "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 (House amendment to H.R. 1520, via H.Res. 1689)",

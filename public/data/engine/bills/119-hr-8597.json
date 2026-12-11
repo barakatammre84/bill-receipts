@@ -10,8 +10,8 @@
     "title": "Air Traffic Situational Awareness Enhancement Act",
     "status": "passed_house",
     "latest_action": {
-      "date": "2026-12-09",
-      "text": "The title of the measure was amended. Agreed to without objection."
+      "date": "2026-12-10",
+      "text": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 772."
     },
     "sponsor": "Rep. Begich, Nicholas J. [R-AK-At Large]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nAir Traffic Situational Awareness Enhancement Act\nThis bill requires that the Federal Aviation Administration (FAA) acquire and install supplemental surveillance tools at contract air traffic control towers that are not equipped with situational awareness tools. (Operating as part of the FAA Contract Tower Program, these FAA-regulated air traffic control towers are staffed by private company employees rather than federal workers.)\nSpecifically, the FAA must acquire and install approved Airborne Position Reference Tools (APRTs) at contract towers that are not equipped with Standard Terminal Automation Replacement Systems (STARS) or other situational awareness tools. (APRTs are supplemental surveillance tools that enhance situational awareness.) The Department of Transportation (DOT) must reimburse an airport sponsor or air traffic control tower for the cost of any approved situational awareness system (including APRT) that was independently acquired and installed before the FAA installs the required equipment under this bill.\nFurther, for contract towers that, on the date of the bill's enactment, are not equipped with STARS or other situational awareness tools, the FAA must purchase, install, and maintain STARS using services provided directly from an original equipment manufacturer or by the FAA. DOT must also provide reim",
@@ -36,7 +36,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8597",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8597.xml",
-    "source_updated": "2026-12-11T03:23:26Z"
+    "source_updated": "2026-12-11T11:56:38Z"
   },
   "sections": 2,
   "family_line": null,

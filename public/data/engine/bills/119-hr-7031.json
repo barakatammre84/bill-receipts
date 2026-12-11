@@ -10,8 +10,8 @@
     "title": "Making National Parks Safer Act",
     "status": "passed_house",
     "latest_action": {
-      "date": "2026-12-09",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
+      "date": "2026-12-10",
+      "text": "Received in the Senate."
     },
     "sponsor": "Rep. Fulcher, Russ [R-ID-1]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nMaking National Parks Safer Act\nThis bill directs the National Park Service (NPS) to assess the implementation status and estimated costs of Next Generation 911 (NG911) systems at existing emergency communications centers in NPS units. NG911 systems are certain interoperable, digital, and secure Internet Protocol-based systems for receiving 9-1-1 calls.",
@@ -43,7 +43,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7031",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7031.xml",
-    "source_updated": "2026-12-11T03:23:25Z"
+    "source_updated": "2026-12-11T11:56:41Z"
   },
   "sections": 3,
   "family_line": null,

@@ -10,8 +10,8 @@
     "title": "Post-Disaster Protection Act",
     "status": "passed_house",
     "latest_action": {
-      "date": "2026-12-09",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
+      "date": "2026-12-10",
+      "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
     },
     "sponsor": "Rep. Frost, Maxwell [D-FL-10]",
     "crs_summary": "Post-Disaster Protection Act\nThis bill extends from 60 days to 90 days the period during which an applicant for federal disaster assistance may appeal a decision relating to such assistance (e.g., eligibility or funding amounts). The period begins on the day the applicant receives notice of the decision. This administrative appeals process generally applies to public entities, individuals, households, and certain eligible nonprofits that apply for assistance from the Federal Emergency Management Agency (FEMA) pursuant to a major disaster or emergency declaration.",
@@ -36,7 +36,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8409",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8409.xml",
-    "source_updated": "2026-12-11T03:23:25Z"
+    "source_updated": "2026-12-11T11:56:39Z"
   },
   "sections": 2,
   "family_line": null,

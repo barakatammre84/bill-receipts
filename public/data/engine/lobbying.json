@@ -3638,6 +3638,13 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         }
       ]
+    },
+    "119-hr-11270": {
+      "label": "H.R. 11270",
+      "checked_on": "2026-12-11",
+      "organizations": 0,
+      "reports": 0,
+      "top": []
     }
   }
 }
