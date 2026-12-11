@@ -14,6 +14,10 @@
   "d1_databases": [
     { "binding": "DB", "database_name": "bill-receipts", "database_id": "2963c857-444f-4555-86aa-367fdd1f4e44" }
   ],
+  // Weekly email: once ourcivics.us is set up in Cloudflare Email Service (Email > Email Sending), add
+  //   "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["hello@ourcivics.us"] }],
+  // Then set MAILING_ADDRESS (the postal address every marketing email must show, CAN-SPAM Act) as a variable.
+  // Until both exist, sign-ups are saved and nothing is emailed. Phone alerts need no setup.
   // Rate limits (free): one network can cast up to 30 votes a minute (a full receipt is 6)
   // and 3 email signups a minute.
   "ratelimits": [

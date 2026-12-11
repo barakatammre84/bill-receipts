@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alerts and weekly email | Our Civics</title>
+<meta name="description" content="Get a heads-up when your representative and senators vote, and say whether you agree. One short email a week, or a phone alert. Free.">
+<meta name="theme-color" content="#132238">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="/" style="text-decoration:none"><img src="/brand/horizontal-color.svg" alt="Our Civics" height="34"></a>
+  <span class="account-wrap"><a class="link account-link" href="/record">My report card</a><span id="account"></span></span>
+</header>
+<main>
+  <section class="screen">
+    <p class="kicker">Alerts</p>
+    <h1>Know when your lawmakers vote</h1>
+    <p id="status" class="notice" hidden></p>
+    <div id="alerts"></div>
+    <div class="card">
+      <h2>What you'll get</h2>
+      <ul class="checks">
+        <li><b>A phone alert</b> when your representative or senators vote on a bill: "Rep. Smith voted Yes on H.R. 123. Would you have?" One tap to weigh in.</li>
+        <li><b>A Saturday email</b> with every bill they voted on that week and how each one voted. Nothing on quiet weeks.</li>
+        <li><b>Your report card</b> updates as you weigh in: how often each of your lawmakers voted your way.</li>
+      </ul>
+      <p class="fine">Free. Facts from the House Clerk and the Senate's official vote records. We never tell you how to vote.</p>
+    </div>
+  </section>
+</main>
+<footer class="foot">Independent and nonpartisan. Not affiliated with Congress or any government entity. <a href="/privacy">Privacy</a> · <a href="/trust.html">Trust</a></footer>
+<script type="module">
+  import { mountAlerts, track } from '/alerts.js';
+  const s = new URLSearchParams(location.search).get('email');
+  const msg = { confirmed: "You're confirmed. Your first weekly email comes the Saturday after your lawmakers vote.", unsubscribed: "You're unsubscribed. We won't email you again.", unknown: 'That link has expired or was already used. You can sign up again below.' }[s];
+  if (msg) { const el = document.getElementById('status'); el.textContent = msg; el.hidden = false; }
+  if (s === 'confirmed') track('email_open');
+  track('alerts_view');
+  mountAlerts(document.getElementById('alerts'), { heading: 'Turn on alerts' });
+</script>
+<script src="/account.js" type="module"></script>
+<script src="/sw-register.js" defer></script>
+</body>
+</html>

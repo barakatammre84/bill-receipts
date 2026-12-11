@@ -98,6 +98,11 @@ function onVoteClick(e) {
   render();
   const fresh = document.querySelector(`.wkvote[data-vid="${CSS.escape(vid)}"]`);
   fresh?.insertAdjacentHTML('beforeend', cheerHtml(cheer(), esc));
+  // Once per visit, a gentle way to come back: alerts when their lawmakers vote next.
+  if (!sessionStorage.getItem('alertNudge')) {
+    sessionStorage.setItem('alertNudge', '1');
+    fresh?.insertAdjacentHTML('beforeend', '<p class="hint"><a href="/alerts">Get told when your lawmakers vote next</a></p>');
+  }
   updateRecordLink();
 }
 function shareWeek(b, v) {
@@ -126,7 +131,7 @@ function updateRecordLink() {
   const a = document.querySelector('#recordlink'); if (!a) return;
   const n = getRecord().length;
   a.hidden = !n;
-  document.querySelector('#recordcount').textContent = `My record: ${n} vote${n === 1 ? '' : 's'}`;
+  document.querySelector('#recordcount').textContent = `My report card: ${n} vote${n === 1 ? "" : "s"}`;
 }
 updateRecordLink();
 document.querySelector('#bills')?.addEventListener('click', onVoteClick);

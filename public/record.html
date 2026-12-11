@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>My record | Our Civics</title>
+<title>My report card | Our Civics</title>
 <meta name="description" content="Every vote you cast on Our Civics, and how often your lawmakers voted your way. Saved only on your device.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#132238">
@@ -20,9 +20,10 @@
 </header>
 <main>
   <section class="screen">
-    <p class="kicker">My record</p>
+    <p class="kicker">My report card</p>
     <h1 id="rec-title">Your votes, and how your lawmakers matched them</h1>
     <div id="rec-cheer"></div>
+    <p id="rc-streak" class="rc-streak" hidden></p>
 
     <div id="rec-empty" class="card" hidden>
       <p>You haven't weighed in on a vote yet. It takes a few seconds per bill.</p>
@@ -40,6 +41,10 @@
     </form>
 
     <section id="matches" class="stack" hidden></section>
+
+    <section id="rc-new" class="stack rc-new" hidden></section>
+
+    <div id="rc-alerts"></div>
 
     <section class="stack" id="list-wrap" hidden>
       <h2>Every vote you cast</h2>

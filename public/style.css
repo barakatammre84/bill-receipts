@@ -172,3 +172,12 @@ dialog.explain::backdrop{background:rgba(19,34,56,.5)}
 .rec-mine{margin:0;font-size:15px}
 .rec-theirs{display:flex;flex-wrap:wrap;gap:6px}
 .rec-theirs .pill{font-size:13px;padding:3px 10px}
+/* Alerts and weekly email card */
+.row.wrap{flex-wrap:wrap}
+.alerts{display:flex;flex-direction:column;gap:12px}
+.alerts h2{margin:0}
+.alerts .row input{flex:1;min-width:0}
+/* Report card */
+.rc-streak{display:flex;gap:10px;align-items:center;font-size:15px;margin:0}
+.rc-streak b{font-size:22px;color:var(--red)}
+.rc-new .wkvote{margin-top:8px}
