@@ -19,6 +19,11 @@
     "cbo": [],
     "text_versions": [
       {
+        "type": "Engrossed in House",
+        "date": "2026-12-09T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416eh/xml/BILLS-119hr9416eh.xml"
+      },
+      {
         "type": "Reported in House",
         "date": "2026-12-08T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416rh/xml/BILLS-119hr9416rh.xml"
@@ -31,7 +36,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9416",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9416.xml",
-    "source_updated": "2026-12-10T09:06:35Z"
+    "source_updated": "2026-12-11T03:23:26Z"
   },
   "sections": 6,
   "family_line": null,
@@ -42,36 +47,17 @@
   "committee_reports": [],
   "versions": {
     "from": {
-      "type": "Introduced in House",
-      "date": "2026-06-24",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416ih/html/BILLS-119hr9416ih.htm"
-    },
-    "to": {
       "type": "Reported in House",
       "date": "2026-12-08",
       "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416rh/html/BILLS-119hr9416rh.htm"
     },
-    "changes": [
-      {
-        "kind": "reworded",
-        "where": "Sec. 2",
-        "heading": "DEFINITIONS",
-        "detail": "was: …tribe. The term Indian tribe means an Indian tribe, as defined in section 4 of the Indian Self- Determination and Education Assistance Act (25 U.S.C.…; now: …tribe. The term Indian Tribe means an Indian Tribe, as defined in section 4 of the Indian Self- Determination and Education Assistance Act (25 U.S.C.…"
-      },
-      {
-        "kind": "reworded",
-        "where": "Sec. 4",
-        "heading": "ADMINISTRATION OF OCMULGEE MOUNDS NATIONAL PARK",
-        "detail": "was: …for members of Indian tribes in the Ocmulgee Mounds National Park. (d) Tribal Consultation. Nothing in this Act prevents continued consultation with Indian…; now: …for members of Indian Tribes in the Ocmulgee Mounds National Park. (d) Tribal Consultation. Nothing in this Act prevents continued consultation with Indian…"
-      },
-      {
-        "kind": "reworded",
-        "where": "Sec. 5",
-        "heading": "AGREEMENTS",
-        "detail": "was: …(Creek) Nation and other interested Indian tribes to address issues pertaining to the management, conservation, and preservation of natural and cultural…; now: …(Creek) Nation and other federally recognized Tribes that are culturally affiliated to address issues pertaining to the management, conservation, and…"
-      }
-    ],
-    "total": 3
+    "to": {
+      "type": "Engrossed in House",
+      "date": "2026-12-09",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416eh/html/BILLS-119hr9416eh.htm"
+    },
+    "changes": [],
+    "total": 0
   },
   "cbo_list": {
     "estimated_before_vote": false,

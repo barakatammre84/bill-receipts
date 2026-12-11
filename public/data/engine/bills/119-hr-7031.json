@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Engrossed in House",
+        "date": "2026-12-09T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7031eh/xml/BILLS-119hr7031eh.xml"
+      },
+      {
         "type": "Reported in House",
         "date": "2026-12-08T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7031rh/xml/BILLS-119hr7031rh.xml"
@@ -38,7 +43,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7031",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7031.xml",
-    "source_updated": "2026-12-10T09:06:52Z"
+    "source_updated": "2026-12-11T03:23:25Z"
   },
   "sections": 3,
   "family_line": null,
@@ -49,30 +54,17 @@
   "committee_reports": [],
   "versions": {
     "from": {
-      "type": "Introduced in House",
-      "date": "2026-01-13",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7031ih/html/BILLS-119hr7031ih.htm"
-    },
-    "to": {
       "type": "Reported in House",
       "date": "2026-12-08",
       "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7031rh/html/BILLS-119hr7031rh.htm"
     },
-    "changes": [
-      {
-        "kind": "removed",
-        "where": "Sec. 4",
-        "heading": "PLAN TO INSTALL NEXT GENERATION 9-1-1 SYSTEMS IN UNITS OF THE",
-        "detail": "PLAN TO INSTALL NEXT GENERATION 9-1-1 SYSTEMS IN UNITS OF THE NATIONAL PARK SYSTEM. (a) In General.--Not later than 1 year after the date on which the report under section 3(b) is submitted, the …"
-      },
-      {
-        "kind": "reworded",
-        "where": "Sec. 3",
-        "heading": "ASSESSMENT OF EMERGENCY COMMUNICATIONS CENTERS LOCATED IN UNITS",
-        "detail": "was: …results of the assessment; and (2) identifying issues that may affect the implementation of Next Generation 9-1-1 systems across all emergency…; now: …results of the assessment; (2) identifying issues that may affect the implementation of Next Generation 9-1-1 systems across all emergency communications…"
-      }
-    ],
-    "total": 2
+    "to": {
+      "type": "Engrossed in House",
+      "date": "2026-12-09",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7031eh/html/BILLS-119hr7031eh.htm"
+    },
+    "changes": [],
+    "total": 0
   },
   "cbo_list": {
     "estimated_before_vote": true,

@@ -19,6 +19,11 @@
     "cbo": [],
     "text_versions": [
       {
+        "type": "Engrossed in House",
+        "date": "2026-12-09T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eh/xml/BILLS-119hr8730eh.xml"
+      },
+      {
         "type": "Introduced in House",
         "date": "2026-05-11T04:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730ih/xml/BILLS-119hr8730ih.xml"
@@ -26,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml",
-    "source_updated": "2026-12-10T09:06:49Z"
+    "source_updated": "2026-12-11T03:23:26Z"
   },
   "sections": 12,
   "family_line": null,
@@ -50,7 +55,105 @@
   ],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2026-05-11",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730ih/html/BILLS-119hr8730ih.htm"
+    },
+    "to": {
+      "type": "Engrossed in House",
+      "date": "2026-12-09",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eh/html/BILLS-119hr8730eh.htm"
+    },
+    "changes": [
+      {
+        "kind": "added",
+        "where": "Sec. 4",
+        "heading": "PROHIBITION ON MOTOR VEHICLES AND OTHER TRANSACTIONS THAT",
+        "detail": "PROHIBITION ON MOTOR VEHICLES AND OTHER TRANSACTIONS THAT THREATEN NATIONAL SECURITY. (a) Prohibitions.-- (1) Motor vehicles.--On and after January 1, 2027-- (A) a foreign entity of concern may not …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 7",
+        "heading": "REPORT ON AUTOMOTIVE SUPPLY CHAIN RESILIENCY AND SECURITY",
+        "detail": "REPORT ON AUTOMOTIVE SUPPLY CHAIN RESILIENCY AND SECURITY. (a) In General.--Not later than 18 months after the date of the enactment of this Act, the Secretary shall submit to the appropriate …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 8",
+        "heading": "REPORT ON CONSUMER EDUCATION OF DEFECTIVE CHINESE AIR BAGS AND",
+        "detail": "REPORT ON CONSUMER EDUCATION OF DEFECTIVE CHINESE AIR BAGS AND AIR BAG COMPONENTS. (a) Definitions.--In this section: (1) Auction company.--The term ``auction company'' means a person taking …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 9",
+        "heading": "STUDY ON FOREIGN ADVERSARIES AND UNITED STATES AUTOMOTIVE",
+        "detail": "STUDY ON FOREIGN ADVERSARIES AND UNITED STATES AUTOMOTIVE INDUSTRY. (a) Study Required.--The Secretary shall conduct a study on covered activity by manufacturers. (b) Elements.--In conducting the …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 10",
+        "heading": "SEVERABILITY; REGULATORY CONTINUITY",
+        "detail": "SEVERABILITY; REGULATORY CONTINUITY. (a) Severability.--If any provision of this Act, or the application of any such provision to any person or circumstance, is held to be invalid, the remainder of …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 11",
+        "heading": "INTERACTION WITH REGULATIONS",
+        "detail": "INTERACTION WITH REGULATIONS. (a) Rulemaking.-- (1) Notice of proposed rulemaking.--Not later than 90 days after the date of the enactment of this Act, the Secretary shall issue a notice of proposed …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 12",
+        "heading": "SUNSET",
+        "detail": "SUNSET. (a) In General.--The prohibitions described in section 4(a) shall terminate on the date that is 15 years after the date of the enactment of this Act unless the Secretary-- (1) determines, in …"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 4",
+        "heading": "PROHIBITION ON CONNECTED VEHICLES AND OTHER TRANSACTIONS THAT",
+        "detail": "PROHIBITION ON CONNECTED VEHICLES AND OTHER TRANSACTIONS THAT THREATEN ECONOMIC OR NATIONAL SECURITY. (a) Prohibitions.-- (1) Connected vehicles.--On and after January 1, 2027, the importation, …"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 7",
+        "heading": "SEVERABILITY; REGULATORY CONTINUITY",
+        "detail": "SEVERABILITY; REGULATORY CONTINUITY. (a) Severability.--If any provision of this Act, or the application of such provision to any person or circumstance, is held to be invalid, the remainder of this …"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 8",
+        "heading": "INTERACTION WITH REGULATIONS",
+        "detail": "INTERACTION WITH REGULATIONS. (a) Rule of Construction.--Nothing in this Act shall be construed to prohibit, limit, or otherwise affect the authority of the Secretary of Commerce to implement or …"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 2",
+        "heading": "FINDINGS",
+        "detail": "was: …by foreign adversaries threatens United States economic security, industrial competitiveness, and technological leadership. (2) The Peoples Republic of…; now: …by foreign adversaries threatens the industrial competitiveness and technological leadership of the United States. (2) The Peoples Republic of China has…"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 3",
+        "heading": "DEFINITIONS",
+        "detail": "was: …In this Act: (1) Automated driving system. The term automated driving system means hardware and software that, collectively, are capable of performing the…; now: …In this Act: (1) Appropriate congressional committees. The term appropriate congressional committees means (A) the Committee on Commerce, Science, and…"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 5",
+        "heading": "USE OF EXISTING ADVISORY BODIES; INTERAGENCY COORDINATION",
+        "detail": "was: …and other relevant Federal agencies, including the Advisory Committee on Automation in Transportation, on matters relating to connected…; now: …and other relevant Federal agencies on matters relating to motor…"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 6",
+        "heading": "REPORTS",
+        "detail": "was: REPORTS. Not later than one year after the date of the enactment of this Act, and annually thereafter, the Secretary shall submit to Congress a report (1)…; now: REPORTS. Not later than 1 year after the date of the enactment of this Act, and annually thereafter, the Secretary shall submit to the appropriate…"
+      }
+    ],
+    "total": 14
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

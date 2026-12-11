@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Engrossed in House",
+        "date": "2026-12-09T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8674eh/xml/BILLS-119hr8674eh.xml"
+      },
+      {
         "type": "Reported in House",
         "date": "2026-12-08T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8674rh/xml/BILLS-119hr8674rh.xml"
@@ -38,7 +43,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8674",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8674.xml",
-    "source_updated": "2026-12-10T09:06:55Z"
+    "source_updated": "2026-12-11T03:23:26Z"
   },
   "sections": 3,
   "family_line": null,
@@ -64,14 +69,14 @@
   "committee_reports": [],
   "versions": {
     "from": {
-      "type": "Introduced in House",
-      "date": "2026-05-07",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8674ih/html/BILLS-119hr8674ih.htm"
-    },
-    "to": {
       "type": "Reported in House",
       "date": "2026-12-08",
       "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8674rh/html/BILLS-119hr8674rh.htm"
+    },
+    "to": {
+      "type": "Engrossed in House",
+      "date": "2026-12-09",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8674eh/html/BILLS-119hr8674eh.htm"
     },
     "changes": [],
     "total": 0
