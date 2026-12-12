@@ -11,8 +11,8 @@
     "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
     "status": "passed_both",
     "latest_action": {
-      "date": "2026-12-09",
-      "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate. (CR S6092)"
+      "date": "2026-12-11",
+      "text": "Presented to President."
     },
     "sponsor": "Rep. Cammack, Kat [R-FL-3]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives.\nFurther Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027\nThis bill provides full-year FY2027 appropriations for the legislative branch, military construction, and veterans affairs; provides continuing FY2027 appropriations to other federal agencies through March 19, 2027; and extends various expiring programs and authorities. It also prohibits certain policies that deny or restrict access to organ transplants based on an individual’s disability.\nSpecifically, the bill provides appropriations through the remainder of FY2027 for the legislative branch, military construction, the Department of Veterans Affairs, and related agencies. The bill also includes the House-passed version of H.R.10204 (Legislative Branch Agencies Clarification Act), which revises the procedures for appointing and removing the Librarian of Congress, the Director of the Government Publishing Office, and the Register of Copyrights.\nThe bill provides continuing FY2027 appropriations to the other federal agencies through the earlier of March 19, 2027, or the enactment of the applicable appropriations act. This is known as a continuing resolution (CR) and prevents a partial government shutdown that would otherwise occur if the FY2027 appropriations bills that fund these agencies have not been enacted when the existing CR expires on Decemb",
@@ -59,7 +59,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml",
-    "source_updated": "2026-12-11T16:26:18Z"
+    "source_updated": "2026-12-12T12:08:43Z"
   },
   "sections": 244,
   "family_line": "Health care (Medicare, Telehealth) · Veterans' benefits (Veterans' disability pay and pensions, Veterans' health care, GI Bill and readjustment)",
@@ -1346,8 +1346,8 @@
     }
   ],
   "checks": {
-    "passed": 46,
-    "failed": 3,
+    "passed": 45,
+    "failed": 4,
     "results": [
       {
         "check": "numbers",
@@ -1635,12 +1635,12 @@
       },
       {
         "check": "freshness",
-        "ok": true,
-        "message": "No new action or bill text since 2026-12-10."
+        "ok": false,
+        "message": "Congress acted on 2026-12-11, after this receipt was checked (2026-12-10): \"Presented to President.\""
       }
     ]
   },
-  "stale": false,
+  "stale": true,
   "debate": {
     "record_posted": true,
     "yes": [],
