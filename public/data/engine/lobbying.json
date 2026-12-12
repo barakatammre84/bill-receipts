@@ -8,14 +8,14 @@
   "bills": {
     "119-hr-11235": {
       "label": "H.R. 11235",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-185": {
       "label": "H.R. 185",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -31,7 +31,7 @@
     },
     "119-hr-3495": {
       "label": "H.R. 3495",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 4,
       "reports": 25,
       "top": [
@@ -73,7 +73,7 @@
     },
     "119-hr-4382": {
       "label": "H.R. 4382",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 1,
       "reports": 3,
       "top": [
@@ -91,7 +91,7 @@
     },
     "119-hr-5267": {
       "label": "H.R. 5267",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 19,
       "reports": 60,
       "top": [
@@ -236,21 +236,21 @@
     },
     "119-s-162": {
       "label": "S. 162",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-675": {
       "label": "S. 675",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-1520": {
       "label": "H.R. 1520",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": [],
@@ -258,21 +258,21 @@
     },
     "119-s-2682": {
       "label": "S. 2682",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-1964": {
       "label": "H.R. 1964",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8597": {
       "label": "H.R. 8597",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 5,
       "reports": 9,
       "top": [
@@ -320,7 +320,7 @@
     },
     "119-s-3257": {
       "label": "S. 3257",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 5,
       "reports": 13,
       "top": [
@@ -372,7 +372,7 @@
     },
     "119-s-3258": {
       "label": "S. 3258",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 5,
       "reports": 10,
       "top": [
@@ -424,7 +424,7 @@
     },
     "119-hr-5645": {
       "label": "H.R. 5645",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 2,
       "reports": 7,
       "top": [
@@ -448,28 +448,28 @@
     },
     "119-hr-8225": {
       "label": "H.R. 8225",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-6099": {
       "label": "H.R. 6099",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-2488": {
       "label": "H.R. 2488",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-9026": {
       "label": "H.R. 9026",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 34,
       "reports": 61,
       "top": [
@@ -611,21 +611,21 @@
     },
     "119-hr-8359": {
       "label": "H.R. 8359",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8945": {
       "label": "H.R. 8945",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-4283": {
       "label": "H.R. 4283",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 1,
       "reports": 6,
       "top": [
@@ -641,21 +641,21 @@
     },
     "119-hr-8419": {
       "label": "H.R. 8419",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8326": {
       "label": "H.R. 8326",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8999": {
       "label": "H.R. 8999",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 1,
       "reports": 2,
       "top": [
@@ -673,7 +673,7 @@
     },
     "119-s-257": {
       "label": "S. 257",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 9,
       "reports": 42,
       "top": [
@@ -759,14 +759,14 @@
     },
     "119-s-289": {
       "label": "S. 289",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-2563": {
       "label": "S. 2563",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -782,7 +782,7 @@
     },
     "119-hr-8730": {
       "label": "H.R. 8730",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 14,
       "reports": 34,
       "top": [
@@ -909,7 +909,7 @@
     },
     "119-s-4460": {
       "label": "S. 4460",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 1,
       "reports": 2,
       "top": [
@@ -925,14 +925,14 @@
     },
     "119-hr-8409": {
       "label": "H.R. 8409",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-10443": {
       "label": "H.R. 10443",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 6,
       "reports": 7,
       "top": [
@@ -992,7 +992,7 @@
     },
     "119-s-861": {
       "label": "S. 861",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 2,
       "reports": 9,
       "top": [
@@ -1016,21 +1016,21 @@
     },
     "119-hr-3286": {
       "label": "H.R. 3286",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-432": {
       "label": "S. 432",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-2887": {
       "label": "S. 2887",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -1046,7 +1046,7 @@
     },
     "119-hr-8674": {
       "label": "H.R. 8674",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -1064,21 +1064,21 @@
     },
     "119-hr-7031": {
       "label": "H.R. 7031",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-9416": {
       "label": "H.R. 9416",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-7882": {
       "label": "H.R. 7882",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 3,
       "reports": 6,
       "top": [
@@ -1114,28 +1114,28 @@
     },
     "119-s-1112": {
       "label": "S. 1112",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-2754": {
       "label": "S. 2754",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8546": {
       "label": "H.R. 8546",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-1377": {
       "label": "S. 1377",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 2,
       "reports": 7,
       "top": [
@@ -1159,7 +1159,7 @@
     },
     "119-s-1051": {
       "label": "S. 1051",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 1,
       "reports": 6,
       "top": [
@@ -1175,28 +1175,28 @@
     },
     "119-hr-9148": {
       "label": "H.R. 9148",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-7495": {
       "label": "H.R. 7495",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8276": {
       "label": "H.R. 8276",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hjres-213": {
       "label": "H.J.Res. 213",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 4,
       "reports": 4,
       "top": [
@@ -1236,7 +1236,7 @@
     },
     "119-hjres-210": {
       "label": "H.J.Res. 210",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 4,
       "reports": 7,
       "top": [
@@ -1278,7 +1278,7 @@
     },
     "119-hr-2913": {
       "label": "H.R. 2913",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 1,
       "reports": 3,
       "top": [
@@ -1294,7 +1294,7 @@
     },
     "119-hr-3100": {
       "label": "H.R. 3100",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
@@ -1796,7 +1796,7 @@
     },
     "119-s-4395": {
       "label": "S. 4395",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 19,
       "reports": 32,
       "top": [
@@ -2601,7 +2601,7 @@
     },
     "119-s-3897": {
       "label": "S. 3897",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 4,
       "reports": 12,
       "top": [
@@ -2647,7 +2647,7 @@
     },
     "119-s-4668": {
       "label": "S. 4668",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 54,
       "reports": 110,
       "top": [
@@ -3641,7 +3641,7 @@
     },
     "119-hr-11270": {
       "label": "H.R. 11270",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "organizations": 0,
       "reports": 0,
       "top": []
