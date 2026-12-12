@@ -29,7 +29,7 @@
     },
     "VA-10": {
       "population": 791467,
-      "contracts": 3788267763,
+      "contracts": 3788270998,
       "grants": 153703927,
       "direct_payments": 635534729
     },
@@ -305,7 +305,7 @@
     },
     "VA-08": {
       "population": 770372,
-      "contracts": 7244756822,
+      "contracts": 7244917884,
       "grants": 125375310,
       "direct_payments": 646944431
     },
@@ -635,7 +635,7 @@
     },
     "NC-04": {
       "population": 750874,
-      "contracts": 635486562,
+      "contracts": 635463111,
       "grants": 246115489,
       "direct_payments": 1564716058
     },
@@ -963,17 +963,17 @@
       "grants": 349655477,
       "direct_payments": 20751428024
     },
-    "PA-08": {
-      "population": 763499,
-      "contracts": 390403511,
-      "grants": 652117093,
-      "direct_payments": 517750544
-    },
     "WI-03": {
       "population": 734834,
       "contracts": 2155791268,
       "grants": 179405458,
       "direct_payments": 14126925164
+    },
+    "PA-08": {
+      "population": 763499,
+      "contracts": 390403511,
+      "grants": 652117093,
+      "direct_payments": 517750544
     },
     "MO-02": {
       "population": 769003,
@@ -1145,7 +1145,7 @@
     },
     "AZ-01": {
       "population": 796924,
-      "contracts": 2148976070,
+      "contracts": 2148980339,
       "grants": 602569217,
       "direct_payments": 6591591685
     },
@@ -1163,7 +1163,7 @@
     },
     "HI-02": {
       "population": 728606,
-      "contracts": 294508982,
+      "contracts": 294499232,
       "grants": 105144356,
       "direct_payments": 2321939619
     },
@@ -1509,17 +1509,17 @@
       "grants": 78339674,
       "direct_payments": 456215833
     },
-    "FL-12": {
-      "population": 778826,
-      "contracts": 148059193,
-      "grants": 394529833,
-      "direct_payments": 12320390117
-    },
     "MT-02": {
       "population": 547971,
       "contracts": 164805927,
       "grants": 334211274,
       "direct_payments": 2274059311
+    },
+    "FL-12": {
+      "population": 778826,
+      "contracts": 148059193,
+      "grants": 394529833,
+      "direct_payments": 12320390117
     },
     "OK-01": {
       "population": 798974,
@@ -2465,7 +2465,7 @@
     },
     "CA-43": {
       "population": 736160,
-      "contracts": 218770871,
+      "contracts": 218766672,
       "grants": 288411943,
       "direct_payments": 26291544
     },
