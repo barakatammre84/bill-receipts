@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My values | Our Civics</title>
+<meta name="description" content="Pick the issues you care about and the organizations you buy from or support. See how your lawmakers voted and what the public filings show, side by side. Saved only on your device.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#132238">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="/" style="text-decoration:none"><img src="/brand/horizontal-color.svg" alt="Our Civics" height="34"></a>
+  <span class="account-wrap"><a class="link account-link" href="/record">My report card</a><span id="account"></span></span>
+</header>
+<main>
+  <section class="screen">
+    <p class="kicker">My values</p>
+    <h1>Your issues, your lawmakers, your money</h1>
+    <p class="lead">Tell us what matters to you. We show the facts side by side: how your lawmakers voted on bills you weighed in on, and what public filings say about the organizations you buy from or support. You decide what to do with it.</p>
+
+    <section class="card stack">
+      <h2>1. Issues you care about</h2>
+      <p class="fine" style="margin:0">These are the issue areas the government uses in lobbying reports. Pick as many as you like.</p>
+      <div id="issues"></div>
+    </section>
+
+    <section class="card stack" id="bills-card" hidden>
+      <h2>2. Bills in your issues</h2>
+      <div id="bills"></div>
+      <p class="fine">A bill shows up here when a lobbying report on it names one of your issue areas. Weigh in on bills with a recorded vote on <a href="/#week">This week</a>.</p>
+    </section>
+
+    <section class="card stack">
+      <h2>3. Your lawmaker match</h2>
+      <div id="match"><p class="hint">Loading…</p></div>
+    </section>
+
+    <section class="card stack">
+      <h2>4. Organizations you buy from or support</h2>
+      <p class="fine" style="margin:0">Search the companies, trade groups and other organizations in our lobbying data. We only have organizations named in lobbying reports on bills we follow.</p>
+      <input id="orgsearch" placeholder="Search, for example: Visa, FedEx, nurses" aria-label="Search organizations" autocomplete="off">
+      <ul class="bullets" id="orgresults"></ul>
+      <div id="myorgs"></div>
+    </section>
+
+    <div class="notice">
+      <b>Private by design.</b> Your issues and organizations are saved only in this browser on this device. We don't keep them and they aren't tied to your sign-in.
+      <br><button type="button" class="link" id="clear">Clear my values from this device</button>
+      <p class="ok" id="cleared" hidden>Cleared.</p>
+    </div>
+    <p class="fine">We show filings and votes as recorded, with links. We don't rate organizations or lawmakers, and we don't tell anyone how to vote or what to buy. Our Civics is not affiliated with any organization named here.</p>
+  </section>
+</main>
+<footer class="foot">Independent and nonpartisan. Not affiliated with Congress or any government entity. <a href="/glossary">Glossary</a> · <a href="/trust.html">Trust and privacy</a></footer>
+<script src="/values.js" type="module"></script>
+<script src="/account.js" type="module"></script>
+<script src="/sw-register.js" defer></script>
+</body>
+</html>
