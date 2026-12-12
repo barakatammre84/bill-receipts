@@ -382,14 +382,16 @@ function messageFor(m, chamber) {
   const bill = `the stopgap funding bill${billNo ? ` (${billNo})` : ''} that keeps the government open until March 19`;
   const lines = [`Dear ${title} ${last},`, ''];
   lines.push(`I'm your constituent in ${profile.city}, ${profile.zip}. I'm writing about ${bill}.`, '');
-  if (chamber === 'house' && (m.v === 'Yea' || m.v === 'Nay')) {
+  if (m.v === 'Yea' || m.v === 'Nay') {
     const theirs = m.v === 'Yea' ? 'yes' : 'no';
     if (v === 'unsure') lines.push(`You voted ${theirs}. I'm still deciding, and I'd like to hear your reasons.`);
     else if ((v === 'yea') === (m.v === 'Yea')) lines.push(`I would have voted ${WORD[v].toLowerCase()}, and you voted ${theirs}. Thank you.`);
     else lines.push(`I would have voted ${WORD[v].toLowerCase()}, but you voted ${theirs}. I'd like to understand why.`);
-  } else if (chamber === 'senate') {
+  } else if (chamber === 'senate' && m.v === 'Senate has not voted') {
     if (v === 'unsure') lines.push(`The Senate hasn't voted on this bill. I'm still deciding, and I'd like to know where you stand and why.`);
     else lines.push(`The Senate hasn't voted on this bill. I'd like you to ${v === 'yea' ? 'support' : 'oppose'} it, and to tell me how you plan to vote.`);
+  } else if (m.v === 'Not Voting') {
+    lines.push(v === 'unsure' ? `You didn't vote on it. I'm still deciding, and I'd like to hear your view.` : `I would have voted ${WORD[v].toLowerCase()}, and you didn't vote on it. I'd like to know where you stand.`);
   } else {
     lines.push(v === 'unsure' ? `I'm still deciding on it, and I'd like to hear your view.` : `I would have voted ${WORD[v].toLowerCase()}.`);
   }
