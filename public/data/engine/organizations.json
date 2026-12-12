@@ -2992,18 +2992,6 @@
           ]
         }
       ],
-      "pacs": [
-        {
-          "id": "C00076810",
-          "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
-          "connected": "GENERAL MOTORS COMPANY",
-          "dem": 363000,
-          "rep": 318500,
-          "other": 10500,
-          "candidates": 186,
-          "url": "https://www.fec.gov/data/committee/C00076810/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 30,
@@ -3067,7 +3055,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/0d52ff45-27e0-4429-8f06-15723f5e1ea6/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-12",
+      "pacs": [
+        {
+          "id": "C00076810",
+          "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
+          "connected": "GENERAL MOTORS COMPANY",
+          "dem": 363000,
+          "rep": 318500,
+          "other": 10500,
+          "candidates": 186,
+          "url": "https://www.fec.gov/data/committee/C00076810/?cycle=2026"
+        }
+      ]
     },
     "allegis-redwood-maxim-public-affairs-llc": {
       "name": "ALLEGIS, REDWOOD, MAXIM PUBLIC AFFAIRS, LLC",
@@ -3580,18 +3580,6 @@
           "hired": []
         }
       ],
-      "pacs": [
-        {
-          "id": "C00541169",
-          "name": "NATIONAL ASSOCIATION OF MANUFACTURERS PAC (NAM-PAC)",
-          "connected": "NATIONAL ASSOCIATION OF MANUFACTURERS",
-          "dem": 54000,
-          "rep": 151500,
-          "other": 3500,
-          "candidates": 59,
-          "url": "https://www.fec.gov/data/committee/C00541169/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 6,
@@ -3634,7 +3622,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/27d3d436-ab7e-4f2a-b213-ee325a4ee574/print/",
         "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-12",
+      "pacs": [
+        {
+          "id": "C00541169",
+          "name": "NATIONAL ASSOCIATION OF MANUFACTURERS PAC (NAM-PAC)",
+          "connected": "NATIONAL ASSOCIATION OF MANUFACTURERS",
+          "dem": 54000,
+          "rep": 151500,
+          "other": 3500,
+          "candidates": 59,
+          "url": "https://www.fec.gov/data/committee/C00541169/?cycle=2026"
+        }
+      ]
     },
     "votevets-action-fund-inc": {
       "name": "VOTEVETS ACTION FUND, INC.",
@@ -3688,18 +3688,6 @@
           "hired": []
         }
       ],
-      "pacs": [
-        {
-          "id": "C00106146",
-          "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
-          "connected": "AMERICAN HOSPITAL ASSOCIATION",
-          "dem": 745500,
-          "rep": 747000,
-          "other": 29500,
-          "candidates": 328,
-          "url": "https://www.fec.gov/data/committee/C00106146/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 18,
@@ -3741,7 +3729,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/59c758bf-a41f-492c-8ed3-7635c5782e38/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-12",
+      "pacs": [
+        {
+          "id": "C00106146",
+          "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
+          "connected": "AMERICAN HOSPITAL ASSOCIATION",
+          "dem": 745500,
+          "rep": 747000,
+          "other": 29500,
+          "candidates": 328,
+          "url": "https://www.fec.gov/data/committee/C00106146/?cycle=2026"
+        }
+      ]
     },
     "skookum-educational-programs-fka-tessera": {
       "name": "SKOOKUM EDUCATIONAL PROGRAMS (FKA TESSERA)",
@@ -4630,18 +4630,6 @@
           "hired": []
         }
       ],
-      "pacs": [
-        {
-          "id": "C00513549",
-          "name": "PHILLIPS 66 PAC",
-          "connected": "PHILLIPS 66",
-          "dem": 144500,
-          "rep": 675000,
-          "other": 25000,
-          "candidates": 138,
-          "url": "https://www.fec.gov/data/committee/C00513549/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 6,
@@ -4666,7 +4654,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/3b1a1d6a-0d28-43f1-adad-8a99cb852ced/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-12",
+      "pacs": [
+        {
+          "id": "C00513549",
+          "name": "PHILLIPS 66 PAC",
+          "connected": "PHILLIPS 66",
+          "dem": 144500,
+          "rep": 675000,
+          "other": 25000,
+          "candidates": 138,
+          "url": "https://www.fec.gov/data/committee/C00513549/?cycle=2026"
+        }
+      ]
     },
     "stax-engineering": {
       "name": "STAX ENGINEERING",
@@ -4847,18 +4847,6 @@
           "hired": []
         }
       ],
-      "pacs": [
-        {
-          "id": "C00346288",
-          "name": "THE PREMIER, INC. EMPLOYEES' CIVIC ACTION FUND",
-          "connected": "PREMIER INC.",
-          "dem": 39500,
-          "rep": 53500,
-          "other": 0,
-          "candidates": 54,
-          "url": "https://www.fec.gov/data/committee/C00346288/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 3,
@@ -4873,7 +4861,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/e4c35c60-3a7a-49a6-8edc-83a1721d2d50/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-12",
+      "pacs": [
+        {
+          "id": "C00346288",
+          "name": "THE PREMIER, INC. EMPLOYEES' CIVIC ACTION FUND",
+          "connected": "PREMIER INC.",
+          "dem": 39500,
+          "rep": 53500,
+          "other": 0,
+          "candidates": 54,
+          "url": "https://www.fec.gov/data/committee/C00346288/?cycle=2026"
+        }
+      ]
     },
     "healthcare-leadership-council": {
       "name": "HEALTHCARE LEADERSHIP COUNCIL",
@@ -4954,18 +4954,6 @@
           "hired": []
         }
       ],
-      "pacs": [
-        {
-          "id": "C00000422",
-          "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-          "connected": "AMERICAN MEDICAL ASSOCIATION",
-          "dem": 459750,
-          "rep": 361000,
-          "other": 23000,
-          "candidates": 212,
-          "url": "https://www.fec.gov/data/committee/C00000422/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 15,
@@ -5011,7 +4999,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/7c4f0fb2-befb-4d03-abb3-38683cf7f01b/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-12",
+      "pacs": [
+        {
+          "id": "C00000422",
+          "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+          "connected": "AMERICAN MEDICAL ASSOCIATION",
+          "dem": 459750,
+          "rep": 361000,
+          "other": 23000,
+          "candidates": 212,
+          "url": "https://www.fec.gov/data/committee/C00000422/?cycle=2026"
+        }
+      ]
     },
     "american-association-of-nurse-practitioners": {
       "name": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS",
@@ -5024,18 +5024,6 @@
           "latest_url": "https://lda.gov/filings/public/filing/3e406975-22d3-4e20-bce1-88984977adfc/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
-        }
-      ],
-      "pacs": [
-        {
-          "id": "C00358903",
-          "name": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS POLITICAL ACTION COMMITTEE",
-          "connected": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS",
-          "dem": 129000,
-          "rep": 137000,
-          "other": 1000,
-          "candidates": 81,
-          "url": "https://www.fec.gov/data/committee/C00358903/?cycle=2026"
         }
       ],
       "lobbying": {
@@ -5065,7 +5053,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/3e406975-22d3-4e20-bce1-88984977adfc/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-12",
+      "pacs": [
+        {
+          "id": "C00358903",
+          "name": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS POLITICAL ACTION COMMITTEE",
+          "connected": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS",
+          "dem": 129000,
+          "rep": 137000,
+          "other": 1000,
+          "candidates": 81,
+          "url": "https://www.fec.gov/data/committee/C00358903/?cycle=2026"
+        }
+      ]
     },
     "disabled-american-veterans": {
       "name": "DISABLED AMERICAN VETERANS",
@@ -5325,18 +5325,6 @@
           "hired": []
         }
       ],
-      "pacs": [
-        {
-          "id": "C00002469",
-          "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
-          "connected": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-          "dem": 2256000,
-          "rep": 73500,
-          "other": 60000,
-          "candidates": 314,
-          "url": "https://www.fec.gov/data/committee/C00002469/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 3,
@@ -5360,7 +5348,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/9c092285-fdee-401d-b03e-8c7674c735d5/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-12",
+      "pacs": [
+        {
+          "id": "C00002469",
+          "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+          "connected": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+          "dem": 2256000,
+          "rep": 73500,
+          "other": 60000,
+          "candidates": 314,
+          "url": "https://www.fec.gov/data/committee/C00002469/?cycle=2026"
+        }
+      ]
     },
     "national-alliance-on-mental-illness": {
       "name": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
@@ -5513,7 +5513,31 @@
             "ARENTFOX SCHIFF LLP"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "ARENTFOX SCHIFF LLP",
+            "income": 150000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Health Issues",
+          "Labor Issues/Antitrust/Workplace",
+          "Telecommunications",
+          "Veterans"
+        ],
+        "described_as": "Promotes mental and emotional well-being; delivers mental health services and supports",
+        "state": "NY",
+        "latest_url": "https://lda.gov/filings/public/filing/8d350bd7-766b-4827-aede-df85cea7f1e8/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "tiaa": {
       "name": "TIAA",
@@ -5529,7 +5553,42 @@
             "PORTERFIELD, FETTIG & SEARS, LLC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 15,
+        "own_reports": 3,
+        "own_expenses": 1630000,
+        "firms": [
+          {
+            "name": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+            "income": 180000
+          },
+          {
+            "name": "PORTERFIELD, FETTIG & SEARS, LLC",
+            "income": 90000
+          },
+          {
+            "name": "DAVIS & HARMAN LLP",
+            "income": 20000
+          },
+          {
+            "name": "MINDSET ADVOCACY, LLC",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Financial Institutions/Investments/Securities",
+          "Insurance",
+          "Retirement",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": "Insurance",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/bb4d7ee3-d42c-4e56-8a3c-b76e232edc57/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "vanguard-group": {
       "name": "VANGUARD GROUP",
@@ -5555,7 +5614,29 @@
           "candidates": 82,
           "url": "https://www.fec.gov/data/committee/C00410266/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 3,
+        "own_expenses": 1790000,
+        "firms": [
+          {
+            "name": "DAVIS & HARMAN LLP",
+            "income": 10000
+          }
+        ],
+        "issues": [
+          "Financial Institutions/Investments/Securities",
+          "Retirement",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": null,
+        "state": "PA",
+        "latest_url": "https://lda.gov/filings/public/filing/6d56c67a-92fa-4a51-8903-1db112f5da68/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "securities-industry-and-financial-markets-association": {
       "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
@@ -5628,7 +5709,23 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 100000,
+        "firms": [],
+        "issues": [
+          "Financial Institutions/Investments/Securities",
+          "Retirement"
+        ],
+        "described_as": "Global asset manager.",
+        "state": "MD",
+        "latest_url": "https://lda.gov/filings/public/filing/948b9a26-e3a5-41cc-ab3f-0bb6406b082f/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "church-alliance": {
       "name": "CHURCH ALLIANCE",
@@ -5644,7 +5741,30 @@
             "K&L GATES, LLP"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "K&L GATES, LLP",
+            "income": 430000
+          }
+        ],
+        "issues": [
+          "Commodities (big ticket)",
+          "Financial Institutions/Investments/Securities",
+          "Health Issues",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": "Coalition of 37 denominational benefit programs that provide pensions and health benefits.",
+        "state": "IL",
+        "latest_url": "https://lda.gov/filings/public/filing/6d33a28d-8911-4272-b095-b54039913d67/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "lpl-financial": {
       "name": "LPL FINANCIAL",
@@ -5670,7 +5790,25 @@
           "candidates": 101,
           "url": "https://www.fec.gov/data/committee/C00486217/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 1640000,
+        "firms": [],
+        "issues": [
+          "Financial Institutions/Investments/Securities",
+          "Labor Issues/Antitrust/Workplace",
+          "Retirement",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": null,
+        "state": "MA",
+        "latest_url": "https://lda.gov/filings/public/filing/8128904c-e48c-4329-b4e7-ed11e1d20bb5/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "american-society-of-pension-professionals-and-actuaries": {
       "name": "AMERICAN SOCIETY OF PENSION PROFESSIONALS & ACTUARIES",
@@ -5696,7 +5834,22 @@
           "candidates": 0,
           "url": "https://www.fec.gov/data/committee/C00515049/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 1183640,
+        "firms": [],
+        "issues": [
+          "Retirement"
+        ],
+        "described_as": null,
+        "state": "VA",
+        "latest_url": "https://lda.gov/filings/public/filing/30cd1660-58e8-4112-92e9-abb159272600/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "ameriprise-financial-inc": {
       "name": "AMERIPRISE FINANCIAL, INC.",
@@ -5722,7 +5875,25 @@
           "candidates": 116,
           "url": "https://www.fec.gov/data/committee/C00414474/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 1140000,
+        "firms": [],
+        "issues": [
+          "Financial Institutions/Investments/Securities",
+          "Labor Issues/Antitrust/Workplace",
+          "Retirement",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/9b22a19b-a62c-4dd8-81a8-2a17e12e9635/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "franklin-templeton-inc-and-affiliates-formerly-franklin-resources-inc": {
       "name": "FRANKLIN TEMPLETON, INC. AND AFFILIATES (FORMERLY FRANKLIN RESOURCES, INC.)",
@@ -5736,7 +5907,23 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 800000,
+        "firms": [],
+        "issues": [
+          "Financial Institutions/Investments/Securities",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": "Investment Manager",
+        "state": "CA",
+        "latest_url": "https://lda.gov/filings/public/filing/3609a576-92b5-441a-8206-86ade62f9891/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "prudential-financial": {
       "name": "PRUDENTIAL FINANCIAL",
@@ -5774,7 +5961,28 @@
           "candidates": 18,
           "url": "https://www.fec.gov/data/committee/C00493304/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "PORTERFIELD, FETTIG & SEARS, LLC",
+            "income": 120000
+          }
+        ],
+        "issues": [
+          "Financial Institutions/Investments/Securities",
+          "Insurance"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/b8c41661-a0e9-492a-a6e2-7a539e6a996e/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "american-association-for-justice": {
       "name": "AMERICAN ASSOCIATION FOR JUSTICE",
@@ -5878,7 +6086,32 @@
             "CGCN GROUP, LLC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "CGCN GROUP, LLC",
+            "income": 180000
+          },
+          {
+            "name": "RUTLEDGE POLICY GROUP, LLC",
+            "income": 180000
+          }
+        ],
+        "issues": [
+          "Financial Institutions/Investments/Securities",
+          "Retirement"
+        ],
+        "described_as": "Retirement Industry Association",
+        "state": "VA",
+        "latest_url": "https://lda.gov/filings/public/filing/74dc6b7e-999c-40de-b4e3-7297e6b78ece/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "guardian-life-insurance-company-of-america": {
       "name": "GUARDIAN LIFE INSURANCE COMPANY OF AMERICA",
@@ -5904,7 +6137,32 @@
           "candidates": 69,
           "url": "https://www.fec.gov/data/committee/C00173393/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 3,
+        "own_expenses": 1540000,
+        "firms": [
+          {
+            "name": "AVOQ, LLC",
+            "income": 180000
+          }
+        ],
+        "issues": [
+          "Consumer Issues/Safety/Products",
+          "Health Issues",
+          "Housing",
+          "Insurance",
+          "Retirement",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": "Insurance and financial services",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/d59bc54a-b02c-4e6f-85d2-df6aadccf6cf/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "willis-north-america-inc": {
       "name": "WILLIS NORTH AMERICA INC.",
@@ -5918,7 +6176,40 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 11,
+        "own_reports": 3,
+        "own_expenses": 220000,
+        "firms": [
+          {
+            "name": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+            "income": 60000
+          },
+          {
+            "name": "MINDSET ADVOCACY, LLC",
+            "income": 40000
+          },
+          {
+            "name": "DAVIS & HARMAN LLP",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Financial Institutions/Investments/Securities",
+          "Health Issues",
+          "Insurance",
+          "Retirement",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": null,
+        "state": "NY",
+        "latest_url": "https://lda.gov/filings/public/filing/aa6e8d3b-0083-433e-b273-fc754083982f/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "investment-company-institute": {
       "name": "INVESTMENT COMPANY INSTITUTE",
@@ -5946,7 +6237,77 @@
           "candidates": 177,
           "url": "https://www.fec.gov/data/committee/C00105981/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 36,
+        "own_reports": 3,
+        "own_expenses": 3991303,
+        "firms": [
+          {
+            "name": "FEDERAL HALL POLICY ADVISORS, LLC",
+            "income": 150000
+          },
+          {
+            "name": "CAPITOL COUNSEL LLC",
+            "income": 120000
+          },
+          {
+            "name": "HARBINGER STRATEGIES, LLC",
+            "income": 120000
+          },
+          {
+            "name": "RESOLUTION PUBLIC AFFAIRS, LLC",
+            "income": 120000
+          },
+          {
+            "name": "FEDERAL RESOURCES GROUP",
+            "income": 90000
+          },
+          {
+            "name": "FS VECTOR LLC",
+            "income": 90000
+          },
+          {
+            "name": "THE LIVINGSTON GROUP, LLC",
+            "income": 90000
+          },
+          {
+            "name": "LONGBOW PUBLIC POLICY GROUP, LLC",
+            "income": 60000
+          },
+          {
+            "name": "RICH FEUER ANDERSON",
+            "income": 60000
+          },
+          {
+            "name": "DALY CONSULTING GROUP",
+            "income": 50000
+          },
+          {
+            "name": "MR. DOYCE BOESCH",
+            "income": 26600
+          },
+          {
+            "name": "MORGAN, LEWIS & BOCKIUS, LLP",
+            "income": 10000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Banking",
+          "Budget/Appropriations",
+          "Financial Institutions/Investments/Securities",
+          "Labor Issues/Antitrust/Workplace",
+          "Retirement",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": "Trade association representing investment funds",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/02cf4d97-6e99-4b9f-b734-88da9521882e/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "entergy-services-llc": {
       "name": "ENTERGY SERVICES LLC",
@@ -6078,7 +6439,45 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 15,
+        "own_reports": 3,
+        "own_expenses": 6760000,
+        "firms": [
+          {
+            "name": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+            "income": 210000
+          },
+          {
+            "name": "OGR",
+            "income": 210000
+          },
+          {
+            "name": "CAPITOL TAX PARTNERS, LLP",
+            "income": 180000
+          },
+          {
+            "name": "MEHLMAN CONSULTING, INC.",
+            "income": 180000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Foreign Relations",
+          "Taxation/Internal Revenue Code",
+          "Utilities",
+          "Waste (hazardous/solid/interstate/nuclear)"
+        ],
+        "described_as": "Energy Company",
+        "state": "MD",
+        "latest_url": "https://lda.gov/filings/public/filing/780908cd-77ab-4680-ab28-b5d1516ce815/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "pinnacle-west-capital-corporation": {
       "name": "PINNACLE WEST CAPITAL CORPORATION",
@@ -6104,7 +6503,49 @@
           "candidates": 83,
           "url": "https://www.fec.gov/data/committee/C00015933/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 14,
+        "own_reports": 3,
+        "own_expenses": 810000,
+        "firms": [
+          {
+            "name": "OWEN EVANS INGOLS",
+            "income": 100000
+          },
+          {
+            "name": "HERRERA ARELLANO LLP",
+            "income": 80000
+          },
+          {
+            "name": "RICHARD F. HOHLT",
+            "income": 36000
+          },
+          {
+            "name": "ALIGNMENT GOVERNMENT STRATEGIES",
+            "income": 30000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Defense",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Homeland Security",
+          "Taxation/Internal Revenue Code",
+          "Telecommunications",
+          "Transportation",
+          "Utilities",
+          "Waste (hazardous/solid/interstate/nuclear)"
+        ],
+        "described_as": "utility holding company that owns Arizona Public Service and Bright Canyon Energy.",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/7ed7099f-7fd9-4239-8091-ffb3bd298fc2/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "siff-and-associates-pllc-obo-the-mechanical-contractors-association-of-america": {
       "name": "SIFF & ASSOCIATES, PLLC (OBO THE MECHANICAL CONTRACTORS ASSOCIATION OF AMERICA)",
@@ -6192,7 +6633,43 @@
           "candidates": 5,
           "url": "https://www.fec.gov/data/committee/C00897785/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 15,
+        "own_reports": 3,
+        "own_expenses": 700000,
+        "firms": [
+          {
+            "name": "HOLLAND & KNIGHT LLP",
+            "income": 390000
+          },
+          {
+            "name": "CASSIDY & ASSOCIATES, INC.",
+            "income": 210000
+          },
+          {
+            "name": "ANCHOR & ARROW LLC",
+            "income": 140000
+          },
+          {
+            "name": "KING & SPALDING LLP",
+            "income": 60000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Defense",
+          "Energy/Nuclear",
+          "Taxation/Internal Revenue Code",
+          "Waste (hazardous/solid/interstate/nuclear)"
+        ],
+        "described_as": "Advanced nuclear energy developer",
+        "state": "CA",
+        "latest_url": "https://lda.gov/filings/public/filing/b27987c5-6354-4534-96fc-331213be9020/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "dow-chemical-company-dba-dow": {
       "name": "DOW CHEMICAL COMPANY DBA DOW",
@@ -6280,7 +6757,34 @@
           "candidates": 121,
           "url": "https://www.fec.gov/data/committee/C00107771/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 3,
+        "own_expenses": 1630000,
+        "firms": [
+          {
+            "name": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
+            "income": 190000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Homeland Security",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)",
+          "Transportation",
+          "Waste (hazardous/solid/interstate/nuclear)"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/7b489763-2ce9-46e3-bf28-d56bdbd8bc42/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "commercial-real-estate-finance-council": {
       "name": "COMMERCIAL REAL ESTATE FINANCE COUNCIL",
@@ -6308,7 +6812,39 @@
           "candidates": 65,
           "url": "https://www.fec.gov/data/committee/C00411173/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 12,
+        "own_reports": 3,
+        "own_expenses": 1150000,
+        "firms": [
+          {
+            "name": "TIBER CREEK GROUP",
+            "income": 150000
+          },
+          {
+            "name": "STEPTOE LLP",
+            "income": 120000
+          },
+          {
+            "name": "VENABLE LLP",
+            "income": 90000
+          }
+        ],
+        "issues": [
+          "Banking",
+          "Financial Institutions/Investments/Securities",
+          "Housing",
+          "Insurance",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": "Trade association",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/699e3a6d-91d2-40b2-be2a-a517576749fb/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "reinsurance-assn-of-america": {
       "name": "REINSURANCE ASSN OF AMERICA",
@@ -6322,7 +6858,31 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 1320000,
+        "firms": [],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Defense",
+          "Financial Institutions/Investments/Securities",
+          "Homeland Security",
+          "Housing",
+          "Insurance",
+          "Small Business",
+          "Taxation/Internal Revenue Code",
+          "Torts"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/61606784-07b2-4e39-bda8-58b67e9a6a49/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "lloyd-s-of-london": {
       "name": "LLOYD'S OF LONDON",
@@ -6338,7 +6898,27 @@
             "HOWARD LAW & POLICY GROUP PLLC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "HOWARD LAW & POLICY GROUP PLLC",
+            "income": 270000
+          }
+        ],
+        "issues": [
+          "Insurance"
+        ],
+        "described_as": "Insurance market",
+        "state": null,
+        "latest_url": "https://lda.gov/filings/public/filing/ed1006ee-ff58-487e-93be-b7324f28afb9/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "marriott-international-inc": {
       "name": "MARRIOTT INTERNATIONAL INC",
@@ -6352,7 +6932,38 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 12,
+        "own_reports": 3,
+        "own_expenses": 1460000,
+        "firms": [
+          {
+            "name": "INVARIANT LLC",
+            "income": 180000
+          },
+          {
+            "name": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+            "income": 120000
+          },
+          {
+            "name": "MILLER & CHEVALIER CHARTERED",
+            "income": 50000
+          }
+        ],
+        "issues": [
+          "Immigration",
+          "Insurance",
+          "Taxation/Internal Revenue Code",
+          "Travel/Tourism"
+        ],
+        "described_as": null,
+        "state": "MD",
+        "latest_url": "https://lda.gov/filings/public/filing/4d06aecc-0618-4bac-a8b4-452925f73284/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "national-multifamily-housing-council-inc": {
       "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
@@ -6591,7 +7202,35 @@
           "candidates": 0,
           "url": "https://www.fec.gov/data/committee/C00617944/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 3,
+        "own_expenses": 850000,
+        "firms": [
+          {
+            "name": "INVARIANT LLC",
+            "income": 210000
+          }
+        ],
+        "issues": [
+          "Automotive Industry",
+          "Computer Industry",
+          "Environment/Superfund",
+          "Financial Institutions/Investments/Securities",
+          "Insurance",
+          "Labor Issues/Antitrust/Workplace",
+          "Taxation/Internal Revenue Code",
+          "Torts",
+          "Trade (domestic/foreign)"
+        ],
+        "described_as": "Global insurance company",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/fc8c224d-bced-465a-9420-b7d0c408335d/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "american-society-of-association-executives": {
       "name": "AMERICAN SOCIETY OF ASSOCIATION EXECUTIVES",
@@ -6617,7 +7256,37 @@
           "candidates": 19,
           "url": "https://www.fec.gov/data/committee/C00041566/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 7,
+        "own_reports": 3,
+        "own_expenses": 275000,
+        "firms": [
+          {
+            "name": "INTEGER, LLC",
+            "income": 60000
+          },
+          {
+            "name": "INFLECTION POINT (FKA ARISTOTLE INTERNATIONAL, INC.)",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Financial Institutions/Investments/Securities",
+          "Government Issues",
+          "Insurance",
+          "Labor Issues/Antitrust/Workplace",
+          "Taxation/Internal Revenue Code",
+          "Travel/Tourism"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/69deff64-fed0-4123-a5cd-78320cdd9e56/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "chamber-of-commerce-of-the-u-s-a": {
       "name": "CHAMBER OF COMMERCE OF THE U.S.A.",
@@ -6699,7 +7368,40 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 12,
+        "own_reports": 3,
+        "own_expenses": 2100000,
+        "firms": [
+          {
+            "name": "AKIN GUMP STRAUSS HAUER & FELD",
+            "income": 240000
+          },
+          {
+            "name": "MEHLMAN CONSULTING, INC.",
+            "income": 150000
+          },
+          {
+            "name": "AVOQ, LLC",
+            "income": 140000
+          }
+        ],
+        "issues": [
+          "Computer Industry",
+          "Financial Institutions/Investments/Securities",
+          "Insurance",
+          "Taxation/Internal Revenue Code",
+          "Torts",
+          "Trade (domestic/foreign)"
+        ],
+        "described_as": "Insurance company",
+        "state": "PA",
+        "latest_url": "https://lda.gov/filings/public/filing/3ec34b2f-b9a3-4607-a4da-eddd4b00dfa8/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "commercial-real-estate-development-association-f-k-a-naiop": {
       "name": "COMMERCIAL REAL ESTATE DEVELOPMENT ASSOCIATION (F.K.A. NAIOP)",
@@ -6713,7 +7415,29 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 1039970,
+        "firms": [],
+        "issues": [
+          "Bankruptcy",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Housing",
+          "Insurance",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Taxation/Internal Revenue Code",
+          "Transportation"
+        ],
+        "described_as": null,
+        "state": "VA",
+        "latest_url": "https://lda.gov/filings/public/filing/ae0eb915-963a-4be2-b6ac-08d7c7b3dbc8/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "liberty-mutual-group": {
       "name": "LIBERTY MUTUAL GROUP",
@@ -6729,7 +7453,48 @@
             "EXIGENT GOVERNMENT RELATIONS"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 12,
+        "own_reports": 3,
+        "own_expenses": 2410000,
+        "firms": [
+          {
+            "name": "PUBLIC STRATEGIES WASHINGTON, INC.",
+            "income": 240000
+          },
+          {
+            "name": "BLUE RIDGE LAW & POLICY, P.C.",
+            "income": 180000
+          },
+          {
+            "name": "EXIGENT GOVERNMENT RELATIONS",
+            "income": 90000
+          }
+        ],
+        "issues": [
+          "Automotive Industry",
+          "Banking",
+          "Budget/Appropriations",
+          "Consumer Issues/Safety/Products",
+          "Energy/Nuclear",
+          "Financial Institutions/Investments/Securities",
+          "Government Issues",
+          "Health Issues",
+          "Housing",
+          "Insurance",
+          "Taxation/Internal Revenue Code",
+          "Torts",
+          "Trade (domestic/foreign)",
+          "Transportation"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/572cf495-1a49-4d6e-9aaf-2ee799cbeb50/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "pacific-gas-and-electric-company": {
       "name": "PACIFIC GAS AND ELECTRIC COMPANY",
@@ -6743,7 +7508,45 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 3,
+        "own_expenses": 9560000,
+        "firms": [
+          {
+            "name": "D&P CREATIVE STRATEGIES, LLC",
+            "income": 60000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Aviation/Airlines/Airports",
+          "Computer Industry",
+          "Disaster Planning/Emergencies",
+          "Economics/Economic Development",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Fuel/Gas/Oil",
+          "Homeland Security",
+          "Indian/Native American Affairs",
+          "Labor Issues/Antitrust/Workplace",
+          "Natural Resources",
+          "Science/Technology",
+          "Tariff (miscellaneous tariff bills)",
+          "Taxation/Internal Revenue Code",
+          "Telecommunications",
+          "Trade (domestic/foreign)",
+          "Transportation",
+          "Utilities"
+        ],
+        "described_as": null,
+        "state": "CA",
+        "latest_url": "https://lda.gov/filings/public/filing/04ac1ef7-e22d-4424-a25e-a93da3ddb993/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "amazon-com-fra-pillpack-an-amazon-company": {
       "name": "AMAZON.COM (FRA PILLPACK AN AMAZON COMPANY)",
@@ -6759,7 +7562,29 @@
             "CHARTWELL STRATEGY GROUP LLC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "CHARTWELL STRATEGY GROUP LLC",
+            "income": 120000
+          }
+        ],
+        "issues": [
+          "Energy/Nuclear",
+          "Pharmacy",
+          "Transportation"
+        ],
+        "described_as": "Pharmacy",
+        "state": "NH",
+        "latest_url": "https://lda.gov/filings/public/filing/4ac0f059-13db-47c5-9223-f037acee63f1/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "american-electric-power-company-inc-and-affiliated-corporations": {
       "name": "AMERICAN ELECTRIC POWER COMPANY, INC. AND AFFILIATED CORPORATIONS",
@@ -6773,7 +7598,29 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 1959000,
+        "firms": [],
+        "issues": [
+          "Budget/Appropriations",
+          "Defense",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Homeland Security",
+          "Taxation/Internal Revenue Code",
+          "Telecommunications",
+          "Transportation"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/d40ce921-ce0a-421b-9190-e3ff325faadc/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "oracle-corporation": {
       "name": "ORACLE CORPORATION",
@@ -6789,7 +7636,77 @@
             "THE NICKLES GROUP, LLC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 30,
+        "own_reports": 3,
+        "own_expenses": 7010000,
+        "firms": [
+          {
+            "name": "THE NICKLES GROUP, LLC",
+            "income": 270000
+          },
+          {
+            "name": "CASSIDY & ASSOCIATES, INC.",
+            "income": 240000
+          },
+          {
+            "name": "GUIDEPOSTSTRATEGIES, LLC",
+            "income": 240000
+          },
+          {
+            "name": "POLARIS GOVERNMENT RELATIONS, LLC",
+            "income": 240000
+          },
+          {
+            "name": "AVENUE SOLUTIONS",
+            "income": 180000
+          },
+          {
+            "name": "THEGROUP DC, LLC",
+            "income": 180000
+          },
+          {
+            "name": "A1.9 STRATEGIES LLC",
+            "income": 150000
+          },
+          {
+            "name": "CANFIELD CONSULTING, LLC",
+            "income": 90000
+          },
+          {
+            "name": "DUDDINGTON GLOBAL STRATEGIES LLC",
+            "income": 90000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Computer Industry",
+          "Copyright/Patent/Trademark",
+          "Defense",
+          "Education",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Government Issues",
+          "Health Issues",
+          "Homeland Security",
+          "Indian/Native American Affairs",
+          "Intelligence",
+          "Labor Issues/Antitrust/Workplace",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Natural Resources",
+          "Taxation/Internal Revenue Code",
+          "Telecommunications",
+          "Trade (domestic/foreign)",
+          "Veterans"
+        ],
+        "described_as": "Technology company focused on providing cloud-based applications and related services.",
+        "state": "TX",
+        "latest_url": "https://lda.gov/filings/public/filing/ca70aa86-f769-47c7-a2fc-47cf09cded19/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "portland-general-electric": {
       "name": "PORTLAND GENERAL ELECTRIC",
@@ -6805,7 +7722,35 @@
             "K&L GATES, LLP"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 3,
+        "own_expenses": 200000,
+        "firms": [
+          {
+            "name": "K&L GATES, LLP",
+            "income": 120000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Defense",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Homeland Security",
+          "Taxation/Internal Revenue Code",
+          "Telecommunications",
+          "Transportation",
+          "Utilities"
+        ],
+        "described_as": "Electric Utility",
+        "state": "OR",
+        "latest_url": "https://lda.gov/filings/public/filing/c6833e9a-9986-4f14-af21-34b29ae74f4b/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "ai-supply-chain-alliance-informal-coalition": {
       "name": "AI SUPPLY CHAIN ALLIANCE (INFORMAL COALITION)",
@@ -6821,7 +7766,29 @@
             "CO2EFFICIENT LLC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "CO2EFFICIENT LLC",
+            "income": 90000
+          }
+        ],
+        "issues": [
+          "Energy/Nuclear",
+          "Science/Technology",
+          "Trade (domestic/foreign)"
+        ],
+        "described_as": "AI-SCA is a coalition of companies building the physical systems that make AI possible",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/8b4c143a-896f-4c41-96d2-563984f95d63/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "ameren-services": {
       "name": "AMEREN SERVICES",
@@ -6835,7 +7802,32 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 3,
+        "own_expenses": 800000,
+        "firms": [
+          {
+            "name": "KIT BOND STRATEGIES",
+            "income": 150000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Energy/Nuclear",
+          "Taxation/Internal Revenue Code",
+          "Telecommunications",
+          "Trade (domestic/foreign)",
+          "Transportation"
+        ],
+        "described_as": "Energy",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/c572763c-5837-4be0-a344-f2ce3064d34b/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "bloom-energy": {
       "name": "BLOOM ENERGY",
@@ -6849,7 +7841,51 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 19,
+        "own_reports": 3,
+        "own_expenses": 1290000,
+        "firms": [
+          {
+            "name": "BALLARD PARTNERS",
+            "income": 340000
+          },
+          {
+            "name": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+            "income": 180000
+          },
+          {
+            "name": "HOLLIER & ASSOCIATES",
+            "income": 180000
+          },
+          {
+            "name": "TIBER CREEK GROUP",
+            "income": 180000
+          },
+          {
+            "name": "MCALLISTER & QUINN, LLC",
+            "income": 150000
+          },
+          {
+            "name": "ODONNELL & SON LLC",
+            "income": 15000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Defense",
+          "Energy/Nuclear",
+          "Real Estate/Land Use/Conservation",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": null,
+        "state": "CA",
+        "latest_url": "https://lda.gov/filings/public/filing/6e1bedd5-0ed1-42b5-83b2-899887e93ff1/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "caterpillar-inc": {
       "name": "CATERPILLAR INC",
@@ -6937,7 +7973,43 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 8,
+        "own_reports": 3,
+        "own_expenses": 6070000,
+        "firms": [
+          {
+            "name": "BALLARD PARTNERS",
+            "income": 240000
+          },
+          {
+            "name": "MEHLMAN CONSULTING, INC.",
+            "income": 240000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Defense",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Foreign Relations",
+          "Fuel/Gas/Oil",
+          "Labor Issues/Antitrust/Workplace",
+          "Marine/Maritime/Boating/Fisheries",
+          "Natural Resources",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)",
+          "Transportation"
+        ],
+        "described_as": null,
+        "state": "CA",
+        "latest_url": "https://lda.gov/filings/public/filing/6af82e23-73f4-4ad1-ae79-fee618803037/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "cleveland-cliffs-inc": {
       "name": "CLEVELAND-CLIFFS INC",
@@ -6963,7 +8035,38 @@
           "candidates": 18,
           "url": "https://www.fec.gov/data/committee/C00290973/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 9,
+        "own_reports": 3,
+        "own_expenses": 1860000,
+        "firms": [
+          {
+            "name": "CONTINENTAL STRATEGY, LLC",
+            "income": 540000
+          },
+          {
+            "name": "THE WESSEL GROUP INCORPORATED",
+            "income": 180000
+          }
+        ],
+        "issues": [
+          "Clean Air and Water (quality)",
+          "Energy/Nuclear",
+          "Government Issues",
+          "Manufacturing",
+          "Marine/Maritime/Boating/Fisheries",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)",
+          "Transportation"
+        ],
+        "described_as": "Cleveland-Cliffs Inc. is a producer of differentiated iron ore and steel products.",
+        "state": "OH",
+        "latest_url": "https://lda.gov/filings/public/filing/abc86594-ef30-48e7-b14b-d39d32deb71a/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "compass-datacenters-llc-formerly-known-as-compass-global": {
       "name": "COMPASS DATACENTERS LLC (FORMERLY KNOWN AS COMPASS GLOBAL)",
@@ -6979,7 +8082,27 @@
             "HOLLAND & HART LLP"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 2,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "HOLLAND & HART LLP",
+            "income": 60000
+          }
+        ],
+        "issues": [
+          "Environment/Superfund"
+        ],
+        "described_as": "data center infrastructure",
+        "state": "TX",
+        "latest_url": "https://lda.gov/filings/public/filing/2580b618-f197-4261-874e-fea29ef90bd3/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "national-immigration-law-center-nilc": {
       "name": "NATIONAL IMMIGRATION LAW CENTER (NILC)",
@@ -7091,7 +8214,32 @@
             "ELEVATE GOVERNMENT AFFAIRS, LLC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "ELEVATE GOVERNMENT AFFAIRS, LLC",
+            "income": 60000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Environment/Superfund",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Marine/Maritime/Boating/Fisheries",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Public service and government agency.",
+        "state": "WA",
+        "latest_url": "https://lda.gov/filings/public/filing/d97d571d-c19f-4955-a2ed-50e4a0d0e845/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "amrize-north-america-inc": {
       "name": "AMRIZE NORTH AMERICA INC.",
@@ -7117,7 +8265,38 @@
           "candidates": 9,
           "url": "https://www.fec.gov/data/committee/C00213348/?cycle=2026"
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 9,
+        "own_reports": 3,
+        "own_expenses": 650000,
+        "firms": [
+          {
+            "name": "ALPINE GROUP PARTNERS, LLC.",
+            "income": 150000
+          },
+          {
+            "name": "ARENTFOX SCHIFF LLP",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Labor Issues/Antitrust/Workplace",
+          "Manufacturing",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)",
+          "Transportation"
+        ],
+        "described_as": null,
+        "state": "IL",
+        "latest_url": "https://lda.gov/filings/public/filing/ab0987d3-4e2e-40d9-bdef-1f85de20a0f0/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "autodesk-inc": {
       "name": "AUTODESK INC",
@@ -7186,7 +8365,28 @@
             "STRATEGIC MARKETING INNOVATIONS"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "STRATEGIC MARKETING INNOVATIONS",
+            "income": 120000
+          }
+        ],
+        "issues": [
+          "Energy/Nuclear",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": "Develop state's irrigation and electric power potential",
+        "state": "NE",
+        "latest_url": "https://lda.gov/filings/public/filing/77956482-91da-4f9d-89dc-94ea7449f0fc/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "cerberus-capital-management-l-p": {
       "name": "CERBERUS CAPITAL MANAGEMENT, L.P.",
@@ -7202,7 +8402,38 @@
             "THE MADISON GROUP"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "THE MADISON GROUP",
+            "income": 225000
+          },
+          {
+            "name": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Clean Air and Water (quality)",
+          "Defense",
+          "Energy/Nuclear",
+          "Housing",
+          "Natural Resources",
+          "Real Estate/Land Use/Conservation",
+          "Taxation/Internal Revenue Code",
+          "Telecommunications"
+        ],
+        "described_as": "Private equity firm",
+        "state": "NY",
+        "latest_url": "https://lda.gov/filings/public/filing/12d9b6c1-6c87-484b-b971-1d1d68a50f42/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "chatham-county": {
       "name": "CHATHAM COUNTY",
@@ -7218,7 +8449,35 @@
             "PUBLIC STRATEGIES 360, LLC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "CROSS POTOMAC CONSULTING LLC",
+            "income": 60000
+          },
+          {
+            "name": "PUBLIC STRATEGIES 360, LLC",
+            "income": 60000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Defense",
+          "Disaster Planning/Emergencies",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Manage and execute all municipality responsibilities for Chatham County, Georgia.",
+        "state": "GA",
+        "latest_url": "https://lda.gov/filings/public/filing/ab795446-1217-4342-ade5-6a3fb3159c1b/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "city-of-encinitas": {
       "name": "CITY OF ENCINITAS",
@@ -7234,7 +8493,28 @@
             "CARPI & CLAY, INC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "CARPI & CLAY, INC",
+            "income": 60000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Natural Resources"
+        ],
+        "described_as": null,
+        "state": null,
+        "latest_url": "https://lda.gov/filings/public/filing/4eb84820-f4cd-41e8-8505-868b68f3b1d5/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "city-of-minneapolis": {
       "name": "CITY OF MINNEAPOLIS",
@@ -7250,7 +8530,31 @@
             "PRIMACY STRATEGY GROUP"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "PRIMACY STRATEGY GROUP",
+            "income": 45000
+          }
+        ],
+        "issues": [
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Real Estate/Land Use/Conservation",
+          "Transportation",
+          "Urban Development/Municipalities"
+        ],
+        "described_as": "Municipal Government",
+        "state": "MN",
+        "latest_url": "https://lda.gov/filings/public/filing/cc9ee0e5-55b3-4754-9f65-302c168d5d55/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "city-of-richland-wa": {
       "name": "CITY OF RICHLAND (WA)",
@@ -7266,7 +8570,31 @@
             "K&L GATES, LLP"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "K&L GATES, LLP",
+            "income": 60000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Environment/Superfund",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Real Estate/Land Use/Conservation",
+          "Transportation"
+        ],
+        "described_as": "Municipal Government",
+        "state": "WA",
+        "latest_url": "https://lda.gov/filings/public/filing/f2244cf3-70ad-4125-9e2c-0a58407f276a/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "council-of-infrastructure-financing-authorities": {
       "name": "COUNCIL OF INFRASTRUCTURE FINANCING AUTHORITIES",
@@ -7282,7 +8610,28 @@
             "CONNOR DEEGAN GOVERNMENT AFFAIRS"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 2,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "CONNOR DEEGAN GOVERNMENT AFFAIRS",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)"
+        ],
+        "described_as": "National Association representing state infrastructure financing authorities and SRF",
+        "state": "CT",
+        "latest_url": "https://lda.gov/filings/public/filing/fe3743ba-2794-40e0-835c-bf829616ee0d/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "county-of-san-bernardino-ca": {
       "name": "COUNTY OF SAN BERNARDINO, CA",
@@ -7298,7 +8647,37 @@
             "POTOMAC PARTNERS DC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "POTOMAC PARTNERS DC",
+            "income": 187200
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Defense",
+          "Economics/Economic Development",
+          "Education",
+          "Housing",
+          "Natural Resources",
+          "Transportation",
+          "Urban Development/Municipalities",
+          "Veterans",
+          "Welfare"
+        ],
+        "described_as": "County Government",
+        "state": "CA",
+        "latest_url": "https://lda.gov/filings/public/filing/51146fe6-9936-4c97-afcd-31f317abad44/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
     },
     "delaware-river-basin-commission": {
       "name": "DELAWARE RIVER BASIN COMMISSION",

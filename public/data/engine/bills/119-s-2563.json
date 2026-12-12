@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2563enr/uslm/BILLS-119s2563enr.xml"
+      },
+      {
         "type": "Engrossed in Senate",
         "date": "2026-03-22T04:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2563es/xml/BILLS-119s2563es.xml"
@@ -43,7 +48,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2563",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2563.xml",
-    "source_updated": "2026-12-11T16:45:16Z"
+    "source_updated": "2026-12-12T05:53:24Z"
   },
   "sections": 4,
   "family_line": null,
