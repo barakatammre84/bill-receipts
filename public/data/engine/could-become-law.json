@@ -25,6 +25,24 @@
       "checked_on": "2026-12-13"
     },
     {
+      "id": "119-hr-9416",
+      "label": "H.R. 9416",
+      "title": "Ocmulgee Mounds National Park Redesignation Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-11",
+        "text": "Passed Senate without amendment by Unanimous Consent."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416eh/xml/BILLS-119hr9416eh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9416",
+      "checked_on": "2026-12-13"
+    },
+    {
       "id": "119-hr-11235",
       "label": "H.R. 11235",
       "title": "Stop Insider Trading Act",
@@ -87,9 +105,9 @@
       "price": null,
       "cbo_on_file": [],
       "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8597eh/xml/BILLS-119hr8597eh.xml",
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8597pcs/xml/BILLS-119hr8597pcs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8597",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-5645",
@@ -107,7 +125,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5645eh/xml/BILLS-119hr5645eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/5645",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-8730",
@@ -125,7 +143,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eh/xml/BILLS-119hr8730eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-8409",
@@ -143,7 +161,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8409eh/xml/BILLS-119hr8409eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8409",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-3286",
@@ -161,7 +179,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3286eh/xml/BILLS-119hr3286eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3286",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-432",
@@ -179,7 +197,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s432eah/xml/BILLS-119s432eah.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/432",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-8674",
@@ -202,7 +220,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8674eh/xml/BILLS-119hr8674eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8674",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-7031",
@@ -225,25 +243,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7031eh/xml/BILLS-119hr7031eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7031",
-      "checked_on": "2026-12-12"
-    },
-    {
-      "id": "119-hr-9416",
-      "label": "H.R. 9416",
-      "title": "Ocmulgee Mounds National Park Redesignation Act",
-      "status": "passed_house",
-      "status_label": "Passed the House",
-      "next": "Waiting on the Senate",
-      "latest_action": {
-        "date": "2026-12-10",
-        "text": "Received in the Senate."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9416eh/xml/BILLS-119hr9416eh.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9416",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-7882",
@@ -266,7 +266,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7882eh/xml/BILLS-119hr7882eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7882",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-8546",
@@ -284,7 +284,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8546eh/xml/BILLS-119hr8546eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8546",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-1051",
@@ -302,7 +302,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1051eah/xml/BILLS-119s1051eah.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1051",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-9148",
@@ -320,7 +320,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9148eh/xml/BILLS-119hr9148eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9148",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-7495",
@@ -343,7 +343,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7495eh/xml/BILLS-119hr7495eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7495",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-8276",
@@ -366,7 +366,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8276eh/xml/BILLS-119hr8276eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8276",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-1520",
@@ -471,7 +471,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1964eh/xml/BILLS-119hr1964eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/1964",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-3257",
@@ -494,7 +494,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257es/xml/BILLS-119s3257es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3257",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-3258",
@@ -517,7 +517,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258es/xml/BILLS-119s3258es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3258",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-8225",
@@ -540,7 +540,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8225eh/xml/BILLS-119hr8225eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8225",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-6099",
@@ -563,7 +563,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6099eh/xml/BILLS-119hr6099eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/6099",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-2488",
@@ -586,7 +586,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2488eh/xml/BILLS-119hr2488eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2488",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-9026",
@@ -609,7 +609,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9026eh/xml/BILLS-119hr9026eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9026",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-8359",
@@ -632,7 +632,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8359eh/xml/BILLS-119hr8359eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8359",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-8945",
@@ -655,7 +655,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8945eh/xml/BILLS-119hr8945eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8945",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-4283",
@@ -678,7 +678,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4283eh/xml/BILLS-119hr4283eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/4283",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-8419",
@@ -701,7 +701,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8419eh/xml/BILLS-119hr8419eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8419",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-8326",
@@ -724,7 +724,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8326eh/xml/BILLS-119hr8326eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8326",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-8999",
@@ -747,7 +747,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8999eh/xml/BILLS-119hr8999eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8999",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-257",
@@ -770,7 +770,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s257es/xml/BILLS-119s257es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/257",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-289",
@@ -811,7 +811,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s289es/xml/BILLS-119s289es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/289",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-2563",
@@ -834,7 +834,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2563es/xml/BILLS-119s2563es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2563",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-10443",
@@ -850,9 +850,9 @@
       "price": null,
       "cbo_on_file": [],
       "family": "Health care (Medicaid) · Social Security and disability (Supplemental Security Income)",
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10443eh/xml/BILLS-119hr10443eh.xml",
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10443rfs/xml/BILLS-119hr10443rfs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/10443",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-861",
@@ -875,7 +875,7 @@
       "family": "Food help (SNAP)",
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s861es/xml/BILLS-119s861es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/861",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-1112",
@@ -893,7 +893,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1112es/xml/BILLS-119s1112es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1112",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-2754",
@@ -911,7 +911,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2754es/xml/BILLS-119s2754es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2754",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-1377",
@@ -934,7 +934,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1377rh/xml/BILLS-119s1377rh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1377",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-4395",
@@ -1045,7 +1045,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2682es/xml/BILLS-119s2682es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2682",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-4460",
@@ -1063,7 +1063,7 @@
       "family": "Health care (Medicare)",
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4460es/xml/BILLS-119s4460es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4460",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-s-2887",
@@ -1086,7 +1086,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2887es/xml/BILLS-119s2887es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2887",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-13"
     },
     {
       "id": "119-hr-185",

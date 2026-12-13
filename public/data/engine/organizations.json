@@ -11691,18 +11691,6 @@
           "hired": []
         }
       ],
-      "pacs": [
-        {
-          "id": "C00442020",
-          "name": "ENVIRONMENT AMERICA INC. VOTER ACTION (ABBV. 'ENVIRONMENT AMERICA VOTER ACTION')",
-          "connected": "ENVIRONMENT AMERICA, INC.",
-          "dem": 13500,
-          "rep": 0,
-          "other": 100,
-          "candidates": 11,
-          "url": "https://www.fec.gov/data/committee/C00442020/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 3,
@@ -11722,7 +11710,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/1450aaab-340c-476c-a048-f2e591047896/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-13",
+      "pacs": [
+        {
+          "id": "C00442020",
+          "name": "ENVIRONMENT AMERICA INC. VOTER ACTION (ABBV. 'ENVIRONMENT AMERICA VOTER ACTION')",
+          "connected": "ENVIRONMENT AMERICA, INC.",
+          "dem": 13500,
+          "rep": 0,
+          "other": 100,
+          "candidates": 11,
+          "url": "https://www.fec.gov/data/committee/C00442020/?cycle=2026"
+        }
+      ]
     },
     "environmental-investigation-agency": {
       "name": "ENVIRONMENTAL INVESTIGATION AGENCY",
@@ -11779,18 +11779,6 @@
           "hired": []
         }
       ],
-      "pacs": [
-        {
-          "id": "C00245548",
-          "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
-          "connected": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
-          "dem": 172000,
-          "rep": 385500,
-          "other": 1000,
-          "candidates": 154,
-          "url": "https://www.fec.gov/data/committee/C00245548/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 12,
@@ -11829,7 +11817,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/d0f50370-3984-42ab-a239-d5a1ad5cd352/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-13",
+      "pacs": [
+        {
+          "id": "C00245548",
+          "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
+          "connected": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
+          "dem": 172000,
+          "rep": 385500,
+          "other": 1000,
+          "candidates": 154,
+          "url": "https://www.fec.gov/data/committee/C00245548/?cycle=2026"
+        }
+      ]
     },
     "gps-innovation-alliance": {
       "name": "GPS INNOVATION ALLIANCE",
@@ -11967,18 +11967,6 @@
           ]
         }
       ],
-      "pacs": [
-        {
-          "id": "C00737114",
-          "name": "HAWKEYE 360 EMPLOYEE ACTION FUND",
-          "connected": "HAWKEYE 360",
-          "dem": 20500,
-          "rep": 23500,
-          "other": 0,
-          "candidates": 24,
-          "url": "https://www.fec.gov/data/committee/C00737114/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 6,
@@ -12002,7 +11990,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/dc0e91e6-27f5-4a41-927d-af1355773ae0/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-13",
+      "pacs": [
+        {
+          "id": "C00737114",
+          "name": "HAWKEYE 360 EMPLOYEE ACTION FUND",
+          "connected": "HAWKEYE 360",
+          "dem": 20500,
+          "rep": 23500,
+          "other": 0,
+          "candidates": 24,
+          "url": "https://www.fec.gov/data/committee/C00737114/?cycle=2026"
+        }
+      ]
     },
     "l3harris-technologies-inc": {
       "name": "L3HARRIS TECHNOLOGIES INC",
@@ -12015,18 +12015,6 @@
           "latest_url": "https://lda.gov/filings/public/filing/08e510b3-c300-422d-b04b-018f6df9f182/print/",
           "latest_period": "2nd Quarter (Apr 1 - June 30) 2026",
           "hired": []
-        }
-      ],
-      "pacs": [
-        {
-          "id": "C00100321",
-          "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
-          "connected": "L3HARRIS TECHNOLOGIES, INC.",
-          "dem": 416000,
-          "rep": 460000,
-          "other": 8500,
-          "candidates": 178,
-          "url": "https://www.fec.gov/data/committee/C00100321/?cycle=2026"
         }
       ],
       "lobbying": {
@@ -12059,7 +12047,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/b1f6b188-8426-466b-9791-06e149a2808e/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-13",
+      "pacs": [
+        {
+          "id": "C00100321",
+          "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+          "connected": "L3HARRIS TECHNOLOGIES, INC.",
+          "dem": 416000,
+          "rep": 460000,
+          "other": 8500,
+          "candidates": 178,
+          "url": "https://www.fec.gov/data/committee/C00100321/?cycle=2026"
+        }
+      ]
     },
     "nexalin-technology-inc": {
       "name": "NEXALIN TECHNOLOGY INC.",
@@ -12112,18 +12112,6 @@
           "hired": []
         }
       ],
-      "pacs": [
-        {
-          "id": "C00520254",
-          "name": "THE SYENSQO GROUP PAC OF SYENSQO USA LLC",
-          "connected": "SYENSQO USA LLC",
-          "dem": 0,
-          "rep": 7000,
-          "other": 0,
-          "candidates": 5,
-          "url": "https://www.fec.gov/data/committee/C00520254/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 9,
@@ -12166,7 +12154,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/e7f7f96f-457e-4a1f-af72-84ab290dd640/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-13",
+      "pacs": [
+        {
+          "id": "C00520254",
+          "name": "THE SYENSQO GROUP PAC OF SYENSQO USA LLC",
+          "connected": "SYENSQO USA LLC",
+          "dem": 0,
+          "rep": 7000,
+          "other": 0,
+          "candidates": 5,
+          "url": "https://www.fec.gov/data/committee/C00520254/?cycle=2026"
+        }
+      ]
     },
     "adial-pharmaceuticals-inc": {
       "name": "ADIAL PHARMACEUTICALS, INC.",
@@ -12220,18 +12220,6 @@
           ]
         }
       ],
-      "pacs": [
-        {
-          "id": "C00432856",
-          "name": "AM GENERAL LLC POLITICAL ACTION COMMITTEE (AM GENERAL PAC)",
-          "connected": "AM GENERAL LLC",
-          "dem": 35000,
-          "rep": 90000,
-          "other": 0,
-          "candidates": 21,
-          "url": "https://www.fec.gov/data/committee/C00432856/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 16,
@@ -12268,7 +12256,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/7915426e-2e28-4733-989b-7851a0c213cb/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-13",
+      "pacs": [
+        {
+          "id": "C00432856",
+          "name": "AM GENERAL LLC POLITICAL ACTION COMMITTEE (AM GENERAL PAC)",
+          "connected": "AM GENERAL LLC",
+          "dem": 35000,
+          "rep": 90000,
+          "other": 0,
+          "candidates": 21,
+          "url": "https://www.fec.gov/data/committee/C00432856/?cycle=2026"
+        }
+      ]
     },
     "clark-street-associates-llc-on-behalf-of-qorvo": {
       "name": "CLARK STREET ASSOCIATES LLC ON BEHALF OF QORVO",
@@ -12441,18 +12441,6 @@
           ]
         }
       ],
-      "pacs": [
-        {
-          "id": "C00172296",
-          "name": "NATIONAL COMMITTEE TO PRESERVE SOCIAL SECURITY & MEDICARE PAC",
-          "connected": "NATIONAL COMMITTEE TO PRESERVE SOCIAL SECURITY AND MEDICARE",
-          "dem": 41496,
-          "rep": 0,
-          "other": 2118,
-          "candidates": 38,
-          "url": "https://www.fec.gov/data/committee/C00172296/?cycle=2026"
-        }
-      ],
       "lobbying": {
         "year": 2026,
         "reports": 6,
@@ -12476,7 +12464,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/517419dd-87ea-4cc6-837b-4111d453bdb0/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-13",
+      "pacs": [
+        {
+          "id": "C00172296",
+          "name": "NATIONAL COMMITTEE TO PRESERVE SOCIAL SECURITY & MEDICARE PAC",
+          "connected": "NATIONAL COMMITTEE TO PRESERVE SOCIAL SECURITY AND MEDICARE",
+          "dem": 41496,
+          "rep": 0,
+          "other": 2118,
+          "candidates": 38,
+          "url": "https://www.fec.gov/data/committee/C00172296/?cycle=2026"
+        }
+      ]
     },
     "national-federation-of-the-blind": {
       "name": "NATIONAL FEDERATION OF THE BLIND",
