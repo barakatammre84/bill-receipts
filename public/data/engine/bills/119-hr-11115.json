@@ -1,9 +1,9 @@
 {
   "bill": "119-hr-11115",
   "legis_num": "H.R. 11115",
-  "title": "Fuel Freedom Act of 2026, as amended",
+  "title": "Corn Ethanol Mandate Elimination Act of 2026, as amended",
   "category": "Items that may be considered under suspension of the rules",
-  "text_url": "https://docs.house.gov/billsthisweek/20261214/ROYTX_303_xml.pdf",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/H11115_SUS_01_xml.pdf",
   "summary": {
     "id": "119-hr-11115",
     "label": "H.R. 11115",
@@ -28,7 +28,7 @@
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11115.xml",
     "source_updated": "2026-12-07T20:17:27Z"
   },
-  "sections": 2,
+  "sections": 3,
   "family_line": null,
   "family_money": [],
   "findings_summary": [],
