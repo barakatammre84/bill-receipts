@@ -1,0 +1,117 @@
+{
+  "bill": "119-s-2666",
+  "legis_num": "S. 2666",
+  "title": "Foreign Robocall Elimination Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119s2666es.pdf",
+  "summary": {
+    "id": "119-s-2666",
+    "label": "S. 2666",
+    "title": "Foreign Robocall Elimination Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-08-10",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Budd, Ted [R-NC]",
+    "crs_summary": "Foreign Robocall Elimination Act\nThis bill modifies and expands certain Federal Communications Commission (FCC) programs targeting illegal robocalls and creates a task force to advise the federal government on foreign robocalls.\nFor example, the bill directs the FCC to issue rules under which certain voice service providers (i.e., phone companies) may be required to post a bond before filing required certifications in the Robocall Mitigation Database. (Under current law, providers must file annual certifications in this database regarding their compliance with illegal robocall mitigation requirements. Noncompliant providers are removed from the database and effectively blocked from the U.S. telephone network.) Providers that do not demonstrate legitimate operations, sufficient regulatory oversight, or the ability to pay fines may be subject to the bond requirement. The FCC must establish categorical exemptions for classes of legitimate providers that satisfy certain criteria.\nFurther, the bill makes changes related to the FCC’s traceback consortium, a group selected by the FCC to conduct private-led efforts to trace the origin of suspected illegal robocalls. Specifically, the bill protects the consortium from liability for receiving, sharing, or publishing information about suspected fraudulent, abusive, or illegal robocalls and other illegal calls. Additionally, the bill authorizes the consortium to publish a list of voice service providers based on information about provide",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2026-05-26T18:22:00Z",
+        "title": "S. 2666, Foreign Robocall Elimination Act",
+        "url": "https://www.cbo.gov/publication/62470",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on October 21, 2025"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-08-03T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666es/xml/BILLS-119s2666es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-06-01T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666rs/xml/BILLS-119s2666rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-08-01T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666is/xml/BILLS-119s2666is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2666",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2666.xml",
+    "source_updated": "2026-12-10T16:03:18Z"
+  },
+  "sections": 5,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 2",
+      "heading": "INTERAGENCY TASKFORCE ON UNLAWFUL ROBOCALLS",
+      "quote": "… Notwithstanding section 1346 of title 31, United States Code, funds made available by this or any other Act to the Commission, the Federal Trade Commission, or the Department of Justice may be used by the applicable Federal agency for coordination …"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-122",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt122/html/CRPT-119srpt122.htm",
+      "views": [],
+      "cbo": [
+        "CBO cannot determine whether the aggregate costs of those mandates would exceed the threshold established in UMRA ($214 million in 2026, adjusted annually for inflation)."
+      ],
+      "price_tag": null,
+      "cbo_missing_at_filing": false
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-06-01",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666rs/html/BILLS-119s2666rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-08-03",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666es/html/BILLS-119s2666es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-2666",
+        "title": "S. 2666, Foreign Robocall Elimination Act",
+        "date": "2026-05-26",
+        "url": "https://www.cbo.gov/publication/62470",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on October 21, 2025"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

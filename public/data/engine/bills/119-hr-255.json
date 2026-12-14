@@ -1,0 +1,53 @@
+{
+  "bill": "119-hr-255",
+  "legis_num": "H.R. 255",
+  "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\"., as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/H255_SUS_xml.pdf",
+  "summary": {
+    "id": "119-hr-255",
+    "label": "H.R. 255",
+    "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2025-02-11",
+      "text": "Referred to the Subcommittee on Health."
+    },
+    "sponsor": "Rep. Arrington, Jodey C. [R-TX-19]",
+    "crs_summary": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lubbock, Texas, as the General Bernie Mittemeyer VA Clinic.",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2025-01-09T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr255ih/xml/BILLS-119hr255ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/255",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr255.xml",
+    "source_updated": "2026-09-19T23:35:59Z"
+  },
+  "sections": 1,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

@@ -1,0 +1,501 @@
+{
+  "bill": "119-s-4668",
+  "legis_num": "S. 4668",
+  "title": "Protect College Sports Act of 2026",
+  "category": "Items that may be considered pursuant to a rule",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668es/pdf/BILLS-119s4668es.pdf",
+  "summary": {
+    "id": "119-s-4668",
+    "label": "S. 4668",
+    "title": "Protect College Sports Act of 2026",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-12-10",
+      "text": "Rule H. Res. 1692 failed passage of House."
+    },
+    "sponsor": "Sen. Cruz, Ted [R-TX]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.\nProtect College Sports Act of 2026\nThis bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights. The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement). The bill also provides competitive grants to eligible Historically Black Colleges and Universities for improvements to broadband, information technology, and media infrastructure.\nFirst, the bill statutorily prohibits institutions, conferences, or intercollegiate athletic associations (e.g., the National Collegiate Athletic Association [NCAA]) from restricting student athletes from entering NIL agreements (subject to specified limitations).\nThe bill generally provides student athletes with five years of athletic eligibility and one penalty-free transfer.\nThe bill requires congressional approval to extend the 2035 expiration of the revenue share cap established under the House settlement.\nAdditionally, the bill establishes (subject to specified conditions) a limited antitrust exemption for institutions or conferences that form joint agreements to transfer their sports telecasting rights to a third party. Specific",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2026-07-31T18:43:00Z",
+        "title": "S. 4668, Protect College Sports Act of 2026",
+        "url": "https://www.cbo.gov/publication/62630",
+        "description": "As reported by the Senate Committee on Commerce, Science, and Transportation on June 24, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-09-28T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668es/xml/BILLS-119s4668es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-06-24T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668rs/xml/BILLS-119s4668rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2026-06-02T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668is/xml/BILLS-119s4668is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4668.xml",
+    "source_updated": "2026-12-11T09:06:53Z"
+  },
+  "sections": 51,
+  "family_line": "School and student loans (Pell Grants)",
+  "family_money": [
+    {
+      "id": "school",
+      "label": "School and student loans",
+      "explanation": "Names college aid or student loans.",
+      "programs": [
+        {
+          "name": "Pell Grants",
+          "count": 2,
+          "places": [
+            "Sec. 100",
+            "Sec. 302"
+          ],
+          "quote": "… any payment, remuneration, or benefit provided to a student athlete or a prospective student athlete; and (B) does not include— (i) grants-in-aid; (ii) Federal Pell Grants provided under section 401 of the Higher Education Act of 1965 (20 …",
+          "where": "Sec. 100",
+          "heading": "DEFINITIONS"
+        }
+      ]
+    }
+  ],
+  "findings_summary": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 2
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 5A",
+      "heading": "PRIVATE RIGHT OF ACTION",
+      "quote": "… Notwithstanding any other provision of law, no pre-dispute arbitration agreement or pre-dispute joint action waiver shall be valid or enforceable against a student athlete with respect to a dispute arising under this Act"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 119",
+      "heading": "PRIVATE RIGHT OF ACTION",
+      "quote": "… Notwithstanding any other provision of law, no intercollegiate athletic association, conference, or institution shall include a pre-dispute arbitration agreement (as defined in section 401 of title 9, United States Code) in an agreement with a student athlete …"
+    }
+  ],
+  "white_house": [
+    {
+      "title": "S. 4668 – Protect College Sports Act of 2026",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S4668-House.pdf",
+      "stance": "Supports",
+      "quote": "The Administration supports swift House passage of S. 4668, the Protect College Sports Act of 2026. The unique American institution of collegiate athletics provides life-changing educational and leadership-development opportunities to more than 500,000 student-athletes through almost $4 billion in scholarships each year, fuels American Olympic success, and serves as an indelible part of many local economies and …"
+    },
+    {
+      "title": "S.4668 – Protect College Sports Act of 2026",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/SAP-S4668.pdf",
+      "stance": "Supports",
+      "quote": "The Administration supports passage of S. 4668, the Protect College Sports Act of 2026. The unique American institution of collegiate athletics provides life-changing educational and leadership-development opportunities to more than 500,000 student-athletes through almost $4 billion in scholarships each year, fuels American Olympic success, and serves as an indelible part of many local economies and communities."
+    }
+  ],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-06-24",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668rs/html/BILLS-119s4668rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-09-28",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668es/html/BILLS-119s4668es.htm"
+    },
+    "changes": [
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "institution to exist, in significant part, for the",
+        "detail": "purpose of-- (i) promoting or supporting a particular institution's intercollegiate athletics program"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "or student athletes; or",
+        "detail": "(ii) creating or identifying name, image, and likeness opportunities solely for a particular institution's student athletes; (B) is or was a member, employee, director,"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "officer, owner, or agent of an individual or entity",
+        "detail": "described in subparagraph (A); (C) directly or indirectly (including contributions by an affiliated entity, individual, or family member) has contributed more than $50,000 over their lifetime"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "to a particular institution or to an individual or",
+        "detail": "entity described in subparagraph (A); (D) has-- (i) been directed or requested by an institution's athletic department staff to assist in the recruitment or retention of student athletes or …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "athletes; or",
+        "detail": "(ii) otherwise assisted in the recruitment or retention of student athletes or prospective"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "student athletes; or",
+        "detail": "(E) is owned, controlled, or operated by, or otherwise affiliated with the individuals or entities described in subparagraphs (A) through (D), other than a publicly traded corporation. (3) Athlete …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "an individual who is enrolled as a full-time student",
+        "detail": "(as defined in section 668.2 of title 34, Code of Federal Regulations (as in effect on the day before the date of the enactment of this Act)) at an institution and who-- (i) makes satisfactory …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "from establishing satisfactory academic progress",
+        "detail": "standards that are more stringent than the requirements described in subparagraph (A)(i), if such standards are required of all student athletes, or in the case of an institution, of all full-time …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "exceeds a total of $600 over a 12-month period; and",
+        "detail": "(B) to the extent not reported under subparagraph (A), not later than 30 days after receiving"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "the percent increase, if any, in the Consumer Price",
+        "detail": "Index for All Urban Consumers published by the Bureau of Labor Statistics of the Department of Labor for the most recent 12-month period for which applicable data is available. (4) Release of …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "written agreement'' and inserting ``a written",
+        "detail": "agreement''; (B) in paragraph (5), by inserting before the period the following: ``and includes any name, image, and likeness agreement as defined in section 100 of the Protect College Sports Act of …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "agreement entered into between the institution and a",
+        "detail": "student athlete, and any other compensation provided or to be provided by an institution to a student athlete-- (i) the amount of compensation provided or to be provided to the student athlete by the"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "sports program--",
+        "detail": "(I) the number of agreements and payments; (II) the average value of the agreements and payments; and (III) the total value of the agreements and payments. (2) Report on revenue and student …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "association that apply uniformly to all student",
+        "detail": "athletes. (c) Restrictions on Eligibility.-- (1) In general.--An intercollegiate athletic association or a conference may restrict the eligibility of a student athlete to participate in …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "full time at an institution; and",
+        "detail": "(2) a student athlete who competes in a sport other than football or basketball shall not be considered a professional athlete based solely on the amount of prize money the student athlete received …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "sponsor of the athletics event; and",
+        "detail": "(B) the sponsor of the athletics event is not an institution, employee of an institution, volunteer of an institution, collective, or an associated entity. (e) Transfer From 2-year Institution.--No …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "institution, enter into a name, image, and likeness",
+        "detail": "agreement with a student athlete or prospective student athlete that is not-- (i) for a valid business purpose; and (ii) commensurate with compensation paid by third parties to individuals with a …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "athletes at the institution; or",
+        "detail": "(C) provide compensation for any purpose to a prospective student athlete prior to enrollment in an"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "institution, but nothing in this subparagraph shall",
+        "detail": "prohibit an institution from providing compensation to"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "attend a development camp or program if that camp or",
+        "detail": "program is open to non-prospective student athletes and such compensation does not exceed the reasonable costs of attendance. (2) Retention fund.-- (A) Retention fund exception.--Except as provided"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "academic year for the purpose of retaining a student",
+        "detail": "athlete or group of student athletes who have spent at least one full competitive season at the institution. (B) Non-revenue generating intercollegiate sports programs.-- (i) In general.--An …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "intercollegiate athletic association or conference",
+        "detail": "related to graduation rates and the academic progress"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "of its student athletes participating in a varsity",
+        "detail": "sports program. (b) Personal Athletic and Education Benefits Permitted.--An intercollegiate athletic association, a conference, an institution, or any representative thereof shall not, pursuant to …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I, Sec. 115",
+        "heading": "CONGRESSIONAL APPROVAL OF CONTINUATION OF REVENUE SHARE CAP",
+        "detail": "CONGRESSIONAL APPROVAL OF CONTINUATION OF REVENUE SHARE CAP AND RETENTION FUND. (a) Continuation Upon Congressional Approval.-- (1) Cessation absent approval.--Except as provided in paragraph (2), if …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "congressional approval period; or",
+        "detail": "(B) in the case of a termination, remain in effect without interruption notwithstanding such termination until, and cease to have force or effect at, the end of the applicable congressional approval …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "the expiration or termination; and",
+        "detail": "(B) the dollar amounts and material terms of the"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "effect, immediately before the expiration or",
+        "detail": "termination. (4) Date of receipt.--Congress receives a notice under this subsection on the date on which both the President pro tempore of the Senate and the Speaker of the House of Representatives …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "notice under subsection (b) to which the joint",
+        "detail": "resolution relates; (B) that does not have a preamble; (C) the title of which is either of the following: (i) ``Joint resolution approving the continuation of the revenue share cap and retention fund …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "Act of 2026''; or",
+        "detail": "(ii) ``Joint resolution approving the continuation of the revenue share cap under the Protect College Sports Act of 2026''; and (D) the sole matter after the resolving clause of which is either of …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "relating to that cap and fund.''; or",
+        "detail": "(ii) for a joint resolution with a title described in subparagraph (C)(ii): ``That Congress approves, under section 115 of the Protect College Sports Act of 2026, the continuation, after the …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "to which the joint resolution relates to move to",
+        "detail": "proceed to the consideration of the joint resolution. The motion to proceed is privileged and not debatable."
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "waived. The motion is not subject to a motion to",
+        "detail": "postpone. A motion to reconsider the vote by which the"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "motion is agreed to or disagreed to shall not be in",
+        "detail": "order. If a motion to proceed to the consideration of the joint resolution is agreed to, the joint resolution shall remain the unfinished business until disposed of. (B) Debate.--Except as otherwise …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "resolution, post-cloture consideration of the joint",
+        "detail": "resolution shall be limited to not more than 10 hours, which shall be divided equally between the majority and minority leaders or their designees. After cloture is invoked, a motion further to limit …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "and not debatable. An amendment to, or a motion to",
+        "detail": "postpone, or a motion to proceed to the consideration of other business, or a motion to recommit, the joint resolution is not in order. (C) Vote on passage.--After cloture is invoked on the joint …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "if requested in accordance with the rules of the",
+        "detail": "Senate, a single quorum call. (D) Rulings of the chair on procedure.--Appeals"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "from the decisions of the Chair relating to the",
+        "detail": "application of the rules of the Senate to the procedure relating to a joint resolution shall be decided without debate. (f) Rules Relating to Senate and House of Representatives.-- (1) Coordination …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "House receiving the joint resolution--",
+        "detail": "(i) the procedure in that House shall be the same as if no joint resolution had been"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "received from the other House; but",
+        "detail": "(ii) the vote on passage shall be on the joint resolution of the other House. (2) Treatment of joint resolution of other house.--If one House fails to introduce or consider a joint resolution of …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "and as such are deemed a part of the rules of each",
+        "detail": "House, respectively, but applicable only with respect"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "to the procedure to be followed in that House in the",
+        "detail": "case of a joint resolution of approval, and supersede"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "inconsistent with such rules; and",
+        "detail": "(B) with full recognition of the constitutional"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "right of either House to change the rules, so far as",
+        "detail": "relating to the procedure of that House, at any time,"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "in the same manner and to the same extent as in the",
+        "detail": "case of any other rule of that House. (g) Covered Settlement Agreement Defined.--In this section, the term ``covered settlement agreement'' means the Injunctive Relief Settlement Agreement approved …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "of the Senate, in consultation with the chair of the",
+        "detail": "Committee on Health, Education, Labor, and Pensions of"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "the Senate, of which at least 1 member shall be a",
+        "detail": "student athlete or former student athlete; (B) 4 members shall be appointed by the ranking"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "member of the Committee on Commerce, Science, and",
+        "detail": "Transportation of the Senate, in consultation with the ranking member of the Committee on Health, Education, Labor, and Pensions of the Senate, of which at least 1"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "Committee on Education and Workforce of the House of",
+        "detail": "Representatives, of which at least 1 member shall be a student athlete or former student athlete; (D) 4 members shall be appointed by the ranking member of the Committee on Energy and Commerce of the …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "ranking member of the Committee on Education and",
+        "detail": "Workforce of the House of Representatives, of which at"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "least 1 member shall be a student athlete or former",
+        "detail": "student athlete; (E) 1 member shall be a current or former student athlete appointed by the majority leader of the Senate,"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "Education and Workforce of the House of",
+        "detail": "Representatives; (H) 1 member shall be a current or former student athlete appointed by the minority leader of the House"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "calculation of the revenue share cap and additional",
+        "detail": "categories of revenue that should be included in such calculation; (E) compliance with endorsement contract reporting requirements established by an athletic association or a conference; (F) adequacy …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "standards established pursuant to this title and",
+        "detail": "compliance with those standards by institutions, including a review of violations of this title, student athlete injuries, student athlete deaths, the adequacy of the independent reporting structure …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "compliance and enforcement of health, wellness, and",
+        "detail": "safety standards; (G) the adequacy of the athlete agent provisions of this title; (H) the extent to which student athletes experience abuse or mistreatment and measures that could protect student …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "organization) to reduce instances of abuse and",
+        "detail": "mistreatment; (I) the benefits of the intercollegiate athletic system, including consideration of how the balance of education and athletics impacts the life skills, educational opportunities, …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "fund exception under section 114(a)(2)(A) should be",
+        "detail": "adjusted after the date of the enactment of this Act,"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "and if so, the amount of annual compensation that",
+        "detail": "should be subject to the retention fund exception; (K) the opportunities and drawbacks with providing student athletes a method to derive long term financial stability through financial interest in …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "collegiate athletic program; and",
+        "detail": "(L) any other recommendations regarding intercollegiate athletics. (2) To draft a joint resolution of approval under subsection (j) that provides for implementation of the recommendation of the …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "from the same conference; and",
+        "detail": "(B) 8 shall be student athletes elected by all Division I student athletes. (3) Authority.--The Student Athlete Retention Council may sit and act at such times and places as necessary for the purpose …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "institution, as defined by bylaw 20 of the National",
+        "detail": "Collegiate Athletic Association as of the date of the enactment of this Act, or an intercollegiate athletic"
+      }
+    ],
+    "total": 154
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-4668",
+        "title": "S. 4668, Protect College Sports Act of 2026",
+        "date": "2026-07-31",
+        "url": "https://www.cbo.gov/publication/62630",
+        "description": "As reported by the Senate Committee on Commerce, Science, and Transportation on June 24, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

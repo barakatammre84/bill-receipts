@@ -1,0 +1,91 @@
+{
+  "bill": "119-s-1135",
+  "legis_num": "S. 1135",
+  "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1135es/html/BILLS-119s1135es.htm",
+  "summary": {
+    "id": "119-s-1135",
+    "label": "S. 1135",
+    "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-11-20",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Curtis, John R. [R-UT]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [
+      {
+        "date": "2026-04-13T19:18:00Z",
+        "title": "S. 1135, a bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail",
+        "url": "https://www.cbo.gov/publication/62333",
+        "description": "As ordered reported by the Senate Committee on Energy and Natural Resources on March 4, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-11-19T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1135es/xml/BILLS-119s1135es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-07-23T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1135rs/xml/BILLS-119s1135rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-03-26T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1135is/xml/BILLS-119s1135is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1135",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1135.xml",
+    "source_updated": "2026-11-24T13:55:09Z"
+  },
+  "sections": 1,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-07-23",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1135rs/html/BILLS-119s1135rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-11-19",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1135es/html/BILLS-119s1135es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-1135",
+        "title": "S. 1135, a bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail",
+        "date": "2026-04-13",
+        "url": "https://www.cbo.gov/publication/62333",
+        "description": "As ordered reported by the Senate Committee on Energy and Natural Resources on March 4, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

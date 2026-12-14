@@ -1,0 +1,95 @@
+{
+  "bill": "119-s-380",
+  "legis_num": "S. 380",
+  "title": "Rural Obstetrics Readiness Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s380es/html/BILLS-119s380es.htm",
+  "summary": {
+    "id": "119-s-380",
+    "label": "S. 380",
+    "title": "Rural Obstetrics Readiness Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-12-10",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Hassan, Margaret Wood [D-NH]",
+    "crs_summary": "Rural Obstetrics Readiness Act\nThis bill creates and expands federal grant programs within the Health Resources and Services Administration (HRSA) to increase capacity to provide emergency obstetric health services in rural areas or areas without practitioners or facilities specializing in obstetric services. \nSpecifically, HRSA must establish a program for providing grants to certain hospitals or consortiums that include hospitals in rural areas or areas with maternal health care professional shortages for training, developing a workforce, and purchasing equipment relating to obstetric emergencies. In addition, the bill requires HRSA’s Alliance for Innovation on Maternal Health Capacity program to provide grants for training on emergency obstetric services for practitioners in rural health care facilities without dedicated obstetric units. HRSA must also establish a pilot program to provide grants to government entities for developing or improving telehealth access programs to support urgent maternal health care in rural facilities without a dedicated obstetric unit.",
+    "crs_summary_version": "Introduced in Senate",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-10T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s380es/xml/BILLS-119s380es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-07-28T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s380rs/xml/BILLS-119s380rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-02-04T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s380is/xml/BILLS-119s380is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/380",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s380.xml",
+    "source_updated": "2026-12-11T18:29:13Z"
+  },
+  "sections": 4,
+  "family_line": "Health care (Telehealth)",
+  "family_money": [
+    {
+      "id": "health",
+      "label": "Health care",
+      "explanation": "Names a public health coverage program or its payments.",
+      "programs": [
+        {
+          "name": "Telehealth",
+          "count": 2,
+          "places": [
+            "Sec. 2",
+            "Sec. 4"
+          ],
+          "quote": "… emergencies, in areas described in subsection (a) that do not have specialty maternity care or dedicated obstetric units, which may include the use of telehealth;''; and (B) by amending paragraph (4) to read as follows: ``(4) provide …",
+          "where": "Sec. 2",
+          "heading": "RURAL OBSTETRIC MEDICAL EMERGENCY TRAINING"
+        }
+      ]
+    }
+  ],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-07-28",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s380rs/html/BILLS-119s380rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-10",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s380es/html/BILLS-119s380es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

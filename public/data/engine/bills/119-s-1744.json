@@ -1,0 +1,91 @@
+{
+  "bill": "119-s-1744",
+  "legis_num": "S. 1744",
+  "title": "PORCUPINE Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1744es/html/BILLS-119s1744es.htm",
+  "summary": {
+    "id": "119-s-1744",
+    "label": "S. 1744",
+    "title": "PORCUPINE Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2025-12-15",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Ricketts, Pete [R-NE]",
+    "crs_summary": "Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act or PORCUPINE Act\nThis bill modifies certification and reporting requirements under the Arms Export Control Act to include Taiwan among the countries with shorter certification and reporting periods related to the transfer or purchase of certain defense products. The bill also authorizes the reduction of charges for the nonrecurring costs of major defense equipment that would significantly advance U.S. interests in standardization with the armed forces of Taiwan.\nAmong other elements, the bill\n• provides that the consent of the President is not needed for the transfer of U.S.-sold defense articles, services, or certain equipment by a foreign country or organization if the recipient is Taiwan;\n• provides for 15-day certification for the transfer of U.S. defense articles, services, or equipment of certain value for Taiwan;\n• includes Taiwan in free reciprocal quality assurance, inspection, contract administrative services, contract audit defense services, and cataloging services in connection with contracts or subcontracts for defense articles, services, or design and construction services;\n• provides for a 15-day certification process for licenses for export to Taiwan; and\n• specifies that only leases or loans to Taiwan of certain value are subject to congressional review.\nThe Department of State must assess the feasibility of establishing an expedited decision-making process for third party tra",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2025-11-26T16:30:00Z",
+        "title": "S. 1744, Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act",
+        "url": "https://www.cbo.gov/publication/61917",
+        "description": "As reported by the Senate Committee on Foreign Relations on October 30, 2025"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2025-12-11T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1744es/xml/BILLS-119s1744es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2025-10-30T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1744rs/xml/BILLS-119s1744rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-05-13T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1744is/xml/BILLS-119s1744is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1744.xml",
+    "source_updated": "2026-12-11T13:48:16Z"
+  },
+  "sections": 5,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2025-10-30",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1744rs/html/BILLS-119s1744rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2025-12-11",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1744es/html/BILLS-119s1744es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-1744",
+        "title": "S. 1744, Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act",
+        "date": "2025-11-26",
+        "url": "https://www.cbo.gov/publication/61917",
+        "description": "As reported by the Senate Committee on Foreign Relations on October 30, 2025"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

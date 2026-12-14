@@ -1,0 +1,91 @@
+{
+  "bill": "119-s-2437",
+  "legis_num": "S. 2437",
+  "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2437es/html/BILLS-119s2437es.htm",
+  "summary": {
+    "id": "119-s-2437",
+    "label": "S. 2437",
+    "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-10-05",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Hickenlooper, John W. [D-CO]",
+    "crs_summary": "Snow Water Supply Forecasting Reauthorization Act of 2026\nThis bill reauthorizes through FY2031 and modifies the Snow Water Supply Forecasting Program of the Bureau of Reclamation. Under the existing program, Reclamation implements activities to improve snowpack measurements used for water supply forecasts in certain western states.\nThe bill directs Reclamation to incorporate, to the greatest extent practicable, information from technologies that provide complete integration of accurate, timely, and spatially complete snowpack measurements and models when determining water supply forecasts or allocations to federal water contractors.\nAdditionally, the bill requires the program's framework to emphasize the deployment of technologies that provide integration of snowpack measuring and modeling. The bill also requires the program's focus—activities that maintain, establish, expand, or advance snowpack measurement and integrated modeling—to place an emphasis on (1) enhancing activities to achieve improved snow and water supply forecasting results that are more responsive to changing weather and watershed conditions, (2) real-time integration of measurement and modeling activities with water supply forecasts, (3) activities in river basins where measurements or modeling can produce snow and water supply data to inform water management decisions, and (4) building the capacity of the program partners to implement and adapt to the new measurement and forecast capabilities.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2026-09-22T17:53:00Z",
+        "title": "S. 2437, Snow Water Supply Forecasting Program Reauthorization Act  of 2026",
+        "url": "https://www.cbo.gov/publication/62784",
+        "description": "As reported by the Senate Committee on Energy and Natural Resources on September 17, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-09-30T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2437es/xml/BILLS-119s2437es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-09-17T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2437rs/xml/BILLS-119s2437rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-07-24T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2437is/xml/BILLS-119s2437is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2437",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2437.xml",
+    "source_updated": "2026-12-11T15:28:38Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-09-17",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2437rs/html/BILLS-119s2437rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-09-30",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2437es/html/BILLS-119s2437es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-2437",
+        "title": "S. 2437, Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+        "date": "2026-09-22",
+        "url": "https://www.cbo.gov/publication/62784",
+        "description": "As reported by the Senate Committee on Energy and Natural Resources on September 17, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

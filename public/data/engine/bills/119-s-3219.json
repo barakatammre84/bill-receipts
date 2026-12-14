@@ -1,0 +1,85 @@
+{
+  "bill": "119-s-3219",
+  "legis_num": "S. 3219",
+  "title": "Albuquerque Indian School Act of 2026",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3219es/html/BILLS-119s3219es.htm",
+  "summary": {
+    "id": "119-s-3219",
+    "label": "S. 3219",
+    "title": "Albuquerque Indian School Act of 2026",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-10-05",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Heinrich, Martin [D-NM]",
+    "crs_summary": "Albuquerque Indian School Act of 2025\nThis bill takes three tracts of specified federal land (approximately 9.89 acres) in Albuquerque, New Mexico, into trust for the benefit of the 19 Pueblos of New Mexico. (These three tracts of land were historically part of the Albuquerque Indian School, which was an Indian boarding school until 1981.)\nThe land is currently administered by the General Services Administration (GSA). Within 90 days of this bill's enactment and the relocation of all federal tenants, the bill requires (1) the GSA to transfer administrative jurisdiction over the land to the Department of the Interior, and (2) Interior to take the land into trust for the benefit of the 19 Pueblos.\nThe land taken into trust must be subject to a right-of-way easement, as determined by the GSA, on the federal land located within Tract 1 for purposes of retrieving or relocating federal property from the land to another location. (Tract 1, which is approximately 3.57 acres, contains a warehouse that is 76,682 square feet.)\nThe bill requires the land taken into trust to be used for the educational, health, cultural, business, and economic development of the 19 Pueblos. Further, the land must remain subject to existing private and municipal encumbrances, rights-of-way, restrictions, easements of record, and utility service agreements.\nThe bill prohibits gaming on the land taken into trust.",
+    "crs_summary_version": "Introduced in Senate",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-09-29T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3219es/xml/BILLS-119s3219es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-09-23T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3219rs/xml/BILLS-119s3219rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-11-19T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3219is/xml/BILLS-119s3219is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3219",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3219.xml",
+    "source_updated": "2026-12-08T07:26:26Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-153",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt153/html/CRPT-119srpt153.htm",
+      "views": [],
+      "cbo": [],
+      "price_tag": null,
+      "cbo_missing_at_filing": null
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-09-23",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3219rs/html/BILLS-119s3219rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-09-29",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3219es/html/BILLS-119s3219es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

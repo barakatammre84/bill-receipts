@@ -2,54 +2,89 @@
   "about": "Words from the Senate glossary that appear in the bills the engine read, but have no full plain-language explainer yet. Write the top ones next.",
   "next_to_write": [
     {
-      "term": "oversight",
-      "count": 14,
+      "term": "authorization",
+      "count": 91,
       "bills": 12
     },
     {
       "term": "United States Code",
-      "count": 143,
-      "bills": 11
+      "count": 151,
+      "bills": 10
     },
     {
-      "term": "authorization",
-      "count": 55,
-      "bills": 9
+      "term": "oversight",
+      "count": 16,
+      "bills": 7
     },
     {
       "term": "public law",
-      "count": 76,
+      "count": 81,
       "bills": 6
     },
     {
-      "term": "subcommittee",
-      "count": 5,
-      "bills": 2
-    },
-    {
-      "term": "joint committee",
-      "count": 4,
-      "bills": 2
-    },
-    {
       "term": "joint resolution",
-      "count": 4,
+      "count": 48,
+      "bills": 3
+    },
+    {
+      "term": "floor",
+      "count": 8,
+      "bills": 3
+    },
+    {
+      "term": "senator",
+      "count": 7,
+      "bills": 3
+    },
+    {
+      "term": "hold",
+      "count": 5,
+      "bills": 3
+    },
+    {
+      "term": "appropriation",
+      "count": 36,
+      "bills": 2
+    },
+    {
+      "term": "sergeant at arms",
+      "count": 10,
       "bills": 2
     },
     {
       "term": "measure",
-      "count": 2,
+      "count": 9,
       "bills": 2
     },
     {
-      "term": "appropriation",
-      "count": 34,
-      "bills": 1
+      "term": "president pro tempore",
+      "count": 7,
+      "bills": 2
     },
     {
-      "term": "sergeant at arms",
-      "count": 8,
-      "bills": 1
+      "term": "majority leader",
+      "count": 5,
+      "bills": 2
+    },
+    {
+      "term": "referral",
+      "count": 5,
+      "bills": 2
+    },
+    {
+      "term": "subcommittee",
+      "count": 4,
+      "bills": 2
+    },
+    {
+      "term": "minority leader",
+      "count": 3,
+      "bills": 2
+    },
+    {
+      "term": "legislative day",
+      "count": 2,
+      "bills": 2
     },
     {
       "term": "whip",
@@ -57,12 +92,12 @@
       "bills": 1
     },
     {
-      "term": "president pro tempore",
-      "count": 6,
+      "term": "ranking member",
+      "count": 7,
       "bills": 1
     },
     {
-      "term": "senator",
+      "term": "quorum",
       "count": 4,
       "bills": 1
     },
@@ -72,12 +107,12 @@
       "bills": 1
     },
     {
-      "term": "floor",
+      "term": "joint explanatory statement",
       "count": 3,
       "bills": 1
     },
     {
-      "term": "joint explanatory statement",
+      "term": "motion to reconsider",
       "count": 3,
       "bills": 1
     },
@@ -87,54 +122,23 @@
       "bills": 1
     },
     {
-      "term": "Congressional Record",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "floor leader",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "majority leader",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "parliamentarian",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "policy committees",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "quorum",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "concurrent resolution",
-      "count": 1,
-      "bills": 1
-    },
-    {
-      "term": "hold",
-      "count": 1,
+      "term": "standing committee",
+      "count": 3,
       "bills": 1
     }
   ],
   "full_explainers_seen": [
     {
       "term": "Fiscal year",
-      "count": 220
+      "count": 462
     },
     {
       "term": "Appropriations",
-      "count": 129
+      "count": 144
+    },
+    {
+      "term": "Cloture and the filibuster",
+      "count": 10
     },
     {
       "term": "Pay-as-you-go (PAYGO)",
@@ -142,14 +146,18 @@
     },
     {
       "term": "Budget reconciliation",
-      "count": 3
+      "count": 6
     },
     {
-      "term": "Continuing resolution",
-      "count": 0
+      "term": "Special rule",
+      "count": 5
     },
     {
       "term": "Government shutdown",
+      "count": 1
+    },
+    {
+      "term": "Continuing resolution",
       "count": 0
     },
     {
@@ -161,15 +169,7 @@
       "count": 0
     },
     {
-      "term": "Special rule",
-      "count": 0
-    },
-    {
       "term": "Rider",
-      "count": 0
-    },
-    {
-      "term": "Cloture and the filibuster",
       "count": 0
     },
     {

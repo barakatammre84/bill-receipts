@@ -1,0 +1,68 @@
+{
+  "bill": "119-hr-3307",
+  "legis_num": "H.R. 3307",
+  "title": "Eastern Mediterranean Gateway Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119hr3307ih.pdf",
+  "summary": {
+    "id": "119-hr-3307",
+    "label": "H.R. 3307",
+    "title": "Eastern Mediterranean Gateway Act",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-01-21",
+      "text": "Ordered to be Reported by the Yeas and Nays: 45 - 2."
+    },
+    "sponsor": "Rep. Schneider, Bradley Scott [D-IL-10]",
+    "crs_summary": "Eastern Mediterranean Gateway Act\nThis bill requires the Department of State to prioritize the Eastern Mediterranean region in foreign policy, with a focus on energy security and defense cooperation with countries in that region. It also expressly authorizes the State Department to establish or expand multilateral strategic dialogues between the United States and countries in the India-Middle East-Europe Economic Corridor (IMEC) with which the United States has a bilateral strategic dialogue, including dedicated formats for the Eastern Mediterranean countries of Cyprus, Egypt, Greece, and Israel.\nAdditionally, the bill requires the State Department to (1) report on the steps necessary to create or expand bilateral programs (e.g., relating to science and technology) with Eastern Mediterranean and IMEC countries modeled after programs between the United States and Israel; (2) analyze insights from the joint activities of the United States and Cyprus relating to the Cyprus Center for Land, Open Seas, and Port Security (CYCLOPS); and (3) brief Congress on each multilateral initiative between the United States and IMEC countries. Also, the Department of Energy must report on the bill's implementation and effects, including updates on energy projects and defense cooperation relating to the bill.",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [
+      {
+        "date": "2026-02-03T15:53:00Z",
+        "title": "H.R. 3307, Eastern Mediterranean Gateway Act",
+        "url": "https://www.cbo.gov/publication/62031",
+        "description": "As ordered reported by the House Committee on Foreign Affairs on January 21, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2025-05-08T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3307ih/xml/BILLS-119hr3307ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3307",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3307.xml",
+    "source_updated": "2026-12-09T22:13:53Z"
+  },
+  "sections": 7,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-hr-3307",
+        "title": "H.R. 3307, Eastern Mediterranean Gateway Act",
+        "date": "2026-02-03",
+        "url": "https://www.cbo.gov/publication/62031",
+        "description": "As ordered reported by the House Committee on Foreign Affairs on January 21, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

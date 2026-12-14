@@ -1,0 +1,91 @@
+{
+  "bill": "119-s-3798",
+  "legis_num": "S. 3798",
+  "title": "Safe Access to Cash Act of 2026",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3798es/html/BILLS-119s3798es.htm",
+  "summary": {
+    "id": "119-s-3798",
+    "label": "S. 3798",
+    "title": "Safe Access to Cash Act of 2026",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-10-05",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Cruz, Ted [R-TX]",
+    "crs_summary": "Safe Access to Cash Act of 2026\nThis bill establishes new federal criminal offenses for robberies involving automated teller machines (ATMs), including stand-alone ATMs.\nSpecifically, the bill prohibits the robbery or attempted robbery of a person who is using or servicing an ATM. A violation is punishable by a fine, a prison term of up to 20 years, or both.\nThe bill also makes it unlawful to (1) tamper with, damage, remove, or steal an ATM without authorization and remove money or property from the ATM with the intent to steal it; or (2) receive, possess, conceal, store, barter, sell, or dispose of any money or property stolen from the ATM. A violation is punishable by a fine, a prison term (e.g., up to 10 years if the value of the stolen money and property exceeds $1,000), or both.\nThese new prohibitions apply with respect to any ATM owned, operated, or sponsored by a bank, credit union, or savings and loan association, regardless of whether the ATM is located on the physical premises of or owned and operated by the institution.\nFinally, the bill establishes enhanced penalties for ATM-related criminal offenses (or attempted offenses) that involve a forcible assault or use of a dangerous weapon (up to 25 years in prison), the forced accompaniment of another person (up to 30 years in prison), or the killing of another person (any years or life in prison).",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2026-04-09T19:00:00Z",
+        "title": "S. 3798, Safe Access to Cash Act of 2026",
+        "url": "https://www.cbo.gov/publication/62323",
+        "description": "As reported by the Senate Committee on the Judiciary on March 5, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-09-30T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3798es/xml/BILLS-119s3798es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-03-05T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3798rs/xml/BILLS-119s3798rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2026-02-05T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3798is/xml/BILLS-119s3798is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3798",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3798.xml",
+    "source_updated": "2026-11-03T21:29:10Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-03-05",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3798rs/html/BILLS-119s3798rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-09-30",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3798es/html/BILLS-119s3798es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-3798",
+        "title": "S. 3798, Safe Access to Cash Act of 2026",
+        "date": "2026-04-09",
+        "url": "https://www.cbo.gov/publication/62323",
+        "description": "As reported by the Senate Committee on the Judiciary on March 5, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

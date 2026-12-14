@@ -1,0 +1,71 @@
+{
+  "bill": "119-s-1939",
+  "legis_num": "S. 1939",
+  "title": "BARK Act of 2025",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1939es/html/BILLS-119s1939es.htm",
+  "summary": {
+    "id": "119-s-1939",
+    "label": "S. 1939",
+    "title": "BARK Act of 2025",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-12-09",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Warnock, Raphael G. [D-GA]",
+    "crs_summary": "Bring Animals Relief and Kibble Act of 2025 or the BARK Act of 2025\nThis bill provides civil and criminal liability protections for the donation of pet food and pet supplies to nonprofit organizations (e.g., animal shelters), states, or local governments.\nSpecifically, the bill limits liability for persons (individuals or entities) arising from the nature, age, packaging, or condition of food or pet supplies that meet all quality and labeling standards and are donated in good faith for the ultimate distribution to pets, service animals, or emotional support animals.\nFurther, the bill limits liability for nonprofit organizations, states, or local governments arising from donated items received in good faith for the ultimate distribution to pets, service animals, or emotional support animals.\nThese liability protections for persons, nonprofit organizations, states, and local governments do not apply to acts or omissions that constitute gross negligence or intentional misconduct resulting in injury or death to the ultimate user or recipient.\nIn addition, the bill limits liability for persons who donate, in good faith, pet food or pet supplies that do not meet all quality and labeling standards if the nonprofit organization, state, or local government receiving the items is informed of the distressed or defective condition and agrees to recondition them.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1939es/xml/BILLS-119s1939es.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-06-04T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1939is/xml/BILLS-119s1939is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1939",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1939.xml",
+    "source_updated": "2026-12-11T17:02:21Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Introduced in Senate",
+      "date": "2025-06-04",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1939is/html/BILLS-119s1939is.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1939es/html/BILLS-119s1939es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

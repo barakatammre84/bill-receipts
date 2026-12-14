@@ -1,0 +1,76 @@
+{
+  "bill": "119-s-3175",
+  "legis_num": "S. 3175",
+  "title": "CIPZIP Act of 2025",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175es/html/BILLS-119s3175es.htm",
+  "summary": {
+    "id": "119-s-3175",
+    "label": "S. 3175",
+    "title": "CIPZIP Act of 2025",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-12-08",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Lankford, James [R-OK]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-07T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175es/xml/BILLS-119s3175es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-09-14T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175rs/xml/BILLS-119s3175rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-11-18T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175is/xml/BILLS-119s3175is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3175",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3175.xml",
+    "source_updated": "2026-12-09T12:28:36Z"
+  },
+  "sections": 4,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-09-14",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175rs/html/BILLS-119s3175rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-07",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175es/html/BILLS-119s3175es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

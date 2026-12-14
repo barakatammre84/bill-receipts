@@ -1,0 +1,47 @@
+{
+  "bill": "119-hr-11245",
+  "legis_num": "H.R. 11245",
+  "title": "Foreign Intelligence Accountability Act",
+  "category": "Items that may be considered pursuant to a rule",
+  "text_url": "https://docsadmin-clerk.house.gov/billsthisweek/20261207/PIH-FIAA-4_xml%20-%20702.pdf",
+  "summary": {
+    "id": "119-hr-11245",
+    "label": "H.R. 11245",
+    "title": "Foreign Intelligence Accountability Act",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-12-10",
+      "text": "Rule H. Res. 1691 failed passage of House."
+    },
+    "sponsor": "Rep. Crawford, Eric A. \"Rick\" [R-AR-1]",
+    "crs_summary": "Foreign Intelligence Accountability Act\nThis bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until December 31, 2029. (Among other things, Title VII authorizes the United States to conduct programmatic surveillance [i.e., surveillance without individual court orders] targeting non-U.S. persons abroad.) The bill also expands related privacy and civil liberties protections.\nIn general, Title VII addresses electronic surveillance and other methods of acquiring foreign intelligence information that are directed at targets outside the United States. This includes Section 702, which concerns surveillance of non-U.S. persons believed to be abroad. Information about U.S. persons may incidentally be acquired by this type of surveillance and subsequently queried (searched) under certain circumstances.\nIn addition to reauthorizing Title VII, the bill requires the Office of the Director of National Intelligence and the Foreign Intelligence Surveillance Court to review all U.S. person queries on a monthly basis. Queries that do not comply with established standards or involve potential civil liberties or privacy abuses are subject to further investigation.\nThe bill also requires the Federal Bureau of Investigation to keep records of sensitive queries (e.g., queries identifying U.S. elected officials) and subjects those records to further review.\nAdditionally, the bill prohibits U.S. person queries designed solely to (1) extract information on legally protec",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11245ih/xml/BILLS-119hr11245ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11245.xml",
+    "source_updated": "2026-12-11T09:06:45Z"
+  },
+  "sections": 0,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list yet.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

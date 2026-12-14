@@ -1,0 +1,71 @@
+{
+  "bill": "119-hr-2385",
+  "legis_num": "H.R. 2385",
+  "title": "CREATE AI Act of 2025, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/H2385_RH_xml.pdf",
+  "summary": {
+    "id": "119-hr-2385",
+    "label": "H.R. 2385",
+    "title": "CREATE AI Act of 2025",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-06-25",
+      "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0."
+    },
+    "sponsor": "Rep. Obernolte, Jay [R-CA-23]",
+    "crs_summary": "Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2025 or the CREATE AI Act of 2025\nThis bill establishes a national program to provide U.S. researchers, educators, and students with access to artificial intelligence (AI) data, computational resources, educational tools and services, and testbeds.\nThe program, to be known as the National Artificial Intelligence Research Resource (NAIRR), must be established by the National Science Foundation (NSF) to improve U.S. AI research capacity and spur the strategic development of AI capabilities. NAIRR may accept and use donated resources from the private sector and federal agencies.\nThose eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with a demonstrable mission need.\nNSF must select a nongovernmental organization to operate NAIRR (i.e., an operating entity) through a competitive and transparent process. The operating entity must ensure that a significant percentage of the annual allotment of computational resources is provided to projects primarily focused on AI privacy, ethics, safety, security, risk mitigation, or trustworthiness. The operating entity must also establish minimum security requirements for all individuals interac",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2025-03-26T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385ih/xml/BILLS-119hr2385ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2385.xml",
+    "source_updated": "2026-12-10T19:58:59Z"
+  },
+  "sections": 6,
+  "family_line": "Fees and charges (Government fees)",
+  "family_money": [
+    {
+      "id": "fees",
+      "label": "Fees and charges",
+      "explanation": "Sets or changes a fee that people or businesses pay to the government.",
+      "programs": [
+        {
+          "name": "Government fees",
+          "count": 1,
+          "places": [
+            "Sec. 5603"
+          ],
+          "quote": "… ‘‘(c) FEE SCHEDULE.—The Director of the National Science Foundation may establish a fee schedule for access to the NAIRR. Fees charged under this subsection may be retained and used for the purposes of this title.",
+          "where": "Sec. 5603",
+          "heading": "POLICIES AND GOVERNANCE OF THE NAIRR"
+        }
+      ]
+    }
+  ],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

@@ -1,0 +1,103 @@
+{
+  "bill": "119-s-1092",
+  "legis_num": "S. 1092",
+  "title": "WIPPES Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119s1092es.pdf",
+  "summary": {
+    "id": "119-s-1092",
+    "label": "S. 1092",
+    "title": "WIPPES Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-03-24",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Merkley, Jeff [D-OR]",
+    "crs_summary": "Wastewater Infrastructure Pollution Prevention and Environmental Safety Act or the WIPPES Act\nThis bill requires entities responsible for the labeling or retail packaging of certain premoistened, nonwoven wipes (e.g., baby wipes, cleaning wipes, or personal care wipes) to label such products with the phrase Do Not Flush and accompanying symbol as depicted under specified industry guidelines.\nThe Federal Trade Commission must enforce these requirements and must issue guidance to assist applicable entities in complying with the labeling requirements.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2025-08-01T15:32:00Z",
+        "title": "S. 1092, WIPPES Act",
+        "url": "https://www.cbo.gov/publication/61627",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on May 21, 2025"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-03-22T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092es/xml/BILLS-119s1092es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2025-09-19T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092rs/xml/BILLS-119s1092rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-03-24T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092is/xml/BILLS-119s1092is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1092",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1092.xml",
+    "source_updated": "2026-12-10T15:57:20Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-63",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt63/html/CRPT-119srpt63.htm",
+      "views": [],
+      "cbo": [
+        "CBO estimates that the costs to comply with the intergovernmental and private-sector mandates would not exceed the thresholds established in UMRA ($103 million and $206 million in 2025, respectively, adjusted annually for inflation).",
+        "1092 would cost the FTC $4 million over the 2025-2030 period to issue guidance and monitor and enforce those requirements."
+      ],
+      "price_tag": null,
+      "cbo_missing_at_filing": true
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2025-09-19",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092rs/html/BILLS-119s1092rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-03-22",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092es/html/BILLS-119s1092es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-1092",
+        "title": "S. 1092, WIPPES Act",
+        "date": "2025-08-01",
+        "url": "https://www.cbo.gov/publication/61627",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on May 21, 2025"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

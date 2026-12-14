@@ -1,0 +1,98 @@
+{
+  "bill": "119-s-252",
+  "legis_num": "S. 252",
+  "title": "GOOD Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s252es/html/BILLS-119s252es.htm",
+  "summary": {
+    "id": "119-s-252",
+    "label": "S. 252",
+    "title": "GOOD Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-12-10",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Johnson, Ron [R-WI]",
+    "crs_summary": "Guidance Out Of Darkness Act or the GOOD Act\n This bill establishes requirements concerning the posting of agency guidance documents. Specifically, an agency must publish guidance documents online on the dates they are issued, publish all of its guidance documents that are in effect in a single location on a designated website, display a hyperlink on its website that provides access to the guidance documents on such website, and indicate on such website if a guidance document has been rescinded.\n The documents must be categorized as guidance documents and further divided into subcategories.",
+    "crs_summary_version": "Introduced in Senate",
+    "cbo": [
+      {
+        "date": "2026-09-03T20:40:00Z",
+        "title": "S. 252, Guidance Out Of Darkness Act",
+        "url": "https://www.cbo.gov/publication/62751",
+        "description": "As ordered reported by the Senate Committee on Homeland Security and Governmental Affairs on August 6, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-10T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s252es/xml/BILLS-119s252es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-09-14T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s252rs/xml/BILLS-119s252rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-01-24T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s252is/xml/BILLS-119s252is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/252",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s252.xml",
+    "source_updated": "2026-12-12T12:08:35Z"
+  },
+  "sections": 8,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-09-14",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s252rs/html/BILLS-119s252rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-10",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s252es/html/BILLS-119s252es.htm"
+    },
+    "changes": [
+      {
+        "kind": "reworded",
+        "where": "Sec. 4",
+        "heading": "SINGLE LOCATION",
+        "detail": "was: …the Director under subsection (d)…; now: …the Director under subsection (e)…"
+      }
+    ],
+    "total": 1
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-252",
+        "title": "S. 252, Guidance Out Of Darkness Act",
+        "date": "2026-09-03",
+        "url": "https://www.cbo.gov/publication/62751",
+        "description": "As ordered reported by the Senate Committee on Homeland Security and Governmental Affairs on August 6, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

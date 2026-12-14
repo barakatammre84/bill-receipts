@@ -1,0 +1,83 @@
+{
+  "bill": "119-hr-3334",
+  "legis_num": "H.R. 3334",
+  "title": "USCP Empowerment Act of 2025, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/H3334_SUS_xml (1).pdf",
+  "summary": {
+    "id": "119-hr-3334",
+    "label": "H.R. 3334",
+    "title": "USCP Empowerment Act of 2025",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-06-24",
+      "text": "Ordered to be Reported (Amended) by Voice Vote."
+    },
+    "sponsor": "Rep. Crane, Elijah [R-AZ-2]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nUSCP Empowerment Act of 2026\nThis bill authorizes the U.S. Capitol Police (USCP) to respond to credible threats posed by drones (i.e., unmanned aircraft systems) to the safety or security of the U.S. Capitol and Supreme Court buildings and grounds, as well as Members of Congress, congressional officers, and their immediate family members.\nSpecifically, the bill authorizes the USCP to\n• detect, identify, monitor, and track drone operations or disrupt control of a drone, without prior consent;\n• warn a drone operator;\n• seize, exercise control of, or confiscate a drone; or\n• use reasonable force to disable, damage, or destroy a drone.\nThe Capitol Police Board (which oversees the USCP) must consult with the Federal Aviation Administration and the Federal Communications Commission to ensure that any USCP drone actions do not adversely affect or interfere with aviation safety and efficiency. The board must also coordinate with the Marshal of the Supreme Court on any action that may affect the Supreme Court building and grounds.\nThe USCP may disclose outside the agency intercepted communications to or from a drone only when the Capitol Police Board determines that the disclosure is necessary to investigate or prosecute a violation of law or to support the Department of Defense, a federal law enforcement agency, or federal enforc",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [
+      {
+        "date": "2026-09-10T15:52:00Z",
+        "title": "H.R. 3334, USCP Empowerment Act of 2025",
+        "url": "https://www.cbo.gov/publication/62769",
+        "description": "As ordered reported by the House Committee on House Administration on June 24, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2025-05-13T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334ih/xml/BILLS-119hr3334ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3334",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3334.xml",
+    "source_updated": "2026-12-03T19:40:19Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 2",
+      "heading": "AUTHORITY OF UNITED STATES CAPITOL POLICE WITH RESPECT TO UNMANNED AIRCRAFT AND UNMANNED AIRCRAFT SYSTEMS",
+      "quote": "… Notwithstanding section 46502 of title 49, United States Code, or sections 32, 1030, and 1367 and chapters 119 and 206 of title 18, United States Code, the Capitol Police Board may take, and may authorize such personnel in the United States Capitol …"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-hr-3334",
+        "title": "H.R. 3334, USCP Empowerment Act of 2025",
+        "date": "2026-09-10",
+        "url": "https://www.cbo.gov/publication/62769",
+        "description": "As ordered reported by the House Committee on House Administration on June 24, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

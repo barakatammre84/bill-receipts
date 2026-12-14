@@ -1,0 +1,201 @@
+{
+  "bill": "119-hr-11373",
+  "legis_num": "H.R. 11373",
+  "title": "SECURE 2.0 Technical Corrections Act of 2026, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/H11373_SUS_xml.pdf",
+  "summary": {
+    "id": "119-hr-11373",
+    "label": "H.R. 11373",
+    "title": "SECURE 2.0 Technical Corrections Act of 2026",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-12-11",
+      "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+    },
+    "sponsor": "Rep. Smith, Jason [R-MO-8]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-12-11T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11373ih/xml/BILLS-119hr11373ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11373",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11373.xml",
+    "source_updated": "2026-12-12T09:23:24Z"
+  },
+  "sections": 75,
+  "family_line": "Your taxes (Child tax credit, Earned income tax credit) · School and student loans (Student loans) · Paychecks and jobs (Unemployment benefits) · Fees and charges (Government fees)",
+  "family_money": [
+    {
+      "id": "taxes",
+      "label": "Your taxes",
+      "explanation": "Names a part of the federal tax code that sets what households owe or get back.",
+      "programs": [
+        {
+          "name": "Child tax credit",
+          "count": 1,
+          "places": [
+            "Sec. 2305"
+          ],
+          "quote": "… (d) MODIFICATION OF DISALLOWANCE PERIOD.— (1) CHILD TAX CREDIT.—Section 24(g)(1) is amended— (A) in subparagraph (B), by striking ‘‘for which there was a final determination that the taxpayer’s claim of credit under this section was’’ each …",
+          "where": "Sec. 2305",
+          "heading": "NOTICE AND REVIEW WITH RESPECT TO MULTIYEAR BANS ON CLAIMING CREDITS"
+        },
+        {
+          "name": "Earned income tax credit",
+          "count": 1,
+          "places": [
+            "Sec. 2305"
+          ],
+          "quote": "… (3) EARNED INCOME TAX CREDIT.—Section 32(k)(1) is amended— (A) in subparagraph (B), by striking ‘‘for which there was a final determination that the taxpayer’s claim of credit under this section was’’ eac",
+          "where": "Sec. 2305",
+          "heading": "NOTICE AND REVIEW WITH RESPECT TO MULTIYEAR BANS ON CLAIMING CREDITS"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "label": "School and student loans",
+      "explanation": "Names college aid or student loans.",
+      "programs": [
+        {
+          "name": "Student loans",
+          "count": 1,
+          "places": [
+            "Sec. 1002"
+          ],
+          "quote": "… (3) TAX ON EXCESS CONTRIBUTIONS.—Paragraph (1) of section 4979(f) is amended by inserting ‘‘or to a plan that provides for matching contributions on qualified student loan payments (as defined in section 401(m)(4)(D))’’ before ‘‘) of the …",
+          "where": "Sec. 1002",
+          "heading": "TECHNICAL AMENDMENTS RELATING TO SECURE 2.0 ACT OF 2022"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "label": "Paychecks and jobs",
+      "explanation": "Names unemployment benefits, or pay for federal workers and service members.",
+      "programs": [
+        {
+          "name": "Unemployment benefits",
+          "count": 2,
+          "places": [
+            "Sec. 3002",
+            "Sec. 3003"
+          ],
+          "quote": "… b) TASK FORCE RESPONSIBILITIES.—It shall be the responsibility of the Task Force to— (1) coordinate with applicable State agencies to identify Federal pandemic unemployment compensation payments issued on prepaid debit cards that— (A) are …",
+          "where": "Sec. 3002",
+          "heading": "NATIONAL RECOVERY COORDINATOR AND TASK FORCE"
+        }
+      ]
+    },
+    {
+      "id": "fees",
+      "label": "Fees and charges",
+      "explanation": "Sets or changes a fee that people or businesses pay to the government.",
+      "programs": [
+        {
+          "name": "Government fees",
+          "count": 1,
+          "places": [
+            "Sec. 2107"
+          ],
+          "quote": "(a) IN GENERAL.—Section 6159(f) is amended by striking paragraph (2) and inserting the following: ‘‘(2) WAIVER.—No fee shall be imposed on an installment agreement under this section in the case of any taxpayer with an adjusted gross …",
+          "where": "Sec. 2107",
+          "heading": "INSTALLMENT AGREEMENT FEES ELIMINATED FOR CERTAIN INDIVIDUALS"
+        }
+      ]
+    }
+  ],
+  "findings_summary": [
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "count": 2
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "count": 1
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 3
+    }
+  ],
+  "findings": [
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 1002",
+      "heading": "TECHNICAL AMENDMENTS RELATING TO SECURE 2.0 ACT OF 2022",
+      "quote": "… striking ‘‘January 1, 2025’’ and inserting ‘‘January 1, …",
+      "detail": "January 1, 2025 → January 1, 2026"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 2305",
+      "heading": "NOTICE AND REVIEW WITH RESPECT TO MULTIYEAR BANS ON CLAIMING CREDITS",
+      "quote": "… Notwithstanding section 6512(b)(3) of the Internal Revenue Code of 1986, in the case of a petition with respect to a disallowance period described in subparagraph (B), the Tax Court shall have jurisdiction to determine the amount of an overpayment …"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Sec. 2503",
+      "heading": "PENALTIES FOR IMPROPER TAX PREPARATION OR MISAPPROPRIATION OF REFUNDS",
+      "quote": "… striking ‘‘$50’’ and inserting …",
+      "detail": "$50 → $250; $25,000 → $50,000; $25,000 → $75,000; $500 → $650; $500 → $1,000"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 2703",
+      "heading": "WHISTLEBLOWER PRIVACY PROTECTIONS",
+      "quote": "… Notwithstanding sections 7458 and 7461, a whistleblower shall proceed anonymously before the Tax Court for all proceedings under this section absent a finding by the Tax Court that a societal interest exists for disclosing the whistleblower’s identity which …"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Sec. 7213B",
+      "heading": "FAILURE OF IRS CONTRACTORS TO MAINTAIN SAFEGUARDS",
+      "quote": "… striking ‘‘$1,000’’ and inserting …",
+      "detail": "$1,000 → $5,000"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 3003",
+      "heading": "EXTENSION OF THE STATUTE OF LIMITATIONS FOR PANDEMIC UNEMPLOYMENT FRAUD BY INDIVIDUALS UNDER CERTAIN UNEMPLOYMENT PROGRAMS",
+      "quote": "… Notwithstanding any other provision of law and subject to paragraph (2), any criminal prosecution or civil enforcement action for a violation of, or conspiracy to violate, section 371, 641, 1028A, 1029, 1341, 1343, 1344, 1349, 1956, or 1957 of title 18, United …"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

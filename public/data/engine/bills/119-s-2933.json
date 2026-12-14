@@ -1,0 +1,91 @@
+{
+  "bill": "119-s-2933",
+  "legis_num": "S. 2933",
+  "title": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.\"",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2933es/html/BILLS-119s2933es.htm",
+  "summary": {
+    "id": "119-s-2933",
+    "label": "S. 2933",
+    "title": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\".",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-09-24",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Justice, James C. [R-WV]",
+    "crs_summary": "This bill redesignates a playground in the New River Gorge National Park and Preserve in West Virginia as the Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2026-08-06T18:32:00Z",
+        "title": "S. 2933, a bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the “Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer”",
+        "url": "https://www.cbo.gov/publication/62647",
+        "description": "As ordered reported by the Senate Committee on Energy and Natural Resources on July 29, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-09-23T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2933es/xml/BILLS-119s2933es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-09-17T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2933rs/xml/BILLS-119s2933rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-09-29T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2933is/xml/BILLS-119s2933is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2933",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2933.xml",
+    "source_updated": "2026-12-11T14:01:06Z"
+  },
+  "sections": 1,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-09-17",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2933rs/html/BILLS-119s2933rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-09-23",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2933es/html/BILLS-119s2933es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-2933",
+        "title": "S. 2933, a bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the &#x201C;Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer&#x201D;",
+        "date": "2026-08-06",
+        "url": "https://www.cbo.gov/publication/62647",
+        "description": "As ordered reported by the Senate Committee on Energy and Natural Resources on July 29, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

@@ -1,0 +1,103 @@
+{
+  "bill": "119-s-1759",
+  "legis_num": "S. 1759",
+  "title": "Supersonic Aviation Modernization Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759rs/html/BILLS-119s1759rs.htm",
+  "summary": {
+    "id": "119-s-1759",
+    "label": "S. 1759",
+    "title": "Supersonic Aviation Modernization Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-12-11",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Budd, Ted [R-NC]",
+    "crs_summary": "Supersonic Aviation Modernization Act\nThis bill directs the Federal Aviation Administration (FAA) to allow civil aircraft to operate at speeds above Mach 1 (i.e., supersonic) over land in the United States under certain conditions.\nSpecifically, the FAA must issue or revise regulations to allow for the operation of civil aircraft at speeds greater than Mach 1 in the national airspace system without a special authorization, so long as no sonic boom reaches the ground in the United States.\nCurrent regulations prohibit civil aircraft from operating above Mach 1 speeds over land in the United States without a special flight authorization issued by the FAA.",
+    "crs_summary_version": "Introduced in Senate",
+    "cbo": [
+      {
+        "date": "2026-08-31T16:58:00Z",
+        "title": "S. 1759, Supersonic Aviation Modernization Act",
+        "url": "https://www.cbo.gov/publication/62737",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on July 22, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-10T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759es/xml/BILLS-119s1759es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-11-10T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759rs/xml/BILLS-119s1759rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-05-14T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759is/xml/BILLS-119s1759is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1759",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1759.xml",
+    "source_updated": "2026-12-12T12:36:04Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-160",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt160/html/CRPT-119srpt160.htm",
+      "views": [],
+      "cbo": [
+        "On that basis, CBO estimates that implementing the bill would cost $4 million over the 2026-2031 period.",
+        "Of that amount, about $1 million would support rulemaking activities and $3 million would cover the associated cost to implement, enforce, and update the rules."
+      ],
+      "price_tag": null,
+      "cbo_missing_at_filing": true
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-11-10",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759rs/html/BILLS-119s1759rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-10",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759es/html/BILLS-119s1759es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-1759",
+        "title": "S. 1759, Supersonic Aviation Modernization Act",
+        "date": "2026-08-31",
+        "url": "https://www.cbo.gov/publication/62737",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on July 22, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

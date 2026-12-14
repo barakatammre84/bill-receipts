@@ -1,0 +1,68 @@
+{
+  "bill": "119-hr-2805",
+  "legis_num": "H.R. 2805",
+  "title": "PLAN for Broadband Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/h2805_rh_xml.pdf",
+  "summary": {
+    "id": "119-hr-2805",
+    "label": "H.R. 2805",
+    "title": "PLAN for Broadband Act",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-09-16",
+      "text": "Ordered to be Reported by the Yeas and Nays: 34 - 0."
+    },
+    "sponsor": "Rep. Walberg, Tim [R-MI-5]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. \nProper Leadership to Align Networks for Broadband Act or the PLAN for Broadband Act\nThis bill requires the National Telecommunications and Information Administration (NTIA) to develop and implement a national strategy to improve the coordination and management of federal broadband programs to meet the goal of providing high-speed, affordable broadband service across the United States. The strategy must also address barriers, costs, and administrative burdens for state, local, and tribal governments participating in these programs.\nThe NTIA must also develop and publish for public comment a plan for the implementation of the national strategy. Among other requirements, the implementation plan must (1) describe the roles and responsibilities of relevant agencies and interagency mechanisms, and (2) provide a plan for holding agencies accountable for objectives identified in the strategy.\nThe NTIA must submit the strategy and implementation plan to Congress and must periodically brief Congress on implementation progress.\nFinally, the Government Accountability Office must submit a report to Congress that assesses the efficacy of the strategy and implementation plan and makes recommendations for improving them.",
+    "crs_summary_version": "Ordered to be Reported, House",
+    "cbo": [
+      {
+        "date": "2026-10-16T19:43:00Z",
+        "title": "H.R. 2805, PLAN for Broadband Act",
+        "url": "https://www.cbo.gov/publication/62863",
+        "description": "As ordered reported by the House Committee on Energy and Commerce on September 16, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2025-04-09T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805ih/xml/BILLS-119hr2805ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2805",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2805.xml",
+    "source_updated": "2026-12-10T17:47:40Z"
+  },
+  "sections": 6,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-hr-2805",
+        "title": "H.R. 2805, PLAN for Broadband Act",
+        "date": "2026-10-16",
+        "url": "https://www.cbo.gov/publication/62863",
+        "description": "As ordered reported by the House Committee on Energy and Commerce on September 16, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

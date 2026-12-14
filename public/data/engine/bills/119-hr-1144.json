@@ -1,0 +1,84 @@
+{
+  "bill": "119-hr-1144",
+  "legis_num": "H.R. 1144",
+  "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/August 30, 2025 HR 1144.Submit for July 2026 Floor (2).pdf",
+  "summary": {
+    "id": "119-hr-1144",
+    "label": "H.R. 1144",
+    "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2025-07-22",
+      "text": "Ordered to be Reported (Amended) by Voice Vote."
+    },
+    "sponsor": "Rep. Smith, Christopher H. [R-NJ-4]",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nFrederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025\nThis bill reauthorizes international antitrafficking programs and activities through FY2030 and establishes a new program to help victims of trafficking. It also allows certain humanitarian organizations to continue to receive U.S. assistance in countries for which assistance is otherwise restricted because of a failure to meet minimum standards for the elimination of human trafficking. \nSpecifically, the bill reauthorizes through FY2030 funding for\n• the Department of State, including for the Office to Monitor and Combat Trafficking in Persons and for programs to end modern slavery;\n• the Department of Health and Human Services (HHS), including for the National Human Trafficking Hotline; and\n• the Department of Justice for grants to support trafficking victims inside the United States, including housing assistance grants.\nThe bill also reauthorizes through FY2030 International Megan's Law, which requires sex offenders to provide certain information about their intended travel outside the United States.\nThe bill authorizes HHS to carry out a new program to help trafficking victims integrate or reintegrate into society.\nFinally, for countries that do not meet the minimum standards for the elimination of human trafficking, this bill ",
+    "crs_summary_version": "Other Summary Version, House",
+    "cbo": [
+      {
+        "date": "2025-08-14T21:10:00Z",
+        "title": "H.R. 1144, Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025",
+        "url": "https://www.cbo.gov/publication/61603",
+        "description": "As ordered reported by the House Committee on Foreign Affairs on July 22, 2025"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2025-02-07T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1144ih/xml/BILLS-119hr1144ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/1144",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1144.xml",
+    "source_updated": "2026-12-10T23:35:11Z"
+  },
+  "sections": 9,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Sec. 301",
+      "heading": "EXTENSION OF AUTHORIZATIONS UNDER THE VICTIMS OF TRAFFICKING AND VIOLENCE PROTECTION ACT OF 2000",
+      "quote": "… striking ‘‘$19,500,000’’ and all that follows, and inserting …",
+      "detail": "$19.5 million → $30.8 million"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-hr-1144",
+        "title": "H.R. 1144, Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025",
+        "date": "2025-08-14",
+        "url": "https://www.cbo.gov/publication/61603",
+        "description": "As ordered reported by the House Committee on Foreign Affairs on July 22, 2025"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

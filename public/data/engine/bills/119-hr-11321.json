@@ -1,0 +1,273 @@
+{
+  "bill": "119-hr-11321",
+  "legis_num": "H.R. 11321",
+  "title": "Health Care Extenders and Improvement Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/HEALTH-PKGE-EOY_01_xml.pdf",
+  "summary": {
+    "id": "119-hr-11321",
+    "label": "H.R. 11321",
+    "title": "Health Care Extenders and Improvement Act",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-12-10",
+      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, Education and Workforce, the Budget, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+    },
+    "sponsor": "Rep. Guthrie, Brett [R-KY-2]",
+    "crs_summary": "Health Care Extenders and Improvement Act\nThis bill extends a variety of health care programs and requirements, including those relating to Medicaid, Medicare, and public health. It also establishes requirements to increase transparency regarding certain health care services and to address public health issues. \nThe bill extends several programs and requirements through December 31, 2027, including\n• an increased Medicaid federal matching rate for Puerto Rico,\n• increased payments under the Medicare physician fee schedule,\n• the Medicare-Dependent Hospital Program,\n• the Community Health Center Fund and the National Health Service Corps, and\n• the Special Diabetes Program for Type I Diabetes and the Special Diabetes Program for Indians.\nIt also extends many programs that address public health threats and other emergencies through December 31, 2028 (e.g., the National Disaster Medical System) and establishes new programs relating to these situations (e.g., regional biocontainment laboratories).\nThe bill also establishes several other new programs and requirements, including\n• standards relating to prior authorization processes under Medicare Advantage plans;\n• requirements for infant formula manufacturers and the Food and Drug Administration following the discovery of contaminated, adulterated, or misbranded infant formula;\n• requirements for hospitals and insurers to publicly disclose certain information about health care costs; and \n• adding xylazine (also known as tranq) to",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-12-10T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11321ih/xml/BILLS-119hr11321ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11321",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11321.xml",
+    "source_updated": "2026-12-11T21:54:41Z"
+  },
+  "sections": 112,
+  "family_line": "Health care (Medicare, Medicaid, Community health centers)",
+  "family_money": [
+    {
+      "id": "health",
+      "label": "Health care",
+      "explanation": "Names a public health coverage program or its payments.",
+      "programs": [
+        {
+          "name": "Medicare",
+          "count": 34,
+          "places": [
+            "Sec. 2",
+            "Sec. 102",
+            "Sec. 107",
+            "Sec. 110",
+            "Sec. 111",
+            "Sec. 201",
+            "Sec. 202",
+            "Sec. 203"
+          ],
+          "quote": "… Revising phase-in of clinical laboratory test payment changes under Medicare. Sec. 204. Extending incentive payments for participation in eligible alternative payment models.",
+          "where": "Sec. 2",
+          "heading": "TABLE OF CONTENTS"
+        },
+        {
+          "name": "Medicaid",
+          "count": 22,
+          "places": [
+            "Sec. 2",
+            "Sec. 101",
+            "Sec. 103",
+            "Sec. 106",
+            "Sec. 107",
+            "Sec. 108",
+            "Sec. 109",
+            "Sec. 110"
+          ],
+          "quote": "… Extension of Medicaid protections against spousal impoverishment for recipients of home and community-based services.",
+          "where": "Sec. 2",
+          "heading": "TABLE OF CONTENTS"
+        },
+        {
+          "name": "Community health centers",
+          "count": 1,
+          "places": [
+            "Sec. 2"
+          ],
+          "quote": "… Extension for community health centers and National Health Service Corps. Sec. 402. Extension of the special diabetes programs.",
+          "where": "Sec. 2",
+          "heading": "TABLE OF CONTENTS"
+        }
+      ]
+    }
+  ],
+  "findings_summary": [
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "count": 12
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 6
+    }
+  ],
+  "findings": [
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 101",
+      "heading": "EXTENSION OF INCREASE IN FMAP FOR PUERTO RICO",
+      "quote": "… striking ‘‘September 30, 2027’’ and inserting ‘‘December 31, …",
+      "detail": "September 30, 2027 → December 31, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 104",
+      "heading": "EXTENSION OF MEDICAID PROTECTIONS AGAINST SPOUSAL IMPOVERISHMENT FOR RECIPIENTS OF HOME AND COMMUNITY-BASED SERVICES",
+      "quote": "… striking ‘‘September 30, 2027’’ and inserting ‘‘December 31, …",
+      "detail": "September 30, 2027 → December 31, 2027"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 107",
+      "heading": "STATE OPTION TO PROVIDE QUALIFYING COMMUNITY-BASED MOBILE CRISIS INTERVENTION SERVICES",
+      "quote": "… Notwithstanding section 1905(b) or 1905(ff) and subject to paragraph (2) of this subsection and subsections (y) and (z) of section 1905, with respect to a State that meets the requirements described in subsection (d), the Federal medical …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 113",
+      "heading": "ENSURING ACCURATE PAYMENTS TO PHARMACIES AND PREVENTING ABUSIVE SPREAD PRICING IN MEDICAID",
+      "quote": "… Notwithstanding any other provision of law, the Secretary of Health and Human Services may implement the amendments made by this section by program instruction or otherwise"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 201",
+      "heading": "EXTENSION OF THE WORK GEOGRAPHIC INDEX FLOOR",
+      "quote": "… striking ‘‘January 1, 2027’’ and inserting ‘‘January 1, …",
+      "detail": "January 1, 2027 → January 1, 2028"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 202",
+      "heading": "EXTENSION OF TEMPORARY INCLUSION OF AUTHORIZED ORAL ANTIVIRAL DRUGS AS COVERED PART D DRUGS",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘June 28, …",
+      "detail": "December 31, 2026 → June 28, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 206",
+      "heading": "EXTENSION OF THE MEDICARE-DEPENDENT HOSPITAL (MDH) PROGRAM",
+      "quote": "… striking ‘‘January 1, 2027’’ and inserting ‘‘January 1, …",
+      "detail": "January 1, 2027 → January 1, 2028"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 207",
+      "heading": "EXTENSION OF INCREASED INPATIENT HOSPITAL PAYMENT ADJUSTMENT FOR CERTAIN LOWVOLUME HOSPITALS",
+      "quote": "… Notwithstanding any other provision of law, the Secretary of Health and Human Services may implement the amendments made by this section by program instruction or otherwise"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 218",
+      "heading": "MEDICARE INCENTIVES FOR BEHAVIORAL HEALTH INTEGRATION WITH PRIMARY CARE",
+      "quote": "… Notwithstanding any other provision of law, the Secretary may implement the provisions of this subsection by program instruction or otherwise"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 225",
+      "heading": "EXPANDING NUMBER OF ADDITIONAL RESIDENCY POSITIONS",
+      "quote": "… Notwithstanding any other provision of law, the Secretary of Health and Human Services may implement the amendments made by this section by program instruction or otherwise"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 501",
+      "heading": "TEMPORARY REASSIGNMENT OF STATE AND LOCAL PERSONNEL DURING A PUBLIC HEALTH EMERGENCY",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘December 31, …",
+      "detail": "December 31, 2026 → December 31, 2028"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 503",
+      "heading": "HOSPITAL PREPAREDNESS PROGRAM",
+      "quote": "… striking ‘‘September 30, 2023’’ and inserting ‘‘December 31, …",
+      "detail": "September 30, 2023 → December 31, 2028"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 531",
+      "heading": "MEDICAL COUNTERMEASURE PRIORITY REVIEW VOUCHER",
+      "quote": "… striking ‘‘October 1, 2023’’ and inserting ‘‘December 31, …",
+      "detail": "October 1, 2023 → December 31, 2028"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 534",
+      "heading": "REGIONAL HEALTH CARE EMERGENCY PREPAREDNESS AND RESPONSE SYSTEMS",
+      "quote": "… striking ‘‘September 30, 2023’’ and inserting ‘‘December 31, …",
+      "detail": "September 30, 2023 → December 31, 2028"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 536",
+      "heading": "ENSURING COLLABORATION AND COORDINATION IN MEDICAL COUNTERMEASURE DEVELOPMENT",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘December 31, …",
+      "detail": "December 31, 2026 → December 31, 2028"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 538",
+      "heading": "NATIONAL DISASTER MEDICAL SYSTEM",
+      "quote": "… striking ‘‘December 31, 2026’’ and inserting ‘‘December 31, …",
+      "detail": "December 31, 2026 → December 31, 2028"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 606",
+      "heading": "SHARING FOOD SAFETY INFORMATION WITH STATE, LOCAL, TRIBAL, AND TERRITORIAL AUTHORITIES",
+      "quote": "… Notwithstanding section 301(j) and any other law, regulation, or policy, the Secretary may share, with a State, local, Tribal, or territorial authority with counterpart functions related to the protection of public health, unredacted information …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 803",
+      "heading": "PROVIDING ADDITIONAL IMPLEMENTATION FUNDING FOR NO SURPRISES ACT PROVISIONS",
+      "quote": "… striking ‘‘December 31, 2026; and’’ and inserting ‘‘September 30, …",
+      "detail": "December 31, 2026 → September 30, 2027"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}
