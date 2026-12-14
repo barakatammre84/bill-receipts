@@ -15575,7 +15575,28 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2025",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 50000,
+        "firms": [],
+        "issues": [
+          "Budget/Appropriations",
+          "Constitution",
+          "Defense",
+          "Financial Institutions/Investments/Securities",
+          "Government Issues",
+          "Homeland Security",
+          "Law Enforcement/Crime/Criminal Justice"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/2ad62b1c-049c-4c88-9496-a9e62d4c36b7/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-14"
     },
     "software-and-information-industry-association": {
       "name": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
@@ -15591,7 +15612,33 @@
             "SIIA"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "SIIA",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Communications/Broadcasting/Radio/TV",
+          "Computer Industry",
+          "Consumer Issues/Safety/Products",
+          "Copyright/Patent/Trademark",
+          "Education",
+          "Science/Technology",
+          "Torts"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-14"
     },
     "business-software-alliance": {
       "name": "BUSINESS SOFTWARE ALLIANCE",
@@ -15605,7 +15652,28 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 1220000,
+        "firms": [],
+        "issues": [
+          "Computer Industry",
+          "Copyright/Patent/Trademark",
+          "Defense",
+          "Education",
+          "Intelligence",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Trade (domestic/foreign)"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/5ba3c793-d597-45e1-896b-4f44b0e904db/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-14"
     },
     "stanford-university": {
       "name": "STANFORD UNIVERSITY",
@@ -15619,7 +15687,41 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 12,
+        "own_reports": 3,
+        "own_expenses": 390000,
+        "firms": [
+          {
+            "name": "AKIN GUMP STRAUSS HAUER & FELD",
+            "income": 120000
+          },
+          {
+            "name": "FIERCE GOVERNMENT RELATIONS",
+            "income": 60000
+          },
+          {
+            "name": "THE BAGLEY GROUP, LLC",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Education",
+          "Immigration",
+          "Medical/Disease Research/Clinical Labs",
+          "Science/Technology",
+          "Sports/Athletics",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": "Teaching and Research University",
+        "state": "CA",
+        "latest_url": "https://lda.gov/filings/public/filing/37c8a4b8-d67f-434a-a9d6-ff539c3ff8c9/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-14"
     },
     "university-of-michigan": {
       "name": "UNIVERSITY OF MICHIGAN",
@@ -15633,7 +15735,37 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 3,
+        "own_expenses": 490000,
+        "firms": [
+          {
+            "name": "STRATEGIC MARKETING INNOVATIONS",
+            "income": 90000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Defense",
+          "Education",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Immigration",
+          "Medicare/Medicaid",
+          "Science/Technology",
+          "Sports/Athletics",
+          "Taxation/Internal Revenue Code",
+          "Transportation"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/22c0f398-f0d6-44a4-a0d0-59ed70871d4f/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-14"
     },
     "google-client-services-llc": {
       "name": "GOOGLE CLIENT SERVICES LLC",
@@ -15647,7 +15779,89 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 39,
+        "own_reports": 3,
+        "own_expenses": 9660000,
+        "firms": [
+          {
+            "name": "S-3 GROUP",
+            "income": 510000
+          },
+          {
+            "name": "FULCRUM PUBLIC AFFAIRS LLC",
+            "income": 180000
+          },
+          {
+            "name": "MARSHALL & POPP, LLC",
+            "income": 180000
+          },
+          {
+            "name": "AKIN GUMP STRAUSS HAUER & FELD",
+            "income": 150000
+          },
+          {
+            "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+            "income": 150000
+          },
+          {
+            "name": "RYAN COSTELLO STRATEGIES",
+            "income": 150000
+          },
+          {
+            "name": "JEFFRIES STRATEGIES LLC",
+            "income": 135000
+          },
+          {
+            "name": "OFF HILL STRATEGIES L.L.C.",
+            "income": 100000
+          },
+          {
+            "name": "FOCUS DC LLC",
+            "income": 90000
+          },
+          {
+            "name": "ML STRATEGIES, LLC",
+            "income": 90000
+          },
+          {
+            "name": "THE SIMMONS & RUSSELL GROUP, LLC",
+            "income": 80000
+          },
+          {
+            "name": "PACESETTER STRATEGIES FORMERLY KNOWN AS K. BLACK STRATEGIES LLC",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Advertising",
+          "Budget/Appropriations",
+          "Consumer Issues/Safety/Products",
+          "Copyright/Patent/Trademark",
+          "Defense",
+          "Education",
+          "Energy/Nuclear",
+          "Foreign Relations",
+          "Health Issues",
+          "Homeland Security",
+          "Immigration",
+          "Intelligence",
+          "Labor Issues/Antitrust/Workplace",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Science/Technology",
+          "Small Business",
+          "Taxation/Internal Revenue Code",
+          "Telecommunications",
+          "Trade (domestic/foreign)"
+        ],
+        "described_as": "&#226;€‹Internet technology company.",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/91ab77a7-9cd8-476f-a04d-1652ec3ef93c/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-14"
     },
     "bsa-the-software-alliance-formerly-bsa-business-software-alliance-inc": {
       "name": "BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC)",
@@ -15663,7 +15877,33 @@
             "CGCN GROUP, LLC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 1,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "CGCN GROUP, LLC",
+            "income": 30000
+          }
+        ],
+        "issues": [
+          "Computer Industry",
+          "Copyright/Patent/Trademark",
+          "Defense",
+          "Education",
+          "Intelligence",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Trade (domestic/foreign)"
+        ],
+        "described_as": "Technology Association",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/fae3d903-9159-4426-9f44-1985a2a7b186/print/",
+        "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+      },
+      "checked_on": "2026-12-14"
     },
     "cognizant-technology-solutions-u-s-corporation": {
       "name": "COGNIZANT TECHNOLOGY SOLUTIONS U.S. CORPORATION",
@@ -15677,7 +15917,28 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 1220000,
+        "firms": [],
+        "issues": [
+          "Defense",
+          "Education",
+          "Foreign Relations",
+          "Immigration",
+          "Labor Issues/Antitrust/Workplace",
+          "Taxation/Internal Revenue Code",
+          "Telecommunications"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/3d9393a7-e51d-424b-b5c5-09c7fea610a1/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-14"
     },
     "cedars-sinai-medical-center": {
       "name": "CEDARS-SINAI MEDICAL CENTER",
@@ -15693,7 +15954,30 @@
             "MCALLISTER & QUINN, LLC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "MCALLISTER & QUINN, LLC",
+            "income": 120000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Defense",
+          "Health Issues",
+          "Science/Technology"
+        ],
+        "described_as": "Academic health center.",
+        "state": "CA",
+        "latest_url": "https://lda.gov/filings/public/filing/a9f32946-d688-4bda-abc8-18f526f25ee7/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-14"
     },
     "federation-of-american-scientists-dba-alliance-for-learning-innovation": {
       "name": "FEDERATION OF AMERICAN SCIENTISTS - DBA ALLIANCE FOR LEARNING INNOVATION",
@@ -15709,7 +15993,25 @@
             "LEWIS-BURKE ASSOCIATES, LLC"
           ]
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 1,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "LEWIS-BURKE ASSOCIATES, LLC",
+            "income": 20000
+          }
+        ],
+        "issues": [],
+        "described_as": "Non-profit organization advancing policy on science and technology.",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/41e2fadf-4460-436e-9305-87eb1f3f4ce8/print/",
+        "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+      },
+      "checked_on": "2026-12-14"
     },
     "red-hat-inc": {
       "name": "RED HAT INC",
@@ -15723,7 +16025,29 @@
           "latest_period": "4th Quarter (Oct 1 - Dec 31) 2025",
           "hired": []
         }
-      ]
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 3,
+        "own_expenses": 120000,
+        "firms": [
+          {
+            "name": "HETTINGER STRATEGY GROUP LLC",
+            "income": 60000
+          }
+        ],
+        "issues": [
+          "Computer Industry",
+          "Defense",
+          "Government Issues"
+        ],
+        "described_as": null,
+        "state": "NC",
+        "latest_url": "https://lda.gov/filings/public/filing/18357b63-127d-44fd-a05d-79efcc77ed70/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-14"
     }
   }
 }
