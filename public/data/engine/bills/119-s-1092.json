@@ -8,10 +8,10 @@
     "id": "119-s-1092",
     "label": "S. 1092",
     "title": "WIPPES Act",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-03-24",
-      "text": "Held at the desk."
+      "date": "2026-12-14",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Merkley, Jeff [D-OR]",
     "crs_summary": "Wastewater Infrastructure Pollution Prevention and Environmental Safety Act or the WIPPES Act\nThis bill requires entities responsible for the labeling or retail packaging of certain premoistened, nonwoven wipes (e.g., baby wipes, cleaning wipes, or personal care wipes) to label such products with the phrase Do Not Flush and accompanying symbol as depicted under specified industry guidelines.\nThe Federal Trade Commission must enforce these requirements and must issue guidance to assist applicable entities in complying with the labeling requirements.",
@@ -43,7 +43,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1092",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1092.xml",
-    "source_updated": "2026-12-10T15:57:20Z"
+    "source_updated": "2026-12-15T09:05:39Z"
   },
   "sections": 2,
   "family_line": null,

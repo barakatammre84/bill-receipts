@@ -7,17 +7,22 @@
   "summary": {
     "id": "119-hr-2385",
     "label": "H.R. 2385",
-    "title": "CREATE AI Act of 2025",
-    "status": "introduced",
+    "title": "CREATE AI Act of 2026",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-06-25",
-      "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0."
+      "date": "2026-12-14",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Rep. Obernolte, Jay [R-CA-23]",
-    "crs_summary": "Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2025 or the CREATE AI Act of 2025\nThis bill establishes a national program to provide U.S. researchers, educators, and students with access to artificial intelligence (AI) data, computational resources, educational tools and services, and testbeds.\nThe program, to be known as the National Artificial Intelligence Research Resource (NAIRR), must be established by the National Science Foundation (NSF) to improve U.S. AI research capacity and spur the strategic development of AI capabilities. NAIRR may accept and use donated resources from the private sector and federal agencies.\nThose eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with a demonstrable mission need.\nNSF must select a nongovernmental organization to operate NAIRR (i.e., an operating entity) through a competitive and transparent process. The operating entity must ensure that a significant percentage of the annual allotment of computational resources is provided to projects primarily focused on AI privacy, ethics, safety, security, risk mitigation, or trustworthiness. The operating entity must also establish minimum security requirements for all individuals interac",
-    "crs_summary_version": "Introduced in House",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives.\nCreating Resources for Every American To Experiment with Artificial Intelligence Act of 2026 or the CREATE AI Act of 2026\nThis bill formally authorizes the National Science Foundation (NSF) to make permanent an existing pilot program that shares artificial intelligence (AI) resources with researchers and educators. This program is known as the National Artificial Intelligence Research Resource (NAIRR).\nSpecifically, if NSF determines that the NAIRR pilot program is successful, it must permanently establish the program in coordination with the National AI Initiative interagency committee. Under the bill, the NAIRR must connect U.S. researchers and educators to various resources (e.g., computational, educational, data, and software resources) provided by federal agencies, state governments, or nongovernment entities.\nThose eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with a demonstrable mission need.\nNSF may establish a fee schedule for access to the NAIRR, which must include a free tier of access and must ensure that the primary purpose of the NAIRR is to support research.\nNSF is also authorized to sele",
+    "crs_summary_version": "Ordered to be Reported, House",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-12-14T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385rh/xml/BILLS-119hr2385rh.xml"
+      },
       {
         "type": "Introduced in House",
         "date": "2025-03-26T04:00:00Z",
@@ -26,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2385.xml",
-    "source_updated": "2026-12-10T19:58:59Z"
+    "source_updated": "2026-12-15T09:08:26Z"
   },
   "sections": 6,
   "family_line": "Fees and charges (Government fees)",
@@ -53,7 +58,87 @@
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2025-03-26",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385ih/html/BILLS-119hr2385ih.htm"
+    },
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-12-14",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385rh/html/BILLS-119hr2385rh.htm"
+    },
+    "changes": [
+      {
+        "kind": "added",
+        "where": "Sec. 2",
+        "heading": "DEFINITIONS",
+        "detail": "DEFINITIONS. Section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401; enacted as part of division E of the William M. (Mac) Thornberry National Defense …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 5602",
+        "heading": "RESOURCES OF THE NAIRR",
+        "detail": "RESOURCES OF THE NAIRR. ``(a) In General.--The Director of the National Science Foundation shall carry out the following:"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 5603",
+        "heading": "POLICIES AND GOVERNANCE OF THE NAIRR",
+        "detail": "POLICIES AND GOVERNANCE OF THE NAIRR. ``(a) User Eligibility.--"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 4",
+        "heading": "CONFORMING AMENDMENTS",
+        "detail": "CONFORMING AMENDMENTS. (a) National Artificial Intelligence Initiative Act of 2020.--The National Artificial Intelligence Initiative Act of 2020 is amended-- (1) in section 5103 (15 U.S.C. 9413)-- …"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 2",
+        "heading": "FINDINGS",
+        "detail": "FINDINGS. Congress finds the following: (1) Cutting-edge artificial intelligence research relies on access to computational resources and large datasets. (2) Access to the computational resources and …"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 5601",
+        "heading": "DEFINITIONS",
+        "detail": "DEFINITIONS. ``In this title:"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 5602",
+        "heading": "ESTABLISHMENT; GOVERNANCE",
+        "detail": "ESTABLISHMENT; GOVERNANCE. ``(a) Establishment.--Not later than one year after the date of the enactment of the Creating Resources for Every American To Experiment with Artificial Intelligence Act of …"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 5603",
+        "heading": "RESOURCES OF THE NAIRR",
+        "detail": "RESOURCES OF THE NAIRR. ``(a) In General.--The head of the Program Management Office, acting through the Director of the Operating Entity and in coordination with the NAIRR Steering Subcommittee and …"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 5604",
+        "heading": "NAIRR PROCESSES AND PROCEDURES",
+        "detail": "NAIRR PROCESSES AND PROCEDURES. ``(a) User Eligibility.--"
+      },
+      {
+        "kind": "removed",
+        "where": "Sec. 5605",
+        "heading": "NAIRR FUNDING",
+        "detail": "NAIRR FUNDING. ``To carry out this title, to the maximum extent practicable, the NAIRR is authorized to accept and use donations of cash, services, and personal property from the private sector.''. …"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 3",
+        "heading": "NATIONAL ARTIFICIAL INTELLIGENCE RESEARCH RESOURCE",
+        "detail": "was: …INTELLIGENCE RESEARCH RESOURCE. (a) NAIRR Steering Subcommittee. Section 5103 of the William M. (Mac) Thornberry National Defense Authorization Act for…; now: …INTELLIGENCE RESEARCH RESOURCE. (a) In General. The National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401 et seq.; enacted as division E…"
+      }
+    ],
+    "total": 11
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

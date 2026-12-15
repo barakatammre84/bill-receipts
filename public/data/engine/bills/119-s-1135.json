@@ -14,8 +14,8 @@
       "text": "Held at the desk."
     },
     "sponsor": "Sen. Curtis, John R. [R-UT]",
-    "crs_summary": "",
-    "crs_summary_version": "",
+    "crs_summary": "This bill requires the Forest Service to study the feasibility of designating the Bonneville Shoreline Trail as a national scenic trail. The trail extends approximately 280 miles along the shoreline of Lake Bonneville from the Idaho-Utah border to Nephi, Utah.",
+    "crs_summary_version": "Passed Senate",
     "cbo": [
       {
         "date": "2026-04-13T19:18:00Z",
@@ -43,7 +43,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1135",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1135.xml",
-    "source_updated": "2026-11-24T13:55:09Z"
+    "source_updated": "2026-12-14T17:14:59Z"
   },
   "sections": 1,
   "family_line": null,

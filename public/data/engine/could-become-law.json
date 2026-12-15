@@ -3,6 +3,124 @@
   "congress_ends": "2027-01-03",
   "bills": [
     {
+      "id": "119-hr-255",
+      "label": "H.R. 255",
+      "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-14",
+        "text": "UNANIMOUS CONSENT REQUEST - Mr. Bost asked unanimous consent that the Clerk be directed to make the change in the engrossment of the bill that was placed at the desk. Agreed to without objection."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr255ih/xml/BILLS-119hr255ih.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/255",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "119-hr-2805",
+      "label": "H.R. 2805",
+      "title": "PLAN for Broadband Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-14",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-10-16T19:43:00Z",
+          "url": "https://www.cbo.gov/publication/62863"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805ih/xml/BILLS-119hr2805ih.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2805",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "119-hr-6207",
+      "label": "H.R. 6207",
+      "title": "Chip EQUIP Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-14",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-10-27T16:08:00Z",
+          "url": "https://www.cbo.gov/publication/62874"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6207ih/xml/BILLS-119hr6207ih.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/6207",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "119-hr-5584",
+      "label": "H.R. 5584",
+      "title": "LIFT AI Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-14",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5584rh/xml/BILLS-119hr5584rh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "119-hr-11333",
+      "label": "H.R. 11333",
+      "title": "Registration Review of Glyphosate Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-14",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11333ih/xml/BILLS-119hr11333ih.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11333",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "119-hr-2385",
+      "label": "H.R. 2385",
+      "title": "CREATE AI Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-14",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": "Fees and charges (Government fees)",
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385rh/xml/BILLS-119hr2385rh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
+      "checked_on": "2026-12-15"
+    },
+    {
       "id": "119-hr-11373",
       "label": "H.R. 11373",
       "title": "SECURE 2.0 Technical Corrections Act of 2026",

@@ -8,16 +8,21 @@
     "id": "119-hr-5584",
     "label": "H.R. 5584",
     "title": "LIFT AI Act",
-    "status": "introduced",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-06-25",
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 34 - 1."
+      "date": "2026-12-14",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Rep. Kean, Thomas H. [R-NJ-7]",
     "crs_summary": "Literacy in Future Technologies Artificial Intelligence Act or the LIFT AI Act\nThis bill authorizes the National Science Foundation to make merit-based grants to institutions of higher education, nonprofit organizations, and consortia of such entities to support artificial intelligence (AI) literacy for K-12 students and educators. Grants may be used for research and development of educational curricula, instructional material, professional development for teachers, and evaluation methods for AI literacy at the K-12 level.",
     "crs_summary_version": "Introduced in House",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-12-14T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5584rh/xml/BILLS-119hr5584rh.xml"
+      },
       {
         "type": "Introduced in House",
         "date": "2025-09-26T04:00:00Z",
@@ -26,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5584.xml",
-    "source_updated": "2026-08-27T19:35:38Z"
+    "source_updated": "2026-12-15T09:08:25Z"
   },
   "sections": 2,
   "family_line": null,
@@ -35,7 +40,20 @@
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2025-09-26",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5584ih/html/BILLS-119hr5584ih.htm"
+    },
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-12-14",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5584rh/html/BILLS-119hr5584rh.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

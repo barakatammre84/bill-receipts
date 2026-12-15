@@ -4,14 +4,46 @@
   "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
   "category": "Items that may be considered",
   "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119hres_HR11244_xml.pdf",
-  "summary": null,
+  "summary": {
+    "id": "119-hres-1699",
+    "label": "H.Res. 1699",
+    "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-12-14",
+      "text": "Placed on the House Calendar, Calendar No. 105."
+    },
+    "sponsor": "Rep. Scott, Austin [R-GA-8]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-12-14T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1699rh/xml/BILLS-119hres1699rh.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-resolution/1699",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1699.xml",
+    "source_updated": "2026-12-15T17:11:24Z"
+  },
   "sections": 3,
   "family_line": null,
   "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],
-  "committee_reports": [],
+  "committee_reports": [
+    {
+      "citation": "H. Rept. 119-932",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt932/html/CRPT-119hrpt932.htm",
+      "views": [],
+      "cbo": [],
+      "price_tag": null,
+      "cbo_missing_at_filing": null
+    }
+  ],
   "versions": null,
   "cbo_list": {
     "estimated_before_vote": false,

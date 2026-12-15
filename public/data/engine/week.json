@@ -1,7 +1,7 @@
 {
   "week": "2026-12-14",
   "source": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-  "schedule_updated": "2026-12-14T20:02:32.143",
+  "schedule_updated": "2026-12-15T10:50:26.873",
   "bills": [
     {
       "bill": "119-s-4009",
@@ -448,9 +448,23 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 0,
+      "version_changes": 11,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
       "family": "Fees and charges (Government fees)",
+      "price": null
+    },
+    {
+      "bill": "119-hr-11346",
+      "legis_num": "H.R. 11346",
+      "title": "D.C. Violent Crime Accountability Act",
+      "cbo": 0,
+      "findings": 0,
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0,
+      "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
       "price": null
     },
     {

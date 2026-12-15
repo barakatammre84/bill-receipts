@@ -8,14 +8,14 @@
     "id": "119-s-1510",
     "label": "S. 1510",
     "title": "Civil Rights Cold Case Records Collection Reauthorization Act",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2025-12-16",
-      "text": "Held at the desk."
+      "date": "2026-12-14",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Cruz, Ted [R-TX]",
-    "crs_summary": "",
-    "crs_summary_version": "",
+    "crs_summary": "Civil Rights Cold Case Records Collection Reauthorization Act\nThis bill extends for four additional years the authority of the Civil Rights Cold Case Records Review Board, which oversees the review and release of government-held records related to unsolved civil rights cases from 1940 to 1979. (The board's authority is currently set to expire in January 2027.)\nFurther, the bill requires state and local governments to transmit to the National Archives and Records Administration certain cold case records for inclusion in the Civil Rights Cold Case Records Collection. The bill also authorizes the review board to reimburse state or local governments, upon request, for certain expenses related to transmitting these records.",
+    "crs_summary_version": "Passed Senate",
     "cbo": [],
     "text_versions": [
       {
@@ -31,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1510",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1510.xml",
-    "source_updated": "2025-12-17T19:24:29Z"
+    "source_updated": "2026-12-15T09:05:41Z"
   },
   "sections": 3,
   "family_line": null,

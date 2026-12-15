@@ -10,8 +10,8 @@
     "title": "Foreign Intelligence Accountability Act",
     "status": "introduced",
     "latest_action": {
-      "date": "2026-12-10",
-      "text": "Rule H. Res. 1691 failed passage of House."
+      "date": "2026-12-14",
+      "text": "Rules Committee Resolution H. Res. 1700 Reported to House. Rule provides for consideration of H.R. 11245 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments. The resolution provides that the amendment printed in the Rules Committee report is considered adopted and the bill, as amended shall be considered as read."
     },
     "sponsor": "Rep. Crawford, Eric A. \"Rick\" [R-AR-1]",
     "crs_summary": "Foreign Intelligence Accountability Act\nThis bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until December 31, 2029. (Among other things, Title VII authorizes the United States to conduct programmatic surveillance [i.e., surveillance without individual court orders] targeting non-U.S. persons abroad.) The bill also expands related privacy and civil liberties protections.\nIn general, Title VII addresses electronic surveillance and other methods of acquiring foreign intelligence information that are directed at targets outside the United States. This includes Section 702, which concerns surveillance of non-U.S. persons believed to be abroad. Information about U.S. persons may incidentally be acquired by this type of surveillance and subsequently queried (searched) under certain circumstances.\nIn addition to reauthorizing Title VII, the bill requires the Office of the Director of National Intelligence and the Foreign Intelligence Surveillance Court to review all U.S. person queries on a monthly basis. Queries that do not comply with established standards or involve potential civil liberties or privacy abuses are subject to further investigation.\nThe bill also requires the Federal Bureau of Investigation to keep records of sensitive queries (e.g., queries identifying U.S. elected officials) and subjects those records to further review.\nAdditionally, the bill prohibits U.S. person queries designed solely to (1) extract information on legally protec",
@@ -26,7 +26,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11245.xml",
-    "source_updated": "2026-12-11T09:06:45Z"
+    "source_updated": "2026-12-15T17:11:24Z"
   },
   "sections": 0,
   "family_line": null,

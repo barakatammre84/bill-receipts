@@ -8,14 +8,14 @@
     "id": "119-s-252",
     "label": "S. 252",
     "title": "GOOD Act",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-12-10",
-      "text": "Held at the desk."
+      "date": "2026-12-14",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Johnson, Ron [R-WI]",
-    "crs_summary": "Guidance Out Of Darkness Act or the GOOD Act\n This bill establishes requirements concerning the posting of agency guidance documents. Specifically, an agency must publish guidance documents online on the dates they are issued, publish all of its guidance documents that are in effect in a single location on a designated website, display a hyperlink on its website that provides access to the guidance documents on such website, and indicate on such website if a guidance document has been rescinded.\n The documents must be categorized as guidance documents and further divided into subcategories.",
-    "crs_summary_version": "Introduced in Senate",
+    "crs_summary": "Guidance Out Of Darkness Act or the GOOD Act\nThis bill establishes requirements concerning the posting of agency guidance documents. Specifically, an agency must publish guidance documents online on the dates they are issued, publish all of its guidance documents that are in effect in a single location on a designated website, display a hyperlink on its website that provides access to the guidance documents on such website, and indicate on such website if a guidance document has been rescinded.\nThe documents must be categorized as guidance documents and further divided into subcategories.\nThe Government Accountability Office must report on compliance of agencies with the requirements of this bill.",
+    "crs_summary_version": "Reported to Senate",
     "cbo": [
       {
         "date": "2026-09-03T20:40:00Z",
@@ -43,7 +43,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/252",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s252.xml",
-    "source_updated": "2026-12-12T12:08:35Z"
+    "source_updated": "2026-12-15T17:21:47Z"
   },
   "sections": 8,
   "family_line": null,

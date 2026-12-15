@@ -8,10 +8,10 @@
     "id": "119-hr-6207",
     "label": "H.R. 6207",
     "title": "Chip EQUIP Act",
-    "status": "introduced",
+    "status": "passed_house",
     "latest_action": {
-      "date": "2026-09-16",
-      "text": "Ordered to be Reported by the Yeas and Nays: 39 - 0."
+      "date": "2026-12-14",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Rep. Lofgren, Zoe [D-CA-18]",
     "crs_summary": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2025 or the Chip EQUIP Act\nThis bill prohibits companies that receive certain federal funds from purchasing specified semiconductor manufacturing equipment made by foreign entities of concern (e.g., companies owned or controlled by China, Iran, North Korea, or Russia) or their subsidiaries for the federally funded project.\nThe CHIPS Act of 2022, which became law in August 2022, appropriated funding for the Department of Commerce to carry out the CHIPS for America provisions enacted in the National Defense Authorization Act for Fiscal Year 2021. These provisions included appropriations for financial incentives to expand domestic manufacturing capacities across the semiconductor supply chain, as well as for research and development programs.\nUnder the bill, Commerce must include in the terms of each agreement with a covered entity (e.g., companies receiving CHIPS funds) prohibitions with respect to a project relating to the procurement, installation, or use of the specified semiconductor manufacturing equipment. The prohibitions must be effective for 10 years beginning on the date on which the agreement is signed.\nThe bill authorizes Commerce to waive these prohibitions under certain circumstances, such as if the specified semiconductor manufacturing equipment is not produced in the United States or an allied or partner country in sufficient and reasonably available quantities or of a satisfactory quality to su",
@@ -33,7 +33,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/6207",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6207.xml",
-    "source_updated": "2026-10-27T16:20:35Z"
+    "source_updated": "2026-12-15T09:05:46Z"
   },
   "sections": 2,
   "family_line": null,

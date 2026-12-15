@@ -4,14 +4,46 @@
   "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
   "category": "Items that may be considered",
   "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119hres_S4668__xml.pdf",
-  "summary": null,
+  "summary": {
+    "id": "119-hres-1698",
+    "label": "H.Res. 1698",
+    "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-12-14",
+      "text": "Placed on the House Calendar, Calendar No. 104."
+    },
+    "sponsor": "Rep. Jack, Brian [R-GA-3]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Reported in House",
+        "date": "2026-12-14T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1698rh/xml/BILLS-119hres1698rh.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-resolution/1698",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1698.xml",
+    "source_updated": "2026-12-15T17:21:19Z"
+  },
   "sections": 1,
   "family_line": null,
   "family_money": [],
   "findings_summary": [],
   "findings": [],
   "white_house": [],
-  "committee_reports": [],
+  "committee_reports": [
+    {
+      "citation": "H. Rept. 119-931",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt931/html/CRPT-119hrpt931.htm",
+      "views": [],
+      "cbo": [],
+      "price_tag": null,
+      "cbo_missing_at_filing": null
+    }
+  ],
   "versions": null,
   "cbo_list": {
     "estimated_before_vote": false,
