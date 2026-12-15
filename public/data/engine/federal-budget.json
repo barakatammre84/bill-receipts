@@ -68,9 +68,9 @@
       "src": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2026-11-30&fields=record_date,classification_desc,line_code_nbr,current_fytd_rcpt_outly_amt&page[size]=100"
     }
   },
-  "budget_checked_on": "2026-12-14",
+  "budget_checked_on": "2026-12-15",
   "debt": {
-    "record_date": "2026-12-10",
+    "record_date": "2026-12-11",
     "held_by_public": 33.04,
     "total": 40.81,
     "source": {
@@ -79,5 +79,5 @@
       "src": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page[size]=1"
     }
   },
-  "debt_checked_on": "2026-12-14"
+  "debt_checked_on": "2026-12-15"
 }

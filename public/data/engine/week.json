@@ -1,7 +1,7 @@
 {
   "week": "2026-12-14",
   "source": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-  "schedule_updated": "2026-12-14T10:51:13.033",
+  "schedule_updated": "2026-12-14T18:11:19.350",
   "bills": [
     {
       "bill": "119-s-4009",
@@ -416,7 +416,9 @@
       "cbo": 0,
       "findings": 0,
       "text": true,
-      "white_house": [],
+      "white_house": [
+        "Strongly supports"
+      ],
       "minority_views": false,
       "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
@@ -489,6 +491,48 @@
       "cbo": 0,
       "findings": 0,
       "text": false,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0,
+      "cbo_estimate": "No CBO cost estimate on CBO's list yet.",
+      "family": null,
+      "price": null
+    },
+    {
+      "bill": "119-hres-1698",
+      "legis_num": "H. Res. 1698",
+      "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+      "cbo": 0,
+      "findings": 0,
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0,
+      "cbo_estimate": "No CBO cost estimate on CBO's list yet.",
+      "family": null,
+      "price": null
+    },
+    {
+      "bill": "119-hres-1699",
+      "legis_num": "H. Res. 1699",
+      "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+      "cbo": 0,
+      "findings": 0,
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0,
+      "cbo_estimate": "No CBO cost estimate on CBO's list yet.",
+      "family": null,
+      "price": null
+    },
+    {
+      "bill": "119-hres-1700",
+      "legis_num": "H. Res. 1700",
+      "title": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+      "cbo": 0,
+      "findings": 0,
+      "text": true,
       "white_house": [],
       "minority_views": false,
       "version_changes": 0,

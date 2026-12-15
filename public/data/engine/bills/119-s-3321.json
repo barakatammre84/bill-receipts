@@ -38,7 +38,14 @@
   "family_money": [],
   "findings_summary": [],
   "findings": [],
-  "white_house": [],
+  "white_house": [
+    {
+      "title": "S. 3321 – Fair Access for Individuals to Receive Leave Act",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S3321.pdf",
+      "stance": "Strongly supports",
+      "quote": "The Administration strongly supports passage of S. 3321, the Fair Access for Individuals to Receive Leave Act (FAIR Leave Act). Under the Family and Medical Leave Act (FMLA) of 1993, married parents who work for the same employer are limited to a combined 12 weeks of leave following the birth or adoption of a child, or to care for a parent with serious health condition."
+    }
+  ],
   "committee_reports": [],
   "versions": {
     "from": {

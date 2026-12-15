@@ -22,6 +22,11 @@
       "bills": 6
     },
     {
+      "term": "question",
+      "count": 5,
+      "bills": 4
+    },
+    {
       "term": "joint resolution",
       "count": 48,
       "bills": 3
@@ -120,21 +125,16 @@
       "term": "secretary of the Senate",
       "count": 3,
       "bills": 1
-    },
-    {
-      "term": "standing committee",
-      "count": 3,
-      "bills": 1
     }
   ],
   "full_explainers_seen": [
     {
       "term": "Fiscal year",
-      "count": 462
+      "count": 474
     },
     {
       "term": "Appropriations",
-      "count": 144
+      "count": 146
     },
     {
       "term": "Cloture and the filibuster",
