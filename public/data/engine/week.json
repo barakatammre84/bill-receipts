@@ -1,7 +1,7 @@
 {
   "week": "2026-12-14",
   "source": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-  "schedule_updated": "2026-12-16T00:28:48.633",
+  "schedule_updated": "2026-12-16T12:53:44.100",
   "bills": [
     {
       "bill": "119-s-4009",
@@ -20,7 +20,7 @@
     {
       "bill": "119-hr-3307",
       "legis_num": "H.R. 3307",
-      "title": "Eastern Mediterranean Gateway Act",
+      "title": "Eastern Mediterranean Gateway Act, as amended",
       "cbo": 1,
       "findings": 0,
       "text": true,
@@ -514,7 +514,21 @@
       "legis_num": "H.R. 11245",
       "title": "Foreign Intelligence Accountability Act, as amended",
       "cbo": 0,
-      "findings": 0,
+      "findings": 1,
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0,
+      "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
+      "price": null
+    },
+    {
+      "bill": "119-s-5985",
+      "legis_num": "S. 5985",
+      "title": "Export Import Bank Reauthorization of 2027",
+      "cbo": 0,
+      "findings": 4,
       "text": true,
       "white_house": [],
       "minority_views": false,
@@ -544,20 +558,6 @@
       "bill": "119-hr-11244",
       "legis_num": "H.R. 11244",
       "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
-      "cbo": 0,
-      "findings": 0,
-      "text": false,
-      "white_house": [],
-      "minority_views": false,
-      "version_changes": 0,
-      "cbo_estimate": "No CBO cost estimate on CBO's list yet.",
-      "family": null,
-      "price": null
-    },
-    {
-      "bill": "119-hr-11245",
-      "legis_num": "H.R. 11245",
-      "title": "Foreign Intelligence Accountability Act",
       "cbo": 0,
       "findings": 0,
       "text": false,

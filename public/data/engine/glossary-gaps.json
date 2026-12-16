@@ -2,29 +2,29 @@
   "about": "Words from the Senate glossary that appear in the bills the engine read, but have no full plain-language explainer yet. Write the top ones next.",
   "next_to_write": [
     {
+      "term": "United States Code",
+      "count": 979,
+      "bills": 15
+    },
+    {
       "term": "authorization",
       "count": 937,
       "bills": 15
     },
     {
-      "term": "United States Code",
-      "count": 969,
-      "bills": 13
+      "term": "public law",
+      "count": 522,
+      "bills": 11
     },
     {
       "term": "oversight",
-      "count": 140,
-      "bills": 10
-    },
-    {
-      "term": "public law",
-      "count": 519,
-      "bills": 9
+      "count": 148,
+      "bills": 11
     },
     {
       "term": "hold",
-      "count": 55,
-      "bills": 5
+      "count": 57,
+      "bills": 6
     },
     {
       "term": "appropriation",
@@ -47,18 +47,28 @@
       "bills": 4
     },
     {
+      "term": "ranking member",
+      "count": 14,
+      "bills": 4
+    },
+    {
       "term": "floor",
       "count": 11,
       "bills": 4
     },
     {
-      "term": "subcommittee",
-      "count": 21,
-      "bills": 3
+      "term": "minority leader",
+      "count": 10,
+      "bills": 4
     },
     {
-      "term": "ranking member",
-      "count": 12,
+      "term": "majority leader",
+      "count": 9,
+      "bills": 4
+    },
+    {
+      "term": "subcommittee",
+      "count": 21,
       "bills": 3
     },
     {
@@ -77,13 +87,8 @@
       "bills": 3
     },
     {
-      "term": "minority leader",
+      "term": "quorum",
       "count": 9,
-      "bills": 3
-    },
-    {
-      "term": "majority leader",
-      "count": 7,
       "bills": 3
     },
     {
@@ -93,11 +98,6 @@
     },
     {
       "term": "president pro tempore",
-      "count": 7,
-      "bills": 2
-    },
-    {
-      "term": "quorum",
       "count": 7,
       "bills": 2
     },
@@ -130,11 +130,11 @@
   "full_explainers_seen": [
     {
       "term": "Fiscal year",
-      "count": 2098
+      "count": 2100
     },
     {
       "term": "Appropriations",
-      "count": 515
+      "count": 517
     },
     {
       "term": "Special rule",
