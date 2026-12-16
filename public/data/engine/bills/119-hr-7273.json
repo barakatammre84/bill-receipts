@@ -1,0 +1,95 @@
+{
+  "bill": "119-hr-7273",
+  "legis_num": "H.R. 7273",
+  "title": "NASA Reauthorization Act of 2026, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/H7273_SUS2_xml.pdf",
+  "summary": {
+    "id": "119-hr-7273",
+    "label": "H.R. 7273",
+    "title": "NASA Reauthorization Act of 2026",
+    "status": "introduced",
+    "latest_action": {
+      "date": "2026-02-04",
+      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 37 - 0."
+    },
+    "sponsor": "Rep. Babin, Brian [R-TX-36]",
+    "crs_summary": "NASA Reauthorization Act of 2026\nThis bill reauthorizes through FY2026 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions.\nSpecifically, the bill requires NASA to submit to Congress a strategy for research and operations in low-Earth orbit. (Low-Earth orbit generally encompasses an altitude of up to 2,000 kilometers.) With respect to the ISS, which sits in low-Earth orbit, NASA must generally maintain a flight cadence necessary to support productive use of the station through its operational lifetime. The bill provides statutory authority for NASA's acquisition of ISS deorbit capabilities from a commercial entity and specifies that NASA must not, to the greatest extent practicable, reduce or deprioritize ISS activities. (In 2024, NASA contracted with SpaceX for the development of an ISS deorbit vehicle.)\nFurther, NASA must report on the risk to science and technology research posed by lack of access to a low-Earth orbit platform (i.e., after retirement of the ISS). NASA may continue to enter into agreements with U.S. commercial entities for the development of one or more private, low-Earth orbit platforms.\nSeparately, the bill directs NASA to continue efforts to support crewed lunar landings and Mars explorations, including through partnerships with the private sector (i.e., ",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-01-30T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7273ih/xml/BILLS-119hr7273ih.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7273.xml",
+    "source_updated": "2026-11-21T00:26:40Z"
+  },
+  "sections": 125,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "count": 1
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 1
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 306",
+      "heading": "INTERNATIONAL SPACE STATION",
+      "quote": "… striking ‘‘September 30, 2030’’ and inserting ‘‘September 30, …",
+      "detail": "September 30, 2030 → September 30, 2032"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 607",
+      "heading": "MARS SAMPLE RETURN",
+      "quote": "… Notwithstanding any other provision of law, no funds may be obligated for implementation of the Program unless and until— (A) the NASA Administrator has conducted the estimate under paragraph (1); (B) the NASA Administrator has satisfied paragraph (2); and (C) …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Sec. 716",
+      "heading": "RELATIONSHIPS WITH THE PEOPLE’S REPUBLIC OF CHINA",
+      "quote": "… None of the funds authorized to be appropriated or otherwise made available under this Act may be obligated or expended for any of the following activities: (1) For NASA or the Office of Science and Technology Policy, as the case may …"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}

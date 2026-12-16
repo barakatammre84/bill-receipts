@@ -3,62 +3,92 @@
   "next_to_write": [
     {
       "term": "authorization",
-      "count": 91,
-      "bills": 12
+      "count": 937,
+      "bills": 15
     },
     {
       "term": "United States Code",
-      "count": 151,
-      "bills": 10
+      "count": 969,
+      "bills": 13
     },
     {
       "term": "oversight",
-      "count": 16,
-      "bills": 7
+      "count": 140,
+      "bills": 10
     },
     {
       "term": "public law",
-      "count": 81,
-      "bills": 6
+      "count": 519,
+      "bills": 9
     },
     {
-      "term": "question",
-      "count": 5,
-      "bills": 4
+      "term": "hold",
+      "count": 55,
+      "bills": 5
     },
     {
-      "term": "joint resolution",
-      "count": 48,
-      "bills": 3
+      "term": "appropriation",
+      "count": 52,
+      "bills": 5
     },
     {
-      "term": "floor",
-      "count": 8,
-      "bills": 3
+      "term": "measure",
+      "count": 46,
+      "bills": 5
     },
     {
       "term": "senator",
+      "count": 15,
+      "bills": 5
+    },
+    {
+      "term": "joint resolution",
+      "count": 52,
+      "bills": 4
+    },
+    {
+      "term": "floor",
+      "count": 11,
+      "bills": 4
+    },
+    {
+      "term": "subcommittee",
+      "count": 21,
+      "bills": 3
+    },
+    {
+      "term": "ranking member",
+      "count": 12,
+      "bills": 3
+    },
+    {
+      "term": "referral",
+      "count": 12,
+      "bills": 3
+    },
+    {
+      "term": "question",
+      "count": 11,
+      "bills": 3
+    },
+    {
+      "term": "joint explanatory statement",
+      "count": 9,
+      "bills": 3
+    },
+    {
+      "term": "minority leader",
+      "count": 9,
+      "bills": 3
+    },
+    {
+      "term": "majority leader",
       "count": 7,
       "bills": 3
     },
     {
-      "term": "hold",
-      "count": 5,
-      "bills": 3
-    },
-    {
-      "term": "appropriation",
-      "count": 36,
-      "bills": 2
-    },
-    {
       "term": "sergeant at arms",
       "count": 10,
-      "bills": 2
-    },
-    {
-      "term": "measure",
-      "count": 9,
       "bills": 2
     },
     {
@@ -67,22 +97,22 @@
       "bills": 2
     },
     {
-      "term": "majority leader",
-      "count": 5,
+      "term": "quorum",
+      "count": 7,
       "bills": 2
     },
     {
-      "term": "referral",
-      "count": 5,
+      "term": "Congressional Record",
+      "count": 6,
       "bills": 2
     },
     {
-      "term": "subcommittee",
-      "count": 4,
+      "term": "joint committee",
+      "count": 3,
       "bills": 2
     },
     {
-      "term": "minority leader",
+      "term": "yield",
       "count": 3,
       "bills": 2
     },
@@ -92,49 +122,23 @@
       "bills": 2
     },
     {
-      "term": "whip",
-      "count": 8,
-      "bills": 1
-    },
-    {
-      "term": "ranking member",
-      "count": 7,
-      "bills": 1
-    },
-    {
-      "term": "quorum",
-      "count": 4,
-      "bills": 1
-    },
-    {
-      "term": "caucus",
-      "count": 3,
-      "bills": 1
-    },
-    {
-      "term": "joint explanatory statement",
-      "count": 3,
-      "bills": 1
-    },
-    {
-      "term": "motion to reconsider",
-      "count": 3,
-      "bills": 1
-    },
-    {
-      "term": "secretary of the Senate",
-      "count": 3,
+      "term": "nomination",
+      "count": 11,
       "bills": 1
     }
   ],
   "full_explainers_seen": [
     {
       "term": "Fiscal year",
-      "count": 474
+      "count": 2098
     },
     {
       "term": "Appropriations",
-      "count": 146
+      "count": 515
+    },
+    {
+      "term": "Special rule",
+      "count": 11
     },
     {
       "term": "Cloture and the filibuster",
@@ -142,19 +146,19 @@
     },
     {
       "term": "Pay-as-you-go (PAYGO)",
-      "count": 8
+      "count": 10
+    },
+    {
+      "term": "Government shutdown",
+      "count": 9
     },
     {
       "term": "Budget reconciliation",
       "count": 6
     },
     {
-      "term": "Special rule",
-      "count": 5
-    },
-    {
-      "term": "Government shutdown",
-      "count": 1
+      "term": "Veto",
+      "count": 2
     },
     {
       "term": "Continuing resolution",
@@ -170,10 +174,6 @@
     },
     {
       "term": "Rider",
-      "count": 0
-    },
-    {
-      "term": "Veto",
       "count": 0
     }
   ]

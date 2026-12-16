@@ -1,0 +1,144 @@
+{
+  "bill": "119-hr-11424",
+  "legis_num": "H.R. 11424",
+  "title": "Water Resources Development Act of 2026",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261214/WRDA26_02_xml[3].pdf",
+  "summary": null,
+  "sections": 251,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "count": 8
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "count": 1
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 2
+    }
+  ],
+  "findings": [
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Sec. 155",
+      "heading": "STUDIES AND PROJECTS FOR DROUGHT RESILIENCY",
+      "quote": "… striking ‘‘$50,000,000’’ and inserting …",
+      "detail": "$50 million → $62.5 million; $90 million → $100 million; $15 million → $19 million; $62 million → $75 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Sec. 1128",
+      "heading": "LAW ENFORCEMENT AT WATER RESOURCES DEVELOPMENT PROJECTS",
+      "quote": "… striking ‘‘$10,000,000’’ and inserting …",
+      "detail": "$10 million → $20 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Sec. 1134",
+      "heading": "HARMFUL ALGAL BLOOM DEMONSTRATION PROGRAM",
+      "quote": "… striking ‘‘$35,000,000’’ and inserting …",
+      "detail": "$35 million → $45 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Sec. 1135",
+      "heading": "SHORELINE AND RIVERINE PROTECTION AND RESTORATION",
+      "quote": "… striking ‘‘$15,000,000’’ and inserting …",
+      "detail": "$15 million → $20 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Sec. 1302",
+      "heading": "GENERAL REAUTHORIZATIONS",
+      "quote": "… striking ‘‘$40,000,000’’ and inserting …",
+      "detail": "$40 million → $60 million; $90 million → $120 million; $10 million → $12.5 million; $60 million → $80 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Sec. 1335",
+      "heading": "ASSATEAGUE ISLAND, MARYLAND AND VIRGINIA",
+      "quote": "… striking ‘‘$35,000,000’’ and inserting …",
+      "detail": "$35 million → $45 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Sec. 1350",
+      "heading": "LOWER BLACKSTONE RIVER, RHODE ISLAND",
+      "quote": "… striking ‘‘$15,000,000’’ and inserting …",
+      "detail": "$15 million → $20 million"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 1360",
+      "heading": "SMALL PROJECTS FOR FLOOD RISK MANAGEMENT, WEST VIRGINIA",
+      "quote": "… Notwithstanding any other provision of law, if a project carried out under this section will benefit an economically disadvantaged community (as defined by the Secretary under section 160 of the Water Resources Development Act of 2020 (33 U"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 1366",
+      "heading": "IMPLEMENTATION OF SECTION 202 PROGRAM",
+      "quote": "… Notwithstanding any other provision of law, with respect to projects carried out under section 202 of the Energy and Water Development Appropriation Act, 1981 (94 Stat"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Sec. 1373",
+      "heading": "ENVIRONMENTAL INFRASTRUCTURE",
+      "quote": "… striking ‘‘$12,000,000’’ and inserting …",
+      "detail": "$12 million → $20 million; $5 million → $13.9 million; $10 million → $20 million; $30 million → $57 million; $3 million → $9 million; $20 million → $116 million; and 83 more"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Sec. 4005",
+      "heading": "PUBLIC BUILDINGS REFORM BOARD",
+      "quote": "… striking ‘‘March 19, 2027’’ and inserting ‘‘December 31, …",
+      "detail": "March 19, 2027 → December 31, 2028"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
+  },
+  "price_tag": null
+}
