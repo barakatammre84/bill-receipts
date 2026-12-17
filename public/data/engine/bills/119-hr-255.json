@@ -7,17 +7,22 @@
   "summary": {
     "id": "119-hr-255",
     "label": "H.R. 255",
-    "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
+    "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"Lieutenant General Bernie Mittemeyer VA Clinic\".",
     "status": "passed_house",
     "latest_action": {
-      "date": "2026-12-14",
-      "text": "UNANIMOUS CONSENT REQUEST - Mr. Bost asked unanimous consent that the Clerk be directed to make the change in the engrossment of the bill that was placed at the desk. Agreed to without objection."
+      "date": "2026-12-15",
+      "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs."
     },
     "sponsor": "Rep. Arrington, Jodey C. [R-TX-19]",
     "crs_summary": "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lubbock, Texas, as the General Bernie Mittemeyer VA Clinic.",
     "crs_summary_version": "Introduced in House",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Engrossed in House",
+        "date": "2026-12-14T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr255eh/xml/BILLS-119hr255eh.xml"
+      },
       {
         "type": "Introduced in House",
         "date": "2025-01-09T05:00:00Z",
@@ -26,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/255",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr255.xml",
-    "source_updated": "2026-12-15T17:20:14Z"
+    "source_updated": "2026-12-16T11:56:40Z"
   },
   "sections": 1,
   "family_line": null,
@@ -35,7 +40,20 @@
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2025-01-09",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr255ih/html/BILLS-119hr255ih.htm"
+    },
+    "to": {
+      "type": "Engrossed in House",
+      "date": "2026-12-14",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr255eh/html/BILLS-119hr255eh.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

@@ -1,7 +1,7 @@
 {
   "week": "2026-12-14",
   "source": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-  "schedule_updated": "2026-12-16T12:53:44.100",
+  "schedule_updated": "2026-12-16T16:59:49.740",
   "bills": [
     {
       "bill": "119-s-4009",
@@ -404,7 +404,7 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 0,
+      "version_changes": 376,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
       "family": "Your taxes (Child tax credit, Earned income tax credit) · School and student loans (Student loans) · Paychecks and jobs (Unemployment benefits) · Fees and charges (Government fees)",
       "price": null
@@ -448,7 +448,7 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 11,
+      "version_changes": 0,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
       "family": "Fees and charges (Government fees)",
       "price": null
@@ -484,7 +484,7 @@
     {
       "bill": "119-hr-11424",
       "legis_num": "H.R. 11424",
-      "title": "Water Resources Development Act of 2026",
+      "title": "Water Resources Development Act of 2026, as amended",
       "cbo": 0,
       "findings": 11,
       "text": true,

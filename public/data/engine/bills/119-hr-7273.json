@@ -14,8 +14,8 @@
       "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 37 - 0."
     },
     "sponsor": "Rep. Babin, Brian [R-TX-36]",
-    "crs_summary": "NASA Reauthorization Act of 2026\nThis bill reauthorizes through FY2026 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions.\nSpecifically, the bill requires NASA to submit to Congress a strategy for research and operations in low-Earth orbit. (Low-Earth orbit generally encompasses an altitude of up to 2,000 kilometers.) With respect to the ISS, which sits in low-Earth orbit, NASA must generally maintain a flight cadence necessary to support productive use of the station through its operational lifetime. The bill provides statutory authority for NASA's acquisition of ISS deorbit capabilities from a commercial entity and specifies that NASA must not, to the greatest extent practicable, reduce or deprioritize ISS activities. (In 2024, NASA contracted with SpaceX for the development of an ISS deorbit vehicle.)\nFurther, NASA must report on the risk to science and technology research posed by lack of access to a low-Earth orbit platform (i.e., after retirement of the ISS). NASA may continue to enter into agreements with U.S. commercial entities for the development of one or more private, low-Earth orbit platforms.\nSeparately, the bill directs NASA to continue efforts to support crewed lunar landings and Mars explorations, including through partnerships with the private sector (i.e., ",
-    "crs_summary_version": "Introduced in House",
+    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nNASA Authorization Act of 2026\nThis bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions.\nFor example, the bill explicitly requires NASA to maintain the capability for a continuous U.S. human presence in low-Earth orbit through FY2032. (Low-Earth orbit encompasses orbits that are relatively close to Earth, at a maximum altitude of approximately 2,000 kilometers.)\nNASA must continue flights to the ISS, which sits in low-Earth orbit, to support the health and safety of ISS crew and make productive use of the station while it is operational. NASA must also continue to plan and administer the eventual transfer of research and operations from the ISS to one or more private, low-Earth orbit platforms and provide regular briefings to Congress on this process.\nWithin 30 days of enactment, NASA must submit to Congress an independent cost estimate for any capabilities procured to deorbit the ISS. (In 2024, NASA contracted with SpaceX for an ISS deorbit vehicle.)\nSeparately, the bill directs NASA to continue supporting the development of human-rated lunar landing capabilities and to maintain NASA’s rock",
+    "crs_summary_version": "Other Summary Version, House",
     "cbo": [],
     "text_versions": [
       {
@@ -26,7 +26,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7273.xml",
-    "source_updated": "2026-11-21T00:26:40Z"
+    "source_updated": "2026-12-16T18:35:26Z"
   },
   "sections": 125,
   "family_line": null,

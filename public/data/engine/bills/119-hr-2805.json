@@ -10,8 +10,8 @@
     "title": "PLAN for Broadband Act",
     "status": "passed_house",
     "latest_action": {
-      "date": "2026-12-14",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
+      "date": "2026-12-15",
+      "text": "Received in the Senate."
     },
     "sponsor": "Rep. Walberg, Tim [R-MI-5]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. \nProper Leadership to Align Networks for Broadband Act or the PLAN for Broadband Act\nThis bill requires the National Telecommunications and Information Administration (NTIA) to develop and implement a national strategy to improve the coordination and management of federal broadband programs to meet the goal of providing high-speed, affordable broadband service across the United States. The strategy must also address barriers, costs, and administrative burdens for state, local, and tribal governments participating in these programs.\nThe NTIA must also develop and publish for public comment a plan for the implementation of the national strategy. Among other requirements, the implementation plan must (1) describe the roles and responsibilities of relevant agencies and interagency mechanisms, and (2) provide a plan for holding agencies accountable for objectives identified in the strategy.\nThe NTIA must submit the strategy and implementation plan to Congress and must periodically brief Congress on implementation progress.\nFinally, the Government Accountability Office must submit a report to Congress that assesses the efficacy of the strategy and implementation plan and makes recommendations for improving them.",
@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Engrossed in House",
+        "date": "2026-12-14T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805eh/xml/BILLS-119hr2805eh.xml"
+      },
+      {
         "type": "Introduced in House",
         "date": "2025-04-09T04:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805ih/xml/BILLS-119hr2805ih.xml"
@@ -33,7 +38,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2805",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2805.xml",
-    "source_updated": "2026-12-15T17:24:42Z"
+    "source_updated": "2026-12-16T11:56:38Z"
   },
   "sections": 6,
   "family_line": null,
@@ -42,7 +47,20 @@
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2025-04-09",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805ih/html/BILLS-119hr2805ih.htm"
+    },
+    "to": {
+      "type": "Engrossed in House",
+      "date": "2026-12-14",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805eh/html/BILLS-119hr2805eh.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
   "cbo_list": {
     "estimated_before_vote": true,
     "headline": "CBO has published a cost estimate.",
