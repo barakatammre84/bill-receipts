@@ -3,23 +3,23 @@
   "next_to_write": [
     {
       "term": "United States Code",
-      "count": 979,
-      "bills": 15
+      "count": 990,
+      "bills": 16
     },
     {
       "term": "authorization",
-      "count": 937,
-      "bills": 15
+      "count": 938,
+      "bills": 16
     },
     {
       "term": "public law",
-      "count": 522,
-      "bills": 11
+      "count": 525,
+      "bills": 12
     },
     {
       "term": "oversight",
-      "count": 148,
-      "bills": 11
+      "count": 140,
+      "bills": 10
     },
     {
       "term": "hold",
@@ -47,28 +47,18 @@
       "bills": 4
     },
     {
-      "term": "ranking member",
-      "count": 14,
-      "bills": 4
-    },
-    {
       "term": "floor",
       "count": 11,
       "bills": 4
     },
     {
-      "term": "minority leader",
-      "count": 10,
-      "bills": 4
-    },
-    {
-      "term": "majority leader",
-      "count": 9,
-      "bills": 4
-    },
-    {
       "term": "subcommittee",
       "count": 21,
+      "bills": 3
+    },
+    {
+      "term": "ranking member",
+      "count": 12,
       "bills": 3
     },
     {
@@ -87,8 +77,18 @@
       "bills": 3
     },
     {
+      "term": "minority leader",
+      "count": 9,
+      "bills": 3
+    },
+    {
       "term": "quorum",
       "count": 9,
+      "bills": 3
+    },
+    {
+      "term": "majority leader",
+      "count": 7,
       "bills": 3
     },
     {
@@ -130,11 +130,11 @@
   "full_explainers_seen": [
     {
       "term": "Fiscal year",
-      "count": 2100
+      "count": 2102
     },
     {
       "term": "Appropriations",
-      "count": 517
+      "count": 518
     },
     {
       "term": "Special rule",

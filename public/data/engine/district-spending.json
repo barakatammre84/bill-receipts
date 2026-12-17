@@ -1623,17 +1623,17 @@
       "grants": 111665848,
       "direct_payments": 651448695
     },
-    "OR-01": {
-      "population": 701594,
-      "contracts": 277405052,
-      "grants": 192597991,
-      "direct_payments": 4238110080
-    },
     "IA-02": {
       "population": 794283,
       "contracts": 154407653,
       "grants": 307165236,
       "direct_payments": 6089001371
+    },
+    "OR-01": {
+      "population": 701594,
+      "contracts": 277412801,
+      "grants": 192597991,
+      "direct_payments": 4238110080
     },
     "TN-04": {
       "population": 781570,
@@ -1719,17 +1719,17 @@
       "grants": 271943681,
       "direct_payments": 2234785772
     },
-    "AZ-06": {
-      "population": 803556,
-      "contracts": 295830474,
-      "grants": 114131911,
-      "direct_payments": 856943959
-    },
     "CA-22": {
       "population": 795088,
       "contracts": 59668422,
       "grants": 12853788,
       "direct_payments": 222131440
+    },
+    "AZ-06": {
+      "population": 803556,
+      "contracts": 295830474,
+      "grants": 114131911,
+      "direct_payments": 856943959
     },
     "CO-08": {
       "population": 724072,

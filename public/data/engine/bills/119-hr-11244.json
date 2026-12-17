@@ -2,8 +2,8 @@
   "bill": "119-hr-11244",
   "legis_num": "H.R. 11244",
   "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
-  "category": "Items that may be considered pursuant to a rule",
-  "text_url": "https://docsadmin-clerk.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm",
   "summary": {
     "id": "119-hr-11244",
     "label": "H.R. 11244",
@@ -28,20 +28,1200 @@
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11244.xml",
     "source_updated": "2026-12-16T22:06:07Z"
   },
-  "sections": 0,
-  "family_line": null,
-  "family_money": [],
-  "findings_summary": [],
-  "findings": [],
+  "sections": 1487,
+  "family_line": "Food help (SNAP, WIC) · Health care (Medicare, Telehealth) · Veterans' benefits (Veterans' health care) · School and student loans (Student loans) · Paychecks and jobs (Military pay)",
+  "family_money": [
+    {
+      "id": "food",
+      "label": "Food help",
+      "explanation": "Names a federal food program that families use.",
+      "programs": [
+        {
+          "name": "SNAP (food stamps)",
+          "count": 2,
+          "places": [
+            "Division A, Sec. 652",
+            "Division H, Sec. 9206"
+          ],
+          "quote": "… (vi) as clause (viii); and (3) by inserting after clause (v) the following new clauses: ``(vi) resources regarding food access and assistance, including the supplemental nutrition assistance program (as such term is defined in section of …",
+          "where": "Division A, Sec. 652",
+          "heading": "PROVISION OF INFORMATION REGARDING FOOD ACCESS AND CHILD CARE FOR MEMBERS RECEIVING ORDERS FOR A CHANGE OF PERMANENT STATION"
+        },
+        {
+          "name": "WIC (mothers, babies, young children)",
+          "count": 1,
+          "places": [
+            "Division A, Sec. 652"
+          ],
+          "quote": "… 2012)), State requirements for eligibility for the special supplemental nutrition program for women, infants, and children established by section 17 of the Child Nutrition Act of 1966 (42 U.S.C.",
+          "where": "Division A, Sec. 652",
+          "heading": "PROVISION OF INFORMATION REGARDING FOOD ACCESS AND CHILD CARE FOR MEMBERS RECEIVING ORDERS FOR A CHANGE OF PERMANENT STATION"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "label": "Health care",
+      "explanation": "Names a public health coverage program or its payments.",
+      "programs": [
+        {
+          "name": "Medicare",
+          "count": 1,
+          "places": [
+            "Division D, Sec. 4401"
+          ],
+          "quote": "… Medicare-Eligible Retiree Health Care 14,349,269 14,349,269 Fund Contributions...................",
+          "where": "Division D, Sec. 4401",
+          "heading": ""
+        },
+        {
+          "name": "Telehealth",
+          "count": 2,
+          "places": [
+            "Division A, Sec. 748",
+            "Division A, Sec. 750"
+          ],
+          "quote": "… subsection (a) are used to assist covered individuals with screen-mediated tasks associated with rehabilitation, patient education, assistive technology, and telehealth appointments. (c) Selection of Technology.--In carrying out the pilot …",
+          "where": "Division A, Sec. 748",
+          "heading": "PILOT PROGRAM TO PROVIDE FOR THE USE OF BLUE-LIGHT DISSIPATING DISPLAYS TO CERTAIN INDIVIDUALS"
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "label": "Veterans' benefits",
+      "explanation": "Names benefits or care for veterans.",
+      "programs": [
+        {
+          "name": "Veterans' health care",
+          "count": 1,
+          "places": [
+            "Division I, Sec. 10901"
+          ],
+          "quote": "… ``(a) Report Required.--The Under Secretary for Health shall submit to the appropriate congressional committees an annual report on the activities of the Veterans Health Administration with respect to emerging therapeutic interventions, …",
+          "where": "Division I, Sec. 10901",
+          "heading": "ANNUAL REPORT ON EMERGING THERAPEUTIC INTERVENTIONS IN THE VETERANS HEALTH ADMINISTRATION"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "label": "School and student loans",
+      "explanation": "Names college aid or student loans.",
+      "programs": [
+        {
+          "name": "Student loans",
+          "count": 1,
+          "places": [
+            "Division E, Sec. 5169"
+          ],
+          "quote": "… one-grade stretches before stretch season and allow bidding on the Pacific Islands region posts on the early assignment cycle; (C) eligibility to receive student loan repayments; (D) incentive pay to extend tours at the Pacific Islands …",
+          "where": "Division E, Sec. 5169",
+          "heading": "REPORT ON PACIFIC ISLANDS EMBASSY STAFFING INCENTIVES"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "label": "Paychecks and jobs",
+      "explanation": "Names unemployment benefits, or pay for federal workers and service members.",
+      "programs": [
+        {
+          "name": "Military pay",
+          "count": 1,
+          "places": [
+            "Division A, Sec. 904"
+          ],
+          "quote": "… (3) Other responsibilities.--The responsibilities assigned to the Commander shall not include military pay and allowances, or funding for facility support that is provided by the military departments.",
+          "where": "Division A, Sec. 904",
+          "heading": "AUTHORITY TO ESTABLISH UNIFIED COMBATANT COMMAND FOR AUTONOMOUS WARFARE"
+        }
+      ]
+    }
+  ],
+  "findings_summary": [
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "count": 30
+    },
+    {
+      "kind": "add_on",
+      "label": "A separate measure added to the bill",
+      "count": 3
+    },
+    {
+      "kind": "rescission",
+      "label": "Takes back money already approved",
+      "count": 1
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "count": 31
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 36
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "count": 17
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "count": 3
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 130",
+      "heading": "CONVEYANCE OF F-14D TOMCAT AIRCRAFT FROM THE NAVY TO THE U",
+      "quote": "… Notwithstanding any other provision of law, upon the conveyance of ownership of the aircraft under subsection (a), the United States shall not be liable for any death, injury, loss, or damage that results from any use of such aircraft by any person other than …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 142",
+      "heading": "EXTENSION OF PROHIBITION ON RETIREMENT OF F-22 AIRCRAFT",
+      "quote": "… striking ``September 30, 2027'' and inserting ``September 30, …",
+      "detail": "September 30, 2027 → September 30, 2032"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 143",
+      "heading": "LIMITATION ON RETIREMENT OF E-3 AIRBORNE WARNING AND CONTROL SYSTEM AIRCRAFT AND REQUIREMENTS RELATING TO E-7 AIRCRAFT",
+      "quote": "… None of the funds authorized to be appropriated by this Act or otherwise made available for fiscal year 2026 or 2027 for the Air Force may be obligated or expended to pause, cancel, or terminate the E-7 Wedgetail aircraft program or to …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 335",
+      "heading": "MODIFICATION AND EXTENSION OF PILOT PROGRAM ON OPTIMIZATION OF AERIAL REFUELING AND FUEL MANAGEMENT IN CONTESTED LOGISTICS ENVIRONMENTS THROUGH USE OF ARTIFICIAL INTELLIGENCE",
+      "quote": "… striking ``January 1, 2027'' and inserting ``January 1, …",
+      "detail": "January 1, 2027 → January 1, 2030"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 515",
+      "heading": "PROHIBITION ON REDUCTION IN THE NUMBER OF PERSONNEL ASSIGNED TO A SERVICE REVIEW AGENCY",
+      "quote": "… striking ``December 31, 2025'' and inserting ``December 31, …",
+      "detail": "December 31, 2025 → December 31, 2031"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 517",
+      "heading": "REAUTHORIZATION OF TEMPORARY AUTHORITY TO DEVELOP AND PROVIDE ADDITIONAL RECRUITMENT INCENTIVES",
+      "quote": "… striking ``December 31, 2025'' and inserting ``December 31, …",
+      "detail": "December 31, 2025 → December 31, 2028"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 602",
+      "heading": "ONE-YEAR EXTENSION OF CERTAIN EXPIRING BONUS AND SPECIAL PAY AUTHORITIES",
+      "quote": "… striking ``December 31, 2026'' and inserting ``December 31, …",
+      "detail": "December 31, 2026 → December 31, 2027"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 603",
+      "heading": "",
+      "quote": "… striking ``$50,000'' and inserting …",
+      "detail": "$50,000 → $60,000"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 605",
+      "heading": "MODIFICATION OF BONUS AUTHORITY FOR SENIOR RESERVE OFFICERS' TRAINING CORPS CADETS AND MIDSHIPMEN",
+      "quote": "… striking ``$5,000'' and inserting …",
+      "detail": "$5,000 → $15,000"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 606",
+      "heading": "INCREASE IN MAXIMUM AMOUNTS OF HOSTILE FIRE PAY AND IMMINENT DANGER PAY",
+      "quote": "… striking ``$450'' and inserting …",
+      "detail": "$450 → $600; $275 → $400"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 641",
+      "heading": "",
+      "quote": "… striking ``December 31, 2026'' and inserting ``December 31, …",
+      "detail": "December 31, 2026 → December 31, 2029"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 744",
+      "heading": "MODIFICATIONS TO EVALUATION AND REPORT ON TRICARE PROGRAM EFFECTIVENESS",
+      "quote": "… striking ``March 1, 1997'' and inserting ``March 1, …",
+      "detail": "March 1, 1997 → March 1, 2027"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 811",
+      "heading": "CORRECTIONS RELATED TO CERTAIN DEFENSE ACQUISITION LAWS",
+      "quote": "… striking ``$2,000,000'' in paragraph (4) and inserting …",
+      "detail": "$2 million → $10 million"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 811",
+      "heading": "CORRECTIONS RELATED TO CERTAIN DEFENSE ACQUISITION LAWS",
+      "quote": "… Notwithstanding section 4351(a) of this title''"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 841",
+      "heading": "AMENDMENT TO REQUIREMENT FOR DOMESTIC STAINLESS STEEL FLATWARE AND DINNERWARE",
+      "quote": "… striking ``January 1, 2029'' and inserting ``January 1, …",
+      "detail": "January 1, 2029 → January 1, 2030"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 854",
+      "heading": "CONSOLIDATION OF RESTRICTIONS OF PROCUREMENT FROM CERTAIN COUNTRIES",
+      "quote": "… Notwithstanding section 5102, this section shall apply to contracts or subcontracts for-- ``(1) specialty metals (including mill products such as bar, billet, slab, wire, plate and sheet) that have not been incorporated into end items or components …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 863",
+      "heading": "TEST PROGRAM FOR NEGOTIATION OF COMPREHENSIVE SMALL BUSINESS SUBCONTRACTING PLANS",
+      "quote": "… striking ``December 31, 2027'' and inserting ``December 31, …",
+      "detail": "December 31, 2027 → December 31, 2037"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 864",
+      "heading": "AMENDMENTS TO THE PROCUREMENT TECHNICAL ASSISTANCE COOPERATIVE AGREEMENT PROGRAM",
+      "quote": "… striking ``$1,500,000'' and inserting …",
+      "detail": "$1.5 million → $2 million; $750,000 → $1 million"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 887",
+      "heading": "BUSINESS OPERATORS FOR NATIONAL DEFENSE PROGRAM",
+      "quote": "… None of the funds authorized to be appropriated by this Act, or otherwise made available for fiscal year 2027 for the Secretary of Defense, may be obligated or expended by the Office of the Secretary of Defense for the Program until the …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 904",
+      "heading": "AUTHORITY TO ESTABLISH UNIFIED COMBATANT COMMAND FOR AUTONOMOUS WARFARE",
+      "quote": "… Notwithstanding section 199 of title 10, United States Code, the Joint Interagency Task Force 401 established under such section shall be a subordinate element of AUTOWARCOM, and the Director of the Task Force shall report to the Commander of …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 906",
+      "heading": "",
+      "quote": "… None of the funds authorized to be appropriated or otherwise made available by this Act for fiscal year 2027 for the Secretary of Defense may be used by the Economic Defense Coordination Unit or any activities of the Economic Defense …"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 1012",
+      "heading": "SETTLEMENT OF ADMIRALTY CLAIMS AGAINST THE UNITED STATES",
+      "quote": "… striking ``$500,000'' both places it appears and inserting …",
+      "detail": "$500,000 → $1 million; $100,000 → $500,000"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 1023",
+      "heading": "MATTERS RELATING TO OCEANOGRAPHIC RESEARCH VESSELS OF THE NAVY",
+      "quote": "… None of the funds authorized to be appropriated by this Act or otherwise made available for fiscal year 2027 for the Department of Defense may be obligated or expended to retire or decommission, prepare to retire or decommission, or …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1031",
+      "heading": "EXTENSION OF PROHIBITION ON USE OF FUNDS FOR TRANSFER OR RELEASE OF INDIVIDUALS DETAINED AT UNITED STATES NAVAL STATION, GUANTANAMO BAY, CUBA, TO THE UNITED STATES",
+      "quote": "… striking ``December 31, 2026'' and inserting ``December 31, …",
+      "detail": "December 31, 2026 → December 31, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1032",
+      "heading": "EXTENSION OF PROHIBITION ON USE OF FUNDS TO CONSTRUCT OR MODIFY FACILITIES IN THE UNITED STATES TO HOUSE DETAINEES TRANSFERRED FROM UNITED STATES NAVAL STATION, GUANTANAMO BAY, CUBA",
+      "quote": "… striking ``December 31, 2026'' and inserting ``December 31, …",
+      "detail": "December 31, 2026 → December 31, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1033",
+      "heading": "EXTENSION OF PROHIBITION ON USE OF FUNDS FOR TRANSFER OR RELEASE OF INDIVIDUALS DETAINED AT UNITED STATES NAVAL STATION, GUANTANAMO BAY, CUBA, TO CERTAIN COUNTRIES",
+      "quote": "… striking ``December 31, 2026'' and inserting ``December 31, …",
+      "detail": "December 31, 2026 → December 31, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1044",
+      "heading": "EXTENSION OF LIMITATION ON RETIREMENT OR DIVESTMENT OF EA18G AIRCRAFT",
+      "quote": "… striking ``September 30, 2027'' and inserting ``September 30, …",
+      "detail": "September 30, 2027 → September 30, 2032"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 1054",
+      "heading": "LIMITATION ON AVAILABILITY OF FUNDS FOR REDUCTIONS RELATING TO ARMY RESERVE EXPEDITIONARY COMBAT AVIATION BRIGADES AND RELATED MATTERS",
+      "quote": "… None of the funds authorized to be appropriated by this Act or otherwise made available for fiscal year 2027 for the Department of the Army may be obligated or expended to reduce the aircraft or other equipment of the Army Reserve …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 1055",
+      "heading": "LIMITATION ON AVAILABILITY OF FUNDS FOR REDUCTION OF FOREIGN LANGUAGE TRAINING PROVIDED BY DEPARTMENT OF DEFENSE",
+      "quote": "None of the funds authorized to be appropriated by this Act or otherwise made available for fiscal year 2027 for the Department of Defense may be obligated or expended to terminate, replace, reduce, or prepare to terminate, replace, or …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 1057",
+      "heading": "PROHIBITION ON AVAILABILITY OF FUNDS FOR REMOVAL OF PREPOSITIONED STOCKS FROM EUROPE",
+      "quote": "None of the funds authorized to be appropriated by this Act or otherwise made available for the Department of Defense for fiscal year 2027 may be used to transport prepositioned armored brigade combat team equipment sets, so assigned to …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1063",
+      "heading": "EXTENSION OF REQUIREMENT FOR ANNUAL BRIEFINGS ON NATIONAL BIODEFENSE STRATEGY",
+      "quote": "… striking ``March 1, 2025'' and inserting ``March 1, …",
+      "detail": "March 1, 2025 → March 1, 2031"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 1081",
+      "heading": "INCREASE IN CAP FOR SUPPORT OF SMALL SCALE CONSTRUCTION PROJECTS OF FOREIGN PARTNERS IN SUPPORT OF COUNTERDRUG ACTIVITIES AND ACTIVITIES TO COUNTER TRANSNATIONAL ORGANIZED CRIME",
+      "quote": "… striking ``$1,000,000'' and inserting …",
+      "detail": "$1 million → $1.5 million"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1104",
+      "heading": "ONE-YEAR EXTENSION OF TEMPORARY AUTHORITY TO GRANT ALLOWANCES, BENEFITS, AND GRATUITIES TO CIVILIAN",
+      "quote": "… striking ``December 31, 2026'' and inserting ``December 31, …",
+      "detail": "December 31, 2026 → December 31, 2029"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1115",
+      "heading": "EXTENSION OF OVERTIME PAY FOR DEPARTMENT OF THE NAVY EMPLOYEES PERFORMING WORK OUTSIDE THE UNITED STATES FOR NAVAL VESSELS",
+      "quote": "… striking ``September 30, 2026'' and inserting ``September 30, …",
+      "detail": "September 30, 2026 → September 30, 2028"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 1116",
+      "heading": "LIMITATION ON USE OF FUNDS TO LIMIT COLLECTIVE BARGAINING",
+      "quote": "None of the funds authorized to be appropriated by this Act or otherwise made available for the Department of Defense for fiscal year 2027 may be used to implement Executive Order 14251, issued on March 27, 2025, relating to Exclusions …"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 1201",
+      "heading": "MODIFICATION OF SUPPORT OF SPECIAL OPERATIONS FOR IRREGULAR WARFARE",
+      "quote": "… striking ``$20,000,000'' and inserting …",
+      "detail": "$20 million → $40 million"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1207",
+      "heading": "EXTENSION OF COUNTER-TERRORISM SUPPORT AUTHORITY",
+      "quote": "… striking ``December 31, 2026'' and inserting ``December 31, …",
+      "detail": "December 31, 2026 → December 31, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1208",
+      "heading": "EXTENSION OF DEFENSE OPERATIONAL RESILIENCE INTERNATIONAL COOPERATION PILOT PROGRAM",
+      "quote": "… striking ``December 31, 2027'' and inserting ``December 31, …",
+      "detail": "December 31, 2027 → December 31, 2028"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 1211",
+      "heading": "PROHIBITION ON USE OF FUNDS TO SUPPORT THE TALIBAN",
+      "quote": "None of the funds authorized to be appropriated by this Act or otherwise made available to the Department of Defense for fiscal year 2027 may be obligated or expended to provide direct or indirect assistance or support, including …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 1213",
+      "heading": "PROHIBITION ON TRANSFERS TO THE BADR ORGANIZATION",
+      "quote": "None of the funds authorized to be appropriated by this Act or otherwise made available to the Department of Defense for fiscal year 2027 may be made available to the Badr Organization or any affiliates or successors of the Badr …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 1214",
+      "heading": "EXTENSION AND MODIFICATION OF AUTHORITY TO PROVIDE ASSISTANCE TO VETTED SYRIAN GROUPS AND INDIVIDUALS",
+      "quote": "… None of the funds authorized to be appropriated to carry out this section may be expended for the cooperation with the Government of Syria until the date on which the Secretary of Defense certifies to the appropriate congressional …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1216",
+      "heading": "EXTENSION OF WAR RESERVE STOCKPILE AUTHORITY FOR ISRAEL",
+      "quote": "… striking ``January 1, 2027'' and inserting ``December 31, …",
+      "detail": "January 1, 2027 → December 31, 2029"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 1217",
+      "heading": "UNITED STATES-ISRAEL SUBTERRANEAN COOPERATION",
+      "quote": "… striking ``$80,000,000'' and inserting …",
+      "detail": "$80 million → $100 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 1218",
+      "heading": "UNITED STATES-ISRAEL COOPERATION TO COUNTER UNMANNED SYSTEMS IN ALL WARFIGHTING DOMAINS",
+      "quote": "… striking ``$70,000,000'' and inserting …",
+      "detail": "$70 million → $100 million"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1226",
+      "heading": "EXTENSION OF MILITARY INTELLIGENCE SUPPORT FOR UKRAINE",
+      "quote": "… striking ``December 31, 2027'' and inserting ``December 31, …",
+      "detail": "December 31, 2027 → December 31, 2028"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 1230",
+      "heading": "MODIFICATION OF UKRAINE SECURITY ASSISTANCE INITIATIVE",
+      "quote": "… striking ``$400,000,000'' and inserting …",
+      "detail": "$400 million → $400 million"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 1230",
+      "heading": "MODIFICATION OF UKRAINE SECURITY ASSISTANCE INITIATIVE",
+      "quote": "… Notwithstanding any other provision of law, for fiscal year 2027 and each fiscal year thereafter, the Secretary of Defense may use contributions, including money, personal property, and services, from foreign governments or other entities to provide assistance …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1232",
+      "heading": "EXTENSION AND MODIFICATION OF INDO-PACIFIC MARITIME SECURITY INITIATIVE",
+      "quote": "… striking ``December 31, 2027'' and inserting ``December 31, …",
+      "detail": "December 31, 2027 → December 31, 2031"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 1242",
+      "heading": "PROHIBITION ON USE OF FUNDS TO SUPPORT ENTERTAINMENT PROJECTS WITH TIES TO THE GOVERNMENT OF THE PEOPLE'S REPUBLIC OF CHINA",
+      "quote": "… None of the funds authorized to be appropriated by this Act for the Department of Defense may be used to knowingly provide active and direct support to any film, television, or other entertainment project if the Secretary of Defense has …"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division A, Sec. 1244",
+      "heading": "EXTENSION AND MODIFICATION OF AUTHORITY TO TRANSFER FUNDS FOR BIEN HOA DIOXIN CLEANUP",
+      "quote": "… striking ``$30,000,000'' and inserting …",
+      "detail": "$30 million → $45 million"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1251",
+      "heading": "EXTENSION OF PUBLIC LAW 115-68 AND RELATED SECURITY COOPERATION PROGRAM",
+      "quote": "… striking ``September 30, 2027'' and inserting ``September 30, …",
+      "detail": "September 30, 2027 → September 30, 2029"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1253",
+      "heading": "EXTENSION OF ANNUAL REPORT ON MILITARY POWER OF THE PEOPLE'S REPUBLIC OF CHINA",
+      "quote": "… striking ``January 31, 2027'' and inserting ``January 31, …",
+      "detail": "January 31, 2027 → January 31, 2032"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1406",
+      "heading": "EXTENSION OF DEPARTMENT OF DEFENSE-DEPARTMENT OF VETERANS AFFAIRS HEALTH CARE SHARING INCENTIVE FUND",
+      "quote": "… striking ``September 30, 2026'' and inserting ``September 30, …",
+      "detail": "September 30, 2026 → September 30, 2027"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1411",
+      "heading": "EXTENSION OF AUTHORITIES FOR FUNDING AND MANAGEMENT OF JOINT DEPARTMENT OF DEFENSE-DEPARTMENT OF VETERANS AFFAIRS MEDICAL FACILITY DEMONSTRATION FUND FOR CAPTAIN JAMES A",
+      "quote": "… striking ``September 30, 2027'' and inserting ``September 30, …",
+      "detail": "September 30, 2027 → September 30, 2028"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division A, Sec. 1411",
+      "heading": "EXTENSION OF AUTHORITIES FOR FUNDING AND MANAGEMENT OF JOINT DEPARTMENT OF DEFENSE-DEPARTMENT OF VETERANS AFFAIRS MEDICAL FACILITY DEMONSTRATION FUND FOR CAPTAIN JAMES A",
+      "quote": "… appropriated for section 1405 and available for the Defense Health Program for operation and maintenance, $174,000,000 may be transferred by the Secretary of Defense to the Joint Department of Defense- Department of Veterans Affairs Medical Facility …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1503",
+      "heading": "EXPANSION OF ENTITIES INCLUDED IN COORDINATION BETWEEN UNITED STATES CYBER COMMAND AND PRIVATE SECTOR",
+      "quote": "… striking ``March 1, 2026'' and inserting ``March 1, …",
+      "detail": "March 1, 2026 → March 1, 2031"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division A, Sec. 1607",
+      "heading": "CONTINUATION OF NEXT-GENERATION OVERHEAD PERSISTENT INFRARED POLAR PROGRAM OF THE DEPARTMENT OF THE AIR FORCE",
+      "quote": "… None of the funds authorized to be appropriated by this Act or otherwise made available for fiscal year 2027 for the Department of Defense may be obligated or expended to terminate, close out, materially reduce, restructure, or delay …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1634",
+      "heading": "EXTENSION OF ANNUAL ASSESSMENT OF CYBER RESILIENCE OF NUCLEAR COMMAND AND CONTROL SYSTEM",
+      "quote": "… striking ``December 31, 2032'' and inserting ``December 31, …",
+      "detail": "December 31, 2032 → December 31, 2035"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division A, Sec. 1711",
+      "heading": "EXTENSION OF ADMISSION FOR CERTAIN NON-IMMIGRANT H-2B WORKERS",
+      "quote": "… striking ``December 31, 2029'' and inserting ``December 31, …",
+      "detail": "December 31, 2029 → December 31, 2035"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division A, Sec. 1831",
+      "heading": "EXPERT COMPLIANCE REVIEW OF FAA SAFETY MANAGEMENT SYSTEM",
+      "quote": "… Notwithstanding any other provision of law, except as provided in clause (ii), accessing and inspecting de-identified, but otherwise unredacted, records directly necessary for the completion of the review panel's work under this section that are records and …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division B, Sec. 2101",
+      "heading": "AUTHORIZED ARMY CONSTRUCTION AND LAND ACQUISITION PROJECTS",
+      "quote": "… None of the funds authorized by this section may be used to acquire in an easement in fee in Guam until the Secretary of the Army submits to the congressional defense committees a certification that-- (1) the Secretary has entered into …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2104",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT FISCAL YEAR 2021 PROJECT AT FORT GILLEM, GEORGIA",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2021 (division B of Public Law 116-283; 134 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2105",
+      "heading": "EXTENSION AND MODIFICATION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2022 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2022 (division B of Public Law 117-81; 135 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2106",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2023 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2023 (division B of Public Law 117-263; 136 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2107",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2024 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2024 (division B of Public Law 118-31; 137 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2204",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2023 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2023 (division B of Public Law 117-263; 136 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2205",
+      "heading": "EXTENSION AND MODIFICATION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2024 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2024 (division B of Public Law 118-31; 137 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2304",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2019 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2019 (division B of Public Law 115-232; 132 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2305",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2020 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2020 (division B of Public Law 116-92; 133 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2306",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2023 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2023 (division B of Public Law 117-263; 136 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2307",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2024 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2024 (division B of Public Law 118-31; 137 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2404",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2023 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2023 (division B of Public Law 117-263; 136 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2405",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2024 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2024 (division B of Public Law 118-31; 137 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2607",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2023 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2023 (division B of Public Law 117-263; 136 Stat"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division B, Sec. 2608",
+      "heading": "EXTENSION OF AUTHORITY TO CARRY OUT CERTAIN FISCAL YEAR 2024 PROJECTS",
+      "quote": "… Notwithstanding section 2002 of the Military Construction Authorization Act for Fiscal Year 2024 (division B of Public Law 118-31; 137 Stat"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division B, Sec. 2803",
+      "heading": "TEMPORARY ADJUSTMENT OF UNSPECIFIED MINOR MILITARY CONSTRUCTION REQUIREMENTS",
+      "quote": "… striking ``$9,000,000'' and inserting …",
+      "detail": "$9 million → $15 million; $14 million → $20 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division B, Sec. 2806",
+      "heading": "MODIFICATION OF APPROVAL AND NOTIFICATION THRESHOLDS FOR REPAIR PROJECTS ON MILITARY FACILITIES",
+      "quote": "… striking ``$7,500,000'' each place it appears and inserting …",
+      "detail": "$7.5 million → $10 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division B, Sec. 2862",
+      "heading": "INCREASE OF AUTHORITY FOR INDO-PACIFIC POSTURE UNSPECIFIED MILITARY CONSTRUCTION PROJECTS",
+      "quote": "… striking ``$30,000,000'' and inserting …",
+      "detail": "$30 million → $35 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division C, Sec. 3113",
+      "heading": "CONCEPTUAL AND CONSTRUCTION DESIGN",
+      "quote": "… striking ``$5,000,000'' each place it appears and inserting …",
+      "detail": "$5 million → $10 million"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division C, Sec. 3118",
+      "heading": "PROHIBITION RELATING TO RECLASSIFICATION OF HIGH-LEVEL WASTE",
+      "quote": "None of the funds authorized to be appropriated by this Act or otherwise made available for fiscal year 2027 for the Department of Energy may be obligated or expended by the Secretary of Energy to apply the interpretation of high-level …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division C, Sec. 3503",
+      "heading": "SUPPORT FOR ATHLETIC PROGRAMS OF THE UNITED STATES MERCHANT MARINE ACADEMY",
+      "quote": "… Notwithstanding section 3105 of title 41, a contract or cooperative agreement entered into under paragraph (1) may be a sole-source contract, subject to section 3304(a) of such title"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division C, Sec. 3512",
+      "heading": "FEDERAL SHIP FINANCING PROGRAM IMPROVEMENTS",
+      "quote": "… Notwithstanding section 53702(b)(1) and for a fishing vessel for which the Administrator guarantees an obligation, the principal amount may not exceed 87"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division D, Sec. 4001",
+      "heading": "AUTHORIZATION OF AMOUNTS IN FUNDING TABLES",
+      "quote": "… An amount specified in the funding tables in this division may be transferred or reprogrammed under a transfer or reprogramming authority provided by another provision of this Act or by other law"
+    },
+    {
+      "kind": "transfer",
+      "label": "Lets money move between accounts",
+      "explanation": "Lets an agency shift money from one account to another, so final spending can differ from the amounts listed.",
+      "where": "Division E, Sec. 5645",
+      "heading": "USE OF FUNDS TO SUPPORT TAIWAN",
+      "quote": "… ) for purposes of making available the administrative authorities in that Act and may be transferred to, and merged with, funds made available for any provision of the Foreign Assistance Act of 1961 to carry out the …"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division E, Sec. 5783",
+      "heading": "REPORT ON PRESIDENTIAL DRAWDOWN AUTHORITY AND UKRAINE SECURITY ASSISTANCE INITIATIVE",
+      "quote": "… striking ``January 1, 2027'' and inserting ``January 1, …",
+      "detail": "January 1, 2027 → January 1, 2029"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division E, Sec. 5799",
+      "heading": "SANCTIONS",
+      "quote": "… Notwithstanding section 202 of the International Emergency Economic Powers Act (50 U"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division F, Sec. 6402",
+      "heading": "EXTENSION OF AUTHORITY OF CENTRAL INTELLIGENCE AGENCY REGARDING UNMANNED AIRCRAFT SYSTEMS",
+      "quote": "… striking ``December 31, 2027'' and inserting ``December 31, …",
+      "detail": "December 31, 2027 → December 31, 2028"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division F, Sec. 6523",
+      "heading": "LIMITATION ON THE AVAILABILITY OF FUNDS FOR NATIONAL NUCLEAR RISK REDUCTION CENTER",
+      "quote": "None of the funds authorized to be appropriated by this division for fiscal year 2027 under the National Intelligence Program for the Department of State may be used for the National Nuclear Risk Reduction Center unless such use is in …"
+    },
+    {
+      "kind": "spending_limit",
+      "label": "Blocks money from being used for something",
+      "explanation": "Says \"none of the funds\" may be used for a purpose. These limits can carry policy changes inside a spending bill.",
+      "where": "Division F, Sec. 6650",
+      "heading": "PROHIBITION ON REPRISAL AGAINST EMPLOYEES PRODUCING INTELLIGENCE ANALYSES RELATING TO FOREIGN INTERFERENCE OR INFLUENCE OF ELECTIONS WITHOUT CAUSE",
+      "quote": "… None of the funds authorized to be appropriated by this division for the intelligence community for fiscal year 2027 may be used to take or fail to take, or threaten to take or fail to take, a personnel action against an employee of the …"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division G, Sec. 7106",
+      "heading": "CONTINUING AUTHORITY PROGRAMS",
+      "quote": "… striking ``$50,000,000'' and inserting …",
+      "detail": "$50 million → $62.5 million; $90 million → $100 million; $15 million → $19 million; $62 million → $75 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division G, Sec. 7128",
+      "heading": "LAW ENFORCEMENT AT WATER RESOURCES DEVELOPMENT PROJECTS",
+      "quote": "… striking ``$10,000,000'' and inserting …",
+      "detail": "$10 million → $20 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division G, Sec. 7134",
+      "heading": "HARMFUL ALGAL BLOOM DEMONSTRATION PROGRAM",
+      "quote": "… striking ``$35,000,000'' and inserting …",
+      "detail": "$35 million → $45 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division G, Sec. 7135",
+      "heading": "SHORELINE AND RIVERINE PROTECTION AND RESTORATION",
+      "quote": "… striking ``$15,000,000'' and inserting …",
+      "detail": "$15 million → $20 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division G, Sec. 7302",
+      "heading": "GENERAL REAUTHORIZATIONS",
+      "quote": "… striking ``$40,000,000'' and inserting …",
+      "detail": "$40 million → $60 million; $90 million → $120 million; $10 million → $12.5 million; $60 million → $80 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division G, Sec. 7335",
+      "heading": "ASSATEAGUE ISLAND, MARYLAND AND VIRGINIA",
+      "quote": "… striking ``$35,000,000'' and inserting …",
+      "detail": "$35 million → $45 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division G, Sec. 7350",
+      "heading": "LOWER BLACKSTONE RIVER, RHODE ISLAND",
+      "quote": "… striking ``$15,000,000'' and inserting …",
+      "detail": "$15 million → $20 million"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division G, Sec. 7360",
+      "heading": "SMALL PROJECTS FOR FLOOD RISK MANAGEMENT, WEST VIRGINIA",
+      "quote": "… Notwithstanding any other provision of law, if a project carried out under this section will benefit an economically disadvantaged community (as defined by the Secretary under section 160 of the Water Resources Development Act of 2020 (33 U"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division G, Sec. 7366",
+      "heading": "IMPLEMENTATION OF SECTION 202 PROGRAM",
+      "quote": "… Notwithstanding any other provision of law, with respect to projects carried out under section 202 of the Energy and Water Development Appropriation Act, 1981 (94 Stat"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division G, Sec. 7373",
+      "heading": "ENVIRONMENTAL INFRASTRUCTURE",
+      "quote": "… striking ``$12,000,000'' and inserting …",
+      "detail": "$12 million → $20 million; $5 million → $13.9 million; $10 million → $20 million; $30 million → $57 million; $3 million → $9 million; $20 million → $116 million; and 83 more"
+    },
+    {
+      "kind": "deadline_change",
+      "label": "Changes a deadline in another law",
+      "explanation": "Moves an end date written in an existing law, so a program or rule lasts longer (or ends sooner) than it would have.",
+      "where": "Division G, Sec. 7805",
+      "heading": "PUBLIC BUILDINGS REFORM BOARD",
+      "quote": "… striking ``December 31, 2026'' and inserting ``December 31, …",
+      "detail": "December 31, 2026 → December 31, 2028"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division H, Sec. 9102",
+      "heading": "WILDLAND FIRE INTELLIGENCE CENTER",
+      "quote": "… Notwithstanding section 708 of the Financial Services and General Government Appropriations Act, 2023 (136 Stat"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division H, Sec. 9114",
+      "heading": "LOCALLY-LED RESTORATION",
+      "quote": "… striking ``$10,000'' and inserting …",
+      "detail": "$10,000 → $55,000"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division H, Sec. 9116",
+      "heading": "COLLABORATIVE FOREST LANDSCAPE RESTORATION PROGRAM",
+      "quote": "… striking ``$4,000,000'' and inserting …",
+      "detail": "$4 million → $8 million"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division H, Sec. 9131",
+      "heading": "LITIGATION REFORM",
+      "quote": "… Notwithstanding any other provision of law, in the case of a claim seeking judicial review of a covered agency action, if the court remands the matter to the agency, the court shall remand with instructions that are consistent with the court's opinion to be …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division H, Sec. 9132",
+      "heading": "CONSULTATION ON LAND AND RESOURCE MANAGEMENT PLANS",
+      "quote": "… Notwithstanding any other provision of law, the Secretary shall not be required to reinitiate consultation under section 7(a)(2) of the Endangered Species Act of 1973 (16 U"
+    },
+    {
+      "kind": "rescission",
+      "label": "Takes back money already approved",
+      "explanation": "Cancels (rescinds) money Congress approved earlier, often to offset new spending.",
+      "where": "Division H, Sec. 9143",
+      "heading": "LIABILITY OF PRESCRIBED FIRE MANAGERS",
+      "quote": "… 1606a), $1,000,000 are hereby rescinded"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division H, Sec. 9145",
+      "heading": "COOPERATIVE AGREEMENTS AND CONTRACTS FOR PRESCRIBED FIRE",
+      "quote": "… Notwithstanding any other provision of law, a contract or agreement entered into under this section may-- ``(1) use a burn plan that, on approval by the Secretary, allows multiple prescribed burns to be conducted in accordance with the burn plan to eliminate …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division I, Sec. 10049",
+      "heading": "PROHIBITING CSAM",
+      "quote": "… Notwithstanding section 3663 or 3663A, and in addition to any other civil or criminal penalty authorized by law, the court shall order restitution for any offense under-- ``(1) section 1466A, to the extent the conduct involves a visual depiction of …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division I, Sec. 10121",
+      "heading": "ASSESSMENT OF DEPARTMENT OF DEFENSE PHOSPHATE SUPPLY CHAIN",
+      "quote": "… Notwithstanding any other provision of law, the actions of the Secretary of the Interior in the approval and issuance of land patent No"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division I, Sec. 10203",
+      "heading": "CAPITALIZATION ASSISTANCE TO ENHANCE LIQUIDITY",
+      "quote": "… striking ``$5,000,000'' and inserting …",
+      "detail": "$5 million → $20 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division I, Sec. 10322",
+      "heading": "STRENGTHENING ENFORCEMENT, LICENSE PROCESSING, AND IMPACT ASSESSMENTS UNDER THE EXPORT CONTROL REFORM ACT OF 2018",
+      "quote": "… striking ``$300,000'' and inserting …",
+      "detail": "$300,000 → $1.2 million"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division I, Sec. 10421",
+      "heading": "EMPLOYMENT AUTHORITY",
+      "quote": "… Notwithstanding section 3104 of title 5, United States Code or sections 3309 through 3318 of title 5, United States Code, the President of the Bank may-- ``(A) appoint not more than 25 employees for terms not exceeding 4 years, in scientific, …"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division I, Sec. 10422",
+      "heading": "REDUCTION OF ADMINISTRATIVE BURDEN ON PARTICIPATING INSTITUTIONS",
+      "quote": "… striking ``$25,000,000'' and inserting …",
+      "detail": "$25 million → $30 million"
+    },
+    {
+      "kind": "amount_change",
+      "label": "Changes a dollar amount in another law",
+      "explanation": "Rewrites a dollar figure in an existing law, such as a spending cap or a fund's balance.",
+      "where": "Division I, Sec. 10426",
+      "heading": "PROCEDURES FOR LAPSE IN QUORUM ON BOARD OF DIRECTORS",
+      "quote": "… substituting ``$350,000,000'' for …",
+      "detail": "$100 million → $350 million"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division I, Sec. 10429",
+      "heading": "IMPORTS FROM THE PEOPLE'S REPUBLIC OF CHINA",
+      "quote": "… Notwithstanding section 2(b)(14) of the Export-Import Bank Act of 1945 and subject to subsection (b)(2) of this section, the Bank may disburse funds for loans to an entity implementing a public-private initiative established between January …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division I, Sec. 10511",
+      "heading": "INTERACTION WITH REGULATIONS",
+      "quote": "… Notwithstanding section 10504(b)(1)(E)(i), an authorization that applies to a manufacturer of motor vehicles that has conducted manufacturing operations in the United States for not fewer than 5 years and has been selling passenger vehicles in the …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division I, Sec. 10602",
+      "heading": "DISCLOSURES OF FOREIGN GIFTS",
+      "quote": "… Notwithstanding any other provision of law, not later than 30 days after receiving a disclosure report from an institution in compliance with this section, the Secretary shall provide access to an unredacted copy of such report (including the name and address …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Division I, Sec. 10904",
+      "heading": "COUNTER-UAS AUTHORITY",
+      "quote": "… Notwithstanding section 46502 of title 49, United States Code, or sections 32, 1030, 1367 and chapters 119 and 206 of title 18, United States Code, notwithstanding the laws of any particular State, local, Tribal, or territorial jurisdiction, and …"
+    },
+    {
+      "kind": "add_on",
+      "label": "A separate measure added to the bill",
+      "explanation": "This whole division is about a subject that is not in the bill's official name. Separate bills are often attached to must-pass bills this way.",
+      "where": "Division D",
+      "heading": "-Funding Tables",
+      "quote": "DIVISION D—-FUNDING TABLES"
+    },
+    {
+      "kind": "add_on",
+      "label": "A separate measure added to the bill",
+      "explanation": "This whole division is about a subject that is not in the bill's official name. Separate bills are often attached to must-pass bills this way.",
+      "where": "Division G",
+      "heading": "-Sam Graves Water Resources Development Act of 2026",
+      "quote": "DIVISION G—-SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026"
+    },
+    {
+      "kind": "add_on",
+      "label": "A separate measure added to the bill",
+      "explanation": "This whole division is about a subject that is not in the bill's official name. Separate bills are often attached to must-pass bills this way.",
+      "where": "Division H",
+      "heading": "-Fix Our Forests",
+      "quote": "DIVISION H—-FIX OUR FORESTS"
+    }
+  ],
   "white_house": [],
   "committee_reports": [],
   "versions": null,
   "cbo_list": {
     "estimated_before_vote": false,
-    "headline": "No CBO cost estimate on CBO's list yet.",
+    "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
     "estimates": [],
     "earlier_versions": [],
-    "weekly_summary": null
+    "weekly_summary": {
+      "billId": null,
+      "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+      "date": "2026-12-11",
+      "url": "https://www.cbo.gov/publication/62901",
+      "description": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues."
+    }
   },
   "price_tag": null
 }

@@ -451,6 +451,15 @@
           "latest_url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
+        },
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Labor Issues/Antitrust/Workplace",
+          "latest_url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
         }
       ],
       "lobbying": {
@@ -1162,6 +1171,15 @@
           "latest_url": "https://lda.gov/filings/public/filing/d864b0ff-413e-4a20-8368-907cbaeef379/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
+        },
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 3,
+          "issue": "Aviation/Airlines/Airports",
+          "latest_url": "https://lda.gov/filings/public/filing/d864b0ff-413e-4a20-8368-907cbaeef379/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
         }
       ],
       "lobbying": {
@@ -1200,6 +1218,17 @@
           "latest_url": "https://lda.gov/filings/public/filing/c9c4dea0-70a3-426f-9b0a-06e4477731b1/print/",
           "latest_period": "2nd Quarter (Apr 1 - June 30) 2026",
           "hired": []
+        },
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 3,
+          "issue": "Aviation/Airlines/Airports",
+          "latest_url": "https://lda.gov/filings/public/filing/9fc74ba4-451c-440f-a419-a52812b3213d/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "HILL EAST GROUP, LLC"
+          ]
         }
       ],
       "lobbying": {
@@ -1255,6 +1284,15 @@
           "id": "119-hr-8597",
           "label": "H.R. 8597",
           "reports": 2,
+          "issue": "Aviation/Airlines/Airports",
+          "latest_url": "https://lda.gov/filings/public/filing/f2055e73-ee43-4c57-b28f-eb0b314a79e0/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        },
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 3,
           "issue": "Aviation/Airlines/Airports",
           "latest_url": "https://lda.gov/filings/public/filing/f2055e73-ee43-4c57-b28f-eb0b314a79e0/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
@@ -1367,6 +1405,15 @@
           "id": "119-hr-8597",
           "label": "H.R. 8597",
           "reports": 1,
+          "issue": "Aviation/Airlines/Airports",
+          "latest_url": "https://lda.gov/filings/public/filing/2120521d-34de-4d24-88db-504961c6ecd7/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        },
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 3,
           "issue": "Aviation/Airlines/Airports",
           "latest_url": "https://lda.gov/filings/public/filing/2120521d-34de-4d24-88db-504961c6ecd7/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
@@ -1600,6 +1647,15 @@
           "id": "119-s-3258",
           "label": "S. 3258",
           "reports": 2,
+          "issue": "Aviation/Airlines/Airports",
+          "latest_url": "https://lda.gov/filings/public/filing/874dbfc4-bb90-4282-8ed0-b2c34022aec2/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        },
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 4,
           "issue": "Aviation/Airlines/Airports",
           "latest_url": "https://lda.gov/filings/public/filing/874dbfc4-bb90-4282-8ed0-b2c34022aec2/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
@@ -2553,6 +2609,15 @@
           "latest_url": "https://lda.gov/filings/public/filing/90e7648e-de26-4d62-ac2d-9a68d34ffe5a/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
+        },
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Labor Issues/Antitrust/Workplace",
+          "latest_url": "https://lda.gov/filings/public/filing/90e7648e-de26-4d62-ac2d-9a68d34ffe5a/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
         }
       ],
       "lobbying": {
@@ -2924,6 +2989,15 @@
           "latest_url": "https://lda.gov/filings/public/filing/6336a8b2-47cd-4f59-a4ef-bb5dd0484c68/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
+        },
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Veterans",
+          "latest_url": "https://lda.gov/filings/public/filing/6336a8b2-47cd-4f59-a4ef-bb5dd0484c68/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
         }
       ],
       "lobbying": {
@@ -2989,6 +3063,15 @@
           "id": "119-s-1939",
           "label": "S. 1939",
           "reports": 19,
+          "issue": "Transportation",
+          "latest_url": "https://lda.gov/filings/public/filing/0edb30e3-8e48-4813-8191-22bfc390c13d/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026",
+          "hired": []
+        },
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 6,
           "issue": "Transportation",
           "latest_url": "https://lda.gov/filings/public/filing/0edb30e3-8e48-4813-8191-22bfc390c13d/print/",
           "latest_period": "2nd Quarter (Apr 1 - June 30) 2026",
@@ -3739,6 +3822,15 @@
           "latest_url": "https://lda.gov/filings/public/filing/d15d3bf9-982f-4cf2-ac08-71dfc12b1ead/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
+        },
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 3,
+          "issue": "Veterans",
+          "latest_url": "https://lda.gov/filings/public/filing/d15d3bf9-982f-4cf2-ac08-71dfc12b1ead/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
         }
       ],
       "lobbying": {
@@ -4003,6 +4095,15 @@
           "label": "H.R. 8884",
           "reports": 1,
           "issue": "Government Issues",
+          "latest_url": "https://lda.gov/filings/public/filing/443f761b-3cc2-40f0-8e23-f7e2f97f2b28/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        },
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Veterans",
           "latest_url": "https://lda.gov/filings/public/filing/443f761b-3cc2-40f0-8e23-f7e2f97f2b28/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
@@ -5327,6 +5428,15 @@
           "latest_url": "https://lda.gov/filings/public/filing/efcedb5b-e5ee-4ac9-860b-a2eb1b8aef83/print/",
           "latest_period": "4th Quarter (Oct 1 - Dec 31) 2025",
           "hired": []
+        },
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Veterans",
+          "latest_url": "https://lda.gov/filings/public/filing/1e5c01ae-d853-40db-b33a-64963d9dfbb3/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
         }
       ],
       "lobbying": {
@@ -5441,6 +5551,15 @@
           "issue": "Taxation/Internal Revenue Code",
           "latest_url": "https://lda.gov/filings/public/filing/75318bb9-327c-4cc6-a626-a9bb4a8a3a7f/print/",
           "latest_period": "4th Quarter (Oct 1 - Dec 31) 2025",
+          "hired": []
+        },
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Defense",
+          "latest_url": "https://lda.gov/filings/public/filing/9c092285-fdee-401d-b03e-8c7674c735d5/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
         }
       ],
@@ -7633,6 +7752,92 @@
       },
       "checked_on": "2026-12-12"
     },
+    "oracle-corporation": {
+      "name": "ORACLE CORPORATION",
+      "bills": [
+        {
+          "id": "119-hr-9340",
+          "label": "H.R. 9340",
+          "reports": 4,
+          "issue": "Energy/Nuclear",
+          "latest_url": "https://lda.gov/filings/public/filing/4681ca24-21ad-483c-9501-161518330b60/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026",
+          "hired": [
+            "THE NICKLES GROUP, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 30,
+        "own_reports": 3,
+        "own_expenses": 7010000,
+        "firms": [
+          {
+            "name": "THE NICKLES GROUP, LLC",
+            "income": 270000
+          },
+          {
+            "name": "CASSIDY & ASSOCIATES, INC.",
+            "income": 240000
+          },
+          {
+            "name": "GUIDEPOSTSTRATEGIES, LLC",
+            "income": 240000
+          },
+          {
+            "name": "POLARIS GOVERNMENT RELATIONS, LLC",
+            "income": 240000
+          },
+          {
+            "name": "AVENUE SOLUTIONS",
+            "income": 180000
+          },
+          {
+            "name": "THEGROUP DC, LLC",
+            "income": 180000
+          },
+          {
+            "name": "A1.9 STRATEGIES LLC",
+            "income": 150000
+          },
+          {
+            "name": "CANFIELD CONSULTING, LLC",
+            "income": 90000
+          },
+          {
+            "name": "DUDDINGTON GLOBAL STRATEGIES LLC",
+            "income": 90000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Computer Industry",
+          "Copyright/Patent/Trademark",
+          "Defense",
+          "Education",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Government Issues",
+          "Health Issues",
+          "Homeland Security",
+          "Indian/Native American Affairs",
+          "Intelligence",
+          "Labor Issues/Antitrust/Workplace",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Natural Resources",
+          "Taxation/Internal Revenue Code",
+          "Telecommunications",
+          "Trade (domestic/foreign)",
+          "Veterans"
+        ],
+        "described_as": "Technology company focused on providing cloud-based applications and related services.",
+        "state": "TX",
+        "latest_url": "https://lda.gov/filings/public/filing/ca70aa86-f769-47c7-a2fc-47cf09cded19/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-12"
+    },
     "pacific-gas-and-electric-company": {
       "name": "PACIFIC GAS AND ELECTRIC COMPANY",
       "bills": [
@@ -7755,92 +7960,6 @@
         "described_as": null,
         "state": "DC",
         "latest_url": "https://lda.gov/filings/public/filing/d40ce921-ce0a-421b-9190-e3ff325faadc/print/",
-        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-      },
-      "checked_on": "2026-12-12"
-    },
-    "oracle-corporation": {
-      "name": "ORACLE CORPORATION",
-      "bills": [
-        {
-          "id": "119-hr-9340",
-          "label": "H.R. 9340",
-          "reports": 3,
-          "issue": "Energy/Nuclear",
-          "latest_url": "https://lda.gov/filings/public/filing/a2ea0747-61b3-4459-94aa-4c80380c8dcc/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
-          "hired": [
-            "THE NICKLES GROUP, LLC"
-          ]
-        }
-      ],
-      "lobbying": {
-        "year": 2026,
-        "reports": 30,
-        "own_reports": 3,
-        "own_expenses": 7010000,
-        "firms": [
-          {
-            "name": "THE NICKLES GROUP, LLC",
-            "income": 270000
-          },
-          {
-            "name": "CASSIDY & ASSOCIATES, INC.",
-            "income": 240000
-          },
-          {
-            "name": "GUIDEPOSTSTRATEGIES, LLC",
-            "income": 240000
-          },
-          {
-            "name": "POLARIS GOVERNMENT RELATIONS, LLC",
-            "income": 240000
-          },
-          {
-            "name": "AVENUE SOLUTIONS",
-            "income": 180000
-          },
-          {
-            "name": "THEGROUP DC, LLC",
-            "income": 180000
-          },
-          {
-            "name": "A1.9 STRATEGIES LLC",
-            "income": 150000
-          },
-          {
-            "name": "CANFIELD CONSULTING, LLC",
-            "income": 90000
-          },
-          {
-            "name": "DUDDINGTON GLOBAL STRATEGIES LLC",
-            "income": 90000
-          }
-        ],
-        "issues": [
-          "Budget/Appropriations",
-          "Computer Industry",
-          "Copyright/Patent/Trademark",
-          "Defense",
-          "Education",
-          "Energy/Nuclear",
-          "Environment/Superfund",
-          "Government Issues",
-          "Health Issues",
-          "Homeland Security",
-          "Indian/Native American Affairs",
-          "Intelligence",
-          "Labor Issues/Antitrust/Workplace",
-          "Law Enforcement/Crime/Criminal Justice",
-          "Natural Resources",
-          "Taxation/Internal Revenue Code",
-          "Telecommunications",
-          "Trade (domestic/foreign)",
-          "Veterans"
-        ],
-        "described_as": "Technology company focused on providing cloud-based applications and related services.",
-        "state": "TX",
-        "latest_url": "https://lda.gov/filings/public/filing/ca70aa86-f769-47c7-a2fc-47cf09cded19/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
       "checked_on": "2026-12-12"
@@ -12103,6 +12222,17 @@
           "hired": [
             "RK STRATEGIES, INC."
           ]
+        },
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 8,
+          "issue": "Health Issues",
+          "latest_url": "https://lda.gov/filings/public/filing/0e1120a7-460e-416d-a66e-c9c2c9d0a156/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "RK STRATEGIES, INC."
+          ]
         }
       ],
       "lobbying": {
@@ -13164,6 +13294,15 @@
           "label": "H.R. 9770",
           "reports": 1,
           "issue": "Budget/Appropriations",
+          "latest_url": "https://lda.gov/filings/public/filing/1ab054cb-b2d5-4ddd-b677-5d926e6b99fc/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        },
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Government Issues",
           "latest_url": "https://lda.gov/filings/public/filing/1ab054cb-b2d5-4ddd-b677-5d926e6b99fc/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
@@ -15246,6 +15385,15 @@
           "latest_url": "https://lda.gov/filings/public/filing/af5400de-74a8-4833-b1c5-c3efc18c9063/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
           "hired": []
+        },
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 4,
+          "issue": "Aviation/Airlines/Airports",
+          "latest_url": "https://lda.gov/filings/public/filing/af5400de-74a8-4833-b1c5-c3efc18c9063/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
         }
       ],
       "lobbying": {
@@ -16545,6 +16693,561 @@
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
       "checked_on": "2026-12-16"
+    },
+    "medlytix-llc": {
+      "name": "MEDLYTIX, LLC",
+      "bills": [
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 6,
+          "issue": "Veterans",
+          "latest_url": "https://lda.gov/filings/public/filing/ac6b69e3-ba44-4b7c-ba7b-60e731333829/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026",
+          "hired": [
+            "POLITEIA STRATEGY GROUP LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 2,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "POLITEIA STRATEGY GROUP LLC",
+            "income": 92500
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Government Issues",
+          "Medicare/Medicaid",
+          "Veterans"
+        ],
+        "described_as": "Healthcare analytics: insurance discovery, claims integrity, and revenue recovery",
+        "state": "GA",
+        "latest_url": "https://lda.gov/filings/public/filing/618fbee9-6c41-43ad-904d-b4ab4a2a6552/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "american-academy-of-physician-associates": {
+      "name": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
+      "bills": [
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Health Issues",
+          "latest_url": "https://lda.gov/filings/public/filing/ee462ab7-4883-4093-8961-19a1a8471caa/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "ERNST & YOUNG LLP (WASHINGTON COUNCIL ERNST & YOUNG)"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 3,
+        "own_expenses": 500000,
+        "firms": [
+          {
+            "name": "ERNST & YOUNG LLP (WASHINGTON COUNCIL ERNST & YOUNG)",
+            "income": 180000
+          }
+        ],
+        "issues": [
+          "Health Issues"
+        ],
+        "described_as": "Association representing physician assistants",
+        "state": "VA",
+        "latest_url": "https://lda.gov/filings/public/filing/ee462ab7-4883-4093-8961-19a1a8471caa/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "elevance-health-inc": {
+      "name": "ELEVANCE HEALTH, INC.",
+      "bills": [
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Health Issues",
+          "latest_url": "https://lda.gov/filings/public/filing/9cd11d36-b24a-4f4c-9371-34a2e8d77b12/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 15,
+        "own_reports": 3,
+        "own_expenses": 5420000,
+        "firms": [
+          {
+            "name": "MEHLMAN CONSULTING, INC.",
+            "income": 270000
+          },
+          {
+            "name": "TIBER CREEK GROUP",
+            "income": 270000
+          },
+          {
+            "name": "ALB SOLUTIONS",
+            "income": 180000
+          },
+          {
+            "name": "CAPITOL HILL CONSULTING GROUP",
+            "income": 180000
+          }
+        ],
+        "issues": [
+          "Health Issues",
+          "Insurance",
+          "Medicare/Medicaid",
+          "Pharmacy",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": "Health Insurance Provider",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/653bad34-aa37-4abf-9885-a1a771f20b32/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "national-funeral-directors-assn": {
+      "name": "NATIONAL FUNERAL DIRECTORS ASSN",
+      "bills": [
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Veterans",
+          "latest_url": "https://lda.gov/filings/public/filing/8a9cb749-aa79-4aad-b2a9-1e84f146ad1f/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 150000,
+        "firms": [],
+        "issues": [
+          "Consumer Issues/Safety/Products",
+          "Disaster Planning/Emergencies",
+          "Environment/Superfund",
+          "Small Business",
+          "Veterans"
+        ],
+        "described_as": null,
+        "state": "WI",
+        "latest_url": "https://lda.gov/filings/public/filing/8a9cb749-aa79-4aad-b2a9-1e84f146ad1f/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "united-assn-of-journeymen-and-apprentices-of-the-plumbing-and-pipefitting-industry": {
+      "name": "UNITED ASSN OF JOURNEYMEN & APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY",
+      "bills": [
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Veterans",
+          "latest_url": "https://lda.gov/filings/public/filing/d7bc889a-4780-4dfa-93a6-c83a64551799/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 720000,
+        "firms": [],
+        "issues": [
+          "Clean Air and Water (quality)",
+          "Energy/Nuclear",
+          "Housing",
+          "Immigration",
+          "Labor Issues/Antitrust/Workplace",
+          "Veterans"
+        ],
+        "described_as": null,
+        "state": "MD",
+        "latest_url": "https://lda.gov/filings/public/filing/d7bc889a-4780-4dfa-93a6-c83a64551799/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "university-of-phoenix-inc": {
+      "name": "UNIVERSITY OF PHOENIX INC",
+      "bills": [
+        {
+          "id": "119-hr-9237",
+          "label": "H.R. 9237",
+          "reports": 2,
+          "issue": "Veterans",
+          "latest_url": "https://lda.gov/filings/public/filing/9657ba90-602b-4a45-b8a0-69ae5026c770/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 4,
+        "own_reports": 3,
+        "own_expenses": 1260000,
+        "firms": [
+          {
+            "name": "AVOQ, LLC",
+            "income": 30000
+          }
+        ],
+        "issues": [
+          "Education",
+          "Veterans"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/9657ba90-602b-4a45-b8a0-69ae5026c770/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "joby-aero-inc": {
+      "name": "JOBY AERO, INC.",
+      "bills": [
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 5,
+          "issue": "Aerospace",
+          "latest_url": "https://lda.gov/filings/public/filing/17d7ee45-ab06-4b75-b9ff-f9a906ed0c2d/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "ELEVATE GOVERNMENT AFFAIRS, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 9,
+        "own_reports": 3,
+        "own_expenses": 490000,
+        "firms": [
+          {
+            "name": "ELEVATE GOVERNMENT AFFAIRS, LLC",
+            "income": 100000
+          },
+          {
+            "name": "PERSPECTIVE STRATEGIES",
+            "income": 90000
+          }
+        ],
+        "issues": [
+          "Aerospace",
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Defense",
+          "Energy/Nuclear",
+          "Foreign Relations",
+          "Taxation/Internal Revenue Code",
+          "Transportation"
+        ],
+        "described_as": "Aerospace",
+        "state": "CA",
+        "latest_url": "https://lda.gov/filings/public/filing/d3d04f8f-2d44-4f6e-b7f6-f2ebf9896bca/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "acron-technologies-fka-acron-aviation": {
+      "name": "ACRON TECHNOLOGIES FKA ACRON AVIATION",
+      "bills": [
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 4,
+          "issue": "Aviation/Airlines/Airports",
+          "latest_url": "https://lda.gov/filings/public/filing/fc28aa5b-1a88-43a0-87bb-88d692cc270e/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "GRAYROBINSON PA"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "GRAYROBINSON PA",
+            "income": 90000
+          }
+        ],
+        "issues": [
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Transportation"
+        ],
+        "described_as": "Pilot training, simulation and avionics.",
+        "state": "AZ",
+        "latest_url": "https://lda.gov/filings/public/filing/fc28aa5b-1a88-43a0-87bb-88d692cc270e/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "air-medical-operators-association": {
+      "name": "AIR MEDICAL OPERATORS ASSOCIATION",
+      "bills": [
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 3,
+          "issue": "Transportation",
+          "latest_url": "https://lda.gov/filings/public/filing/6f4fed2e-b601-48e5-acfd-9242f1cc1313/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "WILLIAMS AND JENSEN, PLLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 9,
+        "own_reports": 3,
+        "own_expenses": 0,
+        "firms": [
+          {
+            "name": "WILLIAMS AND JENSEN, PLLC",
+            "income": 90000
+          },
+          {
+            "name": "IRENE HOWIE",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Aviation/Airlines/Airports",
+          "Transportation"
+        ],
+        "described_as": null,
+        "state": "VA",
+        "latest_url": "https://lda.gov/filings/public/filing/3b5f898a-740b-4c89-8e13-a479979a5dd3/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "american-airlines-inc": {
+      "name": "AMERICAN AIRLINES INC",
+      "bills": [
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 3,
+          "issue": "Aviation/Airlines/Airports",
+          "latest_url": "https://lda.gov/filings/public/filing/572ae340-12e1-4afd-9b3f-03fc47990626/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        },
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 3,
+          "issue": "Aviation/Airlines/Airports",
+          "latest_url": "https://lda.gov/filings/public/filing/47629f8c-5b83-4167-9779-de2b155c611a/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "CGCN GROUP, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 36,
+        "own_reports": 3,
+        "own_expenses": 3740000,
+        "firms": [
+          {
+            "name": "PENN AVENUE PARTNERS",
+            "income": 580000
+          },
+          {
+            "name": "CGCN GROUP, LLC",
+            "income": 240000
+          },
+          {
+            "name": "EMPIRE CONSULTING GROUP",
+            "income": 210000
+          },
+          {
+            "name": "VENABLE LLP",
+            "income": 200000
+          },
+          {
+            "name": "ELEVATE GOVERNMENT AFFAIRS, LLC",
+            "income": 180000
+          },
+          {
+            "name": "WILLIAMS AND JENSEN, PLLC",
+            "income": 180000
+          },
+          {
+            "name": "THE SIMMONS & RUSSELL GROUP, LLC",
+            "income": 170000
+          },
+          {
+            "name": "AKIN GUMP STRAUSS HAUER & FELD",
+            "income": 150000
+          },
+          {
+            "name": "TSG ADVOCATES DC, LLC",
+            "income": 135000
+          },
+          {
+            "name": "CHESAPEAKE ENTERPRISES",
+            "income": 120000
+          },
+          {
+            "name": "THE DOERRER GROUP LLC",
+            "income": 120000
+          }
+        ],
+        "issues": [
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Environment/Superfund",
+          "Financial Institutions/Investments/Securities",
+          "Homeland Security",
+          "Labor Issues/Antitrust/Workplace",
+          "Tariff (miscellaneous tariff bills)",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)",
+          "Transportation",
+          "Travel/Tourism"
+        ],
+        "described_as": "Commercial Passenger Airline",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/47629f8c-5b83-4167-9779-de2b155c611a/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "american-society-of-civil-engineers": {
+      "name": "AMERICAN SOCIETY OF CIVIL ENGINEERS",
+      "bills": [
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 3,
+          "issue": "Transportation",
+          "latest_url": "https://lda.gov/filings/public/filing/8de1abfb-503b-4a79-9100-7d81536ce050/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 530155,
+        "firms": [],
+        "issues": [
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Disaster Planning/Emergencies",
+          "Education",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Science/Technology",
+          "Small Business",
+          "Taxation/Internal Revenue Code",
+          "Transportation"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/8de1abfb-503b-4a79-9100-7d81536ce050/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "atlas-air-worldwide-holdings-inc": {
+      "name": "ATLAS AIR WORLDWIDE HOLDINGS, INC.",
+      "bills": [
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 3,
+          "issue": "Transportation",
+          "latest_url": "https://lda.gov/filings/public/filing/4b721e15-b828-464a-a7ce-7d637600f52e/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 500000,
+        "firms": [],
+        "issues": [
+          "Tariff (miscellaneous tariff bills)",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)",
+          "Transportation"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/4b721e15-b828-464a-a7ce-7d637600f52e/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
+    },
+    "avidyne": {
+      "name": "AVIDYNE",
+      "bills": [
+        {
+          "id": "119-hr-7613",
+          "label": "H.R. 7613",
+          "reports": 3,
+          "issue": "Aviation/Airlines/Airports",
+          "latest_url": "https://lda.gov/filings/public/filing/3b088566-e4b2-495c-9f19-496a9b30cadf/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "JTR STRATEGIES LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "JTR STRATEGIES LLC",
+            "income": 180000
+          }
+        ],
+        "issues": [
+          "Aviation/Airlines/Airports"
+        ],
+        "described_as": "Innovative avionics solutions.",
+        "state": "FL",
+        "latest_url": "https://lda.gov/filings/public/filing/3b088566-e4b2-495c-9f19-496a9b30cadf/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-17"
     }
   }
 }

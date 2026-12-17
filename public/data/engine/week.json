@@ -1,7 +1,7 @@
 {
   "week": "2026-12-14",
   "source": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-  "schedule_updated": "2026-12-16T16:59:49.740",
+  "schedule_updated": "2026-12-16T20:52:38.477",
   "bills": [
     {
       "bill": "119-s-4009",
@@ -510,16 +510,16 @@
       "price": null
     },
     {
-      "bill": "119-hr-11245",
-      "legis_num": "H.R. 11245",
-      "title": "Foreign Intelligence Accountability Act, as amended",
-      "cbo": 0,
-      "findings": 1,
+      "bill": "119-s-1353",
+      "legis_num": "S. 1353",
+      "title": "Foreign Intelligence Accountability Act",
+      "cbo": 1,
+      "findings": 3,
       "text": true,
       "white_house": [],
       "minority_views": false,
       "version_changes": 0,
-      "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "cbo_estimate": "CBO has published a cost estimate.",
       "family": null,
       "price": null
     },
@@ -529,6 +529,20 @@
       "title": "Export Import Bank Reauthorization of 2027",
       "cbo": 0,
       "findings": 4,
+      "text": true,
+      "white_house": [],
+      "minority_views": false,
+      "version_changes": 0,
+      "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
+      "family": null,
+      "price": null
+    },
+    {
+      "bill": "119-s-6019",
+      "legis_num": "S. 6019",
+      "title": "James T. Woods Community Safety Act",
+      "cbo": 0,
+      "findings": 0,
       "text": true,
       "white_house": [],
       "minority_views": false,
@@ -552,20 +566,6 @@
       "version_changes": 154,
       "cbo_estimate": "CBO has published a cost estimate.",
       "family": "School and student loans (Pell Grants)",
-      "price": null
-    },
-    {
-      "bill": "119-hr-11244",
-      "legis_num": "H.R. 11244",
-      "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
-      "cbo": 0,
-      "findings": 0,
-      "text": false,
-      "white_house": [],
-      "minority_views": false,
-      "version_changes": 0,
-      "cbo_estimate": "No CBO cost estimate on CBO's list yet.",
-      "family": null,
       "price": null
     }
   ]
