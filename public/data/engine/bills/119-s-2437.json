@@ -8,10 +8,10 @@
     "id": "119-s-2437",
     "label": "S. 2437",
     "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-10-05",
-      "text": "Held at the desk."
+      "date": "2026-12-16",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Hickenlooper, John W. [D-CO]",
     "crs_summary": "Snow Water Supply Forecasting Reauthorization Act of 2026\nThis bill reauthorizes through FY2031 and modifies the Snow Water Supply Forecasting Program of the Bureau of Reclamation. Under the existing program, Reclamation implements activities to improve snowpack measurements used for water supply forecasts in certain western states.\nThe bill directs Reclamation to incorporate, to the greatest extent practicable, information from technologies that provide complete integration of accurate, timely, and spatially complete snowpack measurements and models when determining water supply forecasts or allocations to federal water contractors.\nAdditionally, the bill requires the program's framework to emphasize the deployment of technologies that provide integration of snowpack measuring and modeling. The bill also requires the program's focus—activities that maintain, establish, expand, or advance snowpack measurement and integrated modeling—to place an emphasis on (1) enhancing activities to achieve improved snow and water supply forecasting results that are more responsive to changing weather and watershed conditions, (2) real-time integration of measurement and modeling activities with water supply forecasts, (3) activities in river basins where measurements or modeling can produce snow and water supply data to inform water management decisions, and (4) building the capacity of the program partners to implement and adapt to the new measurement and forecast capabilities.",
@@ -43,7 +43,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2437",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2437.xml",
-    "source_updated": "2026-12-11T15:28:38Z"
+    "source_updated": "2026-12-17T12:30:31Z"
   },
   "sections": 2,
   "family_line": null,

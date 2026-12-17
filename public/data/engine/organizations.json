@@ -14,7 +14,7 @@
   ],
   "year": 2026,
   "pacs_cycle": 2026,
-  "pacs_checked_on": "2026-12-11",
+  "pacs_checked_on": "2026-12-17",
   "orgs": {
     "demand-progress-action-inc": {
       "name": "DEMAND PROGRESS ACTION, INC",
@@ -184,7 +184,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/a6deb92c-9392-43df-805f-6a34cb72e91f/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00083279",
@@ -262,9 +262,9 @@
           "id": "C00030718",
           "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "connected": "NATIONAL ASSOCIATION OF REALTORS",
-          "dem": 1905450,
+          "dem": 1900450,
           "rep": 2167500,
-          "other": 79500,
+          "other": 84500,
           "candidates": 524,
           "url": "https://www.fec.gov/data/committee/C00030718/?cycle=2026"
         }
@@ -489,7 +489,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "epcon-jv-llc": {
       "name": "EPCON JV, LLC",
@@ -799,7 +799,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/908656cb-1cce-42bc-847a-c6064b4c0fa9/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00436188",
@@ -1196,7 +1196,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/d864b0ff-413e-4a20-8368-907cbaeef379/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "airports-council-international-north-america": {
       "name": "AIRPORTS COUNCIL INTERNATIONAL -- NORTH AMERICA",
@@ -1263,7 +1263,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/9fc74ba4-451c-440f-a419-a52812b3213d/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00341800",
@@ -1396,7 +1396,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/fa50da1f-67be-4280-b3e1-0b615831f352/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "aircraft-owners-and-pilots-association": {
       "name": "AIRCRAFT OWNERS & PILOTS ASSOCIATION",
@@ -1557,7 +1557,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/b679c705-88e9-483e-a6eb-0fc548c71130/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "southwest-airlines-pilot-association": {
       "name": "SOUTHWEST AIRLINES PILOT ASSOCIATION",
@@ -1606,7 +1606,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/d6affc96-585c-4b52-9538-23d444528a2b/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "wta-advocates-for-rural-broadband": {
       "name": "WTA -- ADVOCATES FOR RURAL BROADBAND",
@@ -1846,7 +1846,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/047be80f-1517-40aa-9628-b88f449efee0/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00075473",
@@ -2005,7 +2005,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/3921b450-9eff-4a2d-aa9f-f51f459daf30/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00365502",
@@ -2086,16 +2086,16 @@
         "latest_url": "https://lda.gov/filings/public/filing/967ba933-febd-44c6-af86-1d8ac72b986e/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00083535",
           "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
           "connected": "DUKE ENERGY CORPORATION",
-          "dem": 87000,
-          "rep": 390000,
-          "other": 14500,
-          "candidates": 119,
+          "dem": 110500,
+          "rep": 421000,
+          "other": 16500,
+          "candidates": 124,
           "url": "https://www.fec.gov/data/committee/C00083535/?cycle=2026"
         }
       ]
@@ -2622,20 +2622,20 @@
       ],
       "lobbying": {
         "year": 2026,
-        "reports": 12,
+        "reports": 13,
         "own_reports": 3,
         "own_expenses": 1990000,
         "firms": [
+          {
+            "name": "O'KEEFFE SHAHMORADI STRATEGIES, LLC",
+            "income": 120000
+          },
           {
             "name": "LONGBOW PUBLIC POLICY GROUP, LLC",
             "income": 90000
           },
           {
             "name": "MEHLMAN CONSULTING, INC.",
-            "income": 90000
-          },
-          {
-            "name": "O'KEEFFE SHAHMORADI STRATEGIES, LLC",
             "income": 90000
           }
         ],
@@ -2655,12 +2655,12 @@
           "Transportation",
           "Trucking/Shipping"
         ],
-        "described_as": null,
-        "state": "DC",
-        "latest_url": "https://lda.gov/filings/public/filing/90e7648e-de26-4d62-ac2d-9a68d34ffe5a/print/",
-        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        "described_as": "Trade association representing trucking industry",
+        "state": "VA",
+        "latest_url": "https://lda.gov/filings/public/filing/442a4d25-e95c-4ecc-80c4-8585276568d0/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00002881",
@@ -3113,7 +3113,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/4f3a5e0b-94af-4c39-8c01-94d383d443af/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "general-motors-company": {
       "name": "GENERAL MOTORS COMPANY",
@@ -3200,10 +3200,10 @@
           "id": "C00076810",
           "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
           "connected": "GENERAL MOTORS COMPANY",
-          "dem": 363000,
-          "rep": 318500,
+          "dem": 388000,
+          "rep": 329500,
           "other": 10500,
-          "candidates": 186,
+          "candidates": 189,
           "url": "https://www.fec.gov/data/committee/C00076810/?cycle=2026"
         }
       ]
@@ -3375,7 +3375,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/8f56f408-8dd4-4a24-bc3c-6920ca98b111/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00066472",
@@ -3469,7 +3469,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/51b9daea-c905-4765-80af-535f7f41d935/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "robert-bosch-llc": {
       "name": "ROBERT BOSCH LLC",
@@ -4136,7 +4136,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/443f761b-3cc2-40f0-8e23-f7e2f97f2b28/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "sourceamerica": {
       "name": "SOURCEAMERICA",
@@ -4625,7 +4625,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/cc6aefbe-0224-4438-857c-70548d850740/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "american-petroleum-institute": {
       "name": "AMERICAN PETROLEUM INSTITUTE",
@@ -4689,7 +4689,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/35c1e8ac-d665-4da5-a200-7f3f47f206e1/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "league-of-conservation-voters": {
       "name": "LEAGUE OF CONSERVATION VOTERS",
@@ -4766,7 +4766,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/e02a6ea3-1f3b-41b2-a8c5-187e79935642/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00252940",
@@ -4826,7 +4826,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/b725f006-5ccc-4398-b7cf-a1d7c74245c0/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "phillips-66": {
       "name": "PHILLIPS 66",
@@ -5043,7 +5043,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/aa9594ff-cb7a-40bb-8daf-7f51c26312ed/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "premier-inc": {
       "name": "PREMIER, INC.",
@@ -5279,10 +5279,10 @@
           "id": "C00358903",
           "name": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS POLITICAL ACTION COMMITTEE",
           "connected": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS",
-          "dem": 129000,
-          "rep": 137000,
+          "dem": 173500,
+          "rep": 146000,
           "other": 1000,
-          "candidates": 81,
+          "candidates": 86,
           "url": "https://www.fec.gov/data/committee/C00358903/?cycle=2026"
         }
       ]
@@ -5454,7 +5454,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/1e5c01ae-d853-40db-b33a-64963d9dfbb3/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "air-force-sergeants-association": {
       "name": "AIR FORCE SERGEANTS ASSOCIATION",
@@ -5539,7 +5539,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/7270f2a4-a6bc-4da0-99b0-6e2a9b6c90d5/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "international-association-of-machinists-and-aerospace-workers": {
       "name": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
@@ -5592,9 +5592,9 @@
           "id": "C00002469",
           "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
           "connected": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-          "dem": 2256000,
+          "dem": 2251000,
           "rep": 73500,
-          "other": 60000,
+          "other": 65000,
           "candidates": 314,
           "url": "https://www.fec.gov/data/committee/C00002469/?cycle=2026"
         }
@@ -5708,7 +5708,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/62fbd125-1d06-495b-a9b8-244adade5628/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "k9s-for-warriors-inc": {
       "name": "K9S FOR WARRIORS, INC.",
@@ -5921,15 +5921,15 @@
         "latest_url": "https://lda.gov/filings/public/filing/58be9204-8991-4f70-a8ba-815bd3d87414/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00431312",
           "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION POLITICAL ACTION COMMITTEE",
           "connected": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
-          "dem": 239000,
+          "dem": 237000,
           "rep": 285000,
-          "other": 5500,
+          "other": 7500,
           "candidates": 138,
           "url": "https://www.fec.gov/data/committee/C00431312/?cycle=2026"
         }
@@ -6040,10 +6040,10 @@
           "id": "C00486217",
           "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
           "connected": "LPL FINANCIAL LLC",
-          "dem": 182500,
-          "rep": 196500,
-          "other": 1000,
-          "candidates": 101,
+          "dem": 220500,
+          "rep": 228500,
+          "other": 6000,
+          "candidates": 111,
           "url": "https://www.fec.gov/data/committee/C00486217/?cycle=2026"
         }
       ]
@@ -6125,9 +6125,9 @@
           "id": "C00414474",
           "name": "AMERIPRISE FINANCIAL INC. POLITICAL ACTION COMMITTEE (AMERIPRISEPAC)",
           "connected": "AMERIPRISE FINANCIAL INC.",
-          "dem": 164000,
+          "dem": 161500,
           "rep": 192000,
-          "other": 1500,
+          "other": 4000,
           "candidates": 116,
           "url": "https://www.fec.gov/data/committee/C00414474/?cycle=2026"
         }
@@ -6204,9 +6204,9 @@
           "id": "C00127779",
           "name": "PRUDENTIAL FINANCIAL INC. FEDERAL POLITICAL ACTION COMMITTEE (AKA - PRUDENTIAL FEDERAL PAC)",
           "connected": "PRUDENTIAL FINANCIAL, INC.",
-          "dem": 172000,
+          "dem": 170500,
           "rep": 199500,
-          "other": 0,
+          "other": 1500,
           "candidates": 117,
           "url": "https://www.fec.gov/data/committee/C00127779/?cycle=2026"
         },
@@ -6308,7 +6308,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/0ad44601-e9b8-4fc7-ac2c-6d52b711ad6d/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "american-retirement-association": {
       "name": "AMERICAN RETIREMENT ASSOCIATION",
@@ -6539,10 +6539,10 @@
           "id": "C00105981",
           "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
           "connected": "INVESTMENT COMPANY INSTITUTE",
-          "dem": 326500,
-          "rep": 426500,
+          "dem": 392000,
+          "rep": 523500,
           "other": 4500,
-          "candidates": 177,
+          "candidates": 187,
           "url": "https://www.fec.gov/data/committee/C00105981/?cycle=2026"
         }
       ]
@@ -6622,7 +6622,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/b61ee7e7-a14a-4489-8a0b-c67e42acbde5/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "orano-usa-llc-formerly-known-as-areva-nuclear-materials-llc": {
       "name": "ORANO USA LLC (FORMERLY KNOWN AS AREVA NUCLEAR MATERIALS LLC)",
@@ -6663,7 +6663,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/170cac30-3b5d-4d31-8e4a-0fec5fb145f3/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "constellation-energy-generation-llc": {
       "name": "CONSTELLATION ENERGY GENERATION, LLC",
@@ -6843,7 +6843,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/52d0e90e-782b-4056-bbb1-11e6f96f30d4/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "oklo-inc": {
       "name": "OKLO INC.",
@@ -6969,7 +6969,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/08600afc-37d1-4c68-8970-7ac88474c90e/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "xcel-energy-inc": {
       "name": "XCEL ENERGY INC",
@@ -7263,15 +7263,15 @@
         "latest_url": "https://lda.gov/filings/public/filing/aeecf5c3-5c6b-4b12-b718-4ee4295c511f/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00130773",
           "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
           "connected": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
-          "dem": 837000,
+          "dem": 832000,
           "rep": 853000,
-          "other": 7000,
+          "other": 12000,
           "candidates": 260,
           "url": "https://www.fec.gov/data/committee/C00130773/?cycle=2026"
         }
@@ -7404,7 +7404,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/3d180045-def2-49d7-a822-2718909b752e/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "american-international-group-inc": {
       "name": "AMERICAN INTERNATIONAL GROUP, INC.",
@@ -7607,10 +7607,10 @@
         ],
         "described_as": null,
         "state": "DC",
-        "latest_url": "https://lda.gov/filings/public/filing/3754d07c-7ecc-4531-85c0-e4c3de7642a6/print/",
-        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        "latest_url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
+        "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "chubb-ina-holdings-inc": {
       "name": "CHUBB INA HOLDINGS INC.",
@@ -8203,7 +8203,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/b45f43b4-bd94-442f-b29c-568963e36a04/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00148031",
@@ -8406,7 +8406,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/0d1fe6cf-cf18-4385-a5f6-f9f0384ef5c6/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "quintessence-marine-inc-d-b-a-inversa-leathers": {
       "name": "QUINTESSENCE MARINE INC. D/B/A INVERSA LEATHERS",
@@ -8454,7 +8454,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/cdec058f-c9d7-4d80-8273-42551a6d6b6c/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "washington-state-department-of-fish-and-wildlife": {
       "name": "WASHINGTON STATE DEPARTMENT OF FISH AND WILDLIFE",
@@ -8546,10 +8546,10 @@
           "id": "C00213348",
           "name": "AMRIZE NORTH AMERICA INC. EMPLOYEES PAC (AKA AMRIZE US EMPLOYEES PAC)",
           "connected": "AMRIZE NORTH AMERICA INC.",
-          "dem": 10500,
-          "rep": 13500,
+          "dem": 11500,
+          "rep": 14500,
           "other": 0,
-          "candidates": 9,
+          "candidates": 11,
           "url": "https://www.fec.gov/data/committee/C00213348/?cycle=2026"
         }
       ]
@@ -8605,7 +8605,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/89622a66-ad24-438e-b03b-44c7d14f9f3d/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "central-nebraska-public-power-and-irrigation-district": {
       "name": "CENTRAL NEBRASKA PUBLIC POWER AND IRRIGATION DISTRICT",
@@ -9167,7 +9167,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/6b2a8238-a12d-4cce-bc5f-27d434297b98/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "citrus-county": {
       "name": "CITRUS COUNTY",
@@ -9272,7 +9272,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/7547e6f3-4731-4c66-ac8a-79ce2b144314/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00701425",
@@ -9380,7 +9380,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/a6230fad-686f-4416-aa59-f99341d23a63/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "independent-community-bankers-of-america": {
       "name": "INDEPENDENT COMMUNITY BANKERS OF AMERICA",
@@ -9445,16 +9445,16 @@
         "latest_url": "https://lda.gov/filings/public/filing/323330a0-cf20-471f-accb-50df172f1f97/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-17",
       "pacs": [
         {
           "id": "C00032698",
           "name": "INDEPENDENT COMMUNITY BANKERS OF AMERICA POLITICAL ACTION COMMITTEE (ICBA PAC)",
           "connected": "INDEPENDENT COMMUNITY BANKERS OF AMERICA",
-          "dem": 239500,
-          "rep": 357000,
-          "other": 0,
-          "candidates": 180,
+          "dem": 250500,
+          "rep": 376000,
+          "other": 3500,
+          "candidates": 183,
           "url": "https://www.fec.gov/data/committee/C00032698/?cycle=2026"
         }
       ]
@@ -9750,7 +9750,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/e124866d-3843-47e7-a3d7-88408a529326/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "americas-credit-unions-fka-credit-union-national-association-inc-dba-america": {
       "name": "AMERICAS CREDIT UNIONS, FKA CREDIT UNION NATIONAL ASSOCIATION, INC. DBA AMERICA",
@@ -9799,7 +9799,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/b071ff3e-4f9d-4232-8d2c-9b5e2eaefa8d/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "defi-education-fund": {
       "name": "DEFI EDUCATION FUND",
@@ -9939,7 +9939,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/a4f315e5-448a-4ade-9b7e-e1fb129eafcd/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "foundation-for-individual-rights-and-expression-fire": {
       "name": "FOUNDATION FOR INDIVIDUAL RIGHTS AND EXPRESSION (FIRE)",
@@ -11208,7 +11208,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/3eeac242-3d47-48be-93b8-a0d831f405b5/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-17"
     },
     "chamber-of-digital-commerce-d-b-a-the-digital-chamber": {
       "name": "CHAMBER OF DIGITAL COMMERCE D/B/A THE DIGITAL CHAMBER",
@@ -11517,9 +11517,9 @@
           "id": "C00365122",
           "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
           "connected": "VISA INC",
-          "dem": 224000,
+          "dem": 223000,
           "rep": 223500,
-          "other": 10000,
+          "other": 11000,
           "candidates": 135,
           "url": "https://www.fec.gov/data/committee/C00365122/?cycle=2026"
         }
@@ -12012,10 +12012,10 @@
           "id": "C00442020",
           "name": "ENVIRONMENT AMERICA INC. VOTER ACTION (ABBV. 'ENVIRONMENT AMERICA VOTER ACTION')",
           "connected": "ENVIRONMENT AMERICA, INC.",
-          "dem": 13500,
-          "rep": 0,
-          "other": 100,
-          "candidates": 11,
+          "dem": 61000,
+          "rep": 1000,
+          "other": 1100,
+          "candidates": 33,
           "url": "https://www.fec.gov/data/committee/C00442020/?cycle=2026"
         }
       ]
@@ -13991,7 +13991,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/662503fa-2213-44f8-b6ea-bc601173a85a/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00262295",
+          "name": "CTIA - THE WIRELESS ASSOCIATION POLITICAL ACTION COMMITTEE",
+          "connected": "CTIA - THE WIRELESS ASSOCIATION",
+          "dem": 196000,
+          "rep": 202500,
+          "other": 3000,
+          "candidates": 125,
+          "url": "https://www.fec.gov/data/committee/C00262295/?cycle=2026"
+        }
+      ]
     },
     "verizon-communications-inc-and-its-subsidiaries": {
       "name": "VERIZON COMMUNICATIONS INC AND ITS SUBSIDIARIES",
@@ -14239,7 +14251,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/d8147a77-b542-4eb3-8971-5fa86f3aa2ea/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00004473",
+          "name": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION RURAL BROADBAND PAC",
+          "connected": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION",
+          "dem": 199500,
+          "rep": 248800,
+          "other": 2000,
+          "candidates": 113,
+          "url": "https://www.fec.gov/data/committee/C00004473/?cycle=2026"
+        }
+      ]
     },
     "american-rivers-action-fund": {
       "name": "AMERICAN RIVERS ACTION FUND",
@@ -14278,7 +14302,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/6cee9663-b210-428d-9179-7327f1992300/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00942938",
+          "name": "AMERICAN RIVERS ACTION FUND PAC",
+          "connected": "AMERICAN RIVERS ACTION FUND",
+          "dem": 0,
+          "rep": 0,
+          "other": 0,
+          "candidates": 0,
+          "url": "https://www.fec.gov/data/committee/C00942938/?cycle=2026"
+        }
+      ]
     },
     "santa-margarita-water-district": {
       "name": "SANTA MARGARITA WATER DISTRICT",
@@ -14463,7 +14499,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/19c908a4-64e9-4eda-a3d9-f4aa5dcb8726/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00125641",
+          "name": "INTEL CORPORATION POLITICAL ACTION COMMITTEE",
+          "connected": "INTEL CORPORATION",
+          "dem": 34000,
+          "rep": 65500,
+          "other": 0,
+          "candidates": 52,
+          "url": "https://www.fec.gov/data/committee/C00125641/?cycle=2026"
+        }
+      ]
     },
     "applied-materials-inc": {
       "name": "APPLIED MATERIALS, INC.",
@@ -14516,7 +14564,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/9a7a788d-751a-4ab6-84d7-456453d59d49/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00406892",
+          "name": "APPLIED MATERIALS, INC. POLITICAL ACTION COMMITTEE",
+          "connected": "APPLIED MATERIALS, INC.",
+          "dem": 21000,
+          "rep": 44500,
+          "other": 0,
+          "candidates": 24,
+          "url": "https://www.fec.gov/data/committee/C00406892/?cycle=2026"
+        }
+      ]
     },
     "taiwan-semiconductor-manufacturing-company-tsmc": {
       "name": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
@@ -14952,7 +15012,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/822cdd32-1fb2-447d-8788-1e2efee90be0/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00471540",
+          "name": "ENVIRONMENTAL DEFENSE ACTION FUND PAC (EDAF PAC)",
+          "connected": "ENVIRONMENTAL DEFENSE ACTION FUND",
+          "dem": 143836,
+          "rep": 36500,
+          "other": 0,
+          "candidates": 89,
+          "url": "https://www.fec.gov/data/committee/C00471540/?cycle=2026"
+        }
+      ]
     },
     "humane-world-action-fund": {
       "name": "HUMANE WORLD ACTION FUND",
@@ -14989,7 +15061,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/73cb08d3-e552-4bef-9ec8-009b6ebef9ee/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00466813",
+          "name": "HUMANE WORLD ACTION FUND POLITICAL ACTION COMMITTEE",
+          "connected": "HUMANE WORLD ACTION FUND",
+          "dem": 192000,
+          "rep": 75000,
+          "other": 1000,
+          "candidates": 124,
+          "url": "https://www.fec.gov/data/committee/C00466813/?cycle=2026"
+        }
+      ]
     },
     "pet-food-institute": {
       "name": "PET FOOD INSTITUTE",
@@ -15035,7 +15119,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/7fc3c7ad-da2a-4831-b858-8257f0e90d24/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00673368",
+          "name": "PET FOOD INSTITUTE PAC (PET PAC)",
+          "connected": "PET FOOD INSTITUTE",
+          "dem": 4500,
+          "rep": 25000,
+          "other": 0,
+          "candidates": 15,
+          "url": "https://www.fec.gov/data/committee/C00673368/?cycle=2026"
+        }
+      ]
     },
     "national-air-traffic-controllers-association": {
       "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
@@ -15087,7 +15183,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/16e15ca9-dd37-48bb-a032-846b8608fb23/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00238725",
+          "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+          "connected": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+          "dem": 997000,
+          "rep": 553000,
+          "other": 12500,
+          "candidates": 329,
+          "url": "https://www.fec.gov/data/committee/C00238725/?cycle=2026"
+        }
+      ]
     },
     "u-s-travel-association": {
       "name": "U.S. TRAVEL ASSOCIATION",
@@ -15151,7 +15259,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/5558ed63-3c44-4182-8733-3ba6709c2e0c/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00457754",
+          "name": "U.S. TRAVEL ASSOCIATION PAC",
+          "connected": "U.S. TRAVEL ASSOCIATION",
+          "dem": 83750,
+          "rep": 123000,
+          "other": 0,
+          "candidates": 78,
+          "url": "https://www.fec.gov/data/committee/C00457754/?cycle=2026"
+        }
+      ]
     },
     "experimental-aircraft-association-inc": {
       "name": "EXPERIMENTAL AIRCRAFT ASSOCIATION INC",
@@ -15457,7 +15577,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/d018d5a4-4cf1-427b-8deb-39f6022ea959/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00823575",
+          "name": "HERMEUS CORPORATION PAC",
+          "connected": "HERMEUS CORPORATION",
+          "dem": 7000,
+          "rep": 44000,
+          "other": 0,
+          "candidates": 17,
+          "url": "https://www.fec.gov/data/committee/C00823575/?cycle=2026"
+        }
+      ]
     },
     "rolls-royce-north-america-and-its-affiliates": {
       "name": "ROLLS-ROYCE NORTH AMERICA AND ITS AFFILIATES",
@@ -15580,7 +15712,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/5643b489-5544-4fa3-84a3-ecdbd16da388/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "pacs": [
+        {
+          "id": "C00140061",
+          "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+          "connected": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+          "dem": 472000,
+          "rep": 375000,
+          "other": 4000,
+          "candidates": 202,
+          "url": "https://www.fec.gov/data/committee/C00140061/?cycle=2026"
+        }
+      ]
     },
     "march-of-dimes": {
       "name": "MARCH OF DIMES",
@@ -16290,7 +16434,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/5590499f-e61d-49b0-8411-07825465f00d/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-16"
+      "checked_on": "2026-12-16",
+      "pacs": [
+        {
+          "id": "C00088591",
+          "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+          "connected": "NORTHROP GRUMMAN CORPORATION",
+          "dem": 642500,
+          "rep": 724000,
+          "other": 52500,
+          "candidates": 216,
+          "url": "https://www.fec.gov/data/committee/C00088591/?cycle=2026"
+        }
+      ]
     },
     "southwest-research-institute": {
       "name": "SOUTHWEST RESEARCH INSTITUTE",
@@ -16387,7 +16543,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/8f5f22c4-0af9-4921-b145-14b5a9a8ffb1/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-16"
+      "checked_on": "2026-12-16",
+      "pacs": [
+        {
+          "id": "C00557793",
+          "name": "BLUE ORIGIN LLC POLITICAL ACTION COMMITTEE (BLUE ORIGIN PAC)",
+          "connected": "BLUE ORIGIN, LLC",
+          "dem": 166500,
+          "rep": 245000,
+          "other": 7000,
+          "candidates": 95,
+          "url": "https://www.fec.gov/data/committee/C00557793/?cycle=2026"
+        }
+      ]
     },
     "aerovironment-inc": {
       "name": "AEROVIRONMENT INC.",
@@ -16502,7 +16670,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/f783744b-22a3-4d3c-bb0e-4c5c20c9173d/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-16"
+      "checked_on": "2026-12-16",
+      "pacs": [
+        {
+          "id": "C00949669",
+          "name": "IMPULSE SPACE, INC. POLITICAL ACTION COMMITTEE (IMPULSE SPACE PAC)",
+          "connected": "IMPULSE SPACE, INC.",
+          "dem": 0,
+          "rep": 0,
+          "other": 0,
+          "candidates": 0,
+          "url": "https://www.fec.gov/data/committee/C00949669/?cycle=2026"
+        }
+      ]
     },
     "intuitive-machines-llc": {
       "name": "INTUITIVE MACHINES, LLC",
@@ -16539,7 +16719,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/302a87e2-40d5-4106-9acd-354b73e4944c/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-16"
+      "checked_on": "2026-12-16",
+      "pacs": [
+        {
+          "id": "C00904524",
+          "name": "INTUITIVE MACHINES, INC. PAC (INTUITIVE MACHINES PAC)",
+          "connected": "INTUITIVE MACHINES, INC.",
+          "dem": 0,
+          "rep": 0,
+          "other": 0,
+          "candidates": 0,
+          "url": "https://www.fec.gov/data/committee/C00904524/?cycle=2026"
+        }
+      ]
     },
     "planet-labs-pbc": {
       "name": "PLANET LABS PBC",
@@ -16655,7 +16847,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/3f56e7a5-0e65-4575-bb55-db08baadb56c/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-16"
+      "checked_on": "2026-12-16",
+      "pacs": [
+        {
+          "id": "C00839993",
+          "name": "AXIOM SPACE POLITICAL ACTION COMMITTEE",
+          "connected": "AXIOM SPACE",
+          "dem": 4000,
+          "rep": 15500,
+          "other": 2500,
+          "candidates": 11,
+          "url": "https://www.fec.gov/data/committee/C00839993/?cycle=2026"
+        }
+      ]
     },
     "redwire-space-inc": {
       "name": "REDWIRE SPACE, INC.",
@@ -16767,7 +16971,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/ee462ab7-4883-4093-8961-19a1a8471caa/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-17",
+      "pacs": [
+        {
+          "id": "C00122499",
+          "name": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES POLITICAL ACTION COMMITTEE (PA PAC)",
+          "connected": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
+          "dem": 87500,
+          "rep": 118000,
+          "other": 0,
+          "candidates": 78,
+          "url": "https://www.fec.gov/data/committee/C00122499/?cycle=2026"
+        }
+      ]
     },
     "elevance-health-inc": {
       "name": "ELEVANCE HEALTH, INC.",
@@ -16817,7 +17033,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/653bad34-aa37-4abf-9885-a1a771f20b32/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-17",
+      "pacs": [
+        {
+          "id": "C00197228",
+          "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+          "connected": "ELEVANCE HEALTH, INC.",
+          "dem": 558500,
+          "rep": 608500,
+          "other": 17500,
+          "candidates": 274,
+          "url": "https://www.fec.gov/data/committee/C00197228/?cycle=2026"
+        }
+      ]
     },
     "national-funeral-directors-assn": {
       "name": "NATIONAL FUNERAL DIRECTORS ASSN",
@@ -16966,7 +17194,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/d3d04f8f-2d44-4f6e-b7f6-f2ebf9896bca/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-17",
+      "pacs": [
+        {
+          "id": "C00830398",
+          "name": "JOBY AERO PAC",
+          "connected": "JOBY AERO INC.",
+          "dem": 16500,
+          "rep": 8000,
+          "other": 0,
+          "candidates": 18,
+          "url": "https://www.fec.gov/data/committee/C00830398/?cycle=2026"
+        }
+      ]
     },
     "acron-technologies-fka-acron-aviation": {
       "name": "ACRON TECHNOLOGIES FKA ACRON AVIATION",
@@ -17140,7 +17380,19 @@
         "latest_url": "https://lda.gov/filings/public/filing/47629f8c-5b83-4167-9779-de2b155c611a/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-17",
+      "pacs": [
+        {
+          "id": "C00107300",
+          "name": "AMERICAN AIRLINES INC. POLITICAL ACTION COMMITTEE (AAPAC)",
+          "connected": "AMERICAN AIRLINES INC.",
+          "dem": 201000,
+          "rep": 209500,
+          "other": 0,
+          "candidates": 148,
+          "url": "https://www.fec.gov/data/committee/C00107300/?cycle=2026"
+        }
+      ]
     },
     "american-society-of-civil-engineers": {
       "name": "AMERICAN SOCIETY OF CIVIL ENGINEERS",

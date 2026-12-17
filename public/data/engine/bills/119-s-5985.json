@@ -4,7 +4,24 @@
   "title": "Export Import Bank Reauthorization of 2027",
   "category": "Items that may be considered under suspension of the rules",
   "text_url": "https://docs.house.gov/billsthisweek/20261214/ROS26J45.pdf",
-  "summary": null,
+  "summary": {
+    "id": "119-s-5985",
+    "label": "S. 5985",
+    "title": "A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes.",
+    "status": "passed_both",
+    "latest_action": {
+      "date": "2026-12-16",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+    },
+    "sponsor": "Sen. Scott, Tim [R-SC]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5985.xml",
+    "source_updated": "2026-12-17T15:19:09Z"
+  },
   "sections": 26,
   "family_line": null,
   "family_money": [],

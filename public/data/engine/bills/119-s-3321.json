@@ -19,6 +19,11 @@
     "cbo": [],
     "text_versions": [
       {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3321enr/xml/BILLS-119s3321enr.xml"
+      },
+      {
         "type": "Engrossed in Senate",
         "date": "2026-11-19T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3321es/xml/BILLS-119s3321es.xml"

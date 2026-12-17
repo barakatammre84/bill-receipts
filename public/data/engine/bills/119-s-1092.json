@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092enr/xml/BILLS-119s1092enr.xml"
+      },
+      {
         "type": "Engrossed in Senate",
         "date": "2026-03-22T04:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092es/xml/BILLS-119s1092es.xml"

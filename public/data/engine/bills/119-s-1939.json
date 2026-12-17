@@ -8,10 +8,10 @@
     "id": "119-s-1939",
     "label": "S. 1939",
     "title": "BARK Act of 2025",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-12-09",
-      "text": "Held at the desk."
+      "date": "2026-12-16",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Warnock, Raphael G. [D-GA]",
     "crs_summary": "Bring Animals Relief and Kibble Act of 2025 or the BARK Act of 2025\nThis bill provides civil and criminal liability protections for the donation of pet food and pet supplies to nonprofit organizations (e.g., animal shelters), states, or local governments.\nSpecifically, the bill limits liability for persons (individuals or entities) arising from the nature, age, packaging, or condition of food or pet supplies that meet all quality and labeling standards and are donated in good faith for the ultimate distribution to pets, service animals, or emotional support animals.\nFurther, the bill limits liability for nonprofit organizations, states, or local governments arising from donated items received in good faith for the ultimate distribution to pets, service animals, or emotional support animals.\nThese liability protections for persons, nonprofit organizations, states, and local governments do not apply to acts or omissions that constitute gross negligence or intentional misconduct resulting in injury or death to the ultimate user or recipient.\nIn addition, the bill limits liability for persons who donate, in good faith, pet food or pet supplies that do not meet all quality and labeling standards if the nonprofit organization, state, or local government receiving the items is informed of the distressed or defective condition and agrees to recondition them.",
@@ -31,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1939",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1939.xml",
-    "source_updated": "2026-12-14T18:03:59Z"
+    "source_updated": "2026-12-17T12:30:17Z"
   },
   "sections": 2,
   "family_line": null,

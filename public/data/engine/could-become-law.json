@@ -3,6 +3,114 @@
   "congress_ends": "2027-01-03",
   "bills": [
     {
+      "id": "119-hr-8730",
+      "label": "H.R. 8730",
+      "title": "Connected Vehicle Security Act of 2026",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-16",
+        "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the chair announced that further proceedings on the motion would be postponed."
+      },
+      "recorded_passage": {
+        "house": "2026-12-17T10:55",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eh/xml/BILLS-119hr8730eh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "119-s-6019",
+      "label": "S. 6019",
+      "title": "A bill to prohibit threats to a minor, and for other purposes.",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-16",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
+      },
+      "recorded_passage": {
+        "house": "2026-12-16T23:11",
+        "senate": null
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": null,
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "119-hr-3307",
+      "label": "H.R. 3307",
+      "title": "Eastern Mediterranean Gateway Act",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-16",
+        "text": "Received in the Senate."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-02-03T15:53:00Z",
+          "url": "https://www.cbo.gov/publication/62031"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3307ih/xml/BILLS-119hr3307ih.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3307",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "119-hr-3334",
+      "label": "H.R. 3334",
+      "title": "USCP Empowerment Act of 2025",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-16",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-09-10T15:52:00Z",
+          "url": "https://www.cbo.gov/publication/62769"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334ih/xml/BILLS-119hr3334ih.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3334",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "119-s-5985",
+      "label": "S. 5985",
+      "title": "A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes.",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-16",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": null,
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
+      "checked_on": "2026-12-17"
+    },
+    {
       "id": "119-hr-11424",
       "label": "H.R. 11424",
       "title": "Sam Graves Water Resources Development Act of 2026",

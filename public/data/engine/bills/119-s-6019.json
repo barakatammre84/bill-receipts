@@ -4,7 +4,24 @@
   "title": "James T. Woods Community Safety Act",
   "category": "Items that may be considered under suspension of the rules",
   "text_url": "https://docs.house.gov/billsthisweek/20261214/SIL26D24.pdf",
-  "summary": null,
+  "summary": {
+    "id": "119-s-6019",
+    "label": "S. 6019",
+    "title": "A bill to prohibit threats to a minor, and for other purposes.",
+    "status": "passed_both",
+    "latest_action": {
+      "date": "2026-12-16",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+    },
+    "sponsor": "Sen. Grassley, Chuck [R-IA]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6019.xml",
+    "source_updated": "2026-12-17T15:18:19Z"
+  },
   "sections": 12,
   "family_line": null,
   "family_money": [],

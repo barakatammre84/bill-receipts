@@ -1,7 +1,7 @@
 {
   "note": "Political action committees that the Federal Election Commission lists as connected to an organization in our lobbying data, matched by name, and their direct gifts to candidates this cycle by the candidate's party.",
   "cycle": 2026,
-  "checked_on": "2026-12-11",
+  "checked_on": "2026-12-17",
   "source": {
     "label": "official_record",
     "src": "https://www.fec.gov/data/browse-data/?tab=bulk-data",
@@ -25,9 +25,9 @@
         "id": "C00002469",
         "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
         "connected": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-        "dem": 2256000,
+        "dem": 2251000,
         "rep": 73500,
-        "other": 60000,
+        "other": 65000,
         "candidates": 314,
         "url": "https://www.fec.gov/data/committee/C00002469/?cycle=2026"
       }
@@ -56,6 +56,18 @@
         "url": "https://www.fec.gov/data/committee/C00003764/?cycle=2026"
       }
     ],
+    "national-telecommunications-cooperative-association": [
+      {
+        "id": "C00004473",
+        "name": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION RURAL BROADBAND PAC",
+        "connected": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION",
+        "dem": 199500,
+        "rep": 248800,
+        "other": 2000,
+        "candidates": 113,
+        "url": "https://www.fec.gov/data/committee/C00004473/?cycle=2026"
+      }
+    ],
     "pinnacle-west-capital-corporation": [
       {
         "id": "C00015933",
@@ -73,9 +85,9 @@
         "id": "C00030718",
         "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
         "connected": "NATIONAL ASSOCIATION OF REALTORS",
-        "dem": 1905450,
+        "dem": 1900450,
         "rep": 2167500,
-        "other": 79500,
+        "other": 84500,
         "candidates": 524,
         "url": "https://www.fec.gov/data/committee/C00030718/?cycle=2026"
       }
@@ -85,10 +97,10 @@
         "id": "C00032698",
         "name": "INDEPENDENT COMMUNITY BANKERS OF AMERICA POLITICAL ACTION COMMITTEE (ICBA PAC)",
         "connected": "INDEPENDENT COMMUNITY BANKERS OF AMERICA",
-        "dem": 239500,
-        "rep": 357000,
-        "other": 0,
-        "candidates": 180,
+        "dem": 250500,
+        "rep": 376000,
+        "other": 3500,
+        "candidates": 183,
         "url": "https://www.fec.gov/data/committee/C00032698/?cycle=2026"
       }
     ],
@@ -191,10 +203,10 @@
         "id": "C00076810",
         "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
         "connected": "GENERAL MOTORS COMPANY",
-        "dem": 363000,
-        "rep": 318500,
+        "dem": 388000,
+        "rep": 329500,
         "other": 10500,
-        "candidates": 186,
+        "candidates": 189,
         "url": "https://www.fec.gov/data/committee/C00076810/?cycle=2026"
       }
     ],
@@ -215,11 +227,23 @@
         "id": "C00083535",
         "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
         "connected": "DUKE ENERGY CORPORATION",
-        "dem": 87000,
-        "rep": 390000,
-        "other": 14500,
-        "candidates": 119,
+        "dem": 110500,
+        "rep": 421000,
+        "other": 16500,
+        "candidates": 124,
         "url": "https://www.fec.gov/data/committee/C00083535/?cycle=2026"
+      }
+    ],
+    "northrop-grumman-corporation": [
+      {
+        "id": "C00088591",
+        "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+        "connected": "NORTHROP GRUMMAN CORPORATION",
+        "dem": 642500,
+        "rep": 724000,
+        "other": 52500,
+        "candidates": 216,
+        "url": "https://www.fec.gov/data/committee/C00088591/?cycle=2026"
       }
     ],
     "edison-electric-institute": [
@@ -273,10 +297,10 @@
         "id": "C00105981",
         "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
         "connected": "INVESTMENT COMPANY INSTITUTE",
-        "dem": 326500,
-        "rep": 426500,
+        "dem": 392000,
+        "rep": 523500,
         "other": 4500,
-        "candidates": 177,
+        "candidates": 187,
         "url": "https://www.fec.gov/data/committee/C00105981/?cycle=2026"
       }
     ],
@@ -292,6 +316,18 @@
         "url": "https://www.fec.gov/data/committee/C00106146/?cycle=2026"
       }
     ],
+    "american-airlines-inc": [
+      {
+        "id": "C00107300",
+        "name": "AMERICAN AIRLINES INC. POLITICAL ACTION COMMITTEE (AAPAC)",
+        "connected": "AMERICAN AIRLINES INC.",
+        "dem": 201000,
+        "rep": 209500,
+        "other": 0,
+        "candidates": 148,
+        "url": "https://www.fec.gov/data/committee/C00107300/?cycle=2026"
+      }
+    ],
     "xcel-energy-inc": [
       {
         "id": "C00107771",
@@ -304,14 +340,38 @@
         "url": "https://www.fec.gov/data/committee/C00107771/?cycle=2026"
       }
     ],
+    "american-academy-of-physician-associates": [
+      {
+        "id": "C00122499",
+        "name": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES POLITICAL ACTION COMMITTEE (PA PAC)",
+        "connected": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
+        "dem": 87500,
+        "rep": 118000,
+        "other": 0,
+        "candidates": 78,
+        "url": "https://www.fec.gov/data/committee/C00122499/?cycle=2026"
+      }
+    ],
+    "intel-corporation": [
+      {
+        "id": "C00125641",
+        "name": "INTEL CORPORATION POLITICAL ACTION COMMITTEE",
+        "connected": "INTEL CORPORATION",
+        "dem": 34000,
+        "rep": 65500,
+        "other": 0,
+        "candidates": 52,
+        "url": "https://www.fec.gov/data/committee/C00125641/?cycle=2026"
+      }
+    ],
     "prudential-financial": [
       {
         "id": "C00127779",
         "name": "PRUDENTIAL FINANCIAL INC. FEDERAL POLITICAL ACTION COMMITTEE (AKA - PRUDENTIAL FEDERAL PAC)",
         "connected": "PRUDENTIAL FINANCIAL, INC.",
-        "dem": 172000,
+        "dem": 170500,
         "rep": 199500,
-        "other": 0,
+        "other": 1500,
         "candidates": 117,
         "url": "https://www.fec.gov/data/committee/C00127779/?cycle=2026"
       },
@@ -331,9 +391,9 @@
         "id": "C00130773",
         "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
         "connected": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
-        "dem": 837000,
+        "dem": 832000,
         "rep": 853000,
-        "other": 7000,
+        "other": 12000,
         "candidates": 260,
         "url": "https://www.fec.gov/data/committee/C00130773/?cycle=2026"
       }
@@ -348,6 +408,18 @@
         "other": 2500,
         "candidates": 46,
         "url": "https://www.fec.gov/data/committee/C00131185/?cycle=2026"
+      }
+    ],
+    "american-college-of-emergency-physicians": [
+      {
+        "id": "C00140061",
+        "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+        "connected": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+        "dem": 472000,
+        "rep": 375000,
+        "other": 4000,
+        "candidates": 202,
+        "url": "https://www.fec.gov/data/committee/C00140061/?cycle=2026"
       }
     ],
     "caterpillar-inc": [
@@ -398,15 +470,27 @@
         "url": "https://www.fec.gov/data/committee/C00176727/?cycle=2026"
       }
     ],
+    "elevance-health-inc": [
+      {
+        "id": "C00197228",
+        "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+        "connected": "ELEVANCE HEALTH, INC.",
+        "dem": 558500,
+        "rep": 608500,
+        "other": 17500,
+        "candidates": 274,
+        "url": "https://www.fec.gov/data/committee/C00197228/?cycle=2026"
+      }
+    ],
     "amrize-north-america-inc": [
       {
         "id": "C00213348",
         "name": "AMRIZE NORTH AMERICA INC. EMPLOYEES PAC (AKA AMRIZE US EMPLOYEES PAC)",
         "connected": "AMRIZE NORTH AMERICA INC.",
-        "dem": 10500,
-        "rep": 13500,
+        "dem": 11500,
+        "rep": 14500,
         "other": 0,
-        "candidates": 9,
+        "candidates": 11,
         "url": "https://www.fec.gov/data/committee/C00213348/?cycle=2026"
       }
     ],
@@ -420,6 +504,18 @@
         "other": -2500,
         "candidates": 89,
         "url": "https://www.fec.gov/data/committee/C00235853/?cycle=2026"
+      }
+    ],
+    "national-air-traffic-controllers-association": [
+      {
+        "id": "C00238725",
+        "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+        "connected": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+        "dem": 997000,
+        "rep": 553000,
+        "other": 12500,
+        "candidates": 329,
+        "url": "https://www.fec.gov/data/committee/C00238725/?cycle=2026"
       }
     ],
     "national-marine-manufacturers-association": [
@@ -444,6 +540,18 @@
         "other": 30725,
         "candidates": 275,
         "url": "https://www.fec.gov/data/committee/C00252940/?cycle=2026"
+      }
+    ],
+    "ctia-the-wireless-association": [
+      {
+        "id": "C00262295",
+        "name": "CTIA - THE WIRELESS ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "connected": "CTIA - THE WIRELESS ASSOCIATION",
+        "dem": 196000,
+        "rep": 202500,
+        "other": 3000,
+        "candidates": 125,
+        "url": "https://www.fec.gov/data/committee/C00262295/?cycle=2026"
       }
     ],
     "professional-aviation-safety-specialists": [
@@ -499,10 +607,10 @@
         "id": "C00358903",
         "name": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS POLITICAL ACTION COMMITTEE",
         "connected": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS",
-        "dem": 129000,
-        "rep": 137000,
+        "dem": 173500,
+        "rep": 146000,
         "other": 1000,
-        "candidates": 81,
+        "candidates": 86,
         "url": "https://www.fec.gov/data/committee/C00358903/?cycle=2026"
       }
     ],
@@ -511,9 +619,9 @@
         "id": "C00365122",
         "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
         "connected": "VISA INC",
-        "dem": 224000,
+        "dem": 223000,
         "rep": 223500,
-        "other": 10000,
+        "other": 11000,
         "candidates": 135,
         "url": "https://www.fec.gov/data/committee/C00365122/?cycle=2026"
       }
@@ -554,6 +662,18 @@
         "url": "https://www.fec.gov/data/committee/C00382556/?cycle=2026"
       }
     ],
+    "applied-materials-inc": [
+      {
+        "id": "C00406892",
+        "name": "APPLIED MATERIALS, INC. POLITICAL ACTION COMMITTEE",
+        "connected": "APPLIED MATERIALS, INC.",
+        "dem": 21000,
+        "rep": 44500,
+        "other": 0,
+        "candidates": 24,
+        "url": "https://www.fec.gov/data/committee/C00406892/?cycle=2026"
+      }
+    ],
     "vanguard-group": [
       {
         "id": "C00410266",
@@ -583,9 +703,9 @@
         "id": "C00414474",
         "name": "AMERIPRISE FINANCIAL INC. POLITICAL ACTION COMMITTEE (AMERIPRISEPAC)",
         "connected": "AMERIPRISE FINANCIAL INC.",
-        "dem": 164000,
+        "dem": 161500,
         "rep": 192000,
-        "other": 1500,
+        "other": 4000,
         "candidates": 116,
         "url": "https://www.fec.gov/data/committee/C00414474/?cycle=2026"
       }
@@ -595,9 +715,9 @@
         "id": "C00431312",
         "name": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION POLITICAL ACTION COMMITTEE",
         "connected": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
-        "dem": 239000,
+        "dem": 237000,
         "rep": 285000,
-        "other": 5500,
+        "other": 7500,
         "candidates": 138,
         "url": "https://www.fec.gov/data/committee/C00431312/?cycle=2026"
       }
@@ -643,11 +763,47 @@
         "id": "C00442020",
         "name": "ENVIRONMENT AMERICA INC. VOTER ACTION (ABBV. 'ENVIRONMENT AMERICA VOTER ACTION')",
         "connected": "ENVIRONMENT AMERICA, INC.",
-        "dem": 13500,
-        "rep": 0,
-        "other": 100,
-        "candidates": 11,
+        "dem": 61000,
+        "rep": 1000,
+        "other": 1100,
+        "candidates": 33,
         "url": "https://www.fec.gov/data/committee/C00442020/?cycle=2026"
+      }
+    ],
+    "u-s-travel-association": [
+      {
+        "id": "C00457754",
+        "name": "U.S. TRAVEL ASSOCIATION PAC",
+        "connected": "U.S. TRAVEL ASSOCIATION",
+        "dem": 83750,
+        "rep": 123000,
+        "other": 0,
+        "candidates": 78,
+        "url": "https://www.fec.gov/data/committee/C00457754/?cycle=2026"
+      }
+    ],
+    "humane-world-action-fund": [
+      {
+        "id": "C00466813",
+        "name": "HUMANE WORLD ACTION FUND POLITICAL ACTION COMMITTEE",
+        "connected": "HUMANE WORLD ACTION FUND",
+        "dem": 192000,
+        "rep": 75000,
+        "other": 1000,
+        "candidates": 124,
+        "url": "https://www.fec.gov/data/committee/C00466813/?cycle=2026"
+      }
+    ],
+    "environmental-defense-action-fund-inc": [
+      {
+        "id": "C00471540",
+        "name": "ENVIRONMENTAL DEFENSE ACTION FUND PAC (EDAF PAC)",
+        "connected": "ENVIRONMENTAL DEFENSE ACTION FUND",
+        "dem": 143836,
+        "rep": 36500,
+        "other": 0,
+        "candidates": 89,
+        "url": "https://www.fec.gov/data/committee/C00471540/?cycle=2026"
       }
     ],
     "lpl-financial": [
@@ -655,10 +811,10 @@
         "id": "C00486217",
         "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
         "connected": "LPL FINANCIAL LLC",
-        "dem": 182500,
-        "rep": 196500,
-        "other": 1000,
-        "candidates": 101,
+        "dem": 220500,
+        "rep": 228500,
+        "other": 6000,
+        "candidates": 111,
         "url": "https://www.fec.gov/data/committee/C00486217/?cycle=2026"
       }
     ],
@@ -708,6 +864,30 @@
         "other": 3500,
         "candidates": 59,
         "url": "https://www.fec.gov/data/committee/C00541169/?cycle=2026"
+      }
+    ],
+    "blue-origin-llc": [
+      {
+        "id": "C00557793",
+        "name": "BLUE ORIGIN LLC POLITICAL ACTION COMMITTEE (BLUE ORIGIN PAC)",
+        "connected": "BLUE ORIGIN, LLC",
+        "dem": 166500,
+        "rep": 245000,
+        "other": 7000,
+        "candidates": 95,
+        "url": "https://www.fec.gov/data/committee/C00557793/?cycle=2026"
+      }
+    ],
+    "pet-food-institute": [
+      {
+        "id": "C00673368",
+        "name": "PET FOOD INSTITUTE PAC (PET PAC)",
+        "connected": "PET FOOD INSTITUTE",
+        "dem": 4500,
+        "rep": 25000,
+        "other": 0,
+        "candidates": 15,
+        "url": "https://www.fec.gov/data/committee/C00673368/?cycle=2026"
       }
     ],
     "wyndham-hotels-and-resorts-inc": [
@@ -770,6 +950,42 @@
         "url": "https://www.fec.gov/data/committee/C00804179/?cycle=2026"
       }
     ],
+    "hermeus-corporation": [
+      {
+        "id": "C00823575",
+        "name": "HERMEUS CORPORATION PAC",
+        "connected": "HERMEUS CORPORATION",
+        "dem": 7000,
+        "rep": 44000,
+        "other": 0,
+        "candidates": 17,
+        "url": "https://www.fec.gov/data/committee/C00823575/?cycle=2026"
+      }
+    ],
+    "joby-aero-inc": [
+      {
+        "id": "C00830398",
+        "name": "JOBY AERO PAC",
+        "connected": "JOBY AERO INC.",
+        "dem": 16500,
+        "rep": 8000,
+        "other": 0,
+        "candidates": 18,
+        "url": "https://www.fec.gov/data/committee/C00830398/?cycle=2026"
+      }
+    ],
+    "axiom-space-inc": [
+      {
+        "id": "C00839993",
+        "name": "AXIOM SPACE POLITICAL ACTION COMMITTEE",
+        "connected": "AXIOM SPACE",
+        "dem": 4000,
+        "rep": 15500,
+        "other": 2500,
+        "candidates": 11,
+        "url": "https://www.fec.gov/data/committee/C00839993/?cycle=2026"
+      }
+    ],
     "oklo-inc": [
       {
         "id": "C00897785",
@@ -780,6 +996,42 @@
         "other": 0,
         "candidates": 5,
         "url": "https://www.fec.gov/data/committee/C00897785/?cycle=2026"
+      }
+    ],
+    "intuitive-machines-llc": [
+      {
+        "id": "C00904524",
+        "name": "INTUITIVE MACHINES, INC. PAC (INTUITIVE MACHINES PAC)",
+        "connected": "INTUITIVE MACHINES, INC.",
+        "dem": 0,
+        "rep": 0,
+        "other": 0,
+        "candidates": 0,
+        "url": "https://www.fec.gov/data/committee/C00904524/?cycle=2026"
+      }
+    ],
+    "american-rivers-action-fund": [
+      {
+        "id": "C00942938",
+        "name": "AMERICAN RIVERS ACTION FUND PAC",
+        "connected": "AMERICAN RIVERS ACTION FUND",
+        "dem": 0,
+        "rep": 0,
+        "other": 0,
+        "candidates": 0,
+        "url": "https://www.fec.gov/data/committee/C00942938/?cycle=2026"
+      }
+    ],
+    "impulse-space-inc": [
+      {
+        "id": "C00949669",
+        "name": "IMPULSE SPACE, INC. POLITICAL ACTION COMMITTEE (IMPULSE SPACE PAC)",
+        "connected": "IMPULSE SPACE, INC.",
+        "dem": 0,
+        "rep": 0,
+        "other": 0,
+        "candidates": 0,
+        "url": "https://www.fec.gov/data/committee/C00949669/?cycle=2026"
       }
     ]
   }
