@@ -19,6 +19,11 @@
     "cbo": [],
     "text_versions": [
       {
+        "type": "Reported in House",
+        "date": "2026-12-16T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7273rh/xml/BILLS-119hr7273rh.xml"
+      },
+      {
         "type": "Introduced in House",
         "date": "2026-01-30T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7273ih/xml/BILLS-119hr7273ih.xml"
@@ -26,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7273.xml",
-    "source_updated": "2026-12-17T12:29:41Z"
+    "source_updated": "2026-12-18T01:13:18Z"
   },
   "sections": 125,
   "family_line": null,
@@ -77,7 +82,381 @@
   ],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2026-01-30",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7273ih/html/BILLS-119hr7273ih.htm"
+    },
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-12-16",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7273rh/html/BILLS-119hr7273rh.htm"
+    },
+    "changes": [
+      {
+        "kind": "added",
+        "where": "Title II, Sec. 206",
+        "heading": "COMMERCIAL DEEP SPACE SERVICES",
+        "detail": "COMMERCIAL DEEP SPACE SERVICES. (a) Reaffirmation of Federal Commercial Space Policy.--Congress reaffirms section 50131 of title 51, United States Code, regarding Federal Government acquisition of …"
+      },
+      {
+        "kind": "added",
+        "where": "Title II, Sec. 207",
+        "heading": "LUNAR OUTPOST",
+        "detail": "LUNAR OUTPOST. Section 70505 of title 51, United States Code, is amended by adding at the end the following new subsection: ``(c) Elements.--Not later than December 31, 2030, the Administration shall …"
+      },
+      {
+        "kind": "added",
+        "where": "Title II, Sec. 208",
+        "heading": "SAMPLES FROM THE MARTIAN SURFACE",
+        "detail": "SAMPLES FROM THE MARTIAN SURFACE. Subsection (b) of section 20302 of title 51, United States Code, is amended-- (1) by striking ``The Administrator'' and inserting the following:"
+      },
+      {
+        "kind": "added",
+        "where": "Title II, Sec. 209",
+        "heading": "TECHNOLOGY, APPROACHES, EXPERIENCES, AND KNOWLEDGE FOR HUMAN",
+        "detail": "TECHNOLOGY, APPROACHES, EXPERIENCES, AND KNOWLEDGE FOR HUMAN EXPLORATION MISSIONS. (a) In General.--The Administrator may apply, as the Administrator determines appropriate and practicable, any …"
+      },
+      {
+        "kind": "added",
+        "where": "Title III, Sec. 304",
+        "heading": "TRANSITION PLAN REPORTS",
+        "detail": "TRANSITION PLAN REPORTS. Section 50111(c)(2) of title 51, United States Code, is amended-- (1) in subparagraph (L), by striking ``; and'' and inserting a period; (2) in subparagraph (M), by striking …"
+      },
+      {
+        "kind": "added",
+        "where": "Title III",
+        "heading": "carry out the plan under paragraph (1), including",
+        "detail": "information relating to the projected availability and costs of commercial crew transfer capabilities.''."
+      },
+      {
+        "kind": "added",
+        "where": "Title III, Sec. 315",
+        "heading": "ENGINEERING ANALYSIS OF VIABILITY",
+        "detail": "ENGINEERING ANALYSIS OF VIABILITY. (a) Sense of Congress.--It is the sense of Congress that-- (1) the ISS is one of the most complex engineering achievements of all time; (2) the ISS weighs nearly a …"
+      },
+      {
+        "kind": "added",
+        "where": "Title III, Sec. 326",
+        "heading": "INDEPENDENT REVIEW OF THE TRACKING AND DATA RELAY SATELLITE",
+        "detail": "INDEPENDENT REVIEW OF THE TRACKING AND DATA RELAY SATELLITE SYSTEM. (a) In General.--Not later than 45 days after the date of the enactment of this Act, the Administrator shall seek to enter into an …"
+      },
+      {
+        "kind": "added",
+        "where": "Title III",
+        "heading": "commercial service approach to satisfy such",
+        "detail": "communication requirements. (b) Requirements.--In entering into the agreement with an external organization under subsection (a), the Administrator shall ensure the independent review described in …"
+      },
+      {
+        "kind": "added",
+        "where": "Title III, Sec. 327",
+        "heading": "COMMERCIAL MICROGRAVITY RESEARCH PAYLOAD SERVICES PROGRAM",
+        "detail": "COMMERCIAL MICROGRAVITY RESEARCH PAYLOAD SERVICES PROGRAM. Section 70903 of title 51, United States Code, (relating to International Space Station research) is amended-- (1) by striking ``The …"
+      },
+      {
+        "kind": "added",
+        "where": "Title III",
+        "heading": "microgravity research services, and spend funds",
+        "detail": "accordingly. ``(B) Establish a process to qualify United States"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV, Sec. 404",
+        "heading": "SPACE NUCLEAR CAPABILITIES",
+        "detail": "SPACE NUCLEAR CAPABILITIES. (a) Sense of Congress.--It is the sense of Congress that-- (1) space nuclear propulsion systems have some advantages over chemical systems, including high energy density …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV, Sec. 405",
+        "heading": "DEPARTMENT OF ENERGY AND NASA RESEARCH AND DEVELOPMENT",
+        "detail": "DEPARTMENT OF ENERGY AND NASA RESEARCH AND DEVELOPMENT COORDINATION. (a) In General.--The Secretary of Energy (in this section referred to as the ``Secretary'') and the Administrator may carry out, …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "predictive analysis, in order to optimize algorithms",
+        "detail": "for mission-related purposes. (C) Fundamental high energy physics, astrophysics, and cosmology, including the nature of dark energy and"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "Department of Energy Research and Innovation Act (42",
+        "detail": "U.S.C. 18643). (D) Fundamental earth and environmental sciences,"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "Energy Research and Innovation Act (42 U.S.C. 18644)",
+        "detail": "and section 60501 of title 51, United States Code. (E) Quantum information sciences, including quantum"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "accordance with sections 403 and 404 of the National",
+        "detail": "Quantum Initiative Act (15 U.S.C. 8853 and 8854). (F) Radiation health effects, in accordance with"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "section 306 of the Department of Energy Research and",
+        "detail": "Innovation Act (42 U.S.C. 18644). (G) Ground- and space-based technology necessary"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "for the transmission to the Earth's surface of solar",
+        "detail": "energy collected in space. (H) Other areas of potential research and"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "development collaboration the Secretary and the",
+        "detail": "Administrator determine important to achieving agency missions and objectives. (2) Develop methods to accommodate large voluntary data sets on space and aeronautical information on high-performance …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV, Sec. 406",
+        "heading": "DEEP SPACE NETWORK",
+        "detail": "DEEP SPACE NETWORK. (a) Sense of Congress.--It is the sense of Congress that-- (1) the Deep Space Network is a unique, world-class asset that is built on 60 years of innovation and operational …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV, Sec. 407",
+        "heading": "TECHNICAL ASSESSMENT OF DAMAGE TO THE GOLDSTONE DEEP SPACE",
+        "detail": "TECHNICAL ASSESSMENT OF DAMAGE TO THE GOLDSTONE DEEP SPACE COMMUNICATIONS COMPLEX. (a) In General.--The Administrator shall carry out, or enter into an arrangement with an independent, external …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "the services and capabilities associated with the",
+        "detail": "Complex. (b) Contents.--The assessment conducted under paragraph (1) of subsection (a) shall include the following: (1) An identification of the structural, technical, and related factors that led to …"
+      },
+      {
+        "kind": "added",
+        "where": "Title V, Sec. 512",
+        "heading": "STUDY ON AERONAUTICAL STANDARDS",
+        "detail": "STUDY ON AERONAUTICAL STANDARDS. (a) Study Required.--The Administrator of NASA, in consultation with the Administrator of the Federal Aviation Administration, the Administrator of the National …"
+      },
+      {
+        "kind": "added",
+        "where": "Title V",
+        "heading": "immediately preceding 50 years, and",
+        "detail": "significant variations between the conditions specified in subparagraphs (A) and (B). (2) An assessment of the state of current predictions for, or mapping of, future trends or variations in …"
+      },
+      {
+        "kind": "added",
+        "where": "Title V",
+        "heading": "Administrator of the National Aeronautics and Space",
+        "detail": "Administration. (3) Covered commercial airports.--The term ``covered commercial airports'' means the following: (A) The 30 commercial service airports (as such term is defined in section 47102(7) of …"
+      },
+      {
+        "kind": "added",
+        "where": "Title V",
+        "heading": "cargo landed weight in the most recent calendar year",
+        "detail": "ending before the date of the enactment of this Act. (4) Covered commercial aircraft.--The term ``covered commercial aircraft'' means the ten aircraft types still in production with the highest …"
+      },
+      {
+        "kind": "added",
+        "where": "Title V, Sec. 513",
+        "heading": "AERONAUTICAL RESEARCH AND DEVELOPMENT",
+        "detail": "AERONAUTICAL RESEARCH AND DEVELOPMENT. Section 40112 of title 51, United States Code, is amended-- (1) in subsection (c)-- (A) by striking ``The Administrator'' and inserting the following: ``(1) …"
+      },
+      {
+        "kind": "added",
+        "where": "Title V",
+        "heading": "inserting ``, airship,'' after ``rotorcraft''; and",
+        "detail": "(C) by adding at the end the following new paragraph:"
+      },
+      {
+        "kind": "added",
+        "where": "Title V, Sec. 514",
+        "heading": "AUTONOMOUS AERIAL SYSTEMS IN DEGRADED OPERATING ENVIRONMENTS",
+        "detail": "AUTONOMOUS AERIAL SYSTEMS IN DEGRADED OPERATING ENVIRONMENTS. (a) In General.--The Administrator may carry out research, development, and flight demonstration activities to advance autonomous and …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI",
+        "heading": "assist in monitoring, detecting, and mitigating",
+        "detail": "wildland fires. (D) Conducting studies on the long-term impact of temperature change, weather variability, environmental stressors, and atmospheric, hydrologic, ecological, and"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI",
+        "heading": "other changes to Earth systems on wildland fire",
+        "detail": "behavior, frequency, and intensity. (2) Wildland firefighting.--In carrying out paragraph (1), the Administrator shall incorporate, to the extent practicable, the recommendations identified in the …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI, Sec. 622",
+        "heading": "METHANE MONITORING AND DETECTION STRATEGY",
+        "detail": "METHANE MONITORING AND DETECTION STRATEGY. (a) In General.--Not later than 18 months after the date of the enactment of this Act, the Administrator shall carry out the following: (1) Develop, in …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI, Sec. 623",
+        "heading": "SUPPORT FOR EARLY CAREER SCIENTISTS AND RESEARCHERS",
+        "detail": "SUPPORT FOR EARLY CAREER SCIENTISTS AND RESEARCHERS. (a) Sense of Congress.--It is the sense of Congress that NASA provides invaluable scientific training and early career development opportunities …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI, Sec. 624",
+        "heading": "PILOT RESEARCH, DEVELOPMENT, AND DEMONSTRATION ACTIVITIES FOR",
+        "detail": "PILOT RESEARCH, DEVELOPMENT, AND DEMONSTRATION ACTIVITIES FOR SPACE-BASED MARINE DEBRIS DETECTION, CHARACTERIZATION, AND TRACKING. (a) In General.--The Administrator may conduct, on a pilot basis, …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI",
+        "heading": "appropriate and practicable, to supplement any Earth",
+        "detail": "observation data of NASA or NOAA, as the case may be. (3) Facilitating the compatibility of any monitoring and response systems for marine debris of NASA with any other Federal monitoring and …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI, Sec. 625",
+        "heading": "CROSS-DIRECTORATE MARS PROGRAM COLLABORATION",
+        "detail": "CROSS-DIRECTORATE MARS PROGRAM COLLABORATION. (a) Collaboration.--In carrying out scientific exploration, logistics operations, or crewed missions to and around Mars, the Administrator shall …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI, Sec. 626",
+        "heading": "OPTIONS FOR SMALL SATELLITE AND PAYLOAD ACCESS TO SPACE",
+        "detail": "OPTIONS FOR SMALL SATELLITE AND PAYLOAD ACCESS TO SPACE. Not later than 180 days after the date of the enactment of this Act, the Administrator shall submit to the appropriate committees of Congress …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI, Sec. 627",
+        "heading": "OBSERVATIONS, RESEARCH, AND APPLICATIONS ACTIVITIES REGARDING",
+        "detail": "OBSERVATIONS, RESEARCH, AND APPLICATIONS ACTIVITIES REGARDING HARMFUL ALGAL BLOOMS. (a) In General.--The Administrator may conduct observations, research, and applications activities with respect to …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI, Sec. 628",
+        "heading": "STUDY ON DEVELOPMENT, USE, AND APPLICATION OF ARTIFICIAL",
+        "detail": "STUDY ON DEVELOPMENT, USE, AND APPLICATION OF ARTIFICIAL INTELLIGENCE IN SPACE SCIENCE. (a) In General.--Not later than 90 days after the date of the enactment of this Act, the Administrator shall …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI",
+        "heading": "development, use, and application with respect to",
+        "detail": "training artificial intelligence models, including by applying concepts from fundamental science disciplines, including physics and astronomy. (2) Any opportunities for the improvement of training, …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI, Sec. 629",
+        "heading": "REAFFIRMING THE MISSION OF THE PLANETARY SCIENCE DIVISION OF",
+        "detail": "REAFFIRMING THE MISSION OF THE PLANETARY SCIENCE DIVISION OF NASA. (a) Sense of Congress.--It is the sense of Congress that-- (1) the Planetary Science Division of NASA plays a critical role in-- (A) …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VI",
+        "heading": "United States of the solar system; and",
+        "detail": "(B) establishing United States leadership in deep space; (2) the adversaries of the United States, and strategic competitors, have laid out ambitious plans and allocated significant resources to …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VII",
+        "heading": "other hands-on training opportunities that help such",
+        "detail": "students develop such skillsets. (2) Promotion.--The Administrator, in conducting activities pursuant to subsection (a), shall promote the information described in paragraph (1). (d) …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VII, Sec. 703",
+        "heading": "SENSE OF CONGRESS ON THE NATIONAL SPACE GRANT COLLEGE AND",
+        "detail": "SENSE OF CONGRESS ON THE NATIONAL SPACE GRANT COLLEGE AND FELLOWSHIP PROGRAM. It is the sense of Congress that-- (1) the National Space Grant College and Fellowship Program, also known as ``Space …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VII, Sec. 704",
+        "heading": "STEM ENGAGEMENT WITH LOW-INCOME SCHOOLS AND COMMUNITIES",
+        "detail": "STEM ENGAGEMENT WITH LOW-INCOME SCHOOLS AND COMMUNITIES. (a) Responsibilities of the Office of STEM Engagement.--Paragraph (3) of section 10851(c) of subtitle E of title VII of the Research and …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII, Sec. 815",
+        "heading": "SPACE COOPERATION WITH TAIWAN",
+        "detail": "SPACE COOPERATION WITH TAIWAN. (a) In General.--Not later than 90 days after the date of the enactment of this Act, the Administrator, in coordination with the Administrator of the National Oceanic …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII",
+        "heading": "been identified or pursued in accordance with",
+        "detail": "subsections (a) and (b). (C) An identification of any challenges in pursuing or expanding cooperation referred to in subsection (a). (D) Any other matter the Administrator, the Administrator of the …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII",
+        "heading": "Administration, and the Secretary of State consider",
+        "detail": "relevant with respect to engaging Taiwan on expanding such cooperation. (d) Appropriate Congressional Committees Defined.--In this section, the term ``appropriate congressional committees'' means-- …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII, Sec. 816",
+        "heading": "NASA-SUPPORTED RESEARCH AND TECHNOLOGY CONSORTIA",
+        "detail": "NASA-SUPPORTED RESEARCH AND TECHNOLOGY CONSORTIA. (a) In General.--In advancing existing research and development capabilities and enabling novel research and development capabilities in the …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII, Sec. 817",
+        "heading": "UNITED STATES PRIVATE SECTOR USE OF AND HUMAN PRESENCE IN",
+        "detail": "UNITED STATES PRIVATE SECTOR USE OF AND HUMAN PRESENCE IN SPACE. (a) Findings.--Congress finds the following: (1) Private space activities are increasing in cadence, diversity, capability, and value, …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII",
+        "heading": "providers, especially with respect to economic",
+        "detail": "activities in cislunar space and on the surface of the Moon; (B) devise programs to partner with and incentivize"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII",
+        "heading": "space exploration, development, and permanent human",
+        "detail": "presence on the Moon; and (C) improve policies, laws, and regulatory regimes within which United States commercial space providers"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII",
+        "heading": "conduct economic activities in cislunar space and on",
+        "detail": "the surface of the Moon. (6) As the Federal Government's lead civil space exploration and research agency, and a preeminent developer and user of advanced space technologies, NASA should pursue …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII, Sec. 818",
+        "heading": "NASA CENTERS",
+        "detail": "NASA CENTERS. (a) In General.--To carry out the activities of NASA, the Administrator shall maintain a portfolio of Government-owned and - operated field centers, facilities, and related …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII",
+        "heading": "the greatest extent practicable, all sites and",
+        "detail": "organizational divisions of such center. (B) Appoint not more than four such members who are managers or are from the Senior Executive Service. (3) Chairperson.--Each council established under …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII",
+        "heading": "and strategic plans and activities regarding such",
+        "detail": "center. (B) Advise the director of such center on the following with respect to such center: (i) Facilities, maintenance, and infrastructure needs, concerns, and planning activities. (ii) Master plan …"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII",
+        "heading": "the appropriate committees of Congress a report that",
+        "detail": "includes information relating to the charters,"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII",
+        "heading": "membership, and relevant terms of reference for the",
+        "detail": "council established under paragraph (1) with respect to the director, if applicable. (B) Annual report.--Not later than one year after"
+      },
+      {
+        "kind": "added",
+        "where": "Title VIII",
+        "heading": "thereafter, each council established under paragraph",
+        "detail": "(1) shall submit to the Administrator, the director of the center at issue, and the appropriate committees of Congress a report on the following: (i) The findings and recommendations of such council …"
+      }
+    ],
+    "total": 83
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
