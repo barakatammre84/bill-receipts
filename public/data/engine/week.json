@@ -54,7 +54,7 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 0,
+      "version_changes": 43,
       "cbo_estimate": "CBO has published a cost estimate.",
       "family": null,
       "price": null
@@ -292,7 +292,7 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 0,
+      "version_changes": 1,
       "cbo_estimate": "CBO has published a cost estimate.",
       "family": null,
       "price": null
@@ -476,7 +476,7 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 83,
+      "version_changes": 540,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
       "family": null,
       "price": null
@@ -490,7 +490,7 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 0,
+      "version_changes": 4,
       "cbo_estimate": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",
       "family": null,
       "price": null

@@ -19,6 +19,11 @@
     "cbo": [],
     "text_versions": [
       {
+        "type": "Engrossed in House",
+        "date": "2026-12-16T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11424eh/xml/BILLS-119hr11424eh.xml"
+      },
+      {
         "type": "Introduced in House",
         "date": "2026-12-15T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11424ih/xml/BILLS-119hr11424ih.xml"
@@ -26,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11424.xml",
-    "source_updated": "2026-12-17T12:29:51Z"
+    "source_updated": "2026-12-18T06:53:18Z"
   },
   "sections": 251,
   "family_line": null,
@@ -149,7 +154,45 @@
   ],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2026-12-15",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11424ih/html/BILLS-119hr11424ih.htm"
+    },
+    "to": {
+      "type": "Engrossed in House",
+      "date": "2026-12-16",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11424eh/html/BILLS-119hr11424eh.htm"
+    },
+    "changes": [
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "City L-142                        Total: $291,000,000",
+        "detail": "------------------------------------------------------------------------ 3. NY, New York-New July 6, 2026 Federal: $187,736,000 NJ Jersey Harbor and Non-Federal: $101,088,000"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "AN ACT",
+        "detail": "To provide for improvements to the rivers and harbors of the United States, to provide for the conservation and development of water and related resources, and for other purposes."
+      },
+      {
+        "kind": "reworded",
+        "where": "Title I, Sec. 1202",
+        "heading": "EXPEDITED COMPLETION OF FEASIBILITY STUDIES, REPORTS, AND",
+        "detail": "was: …1714). (9) Project for flood risk management and resiliency, Lower Missouri Jefferson City L-142 Flood Risk Management Study, Lower and Upper Missouri…; now: …1714). (9) Project for coastal storm risk management, Nassau County Back Bays, New York, authorized pursuant to the Act of June 15, 1955 (chapter 140, 69…"
+      },
+      {
+        "kind": "amounts",
+        "where": "Title I",
+        "heading": "Risk Management                   Total: $12,879,000",
+        "detail": "was $187,736,000, $101,088,000; now $189,100,000"
+      }
+    ],
+    "total": 4
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

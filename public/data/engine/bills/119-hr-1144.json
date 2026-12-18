@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Engrossed in House",
+        "date": "2026-12-16T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1144eh/xml/BILLS-119hr1144eh.xml"
+      },
+      {
         "type": "Introduced in House",
         "date": "2025-02-07T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1144ih/xml/BILLS-119hr1144ih.xml"
@@ -33,7 +38,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/1144",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1144.xml",
-    "source_updated": "2026-12-17T12:30:05Z"
+    "source_updated": "2026-12-18T06:53:18Z"
   },
   "sections": 9,
   "family_line": null,
@@ -58,7 +63,279 @@
   ],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2025-02-07",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1144ih/html/BILLS-119hr1144ih.htm"
+    },
+    "to": {
+      "type": "Engrossed in House",
+      "date": "2026-12-16",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1144eh/html/BILLS-119hr1144eh.htm"
+    },
+    "changes": [
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "placement.''; and",
+        "detail": "(5) by adding at the end the following: ``(E) Criteria for selection.--Grantees should be"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "fashion; and",
+        "detail": "``(iii) create a scalable, repeatable program or model, to be publicly available for distribution online, that can be adapted to address the needs of any school to prevent child labor trafficking, …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "technology that--",
+        "detail": "``(I) uses evidence-based (as such term is defined in section 8101(21)(A) of the Elementary and Secondary Education Act of 1965 (20 U.S.C. 7801(21)(A))) best practices; and ``(II) employs appropriate …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "be reported with respect to grants under this",
+        "detail": "paragraph, which shall include, at a minimum, homeless"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "welfare system, and children and youth who run away",
+        "detail": "from home or an out-of-home placement. ``(H) Report.--Not later than 540 days after the"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "Services shall submit to the Committees on Education",
+        "detail": "and Workforce, Energy and Commerce, and the Judiciary of the House of Representatives and the Committees on"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "the Judiciary and Health, Education, Labor, and",
+        "detail": "Pensions of the Senate and make available to the public a report, including data on the following: ``(i) The total number of entities that received a Frederick Douglass Human Trafficking Prevention …"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "coordinating services for victims of trafficking, as",
+        "detail": "described in subsection (b), that is trauma-informed. (C) A provider that has experience identifying and"
+      },
+      {
+        "kind": "added",
+        "where": "Title I",
+        "heading": "defined in section 103 of the Trafficking Victims",
+        "detail": "Protection Act of 2000 (22 U.S.C. 7102). (3) Program.--The term ``Program'' means the Frederick Douglass Human Trafficking Survivors Employment and Education Program established under this section. …"
+      },
+      {
+        "kind": "added",
+        "where": "Title II, Sec. 202",
+        "heading": "COUNTER-TRAFFICKING IN PERSONS EFFORTS IN DEVELOPMENT",
+        "detail": "COUNTER-TRAFFICKING IN PERSONS EFFORTS IN DEVELOPMENT COOPERATION AND ASSISTANCE POLICY. The Foreign Assistance Act of 1961 is amended-- (1) in section 102(b)(4) (22 U.S.C. 2151-1(b)(4))-- (A) in …"
+      },
+      {
+        "kind": "added",
+        "where": "Title II, Sec. 203",
+        "heading": "CLARIFICATION OF NONHUMANITARIAN, NONTRADE-RELATED FOREIGN",
+        "detail": "CLARIFICATION OF NONHUMANITARIAN, NONTRADE-RELATED FOREIGN ASSISTANCE. (a) Clarification of Scope of Withheld Assistance.--Section 110(d)(1)(A) of the Trafficking Victims Protection Act of 2000 (22 …"
+      },
+      {
+        "kind": "added",
+        "where": "Title III",
+        "heading": "AN ACT",
+        "detail": "To reauthorize the Trafficking Victims Protection Act of 2000, and for other purposes."
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "accessible, and culturally responsive'' after ``age-",
+        "detail": "appropriate''; (3) in the heading of subparagraph (C), by inserting ``for frederick douglass human trafficking prevention education grants'' after ``program requirements''; (4) by amending …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "informed fashion; and",
+        "detail": "``(iii) create a scalable, repeatable program to prevent child labor trafficking and sexual exploitation and abuse including grooming, child sexual abuse materials, and trafficking transmitted …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "with the Secretary of Education, the Secretary of",
+        "detail": "Housing and Urban Development, and the Secretary of the Interior to determine the appropriate demographics of"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "the recipients or of students at risk of being",
+        "detail": "trafficked or exploited, to be collected and reported"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "with respect to grants under this paragraph, which",
+        "detail": "shall include data collection of, at a minimum, students who are economically disadvantaged, members of"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "a racial or ethnic minority, homeless youth, foster",
+        "detail": "youth, youth involved in the child welfare system, and children and youth who run away from home or an out-of- home placement. ``(H) Report.--Not later than 540 days after the"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "and Labor, Energy and Commerce, and the Judiciary of",
+        "detail": "the House of Representatives and the Committees on the Judiciary and Health, Education, Labor, and Pensions of the Senate and make available to the public a report, including data on the following: …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "described in subsection (b), that is linguistically",
+        "detail": "accessible, culturally responsive, age-appropriate, and trauma-informed. (C) With respect to a service provider for victims of trafficking served by the Program who are not United"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "trafficking, including helping them qualify for",
+        "detail": "Continued Presence, T-Visas, and other Federal, State, and local services and funding. (D) With respect to a service provider for victims"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "States citizens and legal permanent residents, a",
+        "detail": "provider that has experience identifying and assisting"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "victims of trafficking, as such term is defined in",
+        "detail": "section 103 of the Trafficking Victims Protection Act"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "of 2000 (22 U.S.C. 7102), especially youth and",
+        "detail": "underserved populations. (3) Program.--The term ``Program'' means the Frederick Douglass Human Trafficking Survivors Employment and Education Program established under this section. (4) …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II, Sec. 202",
+        "heading": "AMENDMENTS TO TIER STANDARDS",
+        "detail": "AMENDMENTS TO TIER STANDARDS. (a) Modifications to Tier 2 Watch List.--Subsection (b)(2) of section 110 of the Trafficking Victims Protection Act of 2000 (22 U.S.C. 7107) is amended-- (1) in the …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II",
+        "heading": "on which the determinations described in subsections",
+        "detail": "(c) and (d) are submitted to the appropriate"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II",
+        "heading": "congressional committees in accordance with such",
+        "detail": "subsections, the Secretary of State shall submit to the"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II",
+        "heading": "appropriate congressional committees a list of",
+        "detail": "countries that the Secretary determines require special scrutiny during the following year. The list shall be composed of countries that have been listed pursuant to paragraph (1)(B) pursuant to the …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II",
+        "heading": "previous year, including increased",
+        "detail": "investigations, prosecutions and convictions of trafficking crimes, increased assistance to victims, and decreasing evidence of complicity in severe forms of trafficking by government officials.''. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II",
+        "heading": "described in paragraph (2)(A)''; and",
+        "detail": "(B) in subparagraph (D)(ii), by striking ``the Special Watch List under paragraph (2)'' and inserting ``the Tier 2 watch list under paragraph (2)''. (d) Conforming Amendment to the Frederick Douglass …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II, Sec. 203",
+        "heading": "COUNTER-TRAFFICKING IN PERSONS EFFORTS IN DEVELOPMENT",
+        "detail": "COUNTER-TRAFFICKING IN PERSONS EFFORTS IN DEVELOPMENT COOPERATION AND ASSISTANCE POLICY. The Foreign Assistance Act of 1961 (22 U.S.C. 2151 et seq.) is amended-- (1) in section 102(b)(4) (22 U.S.C. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II, Sec. 204",
+        "heading": "CLARIFICATION OF NONHUMANITARIAN, NONTRADE-RELATED FOREIGN",
+        "detail": "CLARIFICATION OF NONHUMANITARIAN, NONTRADE-RELATED FOREIGN ASSISTANCE. (a) Clarification of Scope of Withheld Assistance.--Section 110(d)(1)(A) of the Trafficking Victims Protection Act of 2000 (22 …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II, Sec. 205",
+        "heading": "TRAFFICKING FOR THE PURPOSES OF ORGAN HARVESTING",
+        "detail": "TRAFFICKING FOR THE PURPOSES OF ORGAN HARVESTING. Section 110(b)(1) of the Trafficking Victims Protection Act of 2000 (22 U.S.C. 7107(b)(1)) is amended-- (1) in subparagraph (G), by striking ``and'' …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II, Sec. 206",
+        "heading": "ELIMINATION OF DUPLICATIVE REPORTING",
+        "detail": "ELIMINATION OF DUPLICATIVE REPORTING. Section 106(b)(6) of the Bipartisan Congressional Trade Priorities and Accountability Act of 2015 (Public Law 114-26; 19 U.S.C. 4205(b)(6)) is amended-- (1) by …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II, Sec. 207",
+        "heading": "EFFECTIVE DATES",
+        "detail": "EFFECTIVE DATES. Sections 202(b) and 205 and the amendments made by those sections take effect on the date that is the first day of the first full reporting period for the report required by section …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title II, Sec. 208",
+        "heading": "PRINTED VERSION OF THE ANNUAL TIP REPORT",
+        "detail": "PRINTED VERSION OF THE ANNUAL TIP REPORT. Section 107(c) of the William Wilberforce Trafficking Victims Protection Reauthorization Act of 2008 (22 U.S.C. 7107 note; Public Law 110-457; 122 Stat. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title III",
+        "heading": "striking ``2018 through 2021, $65,000,000'' and",
+        "detail": "inserting ``2025 through 2029, $111,000,000''; (4) in subsection (c) by adding at the end the following new paragraph:"
+      },
+      {
+        "kind": "reworded",
+        "where": "Title I, Sec. 101",
+        "heading": "MODIFICATIONS TO GRANTS TO ASSIST IN THE RECOGNITION OF",
+        "detail": "was: …(a) Amendments to Authorities to Prevent Trafficking. Section 106(b)(2) of the Victims of Trafficking and Violence Protection Act of 2000 (22 U.S.C.…; now: …(a) Amendments to Authorities To Prevent Trafficking. Section 106(b)(2) of the Victims of Trafficking and Violence Protection Act of 2000 (22 U.S.C.…"
+      },
+      {
+        "kind": "reworded",
+        "where": "Title I, Sec. 102",
+        "heading": "HUMAN TRAFFICKING SURVIVORS EMPLOYMENT AND EDUCATION PROGRAM",
+        "detail": "was: …basic education, including literacy education and English as a second language education; (B) job-related skills training; (C) vocational and certificate…; now: …basic education, including literacy education; (B) job-related skills training; (C) vocational and certificate programs; and (D) programs for attaining a…"
+      },
+      {
+        "kind": "reworded",
+        "where": "Title II, Sec. 201",
+        "heading": "MODIFICATIONS TO PROGRAM TO END MODERN SLAVERY GRANTS",
+        "detail": "was: …National Defense Authorization Act of 2017 (22 U.S.C. 7114) is amended as follows: (1) In subsection (g)(2), by striking 2020 and inserting 2029. (2) In…; now: …National Defense Authorization Act for Fiscal Year 2017 (22 U.S.C. 7114) is amended as follows: (1) In subsection (g)(2), by striking 2020 and inserting…"
+      },
+      {
+        "kind": "amounts",
+        "where": "Title III, Sec. 301",
+        "heading": "EXTENSION OF AUTHORIZATIONS UNDER THE VICTIMS OF TRAFFICKING",
+        "detail": "was $23,000,000; now $23,092,000"
+      },
+      {
+        "kind": "amounts",
+        "where": "Title III",
+        "heading": "for identifying and responding as needed to cases of",
+        "detail": "now $65,000,000, $111,000,000"
+      },
+      {
+        "kind": "reworded",
+        "where": "Title III, Sec. 302",
+        "heading": "EXTENSION OF AUTHORIZATIONS UNDER THE INTERNATIONAL MEGAN'S",
+        "detail": "was: …through 2021 and inserting 2025 through 2029.; now: …through 2021 and inserting 2026 through 2030."
+      }
+    ],
+    "total": 43
+  },
   "cbo_list": {
     "estimated_before_vote": true,
     "headline": "CBO has published a cost estimate.",
