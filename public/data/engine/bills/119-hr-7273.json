@@ -10,8 +10,8 @@
     "title": "NASA Authorization Act",
     "status": "passed_house",
     "latest_action": {
-      "date": "2026-12-16",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
+      "date": "2026-12-17",
+      "text": "Received in the Senate."
     },
     "sponsor": "Rep. Babin, Brian [R-TX-36]",
     "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.\nNASA Authorization Act of 2026\nThis bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions.\nFor example, the bill explicitly requires NASA to maintain the capability for a continuous U.S. human presence in low-Earth orbit through FY2032. (Low-Earth orbit encompasses orbits that are relatively close to Earth, at a maximum altitude of approximately 2,000 kilometers.)\nNASA must continue flights to the ISS, which sits in low-Earth orbit, to support the health and safety of ISS crew and make productive use of the station while it is operational. NASA must also continue to plan and administer the eventual transfer of research and operations from the ISS to one or more private, low-Earth orbit platforms and provide regular briefings to Congress on this process.\nWithin 30 days of enactment, NASA must submit to Congress an independent cost estimate for any capabilities procured to deorbit the ISS. (In 2024, NASA contracted with SpaceX for an ISS deorbit vehicle.)\nSeparately, the bill directs NASA to continue supporting the development of human-rated lunar landing capabilities and to maintain NASA’s rock",
@@ -36,7 +36,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7273.xml",
-    "source_updated": "2026-12-18T06:43:22Z"
+    "source_updated": "2026-12-18T15:05:55Z"
   },
   "sections": 125,
   "family_line": null,
