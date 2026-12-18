@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Engrossed in House",
+        "date": "2026-12-16T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3307eh/xml/BILLS-119hr3307eh.xml"
+      },
+      {
         "type": "Introduced in House",
         "date": "2025-05-08T04:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3307ih/xml/BILLS-119hr3307ih.xml"
@@ -33,7 +38,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3307",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3307.xml",
-    "source_updated": "2026-12-17T12:30:08Z"
+    "source_updated": "2026-12-17T18:23:23Z"
   },
   "sections": 7,
   "family_line": null,
@@ -42,7 +47,45 @@
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2025-05-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3307ih/html/BILLS-119hr3307ih.htm"
+    },
+    "to": {
+      "type": "Engrossed in House",
+      "date": "2026-12-16",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3307eh/html/BILLS-119hr3307eh.htm"
+    },
+    "changes": [
+      {
+        "kind": "reworded",
+        "where": "Sec. 3",
+        "heading": "FINDINGS",
+        "detail": "was: …a strategic alternative to Chinas Belt and Road Initiative. (2) The Eastern Mediterranean region is of strategic importance to the United States and its…; now: …a strategic alternative to Chinese infrastructure investments. (2) The Eastern Mediterranean region is of strategic importance to the United States and its…"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 4",
+        "heading": "SENSE OF CONGRESS",
+        "detail": "was: …of State with the Ministers of Israel, Greece, and Cyprus; and (6) the statement of policy in section 203 of the Eastern Mediterranean Security and Energy…; now: …of State with the Foreign Ministers of Israel, Greece, and Cyprus; and (6) the statement of policy in section 203 of the Eastern Mediterranean Security and…"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 6",
+        "heading": "REPORTS AND STUDIES",
+        "detail": "was: …(a) Report on Implementation. Not later than one year after the date of the enactment of this Act and annually thereafter, the Secretary of Energy, in…; now: …(a) Report on Implementation. (1) In general. Not later than one year after the date of the enactment of this Act and annually thereafter for 5 years and…"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 7",
+        "heading": "DEFINITIONS",
+        "detail": "was: …(A) the Committee on Energy and Commerce and the; now: …(A) the Committee on Foreign Relations of the Senate; and (B) the Committee on Foreign Affairs of the House of Representatives. (2) Eastern mediterranean…"
+      }
+    ],
+    "total": 4
+  },
   "cbo_list": {
     "estimated_before_vote": true,
     "headline": "CBO has published a cost estimate.",

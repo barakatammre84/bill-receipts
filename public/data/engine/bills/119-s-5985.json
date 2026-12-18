@@ -17,7 +17,13 @@
     "crs_summary": "",
     "crs_summary_version": "",
     "cbo": [],
-    "text_versions": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-16T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985es/xml/BILLS-119s5985es.xml"
+      }
+    ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5985.xml",
     "source_updated": "2026-12-17T15:19:09Z"

@@ -7,7 +7,7 @@
   "summary": {
     "id": "119-s-6019",
     "label": "S. 6019",
-    "title": "A bill to prohibit threats to a minor, and for other purposes.",
+    "title": "James T. Woods Act",
     "status": "passed_both",
     "latest_action": {
       "date": "2026-12-16",
@@ -17,10 +17,16 @@
     "crs_summary": "",
     "crs_summary_version": "",
     "cbo": [],
-    "text_versions": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-16T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6019es/xml/BILLS-119s6019es.xml"
+      }
+    ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6019.xml",
-    "source_updated": "2026-12-17T15:18:19Z"
+    "source_updated": "2026-12-17T18:08:20Z"
   },
   "sections": 12,
   "family_line": null,

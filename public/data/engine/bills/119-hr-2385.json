@@ -14,10 +14,15 @@
       "text": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation."
     },
     "sponsor": "Rep. Obernolte, Jay [R-CA-23]",
-    "crs_summary": "The following analysis is based on draft bill text that was made available by the House of Representatives.\nCreating Resources for Every American To Experiment with Artificial Intelligence Act of 2026 or the CREATE AI Act of 2026\nThis bill formally authorizes the National Science Foundation (NSF) to make permanent an existing pilot program that shares artificial intelligence (AI) resources with researchers and educators. This program is known as the National Artificial Intelligence Research Resource (NAIRR).\nSpecifically, if NSF determines that the NAIRR pilot program is successful, it must permanently establish the program in coordination with the National AI Initiative interagency committee. Under the bill, the NAIRR must connect U.S. researchers and educators to various resources (e.g., computational, educational, data, and software resources) provided by federal agencies, state governments, or nongovernment entities.\nThose eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with a demonstrable mission need.\nNSF may establish a fee schedule for access to the NAIRR, which must include a free tier of access and must ensure that the primary purpose of the NAIRR is to support research.\nNSF is also authorized to sele",
-    "crs_summary_version": "Ordered to be Reported, House",
+    "crs_summary": "Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2025 or the CREATE AI Act of 2025\nThis bill provides statutory authority for a national program that gives U.S. researchers, educators, and students access to artificial intelligence (AI) data, computational resources, educational tools and services, and testbeds.\nThis program, known as the National Artificial Intelligence Research Resource (NAIRR), is administered by the National Science Foundation (NSF). The bill permanently establishes the program in order to improve U.S. AI research capacity and spur the strategic development of AI capabilities.\nUnder the bill, the NAIRR may accept and use donated resources from the private sector and federal agencies. Those eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with a demonstrable mission need.\nNSF must select a nongovernmental organization to operate the NAIRR (i.e., an operating entity) through a competitive and transparent process. The operating entity must ensure that a significant percentage of the annual allotment of computational resources is provided to projects primarily focused on AI privacy, ethics, safety, security, risk mitigation, or trustworthiness.\nThe operatin",
+    "crs_summary_version": "Introduced in House",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Referred in Senate",
+        "date": "2026-12-15T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385rfs/xml/BILLS-119hr2385rfs.xml"
+      },
       {
         "type": "Reported in House",
         "date": "2026-12-14T05:00:00Z",
@@ -36,7 +41,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2385.xml",
-    "source_updated": "2026-12-16T11:56:38Z"
+    "source_updated": "2026-12-17T22:09:36Z"
   },
   "sections": 6,
   "family_line": "Fees and charges (Government fees)",
@@ -65,14 +70,14 @@
   "committee_reports": [],
   "versions": {
     "from": {
-      "type": "Reported in House",
-      "date": "2026-12-14",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385rh/html/BILLS-119hr2385rh.htm"
-    },
-    "to": {
       "type": "Engrossed in House",
       "date": "2026-12-14",
       "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385eh/html/BILLS-119hr2385eh.htm"
+    },
+    "to": {
+      "type": "Referred in Senate",
+      "date": "2026-12-15",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385rfs/html/BILLS-119hr2385rfs.htm"
     },
     "changes": [],
     "total": 0

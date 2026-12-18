@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Engrossed Amendment House",
+        "date": "2026-12-15T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668eah/xml/BILLS-119s4668eah.xml"
+      },
+      {
         "type": "Engrossed in Senate",
         "date": "2026-09-28T04:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668es/xml/BILLS-119s4668es.xml"
@@ -43,7 +48,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4668.xml",
-    "source_updated": "2026-12-17T12:08:34Z"
+    "source_updated": "2026-12-17T18:08:19Z"
   },
   "sections": 51,
   "family_line": "School and student loans (Pell Grants)",
@@ -109,378 +114,378 @@
   "committee_reports": [],
   "versions": {
     "from": {
-      "type": "Reported to Senate",
-      "date": "2026-06-24",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668rs/html/BILLS-119s4668rs.htm"
-    },
-    "to": {
       "type": "Engrossed in Senate",
       "date": "2026-09-28",
       "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668es/html/BILLS-119s4668es.htm"
     },
+    "to": {
+      "type": "Engrossed Amendment House",
+      "date": "2026-12-15",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668eah/html/BILLS-119s4668eah.htm"
+    },
     "changes": [
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "institution to exist, in significant part, for the",
-        "detail": "purpose of-- (i) promoting or supporting a particular institution's intercollegiate athletics program"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "or student athletes; or",
-        "detail": "(ii) creating or identifying name, image, and likeness opportunities solely for a particular institution's student athletes; (B) is or was a member, employee, director,"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "officer, owner, or agent of an individual or entity",
-        "detail": "described in subparagraph (A); (C) directly or indirectly (including contributions by an affiliated entity, individual, or family member) has contributed more than $50,000 over their lifetime"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "to a particular institution or to an individual or",
-        "detail": "entity described in subparagraph (A); (D) has-- (i) been directed or requested by an institution's athletic department staff to assist in the recruitment or retention of student athletes or …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "athletes; or",
-        "detail": "(ii) otherwise assisted in the recruitment or retention of student athletes or prospective"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "student athletes; or",
-        "detail": "(E) is owned, controlled, or operated by, or otherwise affiliated with the individuals or entities described in subparagraphs (A) through (D), other than a publicly traded corporation. (3) Athlete …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "an individual who is enrolled as a full-time student",
-        "detail": "(as defined in section 668.2 of title 34, Code of Federal Regulations (as in effect on the day before the date of the enactment of this Act)) at an institution and who-- (i) makes satisfactory …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "from establishing satisfactory academic progress",
-        "detail": "standards that are more stringent than the requirements described in subparagraph (A)(i), if such standards are required of all student athletes, or in the case of an institution, of all full-time …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "exceeds a total of $600 over a 12-month period; and",
-        "detail": "(B) to the extent not reported under subparagraph (A), not later than 30 days after receiving"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "the percent increase, if any, in the Consumer Price",
-        "detail": "Index for All Urban Consumers published by the Bureau of Labor Statistics of the Department of Labor for the most recent 12-month period for which applicable data is available. (4) Release of …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "written agreement'' and inserting ``a written",
-        "detail": "agreement''; (B) in paragraph (5), by inserting before the period the following: ``and includes any name, image, and likeness agreement as defined in section 100 of the Protect College Sports Act of …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "agreement entered into between the institution and a",
-        "detail": "student athlete, and any other compensation provided or to be provided by an institution to a student athlete-- (i) the amount of compensation provided or to be provided to the student athlete by the"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "sports program--",
-        "detail": "(I) the number of agreements and payments; (II) the average value of the agreements and payments; and (III) the total value of the agreements and payments. (2) Report on revenue and student …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "association that apply uniformly to all student",
-        "detail": "athletes. (c) Restrictions on Eligibility.-- (1) In general.--An intercollegiate athletic association or a conference may restrict the eligibility of a student athlete to participate in …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "full time at an institution; and",
-        "detail": "(2) a student athlete who competes in a sport other than football or basketball shall not be considered a professional athlete based solely on the amount of prize money the student athlete received …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "sponsor of the athletics event; and",
-        "detail": "(B) the sponsor of the athletics event is not an institution, employee of an institution, volunteer of an institution, collective, or an associated entity. (e) Transfer From 2-year Institution.--No …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "institution, enter into a name, image, and likeness",
-        "detail": "agreement with a student athlete or prospective student athlete that is not-- (i) for a valid business purpose; and (ii) commensurate with compensation paid by third parties to individuals with a …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "athletes at the institution; or",
-        "detail": "(C) provide compensation for any purpose to a prospective student athlete prior to enrollment in an"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "institution, but nothing in this subparagraph shall",
-        "detail": "prohibit an institution from providing compensation to"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "attend a development camp or program if that camp or",
-        "detail": "program is open to non-prospective student athletes and such compensation does not exceed the reasonable costs of attendance. (2) Retention fund.-- (A) Retention fund exception.--Except as provided"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "academic year for the purpose of retaining a student",
-        "detail": "athlete or group of student athletes who have spent at least one full competitive season at the institution. (B) Non-revenue generating intercollegiate sports programs.-- (i) In general.--An …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "intercollegiate athletic association or conference",
-        "detail": "related to graduation rates and the academic progress"
-      },
-      {
-        "kind": "added",
-        "where": "Title I",
-        "heading": "of its student athletes participating in a varsity",
-        "detail": "sports program. (b) Personal Athletic and Education Benefits Permitted.--An intercollegiate athletic association, a conference, an institution, or any representative thereof shall not, pursuant to …"
-      },
-      {
-        "kind": "added",
-        "where": "Title I, Sec. 115",
+        "where": "Sec. 115",
         "heading": "CONGRESSIONAL APPROVAL OF CONTINUATION OF REVENUE SHARE CAP",
         "detail": "CONGRESSIONAL APPROVAL OF CONTINUATION OF REVENUE SHARE CAP AND RETENTION FUND. (a) Continuation Upon Congressional Approval.-- (1) Cessation absent approval.--Except as provided in paragraph (2), if …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "congressional approval period; or",
-        "detail": "(B) in the case of a termination, remain in effect without interruption notwithstanding such termination until, and cease to have force or effect at, the end of the applicable congressional approval …"
+        "where": "Sec. 205",
+        "heading": "PROHIBITION ON CERTAIN CONFERENCE MERGERS OR ACQUISITION",
+        "detail": "PROHIBITION ON CERTAIN CONFERENCE MERGERS OR ACQUISITION. The Sports Broadcasting Act of 1961 is amended by inserting after section 6 (as added by section 204 of this Act) the following:"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "the expiration or termination; and",
-        "detail": "(B) the dollar amounts and material terms of the"
+        "where": "Sec. 7",
+        "heading": "PROHIBITION ON CERTAIN CONFERENCE MERGERS AND ACQUISITIONS",
+        "detail": "PROHIBITION ON CERTAIN CONFERENCE MERGERS AND ACQUISITIONS. ``(a) Violation of Antitrust Laws.--It shall be unlawful under the antitrust laws, as defined in section 1(a), for--"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "effect, immediately before the expiration or",
-        "detail": "termination. (4) Date of receipt.--Congress receives a notice under this subsection on the date on which both the President pro tempore of the Senate and the Speaker of the House of Representatives …"
+        "where": "Sec. 128",
+        "heading": "LIMITATION ON INTERNATIONAL STUDENT ATHLETE PARTICIPATION IN",
+        "detail": "LIMITATION ON INTERNATIONAL STUDENT ATHLETE PARTICIPATION IN VARSITY SPORTS. (a) In General.--Section 487(a) of the Higher Education Act of 1965 (20 U.S.C. 1094(a)) is amended by adding at the end …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "notice under subsection (b) to which the joint",
-        "detail": "resolution relates; (B) that does not have a preamble; (C) the title of which is either of the following: (i) ``Joint resolution approving the continuation of the revenue share cap and retention fund …"
+        "where": "Title IV, Sec. 401",
+        "heading": "SHORT TITLE",
+        "detail": "SHORT TITLE. This title may be cited as the ``Institutional Grants for New Infrastructure, Technology, and Education for HBCU Excellence Act'' or the ``IGNITE HBCU Excellence Act''."
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "Act of 2026''; or",
-        "detail": "(ii) ``Joint resolution approving the continuation of the revenue share cap under the Protect College Sports Act of 2026''; and (D) the sole matter after the resolving clause of which is either of …"
+        "where": "Title IV, Sec. 402",
+        "heading": "GRANTS FOR THE LONG-TERM IMPROVEMENT OF HBCUS",
+        "detail": "GRANTS FOR THE LONG-TERM IMPROVEMENT OF HBCUS. (a) In General.-- (1) Grants authorized.--The Secretary shall award grants to eligible entities, on a competitive basis, to support long-term …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "relating to that cap and fund.''; or",
-        "detail": "(ii) for a joint resolution with a title described in subparagraph (C)(ii): ``That Congress approves, under section 115 of the Protect College Sports Act of 2026, the continuation, after the …"
+        "where": "Title IV",
+        "heading": "administrators, faculty, researchers, and guests at",
+        "detail": "such eligible entity; and (B) the anticipated number of years that any"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "to which the joint resolution relates to move to",
-        "detail": "proceed to the consideration of the joint resolution. The motion to proceed is privileged and not debatable."
+        "where": "Title IV",
+        "heading": "such projects may be used before presenting a risk",
+        "detail": "described in subparagraph (A); (4) the median age of the facilities that such entity plans to improve or replace under such projects; and (5) in the case of an eligible entity seeking to carry out …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "waived. The motion is not subject to a motion to",
-        "detail": "postpone. A motion to reconsider the vote by which the"
+        "where": "Title IV",
+        "heading": "factors identified by the Secretary, which may",
+        "detail": "include-- (i) consideration of threats posed by the proximity of such facilities to toxic sites; (ii) the vulnerability of such facilities to natural disasters and environmental risks; (iii) the …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "motion is agreed to or disagreed to shall not be in",
-        "detail": "order. If a motion to proceed to the consideration of the joint resolution is agreed to, the joint resolution shall remain the unfinished business until disposed of. (B) Debate.--Except as otherwise …"
+        "where": "Title IV",
+        "heading": "facilities, as determined by an assessment of--",
+        "detail": "(i) the current and historic ability of the"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "resolution, post-cloture consideration of the joint",
-        "detail": "resolution shall be limited to not more than 10 hours, which shall be divided equally between the majority and minority leaders or their designees. After cloture is invoked, a motion further to limit …"
+        "where": "Title IV",
+        "heading": "eligible entity to raise funds for",
+        "detail": "construction, renovation, modernization, and major repair projects for campus; (ii) whether the eligible entity has been able to issue bonds or receive other funds to support school construction …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "and not debatable. An amendment to, or a motion to",
-        "detail": "postpone, or a motion to proceed to the consideration of other business, or a motion to recommit, the joint resolution is not in order. (C) Vote on passage.--After cloture is invoked on the joint …"
+        "where": "Title IV",
+        "heading": "maintenance of such facilities; and",
+        "detail": "(vii) the amount and sources of institutional revenue; (C) enrolls the highest percentages of students who"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "if requested in accordance with the rules of the",
-        "detail": "Senate, a single quorum call. (D) Rulings of the chair on procedure.--Appeals"
+        "where": "Title IV",
+        "heading": "are eligible to receive a Federal Pell Grant under",
+        "detail": "subpart 1 of part A of title IV of the Higher Education"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "from the decisions of the Chair relating to the",
-        "detail": "application of the rules of the Senate to the procedure relating to a joint resolution shall be decided without debate. (f) Rules Relating to Senate and House of Representatives.-- (1) Coordination …"
+        "where": "Title IV",
+        "heading": "Act of 1965 (20 U.S.C. 1070a et seq.), and whose",
+        "detail": "families qualify for other Federal need-based aid; (D) is a public institution that-- (i) faces declining State support or"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "House receiving the joint resolution--",
-        "detail": "(i) the procedure in that House shall be the same as if no joint resolution had been"
+        "where": "Title IV",
+        "heading": "investment; and",
+        "detail": "(ii) demonstrates limited ability to generate revenue, as determined by assessing-- (I) the total value of the endowment of the institution as of the date on which the application is"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "received from the other House; but",
-        "detail": "(ii) the vote on passage shall be on the joint resolution of the other House. (2) Treatment of joint resolution of other house.--If one House fails to introduce or consider a joint resolution of …"
+        "where": "Title IV",
+        "heading": "submitted; and",
+        "detail": "(II) the costs of the deferred maintenance of the institution relative to the total revenue of the"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "and as such are deemed a part of the rules of each",
-        "detail": "House, respectively, but applicable only with respect"
+        "where": "Title IV",
+        "heading": "institution; and",
+        "detail": "(E) demonstrates an effort to seek support from"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "to the procedure to be followed in that House in the",
-        "detail": "case of a joint resolution of approval, and supersede"
+        "where": "Title IV",
+        "heading": "with a grant awarded under this Act; and",
+        "detail": "(2) may give priority to an eligible entity-- (A) that lacks access to high-speed broadband and"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "inconsistent with such rules; and",
-        "detail": "(B) with full recognition of the constitutional"
+        "where": "Title IV",
+        "heading": "technology-based learning in accordance with section",
+        "detail": "403(a)(6); (B) at which the highest degree that is"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "right of either House to change the rules, so far as",
-        "detail": "relating to the procedure of that House, at any time,"
+        "where": "Title IV",
+        "heading": "predominantly awarded to students is an associate's",
+        "detail": "degree; (C) that did not receive a grant under this title"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "in the same manner and to the same extent as in the",
-        "detail": "case of any other rule of that House. (g) Covered Settlement Agreement Defined.--In this section, the term ``covered settlement agreement'' means the Injunctive Relief Settlement Agreement approved …"
+        "where": "Title IV",
+        "heading": "in the preceding fiscal year; or",
+        "detail": "(D) that proposes projects aligned with long-term"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "of the Senate, in consultation with the chair of the",
-        "detail": "Committee on Health, Education, Labor, and Pensions of"
+        "where": "Title IV",
+        "heading": "infrastructure priorities that--",
+        "detail": "(i) serve as regional models, as determined by the Secretary; (ii) address multiple needs on the campus of the entity; (iii) address the needs of at least 1 eligible entity in addition to the entity"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "the Senate, of which at least 1 member shall be a",
-        "detail": "student athlete or former student athlete; (B) 4 members shall be appointed by the ranking"
+        "where": "Title IV",
+        "heading": "receiving the grant; or",
+        "detail": "(iv) encourage efforts described in section 403(d). (d) Geographic Distribution.--The Secretary shall ensure that grants under this section are awarded to eligible entities in a manner that reflects …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "member of the Committee on Commerce, Science, and",
-        "detail": "Transportation of the Senate, in consultation with the ranking member of the Committee on Health, Education, Labor, and Pensions of the Senate, of which at least 1"
+        "where": "Title IV",
+        "heading": "receive priority under subsection (c) if such entity",
+        "detail": "has received a loan under a loan agreement made under part D of title III of the Higher Education Act of 1965 (20 U.S.C. 1066 et seq.); and (B) determine that an eligible entity should"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "Committee on Education and Workforce of the House of",
-        "detail": "Representatives, of which at least 1 member shall be a student athlete or former student athlete; (D) 4 members shall be appointed by the ranking member of the Committee on Energy and Commerce of the …"
+        "where": "Title IV",
+        "heading": "receive higher priority under subsection (c) if such",
+        "detail": "entity has not received a loan under a loan agreement made under part D of title III of the Higher Education Act of 1965 (20 U.S.C. 1066 et seq.)."
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "ranking member of the Committee on Education and",
-        "detail": "Workforce of the House of Representatives, of which at"
+        "where": "Title IV, Sec. 403",
+        "heading": "GRANT USES",
+        "detail": "GRANT USES. (a) Permitted Uses.--Except as provided in subsection (b), an eligible entity that receives a grant under this title shall use such grant funds to carry out at least one of the following …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "least 1 member shall be a student athlete or former",
-        "detail": "student athlete; (E) 1 member shall be a current or former student athlete appointed by the majority leader of the Senate,"
+        "where": "Title IV",
+        "heading": "determined by the Secretary) research facilities",
+        "detail": "relating to fields of health, science, technology,"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "Education and Workforce of the House of",
-        "detail": "Representatives; (H) 1 member shall be a current or former student athlete appointed by the minority leader of the House"
+        "where": "Title IV",
+        "heading": "engineering, the arts, agriculture, education, and",
+        "detail": "other disciplines as determined by the Secretary; (B) constructing or improving roads or other transportation infrastructure on campus, for which the eligible entity is responsible; (C) preserving …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "calculation of the revenue share cap and additional",
-        "detail": "categories of revenue that should be included in such calculation; (E) compliance with endorsement contract reporting requirements established by an athletic association or a conference; (F) adequacy …"
+        "where": "Title IV",
+        "heading": "significance and facilities that house historic or",
+        "detail": "cultural artifacts; (D) constructing, modernizing, renovating, and"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "standards established pursuant to this title and",
-        "detail": "compliance with those standards by institutions, including a review of violations of this title, student athlete injuries, student athlete deaths, the adequacy of the independent reporting structure …"
+        "where": "Title IV",
+        "heading": "retrofitting any campus facility or dormitory",
+        "detail": "(including dining facilities) or other facility customarily used for housing students; (E) improving security and safety for students, faculty, and staff; (F) installing or upgrading water, waste …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "compliance and enforcement of health, wellness, and",
-        "detail": "safety standards; (G) the adequacy of the athlete agent provisions of this title; (H) the extent to which student athletes experience abuse or mistreatment and measures that could protect student …"
+        "where": "Title IV",
+        "heading": "power, and underground infrastructure; and",
+        "detail": "(G) developing facilities or infrastructure that support job creation, entrepreneurship, and community- based opportunities, including establishing workforce development hubs that-- (i) are aligned …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "organization) to reduce instances of abuse and",
-        "detail": "mistreatment; (I) the benefits of the intercollegiate athletic system, including consideration of how the balance of education and athletics impacts the life skills, educational opportunities, …"
+        "where": "Title IV",
+        "heading": "intelligence; and",
+        "detail": "(iii) support education, training, and career placement for students. (2) Purchase, manufacture, or modernize vehicle fleets owned and operated by such entity that are used primarily for the purpose …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "fund exception under section 114(a)(2)(A) should be",
-        "detail": "adjusted after the date of the enactment of this Act,"
+        "where": "Title IV",
+        "heading": "serve as a permanent site for such facilities; and",
+        "detail": "(B) to the extent that other public or private funds are insufficient-- (i) prepare land for the construction of"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "and if so, the amount of annual compensation that",
-        "detail": "should be subject to the retention fund exception; (K) the opportunities and drawbacks with providing student athletes a method to derive long term financial stability through financial interest in …"
+        "where": "Title IV",
+        "heading": "such facilities; and",
+        "detail": "(ii) pay other preconstruction costs relating to the development of such facilities. (6) Install or extend the life of basic systems and components of campus facilities, which may include-- (A) …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "collegiate athletic program; and",
-        "detail": "(L) any other recommendations regarding intercollegiate athletics. (2) To draft a joint resolution of approval under subsection (j) that provides for implementation of the recommendation of the …"
+        "where": "Title IV",
+        "heading": "sufficient to support digital and technology-based",
+        "detail": "learning; (B) high-capacity, middle-mile broadband networks,"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "from the same conference; and",
-        "detail": "(B) 8 shall be student athletes elected by all Division I student athletes. (3) Authority.--The Student Athlete Retention Council may sit and act at such times and places as necessary for the purpose …"
+        "where": "Title IV",
+        "heading": "and campus-wide broadband networks, including 5G and",
+        "detail": "future network generations; generations; (C) fiber, cyber, and telecommunications infrastructure, including small cells; (D) heating, ventilation, and air conditioning (HVAC) or other indoor air …"
       },
       {
         "kind": "added",
-        "where": "Title I",
-        "heading": "institution, as defined by bylaw 20 of the National",
-        "detail": "Collegiate Athletic Association as of the date of the enactment of this Act, or an intercollegiate athletic"
+        "where": "Title IV",
+        "heading": "maintenance strategies, or long-term capital project",
+        "detail": "timeliness; (B) aligning campus infrastructure master plans with academic and workforce priorities, including with"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "respect to the facilities used by programs in high-",
+        "detail": "demand fields (as determined by the Secretary) in order to address the needs of such facilities and support the growth of such programs; (C) modernizing auxiliary services to improve"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "financial sustainability, service quality, or",
+        "detail": "institutional competitiveness; (D) supporting high-quality research and development efforts, including planning and expanding"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "partnerships with manufacturers, employers, or",
+        "detail": "innovation stakeholders that strengthen infrastructure and innovation; and (E) establishing or expanding offices or"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "initiatives for the recruitment and retention of",
+        "detail": "faculty in fields of research. (b) Prohibited Uses.--An eligible entity that receives a grant under this title may not use such grant funds for-- (1) payment of routine and predictable maintenance …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV, Sec. 404",
+        "heading": "USE OF SMALL BUSINESS CONCERNS",
+        "detail": "USE OF SMALL BUSINESS CONCERNS. In carrying out projects funded with a grant under this Act, an eligible entity shall seek to procure contracts from-- (1) small business concerns owned and controlled …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV, Sec. 405",
+        "heading": "RESERVATION FOR ADMINISTRATIVE AND OTHER ACTIVITIES",
+        "detail": "RESERVATION FOR ADMINISTRATIVE AND OTHER ACTIVITIES. (a) Reservation.--An eligible entity that receives a grant under this title may reserve a total of not more than 5 percent of the amount of such …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "facilities of such entity; and",
+        "detail": "(B) mitigate excessive noise caused by activities carried out under this Act; (3) pay personnel to carry out administrative work relating to the grant program; and (4) pay other reasonable …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "under section 112(b) with the grant funds received",
+        "detail": "under this Act; and (B) identifies the anticipated benefits and outcomes of such activities. (2) Elements.--The facilities master plan required under paragraph (1) shall include, with respect to the …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "conditions of the campus facilities, including--",
+        "detail": "(i) indoor air quality; (ii) the presence of hazardous and toxic substances and chemicals on or near such facilities; (iii) the safety of drinking water at the tap and water used for meal …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "facilities, as well as the financial implications of",
+        "detail": "such enrollment levels; (E) the dollar amount and percentage of funds such entity will dedicate to capital construction projects, including-- (i) any funds in the budget of such entity that will be …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "of campus facilities, including--",
+        "detail": "(i) any funds in the budget of such entity that will be dedicated to the maintenance and"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "operation of such facilities; and",
+        "detail": "(ii) any funds not in the budget of such"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "entity that will be dedicated to the",
+        "detail": "maintenance and operation of such facilities. (3) Consultation.--In developing the facilities master plan, the eligible entity shall demonstrate that it conducted meaningful consultation with diverse …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV, Sec. 406",
+        "heading": "HBCU CAPITAL FINANCING LOAN DISBURSEMENT AND FORGIVENESS",
+        "detail": "HBCU CAPITAL FINANCING LOAN DISBURSEMENT AND FORGIVENESS. (a) In General.--Each time an institution of higher education receives a disbursement of a loan amount under a covered closed loan agreement, …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV, Sec. 407",
+        "heading": "REPORTS",
+        "detail": "REPORTS. (a) Department of Education Report.-- (1) In general.--Not later than 2 years after the date of the enactment of this Act, and annually thereafter, the Secretary shall submit to the …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "disaggregated by the cost of--",
+        "detail": "(I) planning; (II) design; (III) construction; (IV) site purchase; and (V) improvements; (v) the geographic distribution of such"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "projects; and",
+        "detail": "(vi) the demographic composition of the student population served by such projects,"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "disaggregated by--",
+        "detail": "(I) race and ethnicity; and (II) the number and percentage of students enrolled at such entities who are eligible to receive a Federal Pell Grant under subpart 1 of part A of title IV of the Higher …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "effectiveness of the activities carried out with the",
+        "detail": "grant; and (C) an analysis of compliance with the requirement in section 113(c). (b) Comptroller General Appropriations Report.-- (1) In general.--Not later than 2 years after the date of the …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "deferred maintenance across eligible entities; and",
+        "detail": "(B) an overview of sources of funding for"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "addressing such needs other than the grant program",
+        "detail": "under this Act. (3) Report.--After the completion of the study under paragraph (1), the Comptroller General shall submit to the Committee on Appropriations of the Senate and the Committee on …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV",
+        "heading": "to make grants under this title more accessible to",
+        "detail": "eligible entities with fiscal challenges to help them raise capital for infrastructure projects. (3) Report.--After the completion of the study under paragraph (1), the Comptroller General shall …"
+      },
+      {
+        "kind": "added",
+        "where": "Title IV, Sec. 408",
+        "heading": "DEFINITIONS",
+        "detail": "DEFINITIONS. In this title: (1) Eligible entity.--The term ``eligible entity'' means-- (A) a part B institution, as such term is defined in section 322(2) of the Higher Education Act of 1965 (20 …"
       }
     ],
-    "total": 154
+    "total": 370
   },
   "cbo_list": {
     "estimated_before_vote": true,

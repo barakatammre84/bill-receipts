@@ -13568,6 +13568,170 @@
       },
       "checked_on": "2026-12-13"
     },
+    "central-platte-natural-resources-district": {
+      "name": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/d1821033-ea4b-477f-a148-ef0fce911e63/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 30000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Environment/Superfund",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Manage, conserve, and protect natural resources within State established jurisdiction.",
+        "state": "NE",
+        "latest_url": "https://lda.gov/filings/public/filing/d1821033-ea4b-477f-a148-ef0fce911e63/print/",
+        "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+      },
+      "checked_on": "2026-12-18"
+    },
+    "elephant-butte-irrigation-district": {
+      "name": "ELEPHANT BUTTE IRRIGATION DISTRICT",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/019b94ec-8675-41f5-8bcf-edb4cd69ea5a/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 60000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Environment/Superfund",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Irrigation District that provides water to farmers and maintains water delivery system.",
+        "state": "NM",
+        "latest_url": "https://lda.gov/filings/public/filing/019b94ec-8675-41f5-8bcf-edb4cd69ea5a/print/",
+        "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+      },
+      "checked_on": "2026-12-18"
+    },
+    "loup-basin-irrigation-district": {
+      "name": "LOUP BASIN IRRIGATION DISTRICT",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/439e17b5-8510-4e19-9a6f-3547c0c7c44b/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 30000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Environment/Superfund",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Irrigation district that provides water to farmers and maintains water delivery system.",
+        "state": "NE",
+        "latest_url": "https://lda.gov/filings/public/filing/439e17b5-8510-4e19-9a6f-3547c0c7c44b/print/",
+        "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+      },
+      "checked_on": "2026-12-18"
+    },
+    "republican-river-basin-coalition": {
+      "name": "REPUBLICAN RIVER BASIN COALITION",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/7bfb49c9-8bf5-40e2-98a3-bb6bcb3cc407/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 30000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Environment/Superfund",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Coalition of State Districts that manage, conserve and protect natural resources within established jurisdictions.",
+        "state": "NE",
+        "latest_url": "https://lda.gov/filings/public/filing/7bfb49c9-8bf5-40e2-98a3-bb6bcb3cc407/print/",
+        "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+      },
+      "checked_on": "2026-12-18"
+    },
     "covenant-house": {
       "name": "COVENANT HOUSE",
       "bills": [

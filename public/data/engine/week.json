@@ -26,7 +26,7 @@
       "text": true,
       "white_house": [],
       "minority_views": false,
-      "version_changes": 0,
+      "version_changes": 4,
       "cbo_estimate": "CBO has published a cost estimate.",
       "family": null,
       "price": null
@@ -563,7 +563,7 @@
         "Supports"
       ],
       "minority_views": false,
-      "version_changes": 154,
+      "version_changes": 370,
       "cbo_estimate": "CBO has published a cost estimate.",
       "family": "School and student loans (Pell Grants)",
       "price": null

@@ -28,7 +28,7 @@
       {
         "type": "Enrolled Bill",
         "date": "",
-        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666enr/xml/BILLS-119s2666enr.xml"
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666enr/uslm/BILLS-119s2666enr.xml"
       },
       {
         "type": "Engrossed in Senate",
@@ -48,7 +48,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2666",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2666.xml",
-    "source_updated": "2026-12-16T09:05:45Z"
+    "source_updated": "2026-12-17T17:58:21Z"
   },
   "sections": 5,
   "family_line": null,
