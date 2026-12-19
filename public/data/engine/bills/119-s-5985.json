@@ -10,8 +10,8 @@
     "title": "A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes.",
     "status": "passed_both",
     "latest_action": {
-      "date": "2026-12-16",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
+      "date": "2026-12-18",
+      "text": "Presented to President."
     },
     "sponsor": "Sen. Scott, Tim [R-SC]",
     "crs_summary": "",
@@ -19,14 +19,24 @@
     "cbo": [],
     "text_versions": [
       {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985enr/uslm/BILLS-119s5985enr.xml"
+      },
+      {
         "type": "Engrossed in Senate",
         "date": "2026-12-16T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985es/xml/BILLS-119s5985es.xml"
+      },
+      {
+        "type": "Considered and Passed Senate",
+        "date": "2026-12-16T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985cps/xml/BILLS-119s5985cps.xml"
       }
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5985.xml",
-    "source_updated": "2026-12-18T18:22:40Z"
+    "source_updated": "2026-12-19T09:07:31Z"
   },
   "sections": 26,
   "family_line": null,
@@ -81,7 +91,27 @@
   ],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-16",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985es/html/BILLS-119s5985es.htm"
+    },
+    "to": {
+      "type": "Considered and Passed Senate",
+      "date": "2026-12-16",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985cps/html/BILLS-119s5985cps.htm"
+    },
+    "changes": [
+      {
+        "kind": "removed",
+        "where": "Title III",
+        "heading": "AN ACT",
+        "detail": "To extend the authority of the Export-Import Bank of the United States, and for other purposes."
+      }
+    ],
+    "total": 1
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "CBO covered this week's fast-track (suspension) bills in one summary; this bill may be in it.",

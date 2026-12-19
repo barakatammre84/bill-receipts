@@ -7,7 +7,7 @@
   "summary": {
     "id": "119-hr-11346",
     "label": "H.R. 11346",
-    "title": "To amend the definition of youth offender in the District of Columbia, and for other purposes.",
+    "title": "D.C. Violent Crime Accountability Act",
     "status": "introduced",
     "latest_action": {
       "date": "2026-12-16",
@@ -17,10 +17,16 @@
     "crs_summary": "",
     "crs_summary_version": "",
     "cbo": [],
-    "text_versions": [],
+    "text_versions": [
+      {
+        "type": "Introduced in House",
+        "date": "2026-12-10T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11346ih/xml/BILLS-119hr11346ih.xml"
+      }
+    ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11346",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11346.xml",
-    "source_updated": "2026-12-17T12:30:18Z"
+    "source_updated": "2026-12-19T07:08:50Z"
   },
   "sections": 5,
   "family_line": null,

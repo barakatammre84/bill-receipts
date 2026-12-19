@@ -10,8 +10,8 @@
     "title": "Foreign Robocall Elimination Act",
     "status": "passed_both",
     "latest_action": {
-      "date": "2026-12-14",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
+      "date": "2026-12-18",
+      "text": "Presented to President."
     },
     "sponsor": "Sen. Budd, Ted [R-NC]",
     "crs_summary": "Foreign Robocall Elimination Act\nThis bill modifies and expands certain Federal Communications Commission (FCC) programs targeting illegal robocalls and creates a task force to advise the federal government on foreign robocalls.\nFor example, the bill directs the FCC to issue rules under which certain voice service providers (i.e., phone companies) may be required to post a bond before filing required certifications in the Robocall Mitigation Database. (Under current law, providers must file annual certifications in this database regarding their compliance with illegal robocall mitigation requirements. Noncompliant providers are removed from the database and effectively blocked from the U.S. telephone network.) Providers that do not demonstrate legitimate operations, sufficient regulatory oversight, or the ability to pay fines may be subject to the bond requirement. The FCC must establish categorical exemptions for classes of legitimate providers that satisfy certain criteria.\nFurther, the bill makes changes related to the FCC’s traceback consortium, a group selected by the FCC to conduct private-led efforts to trace the origin of suspected illegal robocalls. Specifically, the bill protects the consortium from liability for receiving, sharing, or publishing information about suspected fraudulent, abusive, or illegal robocalls and other illegal calls. Additionally, the bill authorizes the consortium to publish a list of voice service providers based on information about provide",
@@ -48,7 +48,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2666",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2666.xml",
-    "source_updated": "2026-12-17T17:58:21Z"
+    "source_updated": "2026-12-19T09:07:37Z"
   },
   "sections": 5,
   "family_line": null,
