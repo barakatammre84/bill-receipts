@@ -7964,6 +7964,59 @@
       },
       "checked_on": "2026-12-19"
     },
+    "berkshire-hathaway-energy": {
+      "name": "BERKSHIRE HATHAWAY ENERGY",
+      "bills": [
+        {
+          "id": "119-hr-9340",
+          "label": "H.R. 9340",
+          "reports": 3,
+          "issue": "Energy/Nuclear",
+          "latest_url": "https://lda.gov/filings/public/filing/5879c3d3-8181-420b-8069-e35bab2912c3/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 15,
+        "own_reports": 3,
+        "own_expenses": 880000,
+        "firms": [
+          {
+            "name": "K&L GATES, LLP",
+            "income": 240000
+          },
+          {
+            "name": "STEPTOE LLP",
+            "income": 240000
+          },
+          {
+            "name": "THE WASHINGTON TAX & PUBLIC POLICY GROUP",
+            "income": 140000
+          },
+          {
+            "name": "VENABLE LLP",
+            "income": 90000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Homeland Security",
+          "Tariff (miscellaneous tariff bills)",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)",
+          "Transportation"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/68cf4233-5526-46e4-a380-e3dda47c5dd2/print/",
+        "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
+      },
+      "checked_on": "2026-12-19"
+    },
     "portland-general-electric": {
       "name": "PORTLAND GENERAL ELECTRIC",
       "bills": [
@@ -8323,42 +8376,6 @@
           "url": "https://www.fec.gov/data/committee/C00290973/?cycle=2026"
         }
       ]
-    },
-    "compass-datacenters-llc-formerly-known-as-compass-global": {
-      "name": "COMPASS DATACENTERS LLC (FORMERLY KNOWN AS COMPASS GLOBAL)",
-      "bills": [
-        {
-          "id": "119-hr-9340",
-          "label": "H.R. 9340",
-          "reports": 2,
-          "issue": "Environment/Superfund",
-          "latest_url": "https://lda.gov/filings/public/filing/2580b618-f197-4261-874e-fea29ef90bd3/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
-          "hired": [
-            "HOLLAND & HART LLP"
-          ]
-        }
-      ],
-      "lobbying": {
-        "year": 2026,
-        "reports": 2,
-        "own_reports": 0,
-        "own_expenses": null,
-        "firms": [
-          {
-            "name": "HOLLAND & HART LLP",
-            "income": 60000
-          }
-        ],
-        "issues": [
-          "Environment/Superfund"
-        ],
-        "described_as": "data center infrastructure",
-        "state": "TX",
-        "latest_url": "https://lda.gov/filings/public/filing/2580b618-f197-4261-874e-fea29ef90bd3/print/",
-        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-      },
-      "checked_on": "2026-12-19"
     },
     "national-immigration-law-center-nilc": {
       "name": "NATIONAL IMMIGRATION LAW CENTER (NILC)",
@@ -8810,7 +8827,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/cc9ee0e5-55b3-4754-9f65-302c168d5d55/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "city-of-richland-wa": {
       "name": "CITY OF RICHLAND (WA)",
@@ -8850,7 +8867,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/f2244cf3-70ad-4125-9e2c-0a58407f276a/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "council-of-infrastructure-financing-authorities": {
       "name": "COUNCIL OF INFRASTRUCTURE FINANCING AUTHORITIES",
@@ -8887,7 +8904,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/fe3743ba-2794-40e0-835c-bf829616ee0d/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "county-of-san-bernardino-ca": {
       "name": "COUNTY OF SAN BERNARDINO, CA",
@@ -8933,7 +8950,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/51146fe6-9936-4c97-afcd-31f317abad44/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "delaware-river-basin-commission": {
       "name": "DELAWARE RIVER BASIN COMMISSION",
@@ -8969,7 +8986,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/d2150af1-02c3-4773-9bbf-e8218e955466/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "small-business-and-entrepreneurship-council-sbe-council": {
       "name": "SMALL BUSINESS & ENTREPRENEURSHIP COUNCIL (SBE COUNCIL)",
@@ -8998,7 +9015,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/96a5d78f-3989-4e18-818a-6fe0ab809603/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "cummins-inc": {
       "name": "CUMMINS INC",
@@ -9053,7 +9070,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/44fe98c9-bf65-4e93-bfbb-3b6ea23b8e1a/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-19",
       "pacs": [
         {
           "id": "C00377952",
@@ -9101,7 +9118,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/9fc8d622-040e-47e7-988a-dd62662384d4/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "earthjustice-action": {
       "name": "EARTHJUSTICE ACTION",
@@ -9210,7 +9227,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/78949d60-4f54-4b66-8c95-bc8f3dde8dba/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "american-fintech-council": {
       "name": "AMERICAN FINTECH COUNCIL",
@@ -9503,7 +9520,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/05697e8f-97d9-42d6-af42-3a5f28906bc4/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-19",
       "pacs": [
         {
           "id": "C00035535",
@@ -9551,7 +9568,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/2b47037d-aa3a-4b4f-a001-ad14b64dfdfc/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "aarp": {
       "name": "AARP",
@@ -9692,7 +9709,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/07ea8454-668d-4151-b62d-675eb362e68a/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "blockchain-association": {
       "name": "BLOCKCHAIN ASSOCIATION",
@@ -9840,7 +9857,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/1c50246c-a65b-40df-94b8-5739e18f2766/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "financial-technology-association": {
       "name": "FINANCIAL TECHNOLOGY ASSOCIATION",
@@ -9871,7 +9888,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/6cace600-47f1-400d-a70d-c9aac301e8c8/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "american-civil-liberties-union": {
       "name": "AMERICAN CIVIL LIBERTIES UNION",
@@ -9968,7 +9985,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/ef43d6e5-82ee-4da6-a44f-a9eb67ddf9e8/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "national-fraternal-order-of-police": {
       "name": "NATIONAL FRATERNAL ORDER OF POLICE",
@@ -10004,7 +10021,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/f899db61-def8-472a-a060-46dbddb0c728/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-19",
       "pacs": [
         {
           "id": "C00382556",
@@ -10056,7 +10073,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/18dc0482-925e-41f3-afb4-55b002bd505d/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "duke-university": {
       "name": "DUKE UNIVERSITY",
@@ -10099,7 +10116,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/ba92f406-03f5-4531-b850-066e40a032df/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "southeastern-conference": {
       "name": "SOUTHEASTERN CONFERENCE",
@@ -10144,7 +10161,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/dcdf1f9a-228d-49de-a07a-f7449151770e/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "university-of-colorado": {
       "name": "UNIVERSITY OF COLORADO",
@@ -10188,7 +10205,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/4e82670a-c5bd-4b95-9c18-8345937c0dde/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "university-of-illinois": {
       "name": "UNIVERSITY OF ILLINOIS",
@@ -10285,7 +10302,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/be5f925f-ff20-4074-9353-4681b1c968bd/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "entertainment-software-association": {
       "name": "ENTERTAINMENT SOFTWARE ASSOCIATION",
@@ -10345,7 +10362,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/f174fda2-4e23-4219-8ea9-963fd6f5e986/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-19",
       "pacs": [
         {
           "id": "C00439216",
@@ -10386,7 +10403,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/0707c516-1b5c-4b32-8dca-af2c57d2752d/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "national-basketball-players-association": {
       "name": "NATIONAL BASKETBALL PLAYERS ASSOCIATION",
@@ -10425,7 +10442,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/084e4a14-cef9-4bcf-8736-aca5945e1aad/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "national-hockey-league": {
       "name": "NATIONAL HOCKEY LEAGUE",
@@ -10473,7 +10490,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/efa0e82d-59a0-4cce-9acc-11aa153de707/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "northwestern-univ": {
       "name": "NORTHWESTERN UNIV",
@@ -10506,7 +10523,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/b40166d4-e374-4a92-8185-23a28e7d97f0/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "paramount-skydance-corporation": {
       "name": "PARAMOUNT SKYDANCE CORPORATION",
@@ -10556,7 +10573,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/2327a48d-4e23-44e7-a3bc-79848a1bbd31/print/",
         "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "saving-college-sports": {
       "name": "SAVING COLLEGE SPORTS",
@@ -10605,7 +10622,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/fb9db96c-e69b-477e-9591-3643beba40cd/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "amazon-com-services-llc": {
       "name": "AMAZON.COM SERVICES LLC",
@@ -10728,7 +10745,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/095bc22d-f4c3-45c7-b92b-835c70878a38/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "associated-builders-and-contractors-inc": {
       "name": "ASSOCIATED BUILDERS AND CONTRACTORS INC",
@@ -10768,7 +10785,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/ddc07a4c-cb6f-4fbb-9196-ed48e514e497/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "ywca-usa": {
       "name": "YWCA USA",
@@ -10811,7 +10828,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/73169366-9f80-4263-be4b-41b61ff90cbc/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "campaign-legal-center-inc": {
       "name": "CAMPAIGN LEGAL CENTER, INC.",
@@ -10840,7 +10857,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/d8ae07bc-761f-4263-873a-0ea73c9e7e4e/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "defend-the-vote-action-fund": {
       "name": "DEFEND THE VOTE ACTION FUND",
@@ -10878,7 +10895,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/1934fcc6-ad1c-42e5-98c4-c86363f568ad/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "p-street-project-inc": {
       "name": "P STREET PROJECT, INC.",
@@ -10916,7 +10933,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/ad329e7d-4a70-4958-9ea8-4d7a6d930e6c/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "southern-policy-law-center-inc": {
       "name": "SOUTHERN POLICY LAW CENTER, INC.",
@@ -10954,7 +10971,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/f3f52df4-dae1-40f7-a8b4-0a921dbb2356/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "common-cause": {
       "name": "COMMON CAUSE",
@@ -10990,7 +11007,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/9784befa-9119-4a5e-92d7-c47e0e29b741/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "democracy-21": {
       "name": "DEMOCRACY 21",
@@ -11019,7 +11036,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/7fcc569b-9547-41bc-94a5-89890eca581f/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "human-rights-campaign": {
       "name": "HUMAN RIGHTS CAMPAIGN",
@@ -11057,7 +11074,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/674cf7b6-cb38-4e50-ae06-80712df6a10e/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-19",
       "pacs": [
         {
           "id": "C00235853",
@@ -11116,7 +11133,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/ee434323-6963-420d-bd97-56bdb83d937f/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "filecoin-foundation": {
       "name": "FILECOIN FOUNDATION",
@@ -11164,7 +11181,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/5be66d79-55e7-4b0e-b965-09d3d1b344c9/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "community-bankers-association-of-illinois": {
       "name": "COMMUNITY BANKERS ASSOCIATION OF ILLINOIS",
@@ -11246,7 +11263,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/534692c7-eea8-44f6-9e5b-b8430d46e127/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "coinbase-inc": {
       "name": "COINBASE, INC.",
@@ -11320,7 +11337,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/a88bf0c2-117d-4e10-93a9-d9c385f7bd99/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-19",
       "pacs": [
         {
           "id": "C00804179",
@@ -11363,7 +11380,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/d940e4b8-8937-4eba-a5cc-8cfa84891b45/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "gowest-credit-union-association": {
       "name": "GOWEST CREDIT UNION ASSOCIATION",
@@ -11445,7 +11462,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/91d14ff0-84d1-42c8-89fb-ac8c8ce34fad/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "visa-inc": {
       "name": "VISA, INC.",
@@ -11511,7 +11528,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/125d1f37-3aee-4957-a2a3-bbb901f043c4/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-19",
       "pacs": [
         {
           "id": "C00365122",
@@ -11553,7 +11570,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/1ada6b34-8dc3-4aab-b834-985b89064eff/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "cme-group-inc": {
       "name": "CME GROUP INC",
@@ -11594,7 +11611,7 @@
         "latest_url": "https://lda.gov/filings/public/filing/02ab711e-178b-4551-8923-2590a20be6cf/print/",
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-19"
     },
     "americans-for-financial-reform": {
       "name": "AMERICANS FOR FINANCIAL REFORM",

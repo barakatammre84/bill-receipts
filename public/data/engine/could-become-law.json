@@ -172,6 +172,29 @@
       "checked_on": "2026-12-19"
     },
     {
+      "id": "119-hr-3334",
+      "label": "H.R. 3334",
+      "title": "USCP Empowerment Act of 2026",
+      "status": "passed_house",
+      "status_label": "Passed the House",
+      "next": "Waiting on the Senate",
+      "latest_action": {
+        "date": "2026-12-17",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Rules and Administration."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-09-10T15:52:00Z",
+          "url": "https://www.cbo.gov/publication/62769"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334eh/xml/BILLS-119hr3334eh.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3334",
+      "checked_on": "2026-12-19"
+    },
+    {
       "id": "119-hr-9237",
       "label": "H.R. 9237",
       "title": "Major Richard Star Take Care of America’s Veterans Act",
@@ -307,7 +330,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4009es/xml/BILLS-119s4009es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4009",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-hr-3307",
@@ -330,7 +353,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3307eh/xml/BILLS-119hr3307eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3307",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-1744",
@@ -353,7 +376,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1744es/xml/BILLS-119s1744es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-3219",
@@ -371,7 +394,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3219es/xml/BILLS-119s3219es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3219",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-2273",
@@ -394,7 +417,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2273es/xml/BILLS-119s2273es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2273",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-hr-2805",
@@ -417,7 +440,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805eh/xml/BILLS-119hr2805eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2805",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-hr-6207",
@@ -440,7 +463,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6207eh/xml/BILLS-119hr6207eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/6207",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-2437",
@@ -463,7 +486,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2437es/xml/BILLS-119s2437es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2437",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-2933",
@@ -486,7 +509,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2933es/xml/BILLS-119s2933es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2933",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-1939",
@@ -504,30 +527,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1939es/xml/BILLS-119s1939es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1939",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "119-hr-3334",
-      "label": "H.R. 3334",
-      "title": "USCP Empowerment Act of 2025",
-      "status": "passed_house",
-      "status_label": "Passed the House",
-      "next": "Waiting on the Senate",
-      "latest_action": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-09-10T15:52:00Z",
-          "url": "https://www.cbo.gov/publication/62769"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334ih/xml/BILLS-119hr3334ih.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3334",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-3798",
@@ -550,7 +550,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3798es/xml/BILLS-119s3798es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3798",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-1135",
@@ -573,7 +573,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1135es/xml/BILLS-119s1135es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1135",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-5985",
@@ -591,7 +591,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985es/xml/BILLS-119s5985es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-hr-4382",
@@ -631,7 +631,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr255rfs/xml/BILLS-119hr255rfs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/255",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-hr-5584",
@@ -649,7 +649,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5584rfs/xml/BILLS-119hr5584rfs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-hr-11333",
@@ -667,7 +667,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11333eh/xml/BILLS-119hr11333eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11333",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-hr-2385",
@@ -685,7 +685,7 @@
       "family": "Fees and charges (Government fees)",
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385rfs/xml/BILLS-119hr2385rfs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-2666",
@@ -708,7 +708,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666es/xml/BILLS-119s2666es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2666",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-1092",
@@ -731,7 +731,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092es/xml/BILLS-119s1092es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1092",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-1759",
@@ -754,7 +754,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759es/xml/BILLS-119s1759es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1759",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-380",
@@ -772,7 +772,7 @@
       "family": "Health care (Telehealth)",
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s380es/xml/BILLS-119s380es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/380",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-252",
@@ -795,7 +795,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s252es/xml/BILLS-119s252es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/252",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-3175",
@@ -813,7 +813,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175es/xml/BILLS-119s3175es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3175",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-1510",
@@ -831,7 +831,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1510es/xml/BILLS-119s1510es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1510",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-3321",
@@ -849,7 +849,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3321es/xml/BILLS-119s3321es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3321",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-hr-11235",
@@ -958,7 +958,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2913pcs/xml/BILLS-119hr2913pcs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-s-4395",
@@ -1416,7 +1416,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7008pcs/xml/BILLS-119hr7008pcs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-hr-9576",
@@ -1689,7 +1689,7 @@
       "family": "Fees and charges (Government fees)",
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3633rs/xml/BILLS-119hr3633rs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3633",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "119-hr-4795",
@@ -1787,7 +1787,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8884rfs/xml/BILLS-119hr8884rfs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8884",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     }
   ]
 }

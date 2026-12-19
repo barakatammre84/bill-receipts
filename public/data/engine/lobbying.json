@@ -31,7 +31,7 @@
     },
     "119-hr-3495": {
       "label": "H.R. 3495",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 4,
       "reports": 25,
       "top": [
@@ -91,7 +91,7 @@
     },
     "119-hr-5267": {
       "label": "H.R. 5267",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 19,
       "reports": 60,
       "top": [
@@ -236,7 +236,7 @@
     },
     "119-s-162": {
       "label": "S. 162",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 0,
       "reports": 0,
       "top": []
@@ -1196,7 +1196,7 @@
     },
     "119-hjres-213": {
       "label": "H.J.Res. 213",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 4,
       "reports": 4,
       "top": [
@@ -1236,7 +1236,7 @@
     },
     "119-hjres-210": {
       "label": "H.J.Res. 210",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 4,
       "reports": 7,
       "top": [
@@ -1294,14 +1294,14 @@
     },
     "119-hr-3100": {
       "label": "H.R. 3100",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-4394": {
       "label": "S. 4394",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 2,
       "reports": 3,
       "top": [
@@ -1329,7 +1329,7 @@
     },
     "119-hr-4464": {
       "label": "H.R. 4464",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 5,
       "reports": 14,
       "top": [
@@ -1377,28 +1377,28 @@
     },
     "119-hr-9640": {
       "label": "H.R. 9640",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-9600": {
       "label": "H.R. 9600",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8483": {
       "label": "H.R. 8483",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-2102": {
       "label": "H.R. 2102",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 14,
       "reports": 47,
       "top": [
@@ -1522,7 +1522,7 @@
     },
     "119-hr-1013": {
       "label": "H.R. 1013",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 24,
       "reports": 147,
       "top": [
@@ -1660,7 +1660,7 @@
     },
     "119-hr-9612": {
       "label": "H.R. 9612",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 7,
       "reports": 9,
       "top": [
@@ -1726,7 +1726,7 @@
     },
     "119-hr-3978": {
       "label": "H.R. 3978",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 7,
       "reports": 20,
       "top": [
@@ -1934,9 +1934,9 @@
     },
     "119-hr-9340": {
       "label": "H.R. 9340",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 60,
-      "reports": 103,
+      "reports": 105,
       "top": [
         {
           "client": "ORACLE CORPORATION",
@@ -1973,6 +1973,14 @@
           "issue": "Energy/Nuclear",
           "latest_url": "https://lda.gov/filings/public/filing/d40ce921-ce0a-421b-9190-e3ff325faadc/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "BERKSHIRE HATHAWAY ENERGY",
+          "reports": 3,
+          "hired": [],
+          "issue": "Energy/Nuclear",
+          "latest_url": "https://lda.gov/filings/public/filing/5879c3d3-8181-420b-8069-e35bab2912c3/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
         },
         {
           "client": "DUKE ENERGY CORPORATION",
@@ -2057,22 +2065,12 @@
           "issue": "Energy/Nuclear",
           "latest_url": "https://lda.gov/filings/public/filing/047be80f-1517-40aa-9628-b88f449efee0/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "COMPASS DATACENTERS LLC (FORMERLY KNOWN AS COMPASS GLOBAL)",
-          "reports": 2,
-          "hired": [
-            "HOLLAND & HART LLP"
-          ],
-          "issue": "Environment/Superfund",
-          "latest_url": "https://lda.gov/filings/public/filing/2580b618-f197-4261-874e-fea29ef90bd3/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         }
       ]
     },
     "119-hr-9576": {
       "label": "H.R. 9576",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -2088,7 +2086,7 @@
     },
     "119-hr-9497": {
       "label": "H.R. 9497",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 67,
       "reports": 104,
       "top": [
@@ -2242,7 +2240,7 @@
     },
     "119-hr-10326": {
       "label": "H.R. 10326",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 2,
       "reports": 2,
       "top": [
@@ -2266,7 +2264,7 @@
     },
     "119-hr-9500": {
       "label": "H.R. 9500",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 2,
       "reports": 3,
       "top": [
@@ -2292,7 +2290,7 @@
     },
     "119-hr-2140": {
       "label": "H.R. 2140",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 7,
       "reports": 19,
       "top": [
@@ -2358,7 +2356,7 @@
     },
     "119-hr-4646": {
       "label": "H.R. 4646",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 1,
       "reports": 5,
       "top": [
@@ -2376,7 +2374,7 @@
     },
     "119-hr-8278": {
       "label": "H.R. 8278",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 5,
       "reports": 9,
       "top": [
@@ -2424,7 +2422,7 @@
     },
     "119-hr-2978": {
       "label": "H.R. 2978",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 12,
       "reports": 36,
       "top": [
@@ -2536,14 +2534,14 @@
     },
     "119-hr-3276": {
       "label": "H.R. 3276",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-4219": {
       "label": "H.R. 4219",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 1,
       "reports": 2,
       "top": [
@@ -2561,7 +2559,7 @@
     },
     "119-hr-4795": {
       "label": "H.R. 4795",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 4,
       "reports": 4,
       "top": [
@@ -2601,7 +2599,7 @@
     },
     "119-s-3897": {
       "label": "S. 3897",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 4,
       "reports": 12,
       "top": [
@@ -2794,7 +2792,7 @@
     },
     "119-hr-7008": {
       "label": "H.R. 7008",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 12,
       "reports": 23,
       "top": [
@@ -2902,7 +2900,7 @@
     },
     "119-hr-3633": {
       "label": "H.R. 3633",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 130,
       "reports": 599,
       "top": [
@@ -3046,7 +3044,7 @@
     },
     "119-hr-1501": {
       "label": "H.R. 1501",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 6,
       "reports": 14,
       "top": [
@@ -3102,7 +3100,7 @@
     },
     "119-hr-9436": {
       "label": "H.R. 9436",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 7,
       "reports": 10,
       "top": [
@@ -3315,7 +3313,7 @@
     },
     "119-hr-8884": {
       "label": "H.R. 8884",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "organizations": 5,
       "reports": 6,
       "top": [
