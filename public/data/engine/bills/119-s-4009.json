@@ -10,8 +10,8 @@
     "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
     "status": "passed_both",
     "latest_action": {
-      "date": "2026-12-16",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
+      "date": "2026-12-18",
+      "text": "Presented to President."
     },
     "sponsor": "Sen. Cruz, Ted [R-TX]",
     "crs_summary": "Falun Gong and Victims of Forced Organ Harvesting Protection Act\nThis bill requires the President to impose visa- and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China. Forced organ harvesting includes removal of one or more organs from an individual by means of coercion, abduction, deception, fraud, or abuse of power or a position of vulnerability.\nThe bill provides for exceptions to the sanctions under specific circumstances related to national security or the provision of humanitarian assistance.\nThe Department of State must report on the organ transplant policies and practices of China.\nThe requirement to impose sanctions under the bill terminates five years after the date of enactment.",
@@ -25,6 +25,11 @@
       }
     ],
     "text_versions": [
+      {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4009enr/uslm/BILLS-119s4009enr.xml"
+      },
       {
         "type": "Engrossed in Senate",
         "date": "2026-09-28T04:00:00Z",
@@ -43,7 +48,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4009",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4009.xml",
-    "source_updated": "2026-12-17T12:29:52Z"
+    "source_updated": "2026-12-19T09:35:59Z"
   },
   "sections": 7,
   "family_line": null,
