@@ -73,7 +73,7 @@
     },
     "119-hr-4382": {
       "label": "H.R. 4382",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 1,
       "reports": 3,
       "top": [
@@ -243,14 +243,14 @@
     },
     "119-s-675": {
       "label": "S. 675",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-1520": {
       "label": "H.R. 1520",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": [],
@@ -782,7 +782,7 @@
     },
     "119-hr-8730": {
       "label": "H.R. 8730",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 14,
       "reports": 34,
       "top": [
@@ -1196,7 +1196,7 @@
     },
     "119-hjres-213": {
       "label": "H.J.Res. 213",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 4,
       "reports": 4,
       "top": [
@@ -1236,7 +1236,7 @@
     },
     "119-hjres-210": {
       "label": "H.J.Res. 210",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 4,
       "reports": 7,
       "top": [
@@ -1294,14 +1294,14 @@
     },
     "119-hr-3100": {
       "label": "H.R. 3100",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-4394": {
       "label": "S. 4394",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 2,
       "reports": 3,
       "top": [
@@ -1796,7 +1796,7 @@
     },
     "119-s-4395": {
       "label": "S. 4395",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 19,
       "reports": 32,
       "top": [
@@ -2599,7 +2599,7 @@
     },
     "119-s-3897": {
       "label": "S. 3897",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 4,
       "reports": 12,
       "top": [
@@ -2645,7 +2645,7 @@
     },
     "119-s-4668": {
       "label": "S. 4668",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 54,
       "reports": 110,
       "top": [
@@ -3639,82 +3639,172 @@
     },
     "119-hr-11270": {
       "label": "H.R. 11270",
-      "checked_on": "2026-12-19",
-      "organizations": 6,
-      "reports": 6,
+      "checked_on": "2026-12-20",
+      "organizations": 18,
+      "reports": 25,
       "top": [
         {
           "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
-          "reports": 1,
+          "reports": 2,
           "hired": [
             "WATER STRATEGIES, LLC"
           ],
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/d1821033-ea4b-477f-a148-ef0fce911e63/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+          "latest_url": "https://lda.gov/filings/public/filing/cc7ceb76-9593-4dcf-aa80-c7c70b468c73/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
         },
         {
           "client": "DESERT WATER AGENCY",
-          "reports": 1,
+          "reports": 2,
           "hired": [
             "WATER STRATEGIES, LLC"
           ],
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/57f0a67e-c1ef-4ad5-a1d7-f014b28b0098/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+          "latest_url": "https://lda.gov/filings/public/filing/93a8f5b2-f4f2-4f30-90cd-c9161c733ee2/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
         },
         {
           "client": "DIAMOND PLASTIC CORPORATION",
-          "reports": 1,
+          "reports": 2,
           "hired": [
             "WATER STRATEGIES, LLC"
           ],
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/7533edc3-f764-4f4b-b0b2-e191043d3da3/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+          "latest_url": "https://lda.gov/filings/public/filing/73e985f5-ad4a-4abd-9584-6c176b1381c4/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
         },
         {
           "client": "ELEPHANT BUTTE IRRIGATION DISTRICT",
-          "reports": 1,
+          "reports": 2,
           "hired": [
             "WATER STRATEGIES, LLC"
           ],
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/019b94ec-8675-41f5-8bcf-edb4cd69ea5a/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+          "latest_url": "https://lda.gov/filings/public/filing/12d6b438-2dbf-4f04-a837-9e342243c708/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
         },
         {
           "client": "LOUP BASIN IRRIGATION DISTRICT",
-          "reports": 1,
+          "reports": 2,
           "hired": [
             "WATER STRATEGIES, LLC"
           ],
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/439e17b5-8510-4e19-9a6f-3547c0c7c44b/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+          "latest_url": "https://lda.gov/filings/public/filing/d51f17bc-41dd-4ba9-86c4-887a1845a609/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+        },
+        {
+          "client": "LOWER LOUP NATURAL RESOURCES DISTRICT",
+          "reports": 2,
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ],
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/d9c03326-81ff-4417-8d55-d84166aa821f/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
         },
         {
           "client": "REPUBLICAN RIVER BASIN COALITION",
+          "reports": 2,
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ],
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/d0485890-715c-4608-a28a-55492345d8f5/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+        },
+        {
+          "client": "COLUMBIA BASIN PROJECT (FKA) WASHINGTON STATE WATER RESOURCES ASSOCIATION",
           "reports": 1,
           "hired": [
             "WATER STRATEGIES, LLC"
           ],
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/7bfb49c9-8bf5-40e2-98a3-bb6bcb3cc407/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+          "latest_url": "https://lda.gov/filings/public/filing/cd1def3c-91c0-4862-b206-f3731e342702/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+        },
+        {
+          "client": "FREEPORT-MCMORAN INC.",
+          "reports": 1,
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ],
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/bcf35d29-b973-46f5-8dd8-cc1ac0f5a654/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+        },
+        {
+          "client": "GERING-FORT LARAMIE IRRIGATION DISTRICT",
+          "reports": 1,
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ],
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/699b1524-2482-405c-a9b5-260ba26bddcb/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+        },
+        {
+          "client": "GOSHEN IRRIGATION DISTRICT",
+          "reports": 1,
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ],
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/0535fac8-a39c-4f58-983c-7afe18e4712d/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+        },
+        {
+          "client": "HOBAS PIPE, USA, INC.",
+          "reports": 1,
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ],
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/d5965452-7500-4d3d-a2c2-a2a750cfb484/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+        },
+        {
+          "client": "KANSAS AQUEDUCT COALITION, INC.",
+          "reports": 1,
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ],
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/67881cbf-ee91-4ce7-afe9-373038697444/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+        },
+        {
+          "client": "KENNEWICK IRRIGATION DISTRICT",
+          "reports": 1,
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ],
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/3ddaf25b-f608-45db-9a94-6452eb444d4b/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+        },
+        {
+          "client": "MIDDLE RIO GRANDE CONSERVANCY DISTRICT",
+          "reports": 1,
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ],
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/959a61a6-fd5c-44ea-9208-afca540d330c/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
         }
       ]
     },
     "119-s-4009": {
       "label": "S. 4009",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-3307": {
       "label": "H.R. 3307",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 1,
       "reports": 4,
       "top": [
@@ -3730,7 +3820,7 @@
     },
     "119-s-1744": {
       "label": "S. 1744",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 1,
       "reports": 3,
       "top": [
@@ -3746,7 +3836,7 @@
     },
     "119-hr-1144": {
       "label": "H.R. 1144",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 9,
       "reports": 43,
       "top": [
@@ -3832,42 +3922,42 @@
     },
     "119-hr-11158": {
       "label": "H.R. 11158",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-255": {
       "label": "H.R. 255",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hjres-152": {
       "label": "H.J. Res. 152",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-3219": {
       "label": "S. 3219",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-2273": {
       "label": "S. 2273",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-2805": {
       "label": "H.R. 2805",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 3,
       "reports": 3,
       "top": [
@@ -3901,7 +3991,7 @@
     },
     "119-s-2666": {
       "label": "S. 2666",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 8,
       "reports": 17,
       "top": [
@@ -3979,7 +4069,7 @@
     },
     "119-s-1092": {
       "label": "S. 1092",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 5,
       "reports": 23,
       "top": [
@@ -4033,7 +4123,7 @@
     },
     "119-hr-6207": {
       "label": "H.R. 6207",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 7,
       "reports": 19,
       "top": [
@@ -4101,7 +4191,7 @@
     },
     "119-hr-5584": {
       "label": "H.R. 5584",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 4,
       "reports": 12,
       "top": [
@@ -4145,7 +4235,7 @@
     },
     "119-s-2437": {
       "label": "S. 2437",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -4163,14 +4253,14 @@
     },
     "119-s-2933": {
       "label": "S. 2933",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-1939": {
       "label": "S. 1939",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 13,
       "reports": 67,
       "top": [
@@ -4296,14 +4386,14 @@
     },
     "119-hr-11321": {
       "label": "H.R. 11321",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-1759": {
       "label": "S. 1759",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 4,
       "reports": 20,
       "top": [
@@ -4345,14 +4435,14 @@
     },
     "119-hres-1696": {
       "label": "H. Res. 1696",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-3334": {
       "label": "H.R. 3334",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 3,
       "reports": 7,
       "top": [
@@ -4388,7 +4478,7 @@
     },
     "119-s-380": {
       "label": "S. 380",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 6,
       "reports": 16,
       "top": [
@@ -4444,14 +4534,14 @@
     },
     "119-hr-11115": {
       "label": "H.R. 11115",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-3798": {
       "label": "S. 3798",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 2,
       "reports": 5,
       "top": [
@@ -4479,7 +4569,7 @@
     },
     "119-s-1135": {
       "label": "S. 1135",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 1,
       "reports": 7,
       "top": [
@@ -4495,7 +4585,7 @@
     },
     "119-s-252": {
       "label": "S. 252",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 3,
       "reports": 3,
       "top": [
@@ -4527,42 +4617,42 @@
     },
     "119-s-3175": {
       "label": "S. 3175",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-1510": {
       "label": "S. 1510",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-11373": {
       "label": "H.R. 11373",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-3321": {
       "label": "S. 3321",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-11333": {
       "label": "H.R. 11333",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-2385": {
       "label": "H.R. 2385",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 25,
       "reports": 96,
       "top": [
@@ -4702,7 +4792,7 @@
     },
     "119-hr-11244": {
       "label": "H.R. 11244",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
@@ -4737,14 +4827,14 @@
     },
     "119-hr-11346": {
       "label": "H.R. 11346",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-7273": {
       "label": "H.R. 7273",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 18,
       "reports": 49,
       "top": [
@@ -4882,35 +4972,35 @@
     },
     "119-hr-11424": {
       "label": "H.R. 11424",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-5985": {
       "label": "S. 5985",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-1353": {
       "label": "S. 1353",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-6019": {
       "label": "S. 6019",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-9237": {
       "label": "H.R. 9237",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 25,
       "reports": 51,
       "top": [
@@ -5044,7 +5134,7 @@
     },
     "119-hr-7613": {
       "label": "H.R. 7613",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 48,
       "reports": 126,
       "top": [
@@ -5184,7 +5274,7 @@
     },
     "119-hr-4931": {
       "label": "H.R. 4931",
-      "checked_on": "2026-12-19",
+      "checked_on": "2026-12-20",
       "organizations": 0,
       "reports": 0,
       "top": []

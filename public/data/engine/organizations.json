@@ -13591,10 +13591,10 @@
         {
           "id": "119-hr-11270",
           "label": "H.R. 11270",
-          "reports": 1,
+          "reports": 2,
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/d1821033-ea4b-477f-a148-ef0fce911e63/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026",
+          "latest_url": "https://lda.gov/filings/public/filing/cc7ceb76-9593-4dcf-aa80-c7c70b468c73/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
           "hired": [
             "WATER STRATEGIES, LLC"
           ]
@@ -13632,10 +13632,10 @@
         {
           "id": "119-hr-11270",
           "label": "H.R. 11270",
-          "reports": 1,
+          "reports": 2,
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/57f0a67e-c1ef-4ad5-a1d7-f014b28b0098/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026",
+          "latest_url": "https://lda.gov/filings/public/filing/93a8f5b2-f4f2-4f30-90cd-c9161c733ee2/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
           "hired": [
             "WATER STRATEGIES, LLC"
           ]
@@ -13674,10 +13674,10 @@
         {
           "id": "119-hr-11270",
           "label": "H.R. 11270",
-          "reports": 1,
+          "reports": 2,
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/7533edc3-f764-4f4b-b0b2-e191043d3da3/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026",
+          "latest_url": "https://lda.gov/filings/public/filing/73e985f5-ad4a-4abd-9584-6c176b1381c4/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
           "hired": [
             "WATER STRATEGIES, LLC"
           ]
@@ -13715,10 +13715,10 @@
         {
           "id": "119-hr-11270",
           "label": "H.R. 11270",
-          "reports": 1,
+          "reports": 2,
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/019b94ec-8675-41f5-8bcf-edb4cd69ea5a/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026",
+          "latest_url": "https://lda.gov/filings/public/filing/12d6b438-2dbf-4f04-a837-9e342243c708/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
           "hired": [
             "WATER STRATEGIES, LLC"
           ]
@@ -13756,10 +13756,10 @@
         {
           "id": "119-hr-11270",
           "label": "H.R. 11270",
-          "reports": 1,
+          "reports": 2,
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/439e17b5-8510-4e19-9a6f-3547c0c7c44b/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026",
+          "latest_url": "https://lda.gov/filings/public/filing/d51f17bc-41dd-4ba9-86c4-887a1845a609/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
           "hired": [
             "WATER STRATEGIES, LLC"
           ]
@@ -13791,16 +13791,57 @@
       },
       "checked_on": "2026-12-18"
     },
+    "lower-loup-natural-resources-district": {
+      "name": "LOWER LOUP NATURAL RESOURCES DISTRICT",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 2,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/d9c03326-81ff-4417-8d55-d84166aa821f/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 4,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 80000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Environment/Superfund",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "LLNRD is a local government entity tasked with protecting and managing natural resources.",
+        "state": "NE",
+        "latest_url": "https://lda.gov/filings/public/filing/605ea74c-90ec-4319-8dd7-6bdaa6ec083b/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-20"
+    },
     "republican-river-basin-coalition": {
       "name": "REPUBLICAN RIVER BASIN COALITION",
       "bills": [
         {
           "id": "119-hr-11270",
           "label": "H.R. 11270",
-          "reports": 1,
+          "reports": 2,
           "issue": "Agriculture",
-          "latest_url": "https://lda.gov/filings/public/filing/7bfb49c9-8bf5-40e2-98a3-bb6bcb3cc407/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026",
+          "latest_url": "https://lda.gov/filings/public/filing/d0485890-715c-4608-a28a-55492345d8f5/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
           "hired": [
             "WATER STRATEGIES, LLC"
           ]
@@ -13831,6 +13872,340 @@
         "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
       },
       "checked_on": "2026-12-18"
+    },
+    "columbia-basin-project-fka-washington-state-water-resources-association": {
+      "name": "COLUMBIA BASIN PROJECT (FKA) WASHINGTON STATE WATER RESOURCES ASSOCIATION",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/cd1def3c-91c0-4862-b206-f3731e342702/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 4,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 110000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Coordinating agency for irrigation districts in Washington State.",
+        "state": "WA",
+        "latest_url": "https://lda.gov/filings/public/filing/cd1def3c-91c0-4862-b206-f3731e342702/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-20"
+    },
+    "freeport-mcmoran-inc": {
+      "name": "FREEPORT-MCMORAN INC.",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/bcf35d29-b973-46f5-8dd8-cc1ac0f5a654/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 10,
+        "own_reports": 3,
+        "own_expenses": 830000,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 160000
+          },
+          {
+            "name": "HOLLAND & KNIGHT LLP",
+            "income": 100000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Foreign Relations",
+          "Fuel/Gas/Oil",
+          "Natural Resources",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)",
+          "Transportation"
+        ],
+        "described_as": "Copper, gold, and molybdenum mining company.",
+        "state": "AZ",
+        "latest_url": "https://lda.gov/filings/public/filing/bcf35d29-b973-46f5-8dd8-cc1ac0f5a654/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-20"
+    },
+    "gering-fort-laramie-irrigation-district": {
+      "name": "GERING-FORT LARAMIE IRRIGATION DISTRICT",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/699b1524-2482-405c-a9b5-260ba26bddcb/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 4,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 80000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Environment/Superfund",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Work with Reclamation for the improvement of project infrastructure.",
+        "state": "NE",
+        "latest_url": "https://lda.gov/filings/public/filing/699b1524-2482-405c-a9b5-260ba26bddcb/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-20"
+    },
+    "goshen-irrigation-district": {
+      "name": "GOSHEN IRRIGATION DISTRICT",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/0535fac8-a39c-4f58-983c-7afe18e4712d/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 4,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 80000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Environment/Superfund",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Goshen Irrigation District provides irrigation water to famers.",
+        "state": "WY",
+        "latest_url": "https://lda.gov/filings/public/filing/0535fac8-a39c-4f58-983c-7afe18e4712d/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-20"
+    },
+    "hobas-pipe-usa-inc": {
+      "name": "HOBAS PIPE, USA, INC.",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/d5965452-7500-4d3d-a2c2-a2a750cfb484/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 4,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 80000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Manufacturer of fiberglass pipe used to transport potable and waste water.",
+        "state": "TX",
+        "latest_url": "https://lda.gov/filings/public/filing/d5965452-7500-4d3d-a2c2-a2a750cfb484/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-20"
+    },
+    "kansas-aqueduct-coalition-inc": {
+      "name": "KANSAS AQUEDUCT COALITION, INC.",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/67881cbf-ee91-4ce7-afe9-373038697444/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 4,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 40000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Explore options for restoring depleted western Kansas aquifers with eastern Kansas water.",
+        "state": "KS",
+        "latest_url": "https://lda.gov/filings/public/filing/67881cbf-ee91-4ce7-afe9-373038697444/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-20"
+    },
+    "kennewick-irrigation-district": {
+      "name": "KENNEWICK IRRIGATION DISTRICT",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/3ddaf25b-f608-45db-9a94-6452eb444d4b/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 4,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 120000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "Irrigation District",
+        "state": "WA",
+        "latest_url": "https://lda.gov/filings/public/filing/3ddaf25b-f608-45db-9a94-6452eb444d4b/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-20"
+    },
+    "middle-rio-grande-conservancy-district": {
+      "name": "MIDDLE RIO GRANDE CONSERVANCY DISTRICT",
+      "bills": [
+        {
+          "id": "119-hr-11270",
+          "label": "H.R. 11270",
+          "reports": 1,
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/959a61a6-fd5c-44ea-9208-afca540d330c/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "WATER STRATEGIES, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 4,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "WATER STRATEGIES, LLC",
+            "income": 120000
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Environment/Superfund",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "described_as": "MRGCD delivers irrigation water to Pueblos, farmers, and maintains river habitat.",
+        "state": "NM",
+        "latest_url": "https://lda.gov/filings/public/filing/959a61a6-fd5c-44ea-9208-afca540d330c/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-20"
     },
     "covenant-house": {
       "name": "COVENANT HOUSE",
