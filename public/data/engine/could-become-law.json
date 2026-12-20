@@ -273,6 +273,385 @@
       "checked_on": "2026-12-20"
     },
     {
+      "id": "119-s-4009",
+      "label": "S. 4009",
+      "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-07-30T14:33:00Z",
+          "url": "https://www.cbo.gov/publication/62605"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4009es/xml/BILLS-119s4009es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4009",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-1744",
+      "label": "S. 1744",
+      "title": "PORCUPINE Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2025-11-26T16:30:00Z",
+          "url": "https://www.cbo.gov/publication/61917"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1744es/xml/BILLS-119s1744es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-3219",
+      "label": "S. 3219",
+      "title": "Albuquerque Indian School Act of 2026",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3219es/xml/BILLS-119s3219es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3219",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-2273",
+      "label": "S. 2273",
+      "title": "Wyoming Education Trust Modernization Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-04-30T16:09:00Z",
+          "url": "https://www.cbo.gov/publication/62398"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2273es/xml/BILLS-119s2273es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2273",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-2666",
+      "label": "S. 2666",
+      "title": "Foreign Robocall Elimination Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-05-26T18:22:00Z",
+          "url": "https://www.cbo.gov/publication/62470"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666es/xml/BILLS-119s2666es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2666",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-1092",
+      "label": "S. 1092",
+      "title": "WIPPES Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2025-08-01T15:32:00Z",
+          "url": "https://www.cbo.gov/publication/61627"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092es/xml/BILLS-119s1092es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1092",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-2437",
+      "label": "S. 2437",
+      "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-09-22T17:53:00Z",
+          "url": "https://www.cbo.gov/publication/62784"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2437es/xml/BILLS-119s2437es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2437",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-2933",
+      "label": "S. 2933",
+      "title": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\".",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-08-06T18:32:00Z",
+          "url": "https://www.cbo.gov/publication/62647"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2933es/xml/BILLS-119s2933es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2933",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-1939",
+      "label": "S. 1939",
+      "title": "BARK Act of 2025",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1939es/xml/BILLS-119s1939es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1939",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-1759",
+      "label": "S. 1759",
+      "title": "Supersonic Aviation Modernization Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-08-31T16:58:00Z",
+          "url": "https://www.cbo.gov/publication/62737"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759es/xml/BILLS-119s1759es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1759",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-380",
+      "label": "S. 380",
+      "title": "Rural Obstetrics Readiness Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": "Health care (Telehealth)",
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s380es/xml/BILLS-119s380es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/380",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-3798",
+      "label": "S. 3798",
+      "title": "Safe Access to Cash Act of 2026",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-04-09T19:00:00Z",
+          "url": "https://www.cbo.gov/publication/62323"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3798es/xml/BILLS-119s3798es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3798",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-1135",
+      "label": "S. 1135",
+      "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-04-13T19:18:00Z",
+          "url": "https://www.cbo.gov/publication/62333"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1135es/xml/BILLS-119s1135es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1135",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-252",
+      "label": "S. 252",
+      "title": "GOOD Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-09-03T20:40:00Z",
+          "url": "https://www.cbo.gov/publication/62751"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s252es/xml/BILLS-119s252es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/252",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-3175",
+      "label": "S. 3175",
+      "title": "CIPZIP Act of 2025",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175es/xml/BILLS-119s3175es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3175",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-1510",
+      "label": "S. 1510",
+      "title": "Civil Rights Cold Case Records Collection Reauthorization Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1510es/xml/BILLS-119s1510es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1510",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-3321",
+      "label": "S. 3321",
+      "title": "FAIR Leave Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3321es/xml/BILLS-119s3321es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3321",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "119-s-5985",
+      "label": "S. 5985",
+      "title": "A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes.",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985cps/xml/BILLS-119s5985cps.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
+      "checked_on": "2026-12-20"
+    },
+    {
       "id": "119-hr-8730",
       "label": "H.R. 8730",
       "title": "Connected Vehicle Security Act of 2026",
@@ -418,7 +797,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334eh/xml/BILLS-119hr3334eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3334",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "119-hr-9237",
@@ -514,29 +893,6 @@
       "checked_on": "2026-12-20"
     },
     {
-      "id": "119-s-4009",
-      "label": "S. 4009",
-      "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-07-30T14:33:00Z",
-          "url": "https://www.cbo.gov/publication/62605"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4009es/xml/BILLS-119s4009es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4009",
-      "checked_on": "2026-12-19"
-    },
-    {
       "id": "119-hr-3307",
       "label": "H.R. 3307",
       "title": "Eastern Mediterranean Gateway Act",
@@ -557,71 +913,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3307eh/xml/BILLS-119hr3307eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3307",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-1744",
-      "label": "S. 1744",
-      "title": "PORCUPINE Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2025-11-26T16:30:00Z",
-          "url": "https://www.cbo.gov/publication/61917"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1744es/xml/BILLS-119s1744es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-3219",
-      "label": "S. 3219",
-      "title": "Albuquerque Indian School Act of 2026",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3219es/xml/BILLS-119s3219es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3219",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-2273",
-      "label": "S. 2273",
-      "title": "Wyoming Education Trust Modernization Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-04-30T16:09:00Z",
-          "url": "https://www.cbo.gov/publication/62398"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2273es/xml/BILLS-119s2273es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2273",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "119-hr-2805",
@@ -644,7 +936,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805eh/xml/BILLS-119hr2805eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2805",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "119-hr-6207",
@@ -667,135 +959,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6207eh/xml/BILLS-119hr6207eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/6207",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-2437",
-      "label": "S. 2437",
-      "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-09-22T17:53:00Z",
-          "url": "https://www.cbo.gov/publication/62784"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2437es/xml/BILLS-119s2437es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2437",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-2933",
-      "label": "S. 2933",
-      "title": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\".",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-08-06T18:32:00Z",
-          "url": "https://www.cbo.gov/publication/62647"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2933es/xml/BILLS-119s2933es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2933",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-1939",
-      "label": "S. 1939",
-      "title": "BARK Act of 2025",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1939es/xml/BILLS-119s1939es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1939",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-3798",
-      "label": "S. 3798",
-      "title": "Safe Access to Cash Act of 2026",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-04-09T19:00:00Z",
-          "url": "https://www.cbo.gov/publication/62323"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3798es/xml/BILLS-119s3798es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3798",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-1135",
-      "label": "S. 1135",
-      "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-04-13T19:18:00Z",
-          "url": "https://www.cbo.gov/publication/62333"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1135es/xml/BILLS-119s1135es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1135",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-5985",
-      "label": "S. 5985",
-      "title": "A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes.",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-16",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s5985es/xml/BILLS-119s5985es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "119-hr-255",
@@ -813,7 +977,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr255rfs/xml/BILLS-119hr255rfs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/255",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "119-hr-5584",
@@ -831,7 +995,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5584rfs/xml/BILLS-119hr5584rfs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "119-hr-11333",
@@ -849,7 +1013,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11333eh/xml/BILLS-119hr11333eh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11333",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "119-hr-2385",
@@ -867,171 +1031,7 @@
       "family": "Fees and charges (Government fees)",
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385rfs/xml/BILLS-119hr2385rfs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-2666",
-      "label": "S. 2666",
-      "title": "Foreign Robocall Elimination Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-14",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-05-26T18:22:00Z",
-          "url": "https://www.cbo.gov/publication/62470"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2666es/xml/BILLS-119s2666es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2666",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-1092",
-      "label": "S. 1092",
-      "title": "WIPPES Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-14",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2025-08-01T15:32:00Z",
-          "url": "https://www.cbo.gov/publication/61627"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1092es/xml/BILLS-119s1092es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1092",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-1759",
-      "label": "S. 1759",
-      "title": "Supersonic Aviation Modernization Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-14",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-08-31T16:58:00Z",
-          "url": "https://www.cbo.gov/publication/62737"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759es/xml/BILLS-119s1759es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1759",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-380",
-      "label": "S. 380",
-      "title": "Rural Obstetrics Readiness Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-14",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": "Health care (Telehealth)",
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s380es/xml/BILLS-119s380es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/380",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-252",
-      "label": "S. 252",
-      "title": "GOOD Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-14",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-09-03T20:40:00Z",
-          "url": "https://www.cbo.gov/publication/62751"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s252es/xml/BILLS-119s252es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/252",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-3175",
-      "label": "S. 3175",
-      "title": "CIPZIP Act of 2025",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-14",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3175es/xml/BILLS-119s3175es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3175",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-1510",
-      "label": "S. 1510",
-      "title": "Civil Rights Cold Case Records Collection Reauthorization Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-14",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1510es/xml/BILLS-119s1510es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1510",
-      "checked_on": "2026-12-19"
-    },
-    {
-      "id": "119-s-3321",
-      "label": "S. 3321",
-      "title": "FAIR Leave Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-14",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3321es/xml/BILLS-119s3321es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3321",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "119-hr-11235",
@@ -1095,7 +1095,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2913pcs/xml/BILLS-119hr2913pcs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "119-hr-3495",
@@ -1416,7 +1416,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7008pcs/xml/BILLS-119hr7008pcs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "119-hr-9576",
@@ -1689,7 +1689,7 @@
       "family": "Fees and charges (Government fees)",
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3633rs/xml/BILLS-119hr3633rs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3633",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "119-hr-4795",
@@ -1787,7 +1787,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8884rfs/xml/BILLS-119hr8884rfs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8884",
-      "checked_on": "2026-12-19"
+      "checked_on": "2026-12-20"
     }
   ]
 }

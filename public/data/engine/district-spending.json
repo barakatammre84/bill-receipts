@@ -47,7 +47,7 @@
     },
     "VA-10": {
       "population": 791467,
-      "contracts": 5287400373,
+      "contracts": 5286283799,
       "grants": 148164158,
       "direct_payments": 637793126
     },
@@ -101,7 +101,7 @@
     },
     "DC-98": {
       "population": 670050,
-      "contracts": 29444901809,
+      "contracts": 29393801276,
       "grants": 5755398529,
       "direct_payments": 334179587
     },
@@ -191,7 +191,7 @@
     },
     "NJ-01": {
       "population": 772510,
-      "contracts": 595810032,
+      "contracts": 595763354,
       "grants": 659540301,
       "direct_payments": 8444512660
     },
@@ -203,7 +203,7 @@
     },
     "VA-03": {
       "population": 782300,
-      "contracts": 11238895331,
+      "contracts": 11238886751,
       "grants": 192495475,
       "direct_payments": 2445964143
     },
@@ -329,7 +329,7 @@
     },
     "MD-08": {
       "population": 776724,
-      "contracts": 9436733759,
+      "contracts": 9417272415,
       "grants": 153293898,
       "direct_payments": 1334262793
     },
@@ -371,7 +371,7 @@
     },
     "NC-04": {
       "population": 750874,
-      "contracts": 1029106583,
+      "contracts": 984873272,
       "grants": 238491049,
       "direct_payments": 1602667323
     },
@@ -486,7 +486,7 @@
     "CA-03": {
       "population": 768419,
       "contracts": 1967873621,
-      "grants": 2083455319,
+      "grants": 2080717819,
       "direct_payments": 15796064066
     },
     "HI-01": {
@@ -1061,7 +1061,7 @@
     },
     "NC-14": {
       "population": 764197,
-      "contracts": 242655988,
+      "contracts": 242641576,
       "grants": 102144289,
       "direct_payments": 414694352
     },
@@ -1421,7 +1421,7 @@
     },
     "IN-07": {
       "population": 749635,
-      "contracts": 2291395623,
+      "contracts": 2290920623,
       "grants": 583733868,
       "direct_payments": 963488942
     },
@@ -1547,7 +1547,7 @@
     },
     "NJ-08": {
       "population": 743665,
-      "contracts": 190965735,
+      "contracts": 190906269,
       "grants": 281445710,
       "direct_payments": 289426699
     },
@@ -2495,7 +2495,7 @@
     },
     "RI-02": {
       "population": 550525,
-      "contracts": 147980094,
+      "contracts": 145893542,
       "grants": 218304160,
       "direct_payments": 2022874579
     },
