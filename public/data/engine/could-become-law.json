@@ -1669,29 +1669,6 @@
       "checked_on": "2026-12-20"
     },
     {
-      "id": "119-hr-3633",
-      "label": "H.R. 3633",
-      "title": "Digital Asset Market Clarity Act",
-      "status": "passed_house",
-      "status_label": "Passed the House",
-      "next": "Waiting on the Senate",
-      "latest_action": {
-        "date": "2026-09-15",
-        "text": "Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 234) entered in Senate."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2025-07-10T17:55:00Z",
-          "url": "https://www.cbo.gov/publication/61542"
-        }
-      ],
-      "family": "Fees and charges (Government fees)",
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3633rs/xml/BILLS-119hr3633rs.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3633",
-      "checked_on": "2026-12-20"
-    },
-    {
       "id": "119-hr-4795",
       "label": "H.R. 4795",
       "title": "Protect Economic and Academic Freedom Act of 2026",
