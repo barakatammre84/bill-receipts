@@ -8,10 +8,10 @@
     "id": "119-hr-3307",
     "label": "H.R. 3307",
     "title": "Eastern Mediterranean Gateway Act",
-    "status": "passed_house",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-12-16",
-      "text": "Received in the Senate."
+      "date": "2026-12-20",
+      "text": "Passed Senate without amendment by Voice Vote."
     },
     "sponsor": "Rep. Schneider, Bradley Scott [D-IL-10]",
     "crs_summary": "Eastern Mediterranean Gateway Act\nThis bill requires the Department of State to prioritize the Eastern Mediterranean region in foreign policy, with a focus on energy security and defense cooperation with countries in that region. It also expressly authorizes the State Department to establish or expand multilateral strategic dialogues between the United States and countries in the India-Middle East-Europe Economic Corridor (IMEC) with which the United States has a bilateral strategic dialogue, including dedicated formats for the Eastern Mediterranean countries of Cyprus, Egypt, Greece, and Israel.\nAdditionally, the bill requires the State Department to (1) report on the steps necessary to create or expand bilateral programs (e.g., relating to science and technology) with Eastern Mediterranean and IMEC countries modeled after programs between the United States and Israel; (2) analyze insights from the joint activities of the United States and Cyprus relating to the Cyprus Center for Land, Open Seas, and Port Security (CYCLOPS); and (3) brief Congress on each multilateral initiative between the United States and IMEC countries. Also, the Department of Energy must report on the bill's implementation and effects, including updates on energy projects and defense cooperation relating to the bill.",
@@ -38,7 +38,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3307",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3307.xml",
-    "source_updated": "2026-12-18T09:07:40Z"
+    "source_updated": "2026-12-20T11:56:41Z"
   },
   "sections": 7,
   "family_line": null,

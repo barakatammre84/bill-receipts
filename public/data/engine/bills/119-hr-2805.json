@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Received in Senate",
+        "date": "2026-12-15T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805rds/xml/BILLS-119hr2805rds.xml"
+      },
+      {
         "type": "Engrossed in House",
         "date": "2026-12-14T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805eh/xml/BILLS-119hr2805eh.xml"
@@ -49,14 +54,14 @@
   "committee_reports": [],
   "versions": {
     "from": {
-      "type": "Introduced in House",
-      "date": "2025-04-09",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805ih/html/BILLS-119hr2805ih.htm"
-    },
-    "to": {
       "type": "Engrossed in House",
       "date": "2026-12-14",
       "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805eh/html/BILLS-119hr2805eh.htm"
+    },
+    "to": {
+      "type": "Received in Senate",
+      "date": "2026-12-15",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2805rds/html/BILLS-119hr2805rds.htm"
     },
     "changes": [],
     "total": 0

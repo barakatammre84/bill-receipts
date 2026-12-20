@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Referred in Senate",
+        "date": "2026-12-17T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334rfs/xml/BILLS-119hr3334rfs.xml"
+      },
+      {
         "type": "Engrossed in House",
         "date": "2026-12-16T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334eh/xml/BILLS-119hr3334eh.xml"
@@ -38,7 +43,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/3334",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3334.xml",
-    "source_updated": "2026-12-18T15:05:58Z"
+    "source_updated": "2026-12-20T06:08:20Z"
   },
   "sections": 2,
   "family_line": null,
@@ -64,24 +69,17 @@
   "committee_reports": [],
   "versions": {
     "from": {
-      "type": "Introduced in House",
-      "date": "2025-05-13",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334ih/html/BILLS-119hr3334ih.htm"
-    },
-    "to": {
       "type": "Engrossed in House",
       "date": "2026-12-16",
       "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334eh/html/BILLS-119hr3334eh.htm"
     },
-    "changes": [
-      {
-        "kind": "reworded",
-        "where": "Sec. 2",
-        "heading": "AUTHORITY OF UNITED STATES CAPITOL POLICE WITH RESPECT TO",
-        "detail": "was: …take, and may authorize personnel in the United States Capitol Police with assigned duties that include the security or protection of people, facilities,…; now: …take, and may authorize such personnel in the United States Capitol Police with duties under the Capitol Police authorization statutes to take, such…"
-      }
-    ],
-    "total": 1
+    "to": {
+      "type": "Referred in Senate",
+      "date": "2026-12-17",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3334rfs/html/BILLS-119hr3334rfs.htm"
+    },
+    "changes": [],
+    "total": 0
   },
   "cbo_list": {
     "estimated_before_vote": true,
