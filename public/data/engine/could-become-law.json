@@ -79,6 +79,24 @@
       "checked_on": "2026-12-21"
     },
     {
+      "id": "119-s-6088",
+      "label": "S. 6088",
+      "title": "Export Controls Modernization Act of 2026",
+      "status": "passed_senate",
+      "status_label": "Passed the Senate",
+      "next": "Waiting on the House",
+      "latest_action": {
+        "date": "2026-12-20",
+        "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xml/BILLS-119s6088es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+      "checked_on": "2026-12-21"
+    },
+    {
       "id": "119-hr-11424",
       "label": "H.R. 11424",
       "title": "Sam Graves Water Resources Development Act of 2026",

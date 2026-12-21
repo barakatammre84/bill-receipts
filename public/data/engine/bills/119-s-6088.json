@@ -4,7 +4,30 @@
   "title": "Export Controls Modernization Act",
   "category": "Items that may be considered under suspension of the rules",
   "text_url": "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
-  "summary": null,
+  "summary": {
+    "id": "119-s-6088",
+    "label": "S. 6088",
+    "title": "Export Controls Modernization Act of 2026",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-12-20",
+      "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent."
+    },
+    "sponsor": "Sen. Cotton, Tom [R-AR]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-20T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xml/BILLS-119s6088es.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+    "source_updated": "2026-12-20T23:08:24Z"
+  },
   "sections": 8,
   "family_line": null,
   "family_money": [],

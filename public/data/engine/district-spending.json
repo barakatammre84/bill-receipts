@@ -11,159 +11,159 @@
   "districts": {
     "IL-10": {
       "population": 751134,
-      "contracts": 1100541988,
+      "contracts": 1103432329,
       "grants": 76722246,
       "direct_payments": 1280850951
     },
     "PA-04": {
       "population": 771749,
-      "contracts": 6938188665,
+      "contracts": 6996087374,
       "grants": 119572984,
       "direct_payments": 12169580809
     },
     "NJ-11": {
       "population": 769512,
-      "contracts": 1321392774,
+      "contracts": 1327432435,
       "grants": 359214984,
       "direct_payments": 2195970176
     },
     "PA-06": {
       "population": 768151,
-      "contracts": 1523343905,
+      "contracts": 1523802194,
       "grants": 417850702,
       "direct_payments": 5672699738
     },
     "VA-01": {
       "population": 805071,
-      "contracts": 1614905538,
+      "contracts": 1616251201,
       "grants": 619857657,
       "direct_payments": 8431869477
     },
     "MI-10": {
       "population": 775839,
-      "contracts": 2464655599,
-      "grants": 24871993,
+      "contracts": 2469608502,
+      "grants": 19443118,
       "direct_payments": 685095159
     },
     "VA-10": {
       "population": 791467,
-      "contracts": 5282582180,
+      "contracts": 5303780360,
       "grants": 148164158,
       "direct_payments": 637793126
     },
     "NY-12": {
       "population": 689590,
-      "contracts": 1177225038,
+      "contracts": 1177259483,
       "grants": 50917269,
       "direct_payments": 10079707790
     },
     "IL-01": {
       "population": 731895,
-      "contracts": 202620678,
+      "contracts": 202621137,
       "grants": 342712108,
       "direct_payments": 11573096547
     },
     "NY-01": {
       "population": 780204,
-      "contracts": 1486927563,
+      "contracts": 1495085925,
       "grants": 1671177445,
       "direct_payments": 17655304209
     },
     "VA-02": {
       "population": 784186,
-      "contracts": 40889526766,
+      "contracts": 41074857676,
       "grants": 128501884,
       "direct_payments": 15100041946
     },
     "PA-10": {
       "population": 764361,
-      "contracts": 3933795335,
+      "contracts": 3939381868,
       "grants": 797506436,
       "direct_payments": 704960348
     },
     "NY-10": {
       "population": 705068,
-      "contracts": 629606678,
+      "contracts": 629672062,
       "grants": 866167942,
       "direct_payments": 1298961273
     },
     "VA-08": {
       "population": 770372,
-      "contracts": 26250231695,
+      "contracts": 26333466919,
       "grants": 120152853,
       "direct_payments": 641641599
     },
     "VA-11": {
       "population": 774154,
-      "contracts": 32041022907,
+      "contracts": 32188313738,
       "grants": 254419992,
       "direct_payments": 2274332087
     },
     "DC-98": {
       "population": 670050,
-      "contracts": 29481628640,
+      "contracts": 29570030605,
       "grants": 5758151532,
       "direct_payments": 334179587
     },
     "NJ-02": {
       "population": 782031,
-      "contracts": 941384554,
+      "contracts": 941868839,
       "grants": 218485992,
       "direct_payments": 15330862327
     },
     "MO-01": {
       "population": 761805,
-      "contracts": 9571869894,
+      "contracts": 9702335248,
       "grants": 254844393,
       "direct_payments": 5702042341
     },
+    "KY-03": {
+      "population": 745141,
+      "contracts": 7191301555,
+      "grants": 901198383,
+      "direct_payments": 31026136224
+    },
     "TX-11": {
       "population": 766787,
-      "contracts": 1782638987,
+      "contracts": 1782034835,
       "grants": 190408762,
       "direct_payments": 4354134081
     },
     "GA-02": {
       "population": 769411,
-      "contracts": 1999763883,
+      "contracts": 2064923434,
       "grants": 552615660,
       "direct_payments": 17016387421
     },
     "MA-07": {
       "population": 761699,
-      "contracts": 1663581380,
+      "contracts": 1677039425,
       "grants": 180865960,
       "direct_payments": 554517393
     },
-    "KY-03": {
-      "population": 745141,
-      "contracts": 7189930929,
-      "grants": 901198383,
-      "direct_payments": 31026136224
-    },
     "PA-01": {
       "population": 763834,
-      "contracts": 719170061,
+      "contracts": 722174591,
       "grants": 400786011,
       "direct_payments": 13849983946
     },
     "NC-10": {
       "population": 754893,
-      "contracts": 266345888,
+      "contracts": 267402551,
       "grants": 156781416,
       "direct_payments": 591290966
     },
-    "IL-09": {
-      "population": 746898,
-      "contracts": 637888815,
-      "grants": 51630802,
-      "direct_payments": 298446206
-    },
     "NC-03": {
       "population": 749741,
-      "contracts": 1957953611,
+      "contracts": 1973531836,
       "grants": 539723546,
       "direct_payments": 2102297255
+    },
+    "IL-09": {
+      "population": 746898,
+      "contracts": 639320969,
+      "grants": 51630802,
+      "direct_payments": 298446206
     },
     "null": {
       "population": null,
@@ -173,1023 +173,1029 @@
     },
     "MS-01": {
       "population": 745526,
-      "contracts": 336158232,
+      "contracts": 338664127,
       "grants": 687731465,
       "direct_payments": 2649118179
     },
     "FL-01": {
       "population": 775137,
-      "contracts": 2507867981,
+      "contracts": 2509542597,
       "grants": 1040731786,
       "direct_payments": 23279485830
     },
+    "CA-01": {
+      "population": 766941,
+      "contracts": 1156640163,
+      "grants": 1683860447,
+      "direct_payments": 23680859534
+    },
     "NJ-03": {
       "population": 779042,
-      "contracts": 4070864409,
+      "contracts": 4084878999,
       "grants": 427793742,
       "direct_payments": 1741082199
     },
     "NJ-01": {
       "population": 772510,
-      "contracts": 595354673,
+      "contracts": 597569279,
       "grants": 659179716,
       "direct_payments": 8444512660
     },
-    "CA-01": {
-      "population": 766941,
-      "contracts": 1163677795,
-      "grants": 1683860447,
-      "direct_payments": 23680859534
-    },
     "VA-03": {
       "population": 782300,
-      "contracts": 11055007705,
+      "contracts": 11074763445,
       "grants": 189825973,
       "direct_payments": 2445964143
     },
     "MI-06": {
       "population": 774940,
-      "contracts": 452618547,
-      "grants": 253799455,
+      "contracts": 471137571,
+      "grants": 211287581,
       "direct_payments": 2876284110
     },
     "WI-06": {
       "population": 738026,
-      "contracts": 961020786,
+      "contracts": 962159590,
       "grants": 111811504,
       "direct_payments": 655045460
     },
     "AL-07": {
       "population": 716213,
-      "contracts": 291586590,
+      "contracts": 291810047,
       "grants": 213136200,
       "direct_payments": 659245707
     },
     "TX-32": {
       "population": 755403,
-      "contracts": 501282214,
+      "contracts": 527311299,
       "grants": 60500691,
       "direct_payments": 64470358
     },
     "FL-02": {
       "population": 785319,
-      "contracts": 1266795252,
+      "contracts": 1269178957,
       "grants": 5412414003,
       "direct_payments": 51832402830
     },
     "WA-07": {
       "population": 770448,
-      "contracts": 9137269839,
+      "contracts": 9125872482,
       "grants": 362815135,
       "direct_payments": 704918014
     },
     "NJ-06": {
       "population": 770928,
-      "contracts": 299997178,
+      "contracts": 300145009,
       "grants": 273347331,
       "direct_payments": 2236686106
     },
-    "CA-11": {
-      "population": 702058,
-      "contracts": 689769634,
-      "grants": 223350700,
-      "direct_payments": 5736521859
-    },
     "NY-02": {
       "population": 775593,
-      "contracts": 614612607,
+      "contracts": 615766140,
       "grants": 785903059,
       "direct_payments": 31452759138
     },
-    "MI-02": {
-      "population": 775529,
-      "contracts": 494921811,
-      "grants": 366042637,
-      "direct_payments": 21041552516
+    "CA-11": {
+      "population": 702058,
+      "contracts": 689817448,
+      "grants": 223350700,
+      "direct_payments": 5736521859
     },
     "NJ-10": {
       "population": 768400,
-      "contracts": 317413858,
+      "contracts": 317558826,
       "grants": 118491175,
       "direct_payments": 712938127
     },
+    "MI-02": {
+      "population": 775529,
+      "contracts": 545558820,
+      "grants": 366042637,
+      "direct_payments": 21041552516
+    },
     "NC-09": {
       "population": 755891,
-      "contracts": 1298637911,
+      "contracts": 1301254496,
       "grants": 59823749,
       "direct_payments": 767334814
     },
-    "CA-02": {
-      "population": 764439,
-      "contracts": 734164861,
-      "grants": 630206032,
-      "direct_payments": 55889553640
-    },
     "CT-03": {
       "population": 719381,
-      "contracts": 3708171106,
+      "contracts": 3715425735,
       "grants": 195850102,
       "direct_payments": 7832443066
     },
+    "CA-02": {
+      "population": 764439,
+      "contracts": 733934949,
+      "grants": 630206032,
+      "direct_payments": 55889553640
+    },
     "MD-05": {
       "population": 789756,
-      "contracts": 7786739371,
+      "contracts": 7912893723,
       "grants": 272359133,
       "direct_payments": 6180152612
     },
     "NC-01": {
       "population": 747139,
-      "contracts": 354795815,
+      "contracts": 354787822,
       "grants": 2173559309,
       "direct_payments": 11631520021
     },
     "GA-05": {
       "population": 765685,
-      "contracts": 1830827789,
-      "grants": 1609955252,
+      "contracts": 1830060037,
+      "grants": 1612054479,
       "direct_payments": 10173569961
-    },
-    "AL-05": {
-      "population": 729384,
-      "contracts": 13262572314,
-      "grants": 535643022,
-      "direct_payments": 6176779267
     },
     "FL-26": {
       "population": 775668,
-      "contracts": 498630700,
+      "contracts": 502539458,
       "grants": 420924461,
       "direct_payments": 11861814331
     },
+    "AL-05": {
+      "population": 729384,
+      "contracts": 13344722158,
+      "grants": 535643022,
+      "direct_payments": 6176779267
+    },
     "TX-02": {
       "population": 756374,
-      "contracts": 3423683115,
+      "contracts": 3423226170,
       "grants": 3463184635,
       "direct_payments": 40386563321
     },
     "MD-08": {
       "population": 776724,
-      "contracts": 9446315067,
+      "contracts": 9458677250,
       "grants": 153253898,
       "direct_payments": 1334262793
     },
     "IL-02": {
       "population": 758903,
-      "contracts": 252584832,
+      "contracts": 253084694,
       "grants": 280522285,
       "direct_payments": 18990461613
     },
     "FL-10": {
       "population": 777189,
-      "contracts": 6844385367,
+      "contracts": 6863920924,
       "grants": 619306813,
       "direct_payments": 3890322217
     },
+    "MD-04": {
+      "population": 746989,
+      "contracts": 3465044129,
+      "grants": 279732838,
+      "direct_payments": 667630936
+    },
     "MO-04": {
       "population": 772047,
-      "contracts": 611169747,
+      "contracts": 628909904,
       "grants": 290868969,
       "direct_payments": 2600347788
     },
     "NC-11": {
       "population": 750100,
-      "contracts": 336301684,
+      "contracts": 336433841,
       "grants": 791977589,
       "direct_payments": 2589251585
     },
-    "MD-04": {
-      "population": 746989,
-      "contracts": 3464942005,
-      "grants": 279732838,
-      "direct_payments": 667630936
-    },
     "NY-03": {
       "population": 781920,
-      "contracts": 864791167,
+      "contracts": 864789449,
       "grants": 555486965,
       "direct_payments": 4925637084
     },
-    "NC-04": {
-      "population": 750874,
-      "contracts": 1029163425,
-      "grants": 255446168,
-      "direct_payments": 1602667323
-    },
     "PA-17": {
       "population": 756635,
-      "contracts": 411799254,
+      "contracts": 412818692,
       "grants": 195004393,
       "direct_payments": 106126158
     },
+    "NC-04": {
+      "population": 750874,
+      "contracts": 1029655799,
+      "grants": 255446168,
+      "direct_payments": 1602667323
+    },
     "VA-07": {
       "population": 798670,
-      "contracts": 8378313300,
+      "contracts": 8389654804,
       "grants": 268702923,
       "direct_payments": 945105063
     },
     "OH-10": {
       "population": 784794,
-      "contracts": 3255219035,
+      "contracts": 3295675962,
       "grants": 67525469,
       "direct_payments": 837183240
     },
     "FL-04": {
       "population": 786011,
-      "contracts": 1627277876,
+      "contracts": 1622960245,
       "grants": 204405585,
       "direct_payments": 8883071288
     },
     "TX-01": {
       "population": 775770,
-      "contracts": 771793892,
+      "contracts": 772755232,
       "grants": 597927728,
       "direct_payments": 18277216071
     },
     "IL-06": {
       "population": 754571,
-      "contracts": 224994694,
+      "contracts": 225221268,
       "grants": 109026826,
       "direct_payments": 1859891849
     },
-    "MI-04": {
-      "population": 770400,
-      "contracts": 725362921,
-      "grants": 175228181,
-      "direct_payments": 3103833670
-    },
     "IL-17": {
       "population": 749520,
-      "contracts": 920242404,
+      "contracts": 959245710,
       "grants": 104607406,
       "direct_payments": 317873272
     },
+    "MI-04": {
+      "population": 770400,
+      "contracts": 725770631,
+      "grants": 117624675,
+      "direct_payments": 3103833670
+    },
     "IL-14": {
       "population": 757967,
-      "contracts": 196988261,
+      "contracts": 196989783,
       "grants": 47284560,
       "direct_payments": 221297180
     },
     "AL-02": {
       "population": 716212,
-      "contracts": 2601394242,
+      "contracts": 2596447468,
       "grants": 484669857,
       "direct_payments": 10089744568
     },
     "WA-06": {
       "population": 776259,
-      "contracts": 1583268821,
+      "contracts": 1584089491,
       "grants": 142884613,
       "direct_payments": 836464642
     },
     "IL-12": {
       "population": 756783,
-      "contracts": 953479507,
+      "contracts": 956661690,
       "grants": 454279400,
       "direct_payments": 6153646663
     },
     "MS-02": {
       "population": 723186,
-      "contracts": 546775091,
+      "contracts": 550176210,
       "grants": 328123152,
       "direct_payments": 5429379252
     },
     "FL-11": {
       "population": 807589,
-      "contracts": 141554347,
+      "contracts": 141558716,
       "grants": 273535385,
       "direct_payments": 6787838892
     },
     "FL-09": {
       "population": 762639,
-      "contracts": 642079697,
+      "contracts": 642438173,
       "grants": 103228744,
       "direct_payments": 3410739343
     },
     "NC-02": {
       "population": 752758,
-      "contracts": 273587565,
+      "contracts": 273882410,
       "grants": 2464053619,
       "direct_payments": 19837278145
     },
     "FL-19": {
       "population": 788513,
-      "contracts": 152059040,
+      "contracts": 152911981,
       "grants": 98448495,
       "direct_payments": 406051115
     },
     "NJ-07": {
       "population": 777024,
-      "contracts": 306515332,
+      "contracts": 306994319,
       "grants": 75056420,
       "direct_payments": 440144542
     },
     "CA-03": {
       "population": 768419,
-      "contracts": 1965071242,
+      "contracts": 1958689289,
       "grants": 2075403022,
       "direct_payments": 15796064066
     },
     "HI-01": {
       "population": 712947,
-      "contracts": 3096369435,
+      "contracts": 3110531301,
       "grants": 400839820,
       "direct_payments": 1315652143
     },
     "NJ-05": {
       "population": 781335,
-      "contracts": 170364010,
+      "contracts": 171048710,
       "grants": 50201373,
       "direct_payments": 9670498219
     },
     "VA-05": {
       "population": 790423,
-      "contracts": 834769981,
+      "contracts": 833031344,
       "grants": 136265144,
       "direct_payments": 8377863114
     },
-    "MD-01": {
-      "population": 780224,
-      "contracts": 3097782339,
-      "grants": 672722725,
-      "direct_payments": 5211677891
-    },
     "GA-01": {
       "population": 776100,
-      "contracts": 1648767388,
+      "contracts": 1654230213,
       "grants": 1174494270,
       "direct_payments": 9042831408
     },
+    "MD-01": {
+      "population": 780224,
+      "contracts": 3142293889,
+      "grants": 672722725,
+      "direct_payments": 5211677891
+    },
     "TX-03": {
       "population": 804464,
-      "contracts": 17099026956,
+      "contracts": 17104362659,
       "grants": 344076663,
       "direct_payments": 3817186949
     },
     "AL-01": {
       "population": 727212,
-      "contracts": 1280742696,
+      "contracts": 1282695754,
       "grants": 963213879,
       "direct_payments": 5819949966
     },
     "NJ-09": {
       "population": 760340,
-      "contracts": 343467657,
+      "contracts": 344877918,
       "grants": 26862259,
       "direct_payments": 254441324
     },
     "NY-08": {
       "population": 758070,
-      "contracts": 52122506,
+      "contracts": 52634736,
       "grants": 218708145,
       "direct_payments": 553445936
     },
     "PA-09": {
       "population": 766968,
-      "contracts": 298287557,
+      "contracts": 298288304,
       "grants": 220348711,
       "direct_payments": 602764406
     },
     "VA-04": {
       "population": 777131,
-      "contracts": 1191992072,
+      "contracts": 1194998034,
       "grants": 459336056,
       "direct_payments": 1593916326
     },
     "CA-50": {
       "population": 748297,
-      "contracts": 4404990585,
+      "contracts": 4429701134,
       "grants": 56933035,
       "direct_payments": 285955822
     },
-    "CA-10": {
-      "population": 762072,
-      "contracts": 730654233,
-      "grants": 394304852,
-      "direct_payments": 1162781288
-    },
     "PA-05": {
       "population": 754121,
-      "contracts": 2675587742,
+      "contracts": 2677310481,
       "grants": 383690408,
       "direct_payments": 24851462812
     },
+    "CA-10": {
+      "population": 762072,
+      "contracts": 730833723,
+      "grants": 394304852,
+      "direct_payments": 1162781288
+    },
     "MS-04": {
       "population": 742632,
-      "contracts": 5193945884,
+      "contracts": 5237540494,
       "grants": 134184734,
       "direct_payments": 427882262
     },
     "MI-11": {
       "population": 764859,
-      "contracts": 634696438,
-      "grants": 279658557,
+      "contracts": 635329018,
+      "grants": 92030479,
       "direct_payments": 2816577660
-    },
-    "MA-08": {
-      "population": 772956,
-      "contracts": 800883653,
-      "grants": 309151920,
-      "direct_payments": 2278448773
     },
     "IL-08": {
       "population": 752922,
-      "contracts": 3683839569,
+      "contracts": 3789401987,
       "grants": 442888296,
       "direct_payments": 2449674492
     },
+    "MA-08": {
+      "population": 772956,
+      "contracts": 799425136,
+      "grants": 309151920,
+      "direct_payments": 2278448773
+    },
     "MI-12": {
       "population": 775033,
-      "contracts": 499248752,
-      "grants": 361640231,
+      "contracts": 499497210,
+      "grants": 49417482,
       "direct_payments": 4828704826
     },
     "WA-02": {
       "population": 775616,
-      "contracts": 449356720,
+      "contracts": 450262122,
       "grants": 515378069,
       "direct_payments": 14539737776
     },
     "WI-08": {
       "population": 736848,
-      "contracts": -645214522,
+      "contracts": -645032135,
       "grants": 437612242,
       "direct_payments": 220513566
     },
-    "NJ-04": {
-      "population": 782528,
-      "contracts": 671728138,
-      "grants": 149777822,
-      "direct_payments": 1900955750
-    },
     "CA-37": {
       "population": 752632,
-      "contracts": 97835067,
+      "contracts": 98191656,
       "grants": 6511197,
       "direct_payments": 116054791
     },
+    "NJ-04": {
+      "population": 782528,
+      "contracts": 672224887,
+      "grants": 149777822,
+      "direct_payments": 1900955750
+    },
+    "SC-02": {
+      "population": 744260,
+      "contracts": 5426860358,
+      "grants": 169216928,
+      "direct_payments": 13915745913
+    },
     "CA-09": {
       "population": 770460,
-      "contracts": 558942563,
+      "contracts": 559360267,
       "grants": 130561375,
       "direct_payments": 1661710974
     },
     "MD-03": {
       "population": 771084,
-      "contracts": 7040013379,
+      "contracts": 7050144122,
       "grants": 1064066096,
       "direct_payments": 637976986
     },
-    "SC-02": {
-      "population": 744260,
-      "contracts": 5426128110,
-      "grants": 169216928,
-      "direct_payments": 13915745913
-    },
     "MA-01": {
       "population": 776085,
-      "contracts": 1020963872,
+      "contracts": 1031101130,
       "grants": 263669477,
       "direct_payments": 7471721673
     },
-    "OH-11": {
-      "population": 767086,
-      "contracts": 436089205,
-      "grants": 285057805,
-      "direct_payments": 3023927530
-    },
     "TX-06": {
       "population": 766924,
-      "contracts": 491556567,
+      "contracts": 491877855,
       "grants": 267210265,
       "direct_payments": 2973821217
     },
-    "AL-03": {
-      "population": 721289,
-      "contracts": 799661405,
-      "grants": 236085819,
-      "direct_payments": 1614940763
+    "OH-11": {
+      "population": 767086,
+      "contracts": 436095165,
+      "grants": 285057805,
+      "direct_payments": 3023927530
     },
     "PA-08": {
       "population": 763499,
-      "contracts": 1058690283,
+      "contracts": 1058692845,
       "grants": 543253004,
       "direct_payments": 549646235
     },
+    "AL-03": {
+      "population": 721289,
+      "contracts": 799948229,
+      "grants": 236085819,
+      "direct_payments": 1614940763
+    },
     "TX-12": {
       "population": 783568,
-      "contracts": 14014560916,
+      "contracts": 14032406067,
       "grants": 139090844,
       "direct_payments": 11578898530
     },
     "FL-08": {
       "population": 781963,
-      "contracts": 8434816955,
+      "contracts": 8467286155,
       "grants": 311854257,
       "direct_payments": 5635318823
     },
-    "TX-07": {
-      "population": 793128,
-      "contracts": 580080881,
-      "grants": 443787963,
-      "direct_payments": 2592401817
-    },
     "MN-03": {
       "population": 706411,
-      "contracts": 1024089843,
+      "contracts": 1024171800,
       "grants": 111827555,
       "direct_payments": 33562948067
     },
+    "TX-07": {
+      "population": 793128,
+      "contracts": 578454892,
+      "grants": 443787963,
+      "direct_payments": 2592401817
+    },
     "FL-03": {
       "population": 779758,
-      "contracts": 1021723394,
+      "contracts": 1021839530,
       "grants": 356765129,
       "direct_payments": 8947540665
     },
     "MA-03": {
       "population": 775520,
-      "contracts": 2306801951,
+      "contracts": 2345455818,
       "grants": 81163116,
       "direct_payments": 2442151221
     },
     "MS-03": {
       "population": 738621,
-      "contracts": 999194986,
+      "contracts": 1020466234,
       "grants": 587989517,
       "direct_payments": 581633361
     },
     "TX-10": {
       "population": 775543,
-      "contracts": 269883286,
+      "contracts": 272009901,
       "grants": 175371525,
       "direct_payments": 1235342246
     },
     "CA-07": {
       "population": 760350,
-      "contracts": 569646775,
+      "contracts": 569635469,
       "grants": 2273670764,
       "direct_payments": 10275628095
     },
     "IL-07": {
       "population": 712378,
-      "contracts": 2113669564,
+      "contracts": 2127583763,
       "grants": 707394667,
       "direct_payments": 1159566091
     },
     "FL-07": {
       "population": 768702,
-      "contracts": 251629564,
+      "contracts": 251262701,
       "grants": 998581004,
       "direct_payments": 1119958493
     },
     "NY-04": {
       "population": 774038,
-      "contracts": 349117803,
+      "contracts": 349115620,
       "grants": 146023479,
       "direct_payments": 3657509773
     },
     "CA-17": {
       "population": 733185,
-      "contracts": 2041364184,
+      "contracts": 2041640128,
       "grants": 107724553,
       "direct_payments": 444846397
     },
     "TN-09": {
       "population": 767682,
-      "contracts": 482272587,
+      "contracts": 482705019,
       "grants": 71234261,
       "direct_payments": 752658051
     },
     "CA-04": {
       "population": 758825,
-      "contracts": 326612734,
+      "contracts": 326235734,
       "grants": 1399666915,
       "direct_payments": 4522644001
     },
-    "CA-05": {
-      "population": 773398,
-      "contracts": 488985077,
-      "grants": 1658161663,
-      "direct_payments": 35697004979
-    },
-    "MI-09": {
-      "population": 774843,
-      "contracts": 250181424,
-      "grants": 62882945,
-      "direct_payments": 620176561
-    },
-    "AK-00": {
-      "population": 732673,
-      "contracts": 4105925899,
-      "grants": 1594970106,
-      "direct_payments": 632515538
-    },
     "IA-03": {
       "population": 809127,
-      "contracts": 214415395,
+      "contracts": 214609874,
       "grants": 582179285,
       "direct_payments": 447339956
     },
+    "CA-05": {
+      "population": 773398,
+      "contracts": 484369460,
+      "grants": 1658161663,
+      "direct_payments": 35697004979
+    },
+    "AK-00": {
+      "population": 732673,
+      "contracts": 4143242142,
+      "grants": 1594970106,
+      "direct_payments": 632515538
+    },
+    "MI-09": {
+      "population": 774843,
+      "contracts": 250357839,
+      "grants": 62882945,
+      "direct_payments": 620176561
+    },
     "NY-22": {
       "population": 771373,
-      "contracts": 1779039462,
+      "contracts": 1780405935,
       "grants": 243466620,
       "direct_payments": 22334689
     },
     "CA-06": {
       "population": 756779,
-      "contracts": 716043975,
+      "contracts": 716687396,
       "grants": -102181441,
       "direct_payments": 6717750045
     },
     "IL-03": {
       "population": 723029,
-      "contracts": 602332446,
+      "contracts": 602643262,
       "grants": 103671182,
       "direct_payments": 2406786875
     },
     "KY-01": {
       "population": 748599,
-      "contracts": 505886216,
+      "contracts": 506483852,
       "grants": 1003227674,
       "direct_payments": 4071171684
     },
-    "MA-06": {
-      "population": 780128,
-      "contracts": 10094362258,
-      "grants": 205552658,
-      "direct_payments": 1060656229
-    },
     "OH-15": {
       "population": 778819,
-      "contracts": 185537044,
+      "contracts": 192196117,
       "grants": 649596902,
       "direct_payments": 173208125
     },
+    "MA-06": {
+      "population": 780128,
+      "contracts": 10106697402,
+      "grants": 205552658,
+      "direct_payments": 1060656229
+    },
     "WA-01": {
       "population": 770301,
-      "contracts": 468247138,
+      "contracts": 471686477,
       "grants": 424447692,
       "direct_payments": 6139615742
     },
     "CA-47": {
       "population": 755464,
-      "contracts": 1492658029,
+      "contracts": 1496777894,
       "grants": 49235214,
       "direct_payments": 488956230
     },
+    "TX-16": {
+      "population": 772269,
+      "contracts": 5098588739,
+      "grants": 105456556,
+      "direct_payments": 8430709546
+    },
     "IL-11": {
       "population": 746018,
-      "contracts": 2174972632,
+      "contracts": 2175053349,
       "grants": 443461733,
       "direct_payments": 2912985774
     },
     "NY-11": {
       "population": 766546,
-      "contracts": 255869719,
+      "contracts": 255896587,
       "grants": 108277079,
       "direct_payments": 6339956174
     },
-    "TX-16": {
-      "population": 772269,
-      "contracts": 5091055410,
-      "grants": 105456556,
-      "direct_payments": 8430709546
-    },
     "KS-02": {
       "population": 731232,
-      "contracts": 2351796199,
+      "contracts": 2352340217,
       "grants": 502296929,
       "direct_payments": 5539506889
     },
     "CA-08": {
       "population": 746240,
-      "contracts": 604711970,
+      "contracts": 605309774,
       "grants": 392766064,
       "direct_payments": 1988371873
     },
     "VA-06": {
       "population": 785188,
-      "contracts": 835795260,
+      "contracts": 836217492,
       "grants": 509096684,
       "direct_payments": 1375038754
     },
     "WA-03": {
       "population": 782709,
-      "contracts": 438391977,
+      "contracts": 438562651,
       "grants": 237872623,
       "direct_payments": 973949924
     },
-    "WI-01": {
-      "population": 732414,
-      "contracts": 540319043,
-      "grants": 191753555,
-      "direct_payments": 10421929072
-    },
     "MD-06": {
       "population": 779649,
-      "contracts": 2652561695,
+      "contracts": 2655051997,
       "grants": 301927067,
       "direct_payments": 556429400
     },
+    "WI-01": {
+      "population": 732414,
+      "contracts": 540323374,
+      "grants": 191753555,
+      "direct_payments": 10421929072
+    },
     "IL-04": {
       "population": 721991,
-      "contracts": 119596486,
+      "contracts": 119562957,
       "grants": 50194148,
       "direct_payments": 1599509031
     },
     "WA-09": {
       "population": 750581,
-      "contracts": 228800099,
+      "contracts": 229489863,
       "grants": 60208167,
       "direct_payments": 279934135
     },
     "OH-04": {
       "population": 793670,
-      "contracts": 168929657,
+      "contracts": 169004395,
       "grants": 209838916,
       "direct_payments": 1609369211
     },
     "NY-07": {
       "population": 717913,
-      "contracts": 181900481,
+      "contracts": 181910259,
       "grants": 1310646070,
       "direct_payments": 1290787349
     },
     "OR-02": {
       "population": 710992,
-      "contracts": 615555957,
+      "contracts": 615659375,
       "grants": 136556088,
       "direct_payments": 8124548479
     },
-    "CA-32": {
-      "population": 763531,
-      "contracts": 992644151,
-      "grants": 13875463,
-      "direct_payments": 1380746251
-    },
     "NY-26": {
       "population": 767330,
-      "contracts": 187981103,
+      "contracts": 188471955,
       "grants": 72017482,
       "direct_payments": 1353636551
     },
+    "CA-32": {
+      "population": 763531,
+      "contracts": 993864687,
+      "grants": 13875463,
+      "direct_payments": 1380746251
+    },
     "PA-02": {
       "population": 767191,
-      "contracts": 412390160,
+      "contracts": 413400658,
       "grants": 345136675,
       "direct_payments": 29615304680
     },
-    "TX-04": {
-      "population": 788283,
-      "contracts": 331448392,
-      "grants": 356273611,
-      "direct_payments": 4128623154
-    },
     "MD-02": {
       "population": 774740,
-      "contracts": 2074994801,
+      "contracts": 2080470435,
       "grants": 46686806,
       "direct_payments": 10688110441
     },
+    "TX-04": {
+      "population": 788283,
+      "contracts": 331214306,
+      "grants": 356273611,
+      "direct_payments": 4128623154
+    },
     "NV-04": {
       "population": 794707,
-      "contracts": 651626945,
+      "contracts": 653182168,
       "grants": 57958558,
       "direct_payments": 462304195
     },
     "MO-07": {
       "population": 775102,
-      "contracts": 103128945,
+      "contracts": 114987437,
       "grants": 456082893,
       "direct_payments": 366830289
     },
     "CO-05": {
       "population": 731281,
-      "contracts": 4388438013,
+      "contracts": 4410753180,
       "grants": 208228329,
       "direct_payments": 5714423574
     },
     "TX-09": {
       "population": 738398,
-      "contracts": 238075466,
+      "contracts": 238059253,
       "grants": 7526308188,
       "direct_payments": 1633962210
     },
     "HI-02": {
       "population": 728606,
-      "contracts": 847229531,
+      "contracts": 849647274,
       "grants": 93319271,
       "direct_payments": 2331185510
     },
     "CA-29": {
       "population": 738555,
-      "contracts": 64847797,
+      "contracts": 65999837,
       "grants": 967888659,
       "direct_payments": 192683533
     },
     "MA-05": {
       "population": 766453,
-      "contracts": 4498569213,
+      "contracts": 4580148012,
       "grants": 914442030,
       "direct_payments": 7701669116
     },
-    "MD-07": {
-      "population": 745963,
-      "contracts": 2731496893,
-      "grants": 514561501,
-      "direct_payments": 469494664
-    },
     "KS-04": {
       "population": 732928,
-      "contracts": 300313780,
+      "contracts": 305081749,
       "grants": 86824592,
       "direct_payments": 450928360
     },
+    "MD-07": {
+      "population": 745963,
+      "contracts": 2732366033,
+      "grants": 514561501,
+      "direct_payments": 469494664
+    },
+    "AR-03": {
+      "population": 766477,
+      "contracts": 302642554,
+      "grants": 452977067,
+      "direct_payments": 602457444
+    },
     "OH-01": {
       "population": 786192,
-      "contracts": 1226100410,
+      "contracts": 1222361369,
       "grants": 1063637680,
       "direct_payments": 9999009996
     },
     "IL-13": {
       "population": 729837,
-      "contracts": 142578673,
+      "contracts": 144209830,
       "grants": 817962217,
       "direct_payments": 2636220020
     },
     "FL-22": {
       "population": 774317,
-      "contracts": 74429324,
+      "contracts": 74432141,
       "grants": 18524755,
       "direct_payments": 357269736
     },
-    "MI-05": {
-      "population": 776969,
-      "contracts": 268596223,
-      "grants": 562911009,
-      "direct_payments": 12443603473
-    },
     "OH-03": {
       "population": 794704,
-      "contracts": 640966382,
+      "contracts": 658041802,
       "grants": 152174543,
       "direct_payments": 2821555694
     },
-    "AR-03": {
-      "population": 766477,
-      "contracts": 302388862,
-      "grants": 452977067,
-      "direct_payments": 602457444
+    "MI-05": {
+      "population": 776969,
+      "contracts": 268658229,
+      "grants": 562911009,
+      "direct_payments": 12443603473
     },
     "IN-08": {
       "population": 754451,
-      "contracts": 1033059745,
+      "contracts": 1034814928,
       "grants": 339196376,
       "direct_payments": 730107837
     },
     "MN-07": {
       "population": 707323,
-      "contracts": 148496494,
+      "contracts": 149083668,
       "grants": 237300163,
       "direct_payments": 389610010
     },
     "MO-02": {
       "population": 769003,
-      "contracts": 244436495,
+      "contracts": 244963847,
       "grants": 295882020,
       "direct_payments": 12240441202
     },
     "NC-14": {
       "population": 764197,
-      "contracts": 242648171,
+      "contracts": 242925358,
       "grants": 102144289,
       "direct_payments": 414694352
     },
     "FL-27": {
       "population": 747914,
-      "contracts": 241713407,
+      "contracts": 242681664,
       "grants": 26902603,
       "direct_payments": 6319488266
     },
     "CA-38": {
       "population": 743870,
-      "contracts": 926750011,
+      "contracts": 928484222,
       "grants": 2586219,
       "direct_payments": 90956671
     },
     "MN-02": {
       "population": 722101,
-      "contracts": 188459635,
+      "contracts": 189933324,
       "grants": 170684908,
       "direct_payments": 10004257441
     },
     "CT-01": {
       "population": 717721,
-      "contracts": 9236474957,
+      "contracts": 9236351721,
       "grants": 230278165,
       "direct_payments": 3412682044
     },
     "FL-20": {
       "population": 750268,
-      "contracts": 2366659766,
+      "contracts": 2366994534,
       "grants": 21586298,
       "direct_payments": 93630579
     },
-    "NC-07": {
-      "population": 757948,
-      "contracts": 391268795,
-      "grants": 443471916,
-      "direct_payments": 1045082212
-    },
     "OK-04": {
       "population": 797575,
-      "contracts": 3301090497,
+      "contracts": 3317009300,
       "grants": 207226645,
       "direct_payments": 682196548
     },
+    "NC-07": {
+      "population": 757948,
+      "contracts": 391308197,
+      "grants": 443471916,
+      "direct_payments": 1045082212
+    },
     "CA-24": {
       "population": 763077,
-      "contracts": 1403590974,
+      "contracts": 1414657831,
       "grants": 150058213,
       "direct_payments": 2222331749
     },
-    "NM-01": {
-      "population": 710196,
-      "contracts": 6747028875,
-      "grants": 269204414,
-      "direct_payments": 2144407917
-    },
     "CA-36": {
       "population": 722961,
-      "contracts": 5318995149,
+      "contracts": 5366381611,
       "grants": 30164162,
       "direct_payments": 356092517
     },
-    "MI-01": {
-      "population": 778886,
-      "contracts": 369457452,
-      "grants": 716082134,
-      "direct_payments": 9817179659
+    "NM-01": {
+      "population": 710196,
+      "contracts": 6750994363,
+      "grants": 269204414,
+      "direct_payments": 2144407917
     },
     "GA-07": {
       "population": 749673,
-      "contracts": 381273516,
+      "contracts": 381340979,
       "grants": 385245638,
       "direct_payments": 1031661724
     },
+    "ID-02": {
+      "population": 933186,
+      "contracts": 3594440033,
+      "grants": 270041241,
+      "direct_payments": 3695962368
+    },
+    "MI-01": {
+      "population": 778886,
+      "contracts": 369380543,
+      "grants": 716082134,
+      "direct_payments": 9817179659
+    },
     "MO-03": {
       "population": 775035,
-      "contracts": 117991891,
+      "contracts": 118000147,
       "grants": 739049520,
       "direct_payments": 5865883470
     },
     "GA-10": {
       "population": 790768,
-      "contracts": 148508900,
+      "contracts": 148508890,
       "grants": 224153718,
       "direct_payments": 601460810
     },
     "MA-09": {
       "population": 792963,
-      "contracts": 221459140,
+      "contracts": 223489137,
       "grants": 1083242191,
       "direct_payments": 772332767
     },
-    "KY-02": {
-      "population": 755942,
-      "contracts": 834160198,
-      "grants": 415057010,
-      "direct_payments": 11397907001
-    },
     "LA-01": {
       "population": 775969,
-      "contracts": 3395663043,
+      "contracts": 3395422905,
       "grants": 208794623,
       "direct_payments": 4060707536
     },
-    "ID-02": {
-      "population": 933186,
-      "contracts": 3593763763,
-      "grants": 270041241,
-      "direct_payments": 3695962368
+    "KY-02": {
+      "population": 755942,
+      "contracts": 835660909,
+      "grants": 415057010,
+      "direct_payments": 11397907001
     },
     "FL-05": {
       "population": 784246,
-      "contracts": 3974433450,
+      "contracts": 3985151860,
       "grants": 2439053970,
       "direct_payments": 27912806621
     },
     "GA-08": {
       "population": 760317,
-      "contracts": 372854376,
+      "contracts": 374360318,
       "grants": 171161801,
       "direct_payments": 2851042428
     },
     "SC-04": {
       "population": 747967,
-      "contracts": 382274379,
+      "contracts": 382363804,
       "grants": 112201177,
       "direct_payments": 955813814
+    },
+    "NC-13": {
+      "population": 770237,
+      "contracts": 135998641,
+      "grants": 116463021,
+      "direct_payments": 2676256325
     },
     "NY-09": {
       "population": 777866,
@@ -1199,75 +1205,75 @@
     },
     "WA-10": {
       "population": 769533,
-      "contracts": 500619951,
+      "contracts": 500228205,
       "grants": 1089229614,
       "direct_payments": 310103991
     },
-    "NC-13": {
-      "population": 770237,
-      "contracts": 135423014,
-      "grants": 116463021,
-      "direct_payments": 2676256325
-    },
     "OK-03": {
       "population": 786296,
-      "contracts": 864822387,
+      "contracts": 865039825,
       "grants": 210735556,
       "direct_payments": 983743656
     },
     "WA-04": {
       "population": 778838,
-      "contracts": 4712546701,
+      "contracts": 4713103868,
       "grants": 245132420,
       "direct_payments": 992686752
     },
     "OK-02": {
       "population": 795387,
-      "contracts": 330692476,
+      "contracts": 330877267,
       "grants": 1217384263,
       "direct_payments": 7306556287
     },
     "NV-02": {
       "population": 785611,
-      "contracts": 991379567,
+      "contracts": 1001817560,
       "grants": 245207806,
       "direct_payments": 6023567220
     },
     "TX-33": {
       "population": 785806,
-      "contracts": 20942767693,
+      "contracts": 20943077442,
       "grants": 1814658,
       "direct_payments": 172635540
     },
-    "VA-09": {
-      "population": 783312,
-      "contracts": 781928450,
-      "grants": 149892382,
-      "direct_payments": 594936967
-    },
     "TX-35": {
       "population": 760005,
-      "contracts": 1089066895,
+      "contracts": 1089692804,
       "grants": 136864287,
       "direct_payments": 69733276
     },
     "TX-24": {
       "population": 746916,
-      "contracts": 1844166424,
+      "contracts": 1844892290,
       "grants": 84008013,
       "direct_payments": 623824250
     },
     "TX-21": {
       "population": 799871,
-      "contracts": 1333782441,
+      "contracts": 1334454557,
       "grants": 111582810,
       "direct_payments": 309643641
     },
+    "VA-09": {
+      "population": 783312,
+      "contracts": 802913805,
+      "grants": 149892382,
+      "direct_payments": 594936967
+    },
     "CA-27": {
       "population": 748536,
-      "contracts": 983412567,
+      "contracts": 984014511,
       "grants": 66060151,
       "direct_payments": 7166278354
+    },
+    "UT-01": {
+      "population": 836389,
+      "contracts": 5395688668,
+      "grants": 255096782,
+      "direct_payments": 2131961283
     },
     "NY-05": {
       "population": 822717,
@@ -1275,117 +1281,111 @@
       "grants": 786829115,
       "direct_payments": 21083858788
     },
-    "UT-01": {
-      "population": 836389,
-      "contracts": 5386265143,
-      "grants": 255096782,
-      "direct_payments": 2131961283
-    },
     "GU-98": {
       "population": 170534,
-      "contracts": 2020039898,
+      "contracts": 2028955674,
       "grants": 97754587,
       "direct_payments": 29783644
     },
-    "FL-06": {
-      "population": 786354,
-      "contracts": 184792260,
-      "grants": 136893410,
-      "direct_payments": 6804036639
-    },
     "OK-01": {
       "population": 798974,
-      "contracts": 280133536,
+      "contracts": 279653901,
       "grants": 244899541,
       "direct_payments": 3636344635
     },
+    "FL-06": {
+      "population": 786354,
+      "contracts": 186020888,
+      "grants": 136893410,
+      "direct_payments": 6804036639
+    },
     "NC-06": {
       "population": 754077,
-      "contracts": 145881477,
+      "contracts": 146164170,
       "grants": 191342570,
       "direct_payments": 2752050988
     },
     "CO-02": {
       "population": 717177,
-      "contracts": 1247968841,
+      "contracts": 1252162628,
       "grants": 248380701,
       "direct_payments": 8521383313
     },
     "CA-26": {
       "population": 751524,
-      "contracts": 1587722399,
+      "contracts": 1612006978,
       "grants": 192250712,
       "direct_payments": 4822245567
     },
     "IL-05": {
       "population": 779160,
-      "contracts": 87318191,
+      "contracts": 87318622,
       "grants": 570956174,
       "direct_payments": 11598117128
     },
     "CT-02": {
       "population": 729071,
-      "contracts": 24398176370,
+      "contracts": 24451256870,
       "grants": 420498743,
       "direct_payments": 13125133373
     },
     "NC-12": {
       "population": 743616,
-      "contracts": 150249295,
+      "contracts": 150278978,
       "grants": 153037975,
       "direct_payments": 5503043206
     },
-    "CA-12": {
-      "population": 737766,
-      "contracts": 1799358823,
-      "grants": 462956150,
-      "direct_payments": 16157312768
-    },
     "WI-04": {
       "population": 732094,
-      "contracts": 286585038,
+      "contracts": 287731726,
       "grants": 207837432,
       "direct_payments": 6926592599
     },
+    "CA-12": {
+      "population": 737766,
+      "contracts": 1799370129,
+      "grants": 462956150,
+      "direct_payments": 16157312768
+    },
     "SC-06": {
       "population": 730296,
-      "contracts": 2190044825,
+      "contracts": 2196697455,
       "grants": 1321709453,
       "direct_payments": 7944722420
     },
     "PA-03": {
       "population": 741180,
-      "contracts": 275499902,
+      "contracts": 276881857,
       "grants": 683098627,
       "direct_payments": 36257108419
     },
-    "MA-02": {
-      "population": 781228,
-      "contracts": 1028599356,
-      "grants": 364036933,
-      "direct_payments": 11657912940
-    },
-    "MI-08": {
-      "population": 771412,
-      "contracts": 78030026,
-      "grants": 145148029,
-      "direct_payments": 1049300436
-    },
     "NY-16": {
       "population": 765635,
-      "contracts": 104043035,
+      "contracts": 104052208,
       "grants": 15036784,
       "direct_payments": 6415542898
     },
     "CA-44": {
       "population": 754013,
-      "contracts": 177290513,
+      "contracts": 181553244,
       "grants": 1102906,
       "direct_payments": 39843197
     },
+    "MI-08": {
+      "population": 771412,
+      "contracts": 78045118,
+      "grants": 145148029,
+      "direct_payments": 1049300436
+    },
+    "MA-02": {
+      "population": 781228,
+      "contracts": 1028620832,
+      "grants": 364036933,
+      "direct_payments": 11657912940
+    },
     "NY-06": {
       "population": 736965,
-      "contracts": 124214228,
+      "contracts": 124308348,
       "grants": 62068181,
       "direct_payments": 3649618481
     },
@@ -1397,49 +1397,55 @@
     },
     "AZ-07": {
       "population": 793370,
-      "contracts": 18114439542,
+      "contracts": 18163269160,
       "grants": 484198392,
       "direct_payments": 1122068059
     },
     "MT-02": {
       "population": 547971,
-      "contracts": 539241030,
+      "contracts": 539311489,
       "grants": 353394303,
       "direct_payments": 2283887012
     },
     "LA-02": {
       "population": 762623,
-      "contracts": 952408546,
+      "contracts": 957476291,
       "grants": 812714456,
       "direct_payments": 7832092639
     },
-    "MI-07": {
-      "population": 777572,
-      "contracts": 244860742,
-      "grants": 533702037,
-      "direct_payments": 689118721
-    },
     "TX-15": {
       "population": 778024,
-      "contracts": 1022698209,
+      "contracts": 1022952307,
       "grants": 37379654,
       "direct_payments": 814104046
     },
     "IN-07": {
       "population": 749635,
-      "contracts": 2290920623,
+      "contracts": 2354382175,
       "grants": 583186226,
       "direct_payments": 963488942
     },
+    "MI-07": {
+      "population": 777572,
+      "contracts": 244877559,
+      "grants": 1374092985,
+      "direct_payments": 689118721
+    },
     "CA-52": {
       "population": 759409,
-      "contracts": 4923404711,
+      "contracts": 4931320537,
       "grants": 1477250,
       "direct_payments": 51816604
     },
+    "ME-01": {
+      "population": 686648,
+      "contracts": 3594986929,
+      "grants": 217065657,
+      "direct_payments": 1278722881
+    },
     "GA-04": {
       "population": 756440,
-      "contracts": 1156269381,
+      "contracts": 1156413303,
       "grants": 141027050,
       "direct_payments": 1557594245
     },
@@ -1451,21 +1457,51 @@
     },
     "CA-20": {
       "population": 766063,
-      "contracts": 945235418,
+      "contracts": 949776254,
       "grants": 57243986,
       "direct_payments": 226216624
     },
+    "CA-35": {
+      "population": 774713,
+      "contracts": 126368338,
+      "grants": 9156649,
+      "direct_payments": 130155739
+    },
+    "NE-03": {
+      "population": 649325,
+      "contracts": 289091488,
+      "grants": 409934988,
+      "direct_payments": 1278927795
+    },
     "NC-08": {
       "population": 756029,
-      "contracts": 34944814,
+      "contracts": 29913655,
       "grants": 192550452,
       "direct_payments": 556428360
     },
+    "AZ-06": {
+      "population": 803556,
+      "contracts": 983131168,
+      "grants": 113819521,
+      "direct_payments": 754639232
+    },
+    "TX-20": {
+      "population": 776074,
+      "contracts": 2535636653,
+      "grants": 7143309,
+      "direct_payments": 389178261
+    },
     "PA-15": {
       "population": 758343,
-      "contracts": 798897965,
+      "contracts": 799005818,
       "grants": 313625323,
       "direct_payments": 220560650
+    },
+    "MA-04": {
+      "population": 777691,
+      "contracts": 527848095,
+      "grants": 60941312,
+      "direct_payments": 2118615489
     },
     "NC-05": {
       "population": 743662,
@@ -1473,215 +1509,185 @@
       "grants": 148584591,
       "direct_payments": 11090026896
     },
-    "CA-35": {
-      "population": 774713,
-      "contracts": 125501192,
-      "grants": 9156649,
-      "direct_payments": 130155739
-    },
-    "MA-04": {
-      "population": 777691,
-      "contracts": 527693237,
-      "grants": 60941312,
-      "direct_payments": 2118615489
-    },
-    "TX-20": {
-      "population": 776074,
-      "contracts": 2534227805,
-      "grants": 7143309,
-      "direct_payments": 389178261
-    },
-    "AZ-06": {
-      "population": 803556,
-      "contracts": 980058217,
-      "grants": 113819521,
-      "direct_payments": 754639232
-    },
-    "ME-01": {
-      "population": 686648,
-      "contracts": 3584499235,
-      "grants": 217065657,
-      "direct_payments": 1278722881
-    },
-    "NE-03": {
-      "population": 649325,
-      "contracts": 288324191,
-      "grants": 409934988,
-      "direct_payments": 1278927795
-    },
     "IL-16": {
       "population": 744298,
-      "contracts": 407291784,
+      "contracts": 407340183,
       "grants": 143358705,
       "direct_payments": 3888824887
     },
     "TX-08": {
       "population": 821153,
-      "contracts": 824469006,
+      "contracts": 824571914,
       "grants": 62861130,
       "direct_payments": 2790326184
     },
     "MI-03": {
       "population": 781872,
-      "contracts": 269030695,
+      "contracts": 269715337,
       "grants": 256784025,
       "direct_payments": 3538082008
     },
     "TX-36": {
       "population": 782741,
-      "contracts": 2068211108,
+      "contracts": 2068231868,
       "grants": 53180078,
       "direct_payments": 35549765
     },
     "GA-09": {
       "population": 797012,
-      "contracts": 199223880,
+      "contracts": 200192286,
       "grants": 76420178,
       "direct_payments": 478697955
     },
     "WA-05": {
       "population": 781418,
-      "contracts": 365494331,
+      "contracts": 366219172,
       "grants": 172606560,
       "direct_payments": 8584568388
     },
     "CA-31": {
       "population": 738315,
-      "contracts": 174533841,
+      "contracts": 174677661,
       "grants": -420223,
       "direct_payments": 60100288
     },
     "NJ-08": {
       "population": 743665,
-      "contracts": 190958370,
+      "contracts": 191766943,
       "grants": 281690387,
       "direct_payments": 289426699
     },
     "LA-03": {
       "population": 762255,
-      "contracts": 585399508,
+      "contracts": 585245861,
       "grants": 329789408,
       "direct_payments": 807688413
     },
     "AZ-01": {
       "population": 796924,
-      "contracts": 1108363245,
+      "contracts": 1110729790,
       "grants": 605218191,
       "direct_payments": 6519324514
     },
     "OH-02": {
       "population": 785898,
-      "contracts": 1107634901,
+      "contracts": 1107607660,
       "grants": 341844350,
       "direct_payments": 20707896212
     },
     "NM-02": {
       "population": 702024,
-      "contracts": 992104531,
+      "contracts": 997067356,
       "grants": 580818760,
       "direct_payments": 4035693479
     },
-    "TX-17": {
-      "population": 787536,
-      "contracts": 2305997233,
-      "grants": 168197559,
-      "direct_payments": 568442560
-    },
-    "WI-02": {
-      "population": 739669,
-      "contracts": 318386130,
-      "grants": 537694918,
-      "direct_payments": 13321784137
-    },
     "IN-03": {
       "population": 755001,
-      "contracts": 577960458,
+      "contracts": 578360173,
       "grants": 126481722,
       "direct_payments": 34240104687
     },
+    "WI-02": {
+      "population": 739669,
+      "contracts": 318441460,
+      "grants": 537694918,
+      "direct_payments": 13321784137
+    },
+    "TX-17": {
+      "population": 787536,
+      "contracts": 2306010001,
+      "grants": 168197559,
+      "direct_payments": 568442560
+    },
     "NE-01": {
       "population": 658196,
-      "contracts": 853813542,
+      "contracts": 854990042,
       "grants": 493281978,
       "direct_payments": 2171136734
     },
-    "WA-08": {
-      "population": 782989,
-      "contracts": 560770341,
-      "grants": 188363747,
-      "direct_payments": 315367361
-    },
     "KY-06": {
       "population": 750964,
-      "contracts": 1076409445,
+      "contracts": 1077535463,
       "grants": 225414917,
       "direct_payments": 12985626238
     },
+    "WA-08": {
+      "population": 782989,
+      "contracts": 560977814,
+      "grants": 188363747,
+      "direct_payments": 315367361
+    },
     "CA-19": {
       "population": 767441,
-      "contracts": 1304057512,
+      "contracts": 1306046358,
       "grants": 297254400,
       "direct_payments": 202829597
     },
-    "NY-20": {
-      "population": 774705,
-      "contracts": 344737740,
-      "grants": 4584677659,
-      "direct_payments": 124648445
-    },
     "AZ-03": {
       "population": 799570,
-      "contracts": 654271527,
+      "contracts": 655524248,
       "grants": 289109655,
       "direct_payments": 7490682079
     },
-    "CO-07": {
-      "population": 716843,
-      "contracts": 5178619989,
-      "grants": 122149208,
-      "direct_payments": 1053877633
-    },
     "FL-14": {
       "population": 775035,
-      "contracts": 3240057773,
+      "contracts": 3243984003,
       "grants": 99285693,
       "direct_payments": 971589157
     },
+    "NY-20": {
+      "population": 774705,
+      "contracts": 345329687,
+      "grants": 4584677659,
+      "direct_payments": 124648445
+    },
     "GA-11": {
       "population": 772858,
-      "contracts": 1649943496,
+      "contracts": 2107257106,
       "grants": 253902167,
       "direct_payments": 2236042979
     },
+    "CO-07": {
+      "population": 716843,
+      "contracts": 5179407977,
+      "grants": 122149208,
+      "direct_payments": 1053877633
+    },
     "IN-02": {
       "population": 752280,
-      "contracts": 478537531,
+      "contracts": 478926869,
       "grants": 219957271,
       "direct_payments": 12046260524
     },
     "SC-07": {
       "population": 746084,
-      "contracts": 191465400,
+      "contracts": 191563287,
       "grants": 269461675,
       "direct_payments": 3513661255
     },
     "NY-17": {
       "population": 776481,
-      "contracts": 660598431,
+      "contracts": 660810295,
       "grants": 56151572,
       "direct_payments": 307244480
     },
     "CO-06": {
       "population": 725034,
-      "contracts": 1560164726,
+      "contracts": 1561583414,
       "grants": 100568335,
       "direct_payments": 767389656
     },
     "CO-03": {
       "population": 734246,
-      "contracts": 414462103,
+      "contracts": 414819819,
       "grants": 527609185,
       "direct_payments": 1032731912
+    },
+    "TX-23": {
+      "population": 778183,
+      "contracts": 6968304779,
+      "grants": 194643301,
+      "direct_payments": 1924305339
     },
     "TX-29": {
       "population": 740023,
@@ -1689,11 +1695,11 @@
       "grants": 2596194,
       "direct_payments": 45862935
     },
-    "TX-23": {
-      "population": 778183,
-      "contracts": 6953803050,
-      "grants": 194643301,
-      "direct_payments": 1924305339
+    "TX-26": {
+      "population": 800175,
+      "contracts": 312441140,
+      "grants": 75211714,
+      "direct_payments": 1237363230
     },
     "AL-04": {
       "population": 723070,
@@ -1703,613 +1709,607 @@
     },
     "OH-07": {
       "population": 792610,
-      "contracts": 221399116,
+      "contracts": 221479923,
       "grants": 70355634,
       "direct_payments": 654108427
     },
-    "TX-26": {
-      "population": 800175,
-      "contracts": 311905047,
-      "grants": 75211714,
-      "direct_payments": 1237363230
-    },
     "KY-04": {
       "population": 759552,
-      "contracts": 145137996,
+      "contracts": 145177635,
       "grants": 324478280,
       "direct_payments": 17142869397
     },
     "AZ-02": {
       "population": 809339,
-      "contracts": 576921645,
+      "contracts": 576917444,
       "grants": 746308458,
       "direct_payments": 14847669714
     },
     "AZ-04": {
       "population": 804813,
-      "contracts": 5168139444,
+      "contracts": 5171342955,
       "grants": 184572634,
       "direct_payments": 3317711196
     },
-    "WI-05": {
-      "population": 737380,
-      "contracts": 437338459,
-      "grants": 121202524,
-      "direct_payments": 7619563296
-    },
     "LA-04": {
       "population": 768157,
-      "contracts": 744981255,
+      "contracts": 747456184,
       "grants": 315583006,
       "direct_payments": 749463160
     },
+    "WI-05": {
+      "population": 737380,
+      "contracts": 437460904,
+      "grants": 121202524,
+      "direct_payments": 7619563296
+    },
     "TX-38": {
       "population": 783719,
-      "contracts": 186605205,
+      "contracts": 186770764,
       "grants": 43005444,
       "direct_payments": 121974235
     },
+    "NE-02": {
+      "population": 656171,
+      "contracts": 137283255,
+      "grants": 216423053,
+      "direct_payments": 3859153297
+    },
     "PA-07": {
       "population": 771318,
-      "contracts": 254548001,
+      "contracts": 254584733,
       "grants": 584947526,
       "direct_payments": 838633537
     },
     "FL-15": {
       "population": 800482,
-      "contracts": 306873484,
+      "contracts": 306997912,
       "grants": 26721931,
       "direct_payments": 498765234
     },
-    "NE-02": {
-      "population": 656171,
-      "contracts": 137208936,
-      "grants": 216423053,
-      "direct_payments": 3859153297
-    },
     "NM-03": {
       "population": 703657,
-      "contracts": 6045821157,
+      "contracts": 6047154677,
       "grants": 574917666,
       "direct_payments": 330300787
     },
     "FL-28": {
       "population": 765935,
-      "contracts": 445622530,
+      "contracts": 445747046,
       "grants": 12412575,
       "direct_payments": 109716000
     },
     "PA-13": {
       "population": 762589,
-      "contracts": 1013086140,
+      "contracts": 1016156036,
       "grants": 210969672,
       "direct_payments": 7369702136
     },
     "KS-01": {
       "population": 733038,
-      "contracts": 126672096,
+      "contracts": 126674796,
       "grants": 310443610,
       "direct_payments": 2745718732
     },
     "CA-42": {
       "population": 742949,
-      "contracts": 828626686,
+      "contracts": 862208926,
       "grants": 11746166,
       "direct_payments": 131310325
     },
-    "OK-05": {
-      "population": 808407,
-      "contracts": 324652183,
-      "grants": 307587679,
-      "direct_payments": 4908648061
-    },
     "TX-18": {
       "population": 758643,
-      "contracts": 262705587,
+      "contracts": 262923456,
       "grants": 27422571,
       "direct_payments": 401163105
     },
-    "CA-51": {
-      "population": 762785,
-      "contracts": 1722680798,
-      "grants": 17029692,
-      "direct_payments": 3475851039
+    "OK-05": {
+      "population": 808407,
+      "contracts": 324932686,
+      "grants": 307587679,
+      "direct_payments": 4908648061
     },
     "VT-00": {
       "population": 645570,
-      "contracts": 442643925,
+      "contracts": 443231422,
       "grants": 642163149,
       "direct_payments": 54027216
     },
+    "CA-51": {
+      "population": 762785,
+      "contracts": 1725831227,
+      "grants": 17029692,
+      "direct_payments": 3475851039
+    },
     "CA-46": {
       "population": 757761,
-      "contracts": 487413541,
+      "contracts": 487636058,
       "grants": 8640136,
       "direct_payments": 1013655129
     },
     "FL-21": {
       "population": 785345,
-      "contracts": 190990482,
+      "contracts": 191020175,
       "grants": 72846789,
       "direct_payments": 594797135
     },
     "IA-02": {
       "population": 794283,
-      "contracts": 1296338503,
+      "contracts": 1297252522,
       "grants": 320589971,
       "direct_payments": 6111711397
     },
     "TX-25": {
       "population": 784447,
-      "contracts": 311624745,
+      "contracts": 312458023,
       "grants": 164846288,
       "direct_payments": 130429908
     },
     "OR-01": {
       "population": 701594,
-      "contracts": 375648882,
+      "contracts": 377351015,
       "grants": 176513065,
       "direct_payments": 4232324405
     },
     "NY-25": {
       "population": 776267,
-      "contracts": 1203455216,
+      "contracts": 1205964425,
       "grants": 173021943,
       "direct_payments": 163165009
     },
     "TX-19": {
       "population": 772398,
-      "contracts": 211254204,
+      "contracts": 211445026,
       "grants": 395385137,
       "direct_payments": 308705624
     },
     "AL-06": {
       "population": 706497,
-      "contracts": 647241674,
+      "contracts": 647483721,
       "grants": 192580320,
       "direct_payments": 588370945
     },
     "FL-23": {
       "population": 773856,
-      "contracts": 568585250,
+      "contracts": 568748727,
       "grants": 60489935,
       "direct_payments": 102933523
     },
     "FL-17": {
       "population": 801807,
-      "contracts": 205607031,
+      "contracts": 205572092,
       "grants": 54966943,
       "direct_payments": 1225072312
     },
     "UT-02": {
       "population": 833949,
-      "contracts": 1276833753,
+      "contracts": 1277402855,
       "grants": 240066283,
       "direct_payments": 4202912817
     },
     "NH-01": {
       "population": 697387,
-      "contracts": 825216345,
+      "contracts": 831538476,
       "grants": 185894897,
       "direct_payments": 2074711347
     },
     "CA-40": {
       "population": 753484,
-      "contracts": 323691320,
+      "contracts": 325270000,
       "grants": 14653585,
       "direct_payments": 5466558712
     },
-    "OH-06": {
-      "population": 778845,
-      "contracts": 66584101,
-      "grants": 331543801,
-      "direct_payments": 1414532472
-    },
     "OH-14": {
       "population": 785721,
-      "contracts": 94336293,
+      "contracts": 94866436,
       "grants": 95346353,
       "direct_payments": 238259471
     },
-    "PR-98": {
-      "population": 3263584,
-      "contracts": 1978920799,
-      "grants": 2238050420,
-      "direct_payments": 3383244729
-    },
-    "CA-23": {
-      "population": 761286,
-      "contracts": 880714344,
-      "grants": 105634366,
-      "direct_payments": 158043991
+    "OH-06": {
+      "population": 778845,
+      "contracts": 66861122,
+      "grants": 331543801,
+      "direct_payments": 1414532472
     },
     "CA-49": {
       "population": 765147,
-      "contracts": 1033532597,
+      "contracts": 1038485220,
       "grants": 837999,
       "direct_payments": 20421044
     },
+    "CA-23": {
+      "population": 761286,
+      "contracts": 883156399,
+      "grants": 105634366,
+      "direct_payments": 158043991
+    },
+    "PR-98": {
+      "population": 3263584,
+      "contracts": 1984583017,
+      "grants": 2238050420,
+      "direct_payments": 3383244729
+    },
     "GA-03": {
       "population": 773245,
-      "contracts": 277653396,
+      "contracts": 277624389,
       "grants": 161413704,
       "direct_payments": 1671059058
     },
     "SD-00": {
       "population": 895376,
-      "contracts": 915091468,
+      "contracts": 926596390,
       "grants": 664026452,
       "direct_payments": 281762291
     },
+    "WY-00": {
+      "population": 578803,
+      "contracts": 793929947,
+      "grants": 533474874,
+      "direct_payments": 48511221
+    },
     "CA-14": {
       "population": 752226,
-      "contracts": 3981952774,
+      "contracts": 3982094242,
       "grants": 112861022,
       "direct_payments": 552882232
     },
     "WV-02": {
       "population": 900979,
-      "contracts": 1243619734,
+      "contracts": 1243630001,
       "grants": 335808377,
       "direct_payments": 3973502846
     },
-    "WY-00": {
-      "population": 578803,
-      "contracts": 793839711,
-      "grants": 533474874,
-      "direct_payments": 48511221
-    },
     "SC-01": {
       "population": 744714,
-      "contracts": 1838608754,
+      "contracts": 1840722687,
       "grants": 382711222,
       "direct_payments": 12433048822
     },
     "GA-14": {
       "population": 777456,
-      "contracts": 126040079,
+      "contracts": 130134873,
       "grants": 95887294,
       "direct_payments": 260611251
     },
     "IA-01": {
       "population": 794325,
-      "contracts": 571083673,
+      "contracts": 593886365,
       "grants": 292737732,
       "direct_payments": 2978792456
     },
     "NY-18": {
       "population": 776747,
-      "contracts": 279939460,
+      "contracts": 284013619,
       "grants": 93997446,
       "direct_payments": 1603056925
     },
     "NV-03": {
       "population": 806554,
-      "contracts": 1193237172,
+      "contracts": 1193265158,
       "grants": 19639068,
       "direct_payments": 659548629
     },
     "GA-12": {
       "population": 766372,
-      "contracts": 613063695,
+      "contracts": 613559054,
       "grants": 176310608,
       "direct_payments": 4533379110
     },
     "AZ-09": {
       "population": 842342,
-      "contracts": 425571691,
+      "contracts": 431611801,
       "grants": 131406897,
       "direct_payments": 327861089
     },
     "PA-12": {
       "population": 756600,
-      "contracts": 6942036937,
+      "contracts": 6946183538,
       "grants": 99151818,
       "direct_payments": 7572526345
     },
     "MO-08": {
       "population": 771929,
-      "contracts": 221977461,
+      "contracts": 223603235,
       "grants": 195687108,
       "direct_payments": 1631227534
     },
     "OR-03": {
       "population": 699003,
-      "contracts": 1028491131,
+      "contracts": 1029380725,
       "grants": 159565779,
       "direct_payments": 1513261769
     },
     "TX-13": {
       "population": 770850,
-      "contracts": 3453893250,
+      "contracts": 3484741233,
       "grants": 141168444,
       "direct_payments": 7497473269
     },
     "PA-11": {
       "population": 772986,
-      "contracts": 215138422,
+      "contracts": 220962974,
       "grants": 262595954,
       "direct_payments": 3376989106
     },
-    "NY-21": {
-      "population": 776503,
-      "contracts": 799675412,
-      "grants": 86148907,
-      "direct_payments": 388995682
-    },
     "CA-43": {
       "population": 736160,
-      "contracts": 4180143247,
+      "contracts": 4181606951,
       "grants": 288377504,
       "direct_payments": 56350203
     },
-    "CA-16": {
-      "population": 742459,
-      "contracts": 2667288799,
-      "grants": 58438919,
-      "direct_payments": 11805782220
-    },
-    "ID-01": {
-      "population": 967737,
-      "contracts": 618334907,
-      "grants": 199344828,
-      "direct_payments": 1593499521
+    "NY-21": {
+      "population": 776503,
+      "contracts": 818720845,
+      "grants": 86148907,
+      "direct_payments": 388995682
     },
     "RI-01": {
       "population": 545085,
-      "contracts": 907904559,
+      "contracts": 919218744,
       "grants": 137028429,
       "direct_payments": 1073671691
     },
+    "ID-01": {
+      "population": 967737,
+      "contracts": 619373520,
+      "grants": 199344828,
+      "direct_payments": 1593499521
+    },
+    "CA-16": {
+      "population": 742459,
+      "contracts": 2667330788,
+      "grants": 58438919,
+      "direct_payments": 11805782220
+    },
     "FL-13": {
       "population": 768563,
-      "contracts": 1009075190,
+      "contracts": 1009427077,
       "grants": 246516527,
       "direct_payments": 7581515708
     },
     "NY-19": {
       "population": 779018,
-      "contracts": 122033299,
+      "contracts": 122422893,
       "grants": 426547333,
       "direct_payments": 485062011
     },
-    "NJ-12": {
-      "population": 779815,
-      "contracts": 724377680,
-      "grants": 55647030,
-      "direct_payments": 4527060190
-    },
     "CT-05": {
       "population": 720784,
-      "contracts": 171024968,
+      "contracts": 171263847,
       "grants": 158799353,
       "direct_payments": 12537064298
     },
-    "NH-02": {
-      "population": 691605,
-      "contracts": 1716641172,
-      "grants": 103163003,
-      "direct_payments": 3099359468
+    "NJ-12": {
+      "population": 779815,
+      "contracts": 724511238,
+      "grants": 55647030,
+      "direct_payments": 4527060190
     },
     "UT-04": {
       "population": 840238,
-      "contracts": 109224947,
+      "contracts": 109234195,
       "grants": 125318934,
       "direct_payments": 698230758
     },
+    "NH-02": {
+      "population": 691605,
+      "contracts": 1722924872,
+      "grants": 103163003,
+      "direct_payments": 3099359468
+    },
     "KY-05": {
       "population": 749196,
-      "contracts": 253874615,
+      "contracts": 254521079,
       "grants": 344212459,
       "direct_payments": 5094900444
     },
     "OH-08": {
       "population": 784419,
-      "contracts": 508654086,
+      "contracts": 508866073,
       "grants": 133597492,
       "direct_payments": 483049755
     },
-    "CO-01": {
-      "population": 716790,
-      "contracts": 542693559,
-      "grants": 519620900,
-      "direct_payments": 5266742281
-    },
-    "MN-01": {
-      "population": 714441,
-      "contracts": 129266377,
-      "grants": 708499470,
-      "direct_payments": 20083254718
-    },
     "NY-23": {
       "population": 778483,
-      "contracts": 718165709,
+      "contracts": 719440275,
       "grants": 177145033,
       "direct_payments": 147623210
     },
+    "MN-01": {
+      "population": 714441,
+      "contracts": 129301227,
+      "grants": 708499470,
+      "direct_payments": 20083254718
+    },
+    "CO-01": {
+      "population": 716790,
+      "contracts": 539676905,
+      "grants": 519620900,
+      "direct_payments": 5266742281
+    },
     "AR-02": {
       "population": 758976,
-      "contracts": 312062572,
+      "contracts": 312112709,
       "grants": 442437259,
       "direct_payments": 6161399204
     },
     "TN-05": {
       "population": 775588,
-      "contracts": 823805372,
+      "contracts": 823896898,
       "grants": 917111241,
       "direct_payments": 7700956517
     },
     "WI-03": {
       "population": 734834,
-      "contracts": 2096985784,
+      "contracts": 2098682677,
       "grants": 169957905,
       "direct_payments": 14125944347
     },
     "FL-12": {
       "population": 778826,
-      "contracts": 98910406,
+      "contracts": 99015268,
       "grants": 125413848,
       "direct_payments": 12292951055
     },
     "TX-30": {
       "population": 780295,
-      "contracts": 610479916,
+      "contracts": 610479960,
       "grants": 25112826,
       "direct_payments": 113778621
     },
     "ND-00": {
       "population": 774948,
-      "contracts": 730614025,
+      "contracts": 732242565,
       "grants": 760207358,
       "direct_payments": 4859112493
     },
     "NY-24": {
       "population": 772455,
-      "contracts": 249535722,
+      "contracts": 249463974,
       "grants": 99882675,
       "direct_payments": 747862745
     },
     "CO-08": {
       "population": 724072,
-      "contracts": 182383050,
+      "contracts": 182401477,
       "grants": 106944887,
       "direct_payments": 734878723
     },
     "DE-00": {
       "population": 1003384,
-      "contracts": 264942525,
+      "contracts": 266272824,
       "grants": 525401262,
       "direct_payments": 46837717
     },
     "MO-05": {
       "population": 771274,
-      "contracts": 3323566185,
+      "contracts": 3327985340,
       "grants": 496367135,
       "direct_payments": 9434059906
     },
     "TN-07": {
       "population": 784694,
-      "contracts": 212559598,
+      "contracts": 212723182,
       "grants": 336241109,
       "direct_payments": 2140785928
     },
     "LA-06": {
       "population": 784290,
-      "contracts": 330957682,
+      "contracts": 330979500,
       "grants": 1239171691,
       "direct_payments": 785597826
     },
     "TX-31": {
       "population": 801721,
-      "contracts": 1246424766,
+      "contracts": 1253252907,
       "grants": 98517132,
       "direct_payments": 59166455
     },
     "WV-01": {
       "population": 881980,
-      "contracts": 241059195,
+      "contracts": 241067030,
       "grants": 560872527,
       "direct_payments": 1681073402
     },
     "CA-25": {
       "population": 767946,
-      "contracts": 869013257,
+      "contracts": 869033772,
       "grants": 17488107,
       "direct_payments": 112213982
     },
     "MN-05": {
       "population": 708012,
-      "contracts": 563912896,
+      "contracts": 567391425,
       "grants": 235042535,
       "direct_payments": 6132422091
     },
     "TN-03": {
       "population": 776693,
-      "contracts": 8312662019,
+      "contracts": 8312262177,
       "grants": 256092888,
       "direct_payments": 8170228678
     },
     "OH-09": {
       "population": 783751,
-      "contracts": 143840536,
+      "contracts": 143859020,
       "grants": 169912618,
       "direct_payments": 482267807
     },
     "IN-01": {
       "population": 754129,
-      "contracts": 244025275,
+      "contracts": 244031652,
       "grants": 350645827,
       "direct_payments": 12171412896
     },
     "GA-06": {
       "population": 780668,
-      "contracts": 202356660,
+      "contracts": 202437862,
       "grants": 206428673,
       "direct_payments": 1717787033
     },
     "AR-04": {
       "population": 747069,
-      "contracts": 547450201,
+      "contracts": 547462756,
       "grants": 310320194,
       "direct_payments": 451374932
     },
     "CT-04": {
       "population": 718640,
-      "contracts": 196410815,
+      "contracts": 196606073,
       "grants": 218225772,
       "direct_payments": 182295110
     },
     "CA-28": {
       "population": 739036,
-      "contracts": 2044331081,
+      "contracts": 2044345972,
       "grants": 59733637,
       "direct_payments": 1034493507
     },
-    "OR-04": {
-      "population": 708207,
-      "contracts": 188332406,
-      "grants": 197442733,
-      "direct_payments": 741378431
-    },
     "FL-25": {
       "population": 768532,
-      "contracts": 153362485,
+      "contracts": 153841257,
       "grants": 7714529,
       "direct_payments": 25696087
     },
+    "OR-04": {
+      "population": 708207,
+      "contracts": 188517404,
+      "grants": 197442733,
+      "direct_payments": 741378431
+    },
     "KS-03": {
       "population": 737384,
-      "contracts": 530499120,
+      "contracts": 530649618,
       "grants": 234285904,
       "direct_payments": 411055750
     },
     "OR-06": {
       "population": 713197,
-      "contracts": 48481030,
+      "contracts": 49025837,
       "grants": 310370811,
       "direct_payments": 1036140666
     },
     "MN-04": {
       "population": 705033,
-      "contracts": 101372828,
+      "contracts": 103162757,
       "grants": 581939440,
       "direct_payments": 6322566532
     },
     "CA-39": {
       "population": 767831,
-      "contracts": 223272070,
+      "contracts": 223308859,
       "grants": 1889734,
       "direct_payments": 174713857
     },
     "TN-04": {
       "population": 781570,
-      "contracts": 843481774,
+      "contracts": 844416068,
       "grants": 223867266,
       "direct_payments": 2233750558
     },
     "TN-02": {
       "population": 783395,
-      "contracts": 448216398,
+      "contracts": 448314899,
       "grants": 271677657,
       "direct_payments": 14221433560
     },
@@ -2321,79 +2321,79 @@
     },
     "OH-05": {
       "population": 786607,
-      "contracts": 532406942,
+      "contracts": 545266821,
       "grants": 309600024,
       "direct_payments": 12309811951
     },
-    "UT-03": {
-      "population": 827399,
-      "contracts": 222195595,
-      "grants": 182624217,
-      "direct_payments": 529614297
-    },
     "SC-05": {
       "population": 737349,
-      "contracts": 479972266,
+      "contracts": 492470779,
       "grants": 158839966,
       "direct_payments": 7514659385
     },
+    "UT-03": {
+      "population": 827399,
+      "contracts": 222287169,
+      "grants": 182624217,
+      "direct_payments": 529614297
+    },
+    "CA-48": {
+      "population": 752792,
+      "contracts": 2608999104,
+      "grants": 14675618,
+      "direct_payments": 4523656
+    },
     "TX-14": {
       "population": 767371,
-      "contracts": 3995175902,
+      "contracts": 3995165362,
       "grants": 95363099,
       "direct_payments": 427365833
     },
     "MI-13": {
       "population": 752657,
-      "contracts": 165540234,
+      "contracts": 165742783,
       "grants": 81556628,
       "direct_payments": 4265007652
     },
-    "CA-48": {
-      "population": 752792,
-      "contracts": 2609209761,
-      "grants": 14675618,
-      "direct_payments": 4523656
-    },
     "CA-45": {
       "population": 748285,
-      "contracts": 212978358,
+      "contracts": 213091011,
       "grants": 11191142,
       "direct_payments": 199614366
     },
-    "CA-21": {
-      "population": 755683,
-      "contracts": 144731165,
-      "grants": -51659697,
-      "direct_payments": 193763216
-    },
     "IA-04": {
       "population": 795344,
-      "contracts": 180409601,
+      "contracts": 180465048,
       "grants": 264576237,
       "direct_payments": 375961927
     },
+    "CA-21": {
+      "population": 755683,
+      "contracts": 144757944,
+      "grants": -51659697,
+      "direct_payments": 193763216
+    },
     "TN-01": {
       "population": 772206,
-      "contracts": 1132251516,
+      "contracts": 1133320402,
       "grants": 423875269,
       "direct_payments": 6674024351
     },
     "PA-16": {
       "population": 763417,
-      "contracts": 226392116,
+      "contracts": 226586557,
       "grants": 160022193,
       "direct_payments": 4868950791
     },
     "CA-13": {
       "population": 783282,
-      "contracts": 385779244,
+      "contracts": 388622654,
       "grants": 278536126,
       "direct_payments": 10931921049
     },
     "MN-08": {
       "population": 718176,
-      "contracts": 269584697,
+      "contracts": 272723487,
       "grants": 1264331627,
       "direct_payments": 461675992
     },
@@ -2405,27 +2405,33 @@
     },
     "TX-28": {
       "population": 771913,
-      "contracts": 4736946691,
+      "contracts": 4737843244,
       "grants": 26927342,
       "direct_payments": 156537505
     },
     "NY-14": {
       "population": 696136,
-      "contracts": 30068143,
+      "contracts": 30083263,
       "grants": 709668852,
       "direct_payments": 176093876
     },
     "MO-06": {
       "population": 771992,
-      "contracts": 424502351,
+      "contracts": 424886752,
       "grants": 270662939,
       "direct_payments": 2247418049
     },
     "CA-18": {
       "population": 734119,
-      "contracts": 340883760,
+      "contracts": 340922560,
       "grants": 33073181,
       "direct_payments": 99702284
+    },
+    "TX-27": {
+      "population": 775401,
+      "contracts": 319710286,
+      "grants": 1221178150,
+      "direct_payments": 291977030
     },
     "SC-03": {
       "population": 740035,
@@ -2433,39 +2439,33 @@
       "grants": 77862185,
       "direct_payments": 14551746669
     },
-    "TX-27": {
-      "population": 775401,
-      "contracts": 308133510,
-      "grants": 1221178150,
-      "direct_payments": 291977030
-    },
     "FL-16": {
       "population": 789177,
-      "contracts": 98749086,
+      "contracts": 99135552,
       "grants": 598862623,
       "direct_payments": 8895426634
     },
     "WI-07": {
       "population": 744643,
-      "contracts": 72328162,
+      "contracts": 72354217,
       "grants": 346956084,
       "direct_payments": 2967393128
     },
     "NY-13": {
       "population": 780825,
-      "contracts": 201324113,
+      "contracts": 201388092,
       "grants": 43536236,
       "direct_payments": 5916519494
     },
     "TX-37": {
       "population": 772674,
-      "contracts": 400051495,
+      "contracts": 403051311,
       "grants": 3804293120,
       "direct_payments": 13948681
     },
     "CO-04": {
       "population": 746626,
-      "contracts": 2294916256,
+      "contracts": 2295691168,
       "grants": 360580404,
       "direct_payments": 725925244
     },
@@ -2477,67 +2477,67 @@
     },
     "ME-02": {
       "population": 685599,
-      "contracts": 199067322,
+      "contracts": 199513520,
       "grants": 509798426,
       "direct_payments": 2921758487
     },
     "PA-14": {
       "population": 761114,
-      "contracts": 212530768,
+      "contracts": 212550928,
       "grants": 148186692,
       "direct_payments": 626988338
     },
     "OH-13": {
       "population": 783099,
-      "contracts": 69557991,
+      "contracts": 69617557,
       "grants": 141534133,
       "direct_payments": 2399622796
     },
     "RI-02": {
       "population": 550525,
-      "contracts": 147980094,
+      "contracts": 148697909,
       "grants": 218304160,
       "direct_payments": 2022874579
     },
     "CA-30": {
       "population": 731165,
-      "contracts": 111472934,
+      "contracts": 111479603,
       "grants": 7031295,
       "direct_payments": 106826184
     },
     "CA-22": {
       "population": 795088,
-      "contracts": 151782788,
+      "contracts": 151950366,
       "grants": 12958421,
       "direct_payments": 208033652
     },
     "CA-41": {
       "population": 789845,
-      "contracts": 817124356,
+      "contracts": 824837380,
       "grants": 6286049,
       "direct_payments": 887253937
     },
     "NV-01": {
       "population": 757119,
-      "contracts": 654469295,
+      "contracts": 654447710,
       "grants": 123608985,
       "direct_payments": 2961544986
     },
     "FL-24": {
       "population": 756692,
-      "contracts": 149848179,
+      "contracts": 149895748,
       "grants": 41730770,
       "direct_payments": 3739571369
     },
     "IN-06": {
       "population": 753496,
-      "contracts": 146034814,
+      "contracts": 146123375,
       "grants": 185865114,
       "direct_payments": 888414843
     },
     "OH-12": {
       "population": 793802,
-      "contracts": 179598361,
+      "contracts": 179614193,
       "grants": 190844325,
       "direct_payments": 5846848820
     },
@@ -2549,27 +2549,33 @@
     },
     "TN-06": {
       "population": 768525,
-      "contracts": 100015702,
+      "contracts": 100016502,
       "grants": 112218583,
       "direct_payments": 3595803985
     },
     "AZ-08": {
       "population": 813094,
-      "contracts": 6226837048,
+      "contracts": 6227479734,
       "grants": 118693920,
       "direct_payments": 479117974
     },
     "GA-13": {
       "population": 763561,
-      "contracts": 44840290,
+      "contracts": 45230258,
       "grants": 24814497,
       "direct_payments": 2302924316
     },
     "AZ-05": {
       "population": 813308,
-      "contracts": 485355865,
+      "contracts": 488382313,
       "grants": 338789918,
       "direct_payments": 8363818064
+    },
+    "NY-15": {
+      "population": 757465,
+      "contracts": 69950782,
+      "grants": 171082091,
+      "direct_payments": 190407256
     },
     "AR-01": {
       "population": 753369,
@@ -2577,45 +2583,39 @@
       "grants": 309382532,
       "direct_payments": 3146452030
     },
-    "NY-15": {
-      "population": 757465,
-      "contracts": 69950158,
-      "grants": 171082091,
-      "direct_payments": 190407256
-    },
     "FL-18": {
       "population": 785291,
-      "contracts": 118628841,
+      "contracts": 118631264,
       "grants": 161342320,
       "direct_payments": 195136896
     },
     "IN-04": {
       "population": 762956,
-      "contracts": 86506913,
+      "contracts": 86506069,
       "grants": 156869254,
       "direct_payments": 461222504
     },
     "IL-15": {
       "population": 754165,
-      "contracts": 18337371,
+      "contracts": 18473160,
       "grants": 115872760,
       "direct_payments": 138123146
     },
     "CA-34": {
       "population": 750705,
-      "contracts": 89621072,
+      "contracts": 90231158,
       "grants": 30929450,
       "direct_payments": 173481300
     },
     "IN-09": {
       "population": 757993,
-      "contracts": 171034051,
+      "contracts": 172473310,
       "grants": 310229578,
       "direct_payments": 303372985
     },
     "OR-05": {
       "population": 713162,
-      "contracts": 312322753,
+      "contracts": 313824535,
       "grants": 69265417,
       "direct_payments": 5015466186
     },
@@ -2627,13 +2627,13 @@
     },
     "TX-34": {
       "population": 768385,
-      "contracts": 973897539,
+      "contracts": 974002687,
       "grants": 88662454,
       "direct_payments": 325834594
     },
     "TN-08": {
       "population": 764865,
-      "contracts": 105403857,
+      "contracts": 105484553,
       "grants": 186146871,
       "direct_payments": 371910596
     },
@@ -2645,13 +2645,13 @@
     },
     "VI-98": {
       "population": 105870,
-      "contracts": 31522246,
+      "contracts": 31552718,
       "grants": 518831889,
       "direct_payments": -1133989
     },
     "MP-98": {
       "population": 49481,
-      "contracts": 251256604,
+      "contracts": 251490012,
       "grants": 24804064,
       "direct_payments": 17279913
     },
