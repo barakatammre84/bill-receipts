@@ -1,0 +1,96 @@
+{
+  "bill": "119-s-71",
+  "legis_num": "S. 71",
+  "title": "Baby Changing on Board Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s71es/html/BILLS-119s71es.htm",
+  "summary": {
+    "id": "119-s-71",
+    "label": "S. 71",
+    "title": "Baby Changing on Board Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-05-12",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Welch, Peter [D-VT]",
+    "crs_summary": "Baby Changing on Board Act\nThis bill requires Amtrak passenger rail trains to have a baby changing table in at least one restroom in each car, including in an Americans with Disabilities Act of 1990-compliant restroom. The bill applies to passenger rail trains that are (1) owned and operated by Amtrak, and (2) solicited for purchase after the bill's enactment for use by Amtrak.",
+    "crs_summary_version": "Introduced in Senate",
+    "cbo": [
+      {
+        "date": "2026-02-27T19:07:00Z",
+        "title": "S. 71, Baby Changing on Board Act",
+        "url": "https://www.cbo.gov/publication/62192",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on February 12, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-05-11T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s71es/xml/BILLS-119s71es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-04-22T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s71rs/xml/BILLS-119s71rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-01-13T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s71is/xml/BILLS-119s71is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/71",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s71.xml",
+    "source_updated": "2026-12-12T01:09:50Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-118",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt118/html/CRPT-119srpt118.htm",
+      "views": [],
+      "cbo": [
+        "CBO estimates that the cost would not exceed the threshold established in UMRA for private-sector mandates ($214 million in 2026, adjusted annually for inflation)."
+      ],
+      "price_tag": null,
+      "cbo_missing_at_filing": true
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-04-22",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s71rs/html/BILLS-119s71rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-05-11",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s71es/html/BILLS-119s71es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-71",
+        "title": "S. 71, Baby Changing on Board Act",
+        "date": "2026-02-27",
+        "url": "https://www.cbo.gov/publication/62192",
+        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on February 12, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

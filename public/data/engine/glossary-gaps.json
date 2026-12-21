@@ -2,166 +2,154 @@
   "about": "Words from the Senate glossary that appear in the bills the engine read, but have no full plain-language explainer yet. Write the top ones next.",
   "next_to_write": [
     {
-      "term": "United States Code",
-      "count": 990,
-      "bills": 16
+      "term": "public law",
+      "count": 87,
+      "bills": 5
     },
     {
       "term": "authorization",
-      "count": 938,
-      "bills": 16
+      "count": 63,
+      "bills": 5
     },
     {
-      "term": "public law",
-      "count": 525,
-      "bills": 12
+      "term": "United States Code",
+      "count": 145,
+      "bills": 4
     },
     {
       "term": "oversight",
-      "count": 140,
-      "bills": 10
+      "count": 6,
+      "bills": 3
     },
     {
-      "term": "hold",
-      "count": 57,
-      "bills": 6
+      "term": "legislative day",
+      "count": 3,
+      "bills": 3
     },
     {
       "term": "appropriation",
-      "count": 52,
-      "bills": 5
-    },
-    {
-      "term": "measure",
-      "count": 46,
-      "bills": 5
-    },
-    {
-      "term": "senator",
-      "count": 15,
-      "bills": 5
-    },
-    {
-      "term": "joint resolution",
-      "count": 52,
-      "bills": 4
-    },
-    {
-      "term": "floor",
-      "count": 11,
-      "bills": 4
+      "count": 35,
+      "bills": 2
     },
     {
       "term": "subcommittee",
-      "count": 21,
-      "bills": 3
-    },
-    {
-      "term": "ranking member",
-      "count": 12,
-      "bills": 3
-    },
-    {
-      "term": "referral",
-      "count": 12,
-      "bills": 3
-    },
-    {
-      "term": "question",
-      "count": 11,
-      "bills": 3
-    },
-    {
-      "term": "joint explanatory statement",
-      "count": 9,
-      "bills": 3
-    },
-    {
-      "term": "minority leader",
-      "count": 9,
-      "bills": 3
-    },
-    {
-      "term": "quorum",
-      "count": 9,
-      "bills": 3
-    },
-    {
-      "term": "majority leader",
-      "count": 7,
-      "bills": 3
-    },
-    {
-      "term": "sergeant at arms",
-      "count": 10,
-      "bills": 2
-    },
-    {
-      "term": "president pro tempore",
-      "count": 7,
-      "bills": 2
-    },
-    {
-      "term": "Congressional Record",
       "count": 6,
       "bills": 2
     },
     {
-      "term": "joint committee",
-      "count": 3,
-      "bills": 2
+      "term": "sergeant at arms",
+      "count": 8,
+      "bills": 1
     },
     {
-      "term": "yield",
-      "count": 3,
-      "bills": 2
+      "term": "whip",
+      "count": 8,
+      "bills": 1
     },
     {
-      "term": "legislative day",
+      "term": "president pro tempore",
+      "count": 6,
+      "bills": 1
+    },
+    {
+      "term": "senator",
+      "count": 4,
+      "bills": 1
+    },
+    {
+      "term": "caucus",
+      "count": 3,
+      "bills": 1
+    },
+    {
+      "term": "floor",
+      "count": 3,
+      "bills": 1
+    },
+    {
+      "term": "joint explanatory statement",
+      "count": 3,
+      "bills": 1
+    },
+    {
+      "term": "secretary of the Senate",
+      "count": 3,
+      "bills": 1
+    },
+    {
+      "term": "Congressional Record",
       "count": 2,
-      "bills": 2
+      "bills": 1
     },
     {
-      "term": "nomination",
-      "count": 11,
+      "term": "floor leader",
+      "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "hold",
+      "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "joint committee",
+      "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "majority leader",
+      "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "parliamentarian",
+      "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "policy committees",
+      "count": 2,
+      "bills": 1
+    },
+    {
+      "term": "concurrent resolution",
+      "count": 1,
+      "bills": 1
+    },
+    {
+      "term": "joint resolution",
+      "count": 1,
+      "bills": 1
+    },
+    {
+      "term": "measure",
+      "count": 1,
       "bills": 1
     }
   ],
   "full_explainers_seen": [
     {
       "term": "Fiscal year",
-      "count": 2102
+      "count": 330
     },
     {
       "term": "Appropriations",
-      "count": 518
-    },
-    {
-      "term": "Special rule",
-      "count": 11
-    },
-    {
-      "term": "Cloture and the filibuster",
-      "count": 10
+      "count": 182
     },
     {
       "term": "Pay-as-you-go (PAYGO)",
-      "count": 10
-    },
-    {
-      "term": "Government shutdown",
-      "count": 9
+      "count": 8
     },
     {
       "term": "Budget reconciliation",
-      "count": 6
-    },
-    {
-      "term": "Veto",
-      "count": 2
+      "count": 3
     },
     {
       "term": "Continuing resolution",
+      "count": 0
+    },
+    {
+      "term": "Government shutdown",
       "count": 0
     },
     {
@@ -173,7 +161,19 @@
       "count": 0
     },
     {
+      "term": "Special rule",
+      "count": 0
+    },
+    {
       "term": "Rider",
+      "count": 0
+    },
+    {
+      "term": "Cloture and the filibuster",
+      "count": 0
+    },
+    {
+      "term": "Veto",
       "count": 0
     }
   ]

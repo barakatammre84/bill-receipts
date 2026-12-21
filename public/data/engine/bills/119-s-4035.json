@@ -1,0 +1,78 @@
+{
+  "bill": "119-s-4035",
+  "legis_num": "S. 4035",
+  "title": "DEATH BETS Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035es/html/BILLS-119s4035es.htm",
+  "summary": {
+    "id": "119-s-4035",
+    "label": "S. 4035",
+    "title": "DEATH BETS Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-11-20",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Schiff, Adam B. [D-CA]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-11-19T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035es/xml/BILLS-119s4035es.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2026-03-10T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035is/xml/BILLS-119s4035is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4035.xml",
+    "source_updated": "2026-12-11T22:22:30Z"
+  },
+  "sections": 3,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Introduced in Senate",
+      "date": "2026-03-10",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035is/html/BILLS-119s4035is.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-11-19",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035es/html/BILLS-119s4035es.htm"
+    },
+    "changes": [
+      {
+        "kind": "added",
+        "where": "Sec. 3",
+        "heading": "RULE OF CONSTRUCTION",
+        "detail": "RULE OF CONSTRUCTION. Nothing in this Act or an amendment made by this Act shall be construed to affect the permissibility of any agreements, contracts, transactions, or swaps involving any activity …"
+      },
+      {
+        "kind": "reworded",
+        "where": "Sec. 2",
+        "heading": "PROHIBITION ON LISTING OF CONTRACTS RELATING TO WAR, DEATH, AND",
+        "detail": "was: …TO WAR, DEATH, AND SIMILAR ACTIVITIES. Section 5c of the Commodity Exchange Act (7 U.S.C. 7a-2) is amended by inserting after subsection (c) the following:…; now: …TO WAR, DEATH, AND OTHER SIMILAR CIRCUMSTANCES. Section 5c of the Commodity Exchange Act (7 U.S.C. 7a-2) is amended by adding at the end the following: (d)…"
+      }
+    ],
+    "total": 2
+  },
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list yet.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

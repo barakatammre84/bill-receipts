@@ -1,0 +1,72 @@
+{
+  "bill": "119-s-5691",
+  "legis_num": "S. 5691",
+  "title": "Memorializing Peace Corps Service Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s5691es/html/BILLS-119s5691es.htm",
+  "summary": {
+    "id": "119-s-5691",
+    "label": "S. 5691",
+    "title": "Memorializing Peace Corps Service Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-12-09",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Smith, Tina [D-MN]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-08T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5691es/xml/BILLS-119s5691es.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2026-11-09T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5691is/xml/BILLS-119s5691is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/5691",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5691.xml",
+    "source_updated": "2026-12-15T19:34:14Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Introduced in Senate",
+      "date": "2026-11-09",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5691is/html/BILLS-119s5691is.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-08",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5691es/html/BILLS-119s5691es.htm"
+    },
+    "changes": [
+      {
+        "kind": "reworded",
+        "where": "Sec. 2",
+        "heading": "USE OF OFFICIAL SEAL, EMBLEM, LOGO, AND NAME OF THE PEACE",
+        "detail": "was: …and (2), the official seal, emblem, logo,…; now: …and (2), the official logo…"
+      }
+    ],
+    "total": 1
+  },
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list yet.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

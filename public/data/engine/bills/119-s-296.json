@@ -1,0 +1,65 @@
+{
+  "bill": "119-s-296",
+  "legis_num": "S. 296",
+  "title": "Finish the Arkansas Valley Conduit Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s296es/html/BILLS-119s296es.htm",
+  "summary": {
+    "id": "119-s-296",
+    "label": "S. 296",
+    "title": "Finish the Arkansas Valley Conduit Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-12-16",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Bennet, Michael F. [D-CO]",
+    "crs_summary": "Finish the Arkansas Valley Conduit Act\nThis bill reduces payments that communities within the Arkansas River Valley must pay to the Bureau of Reclamation for the construction of the Arkansas Valley Conduit, a pipeline in Colorado for delivering water from the Pueblo Reservoir to such communities. Specifically, it removes interest payments and extends the repayment period to 100 years.",
+    "crs_summary_version": "Introduced in Senate",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-16T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s296es/xml/BILLS-119s296es.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-01-29T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s296is/xml/BILLS-119s296is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s296.xml",
+    "source_updated": "2026-12-17T18:23:23Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Introduced in Senate",
+      "date": "2025-01-29",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s296is/html/BILLS-119s296is.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-16",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s296es/html/BILLS-119s296es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list yet.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

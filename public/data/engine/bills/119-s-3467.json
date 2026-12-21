@@ -1,0 +1,83 @@
+{
+  "bill": "119-s-3467",
+  "legis_num": "S. 3467",
+  "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3467es/html/BILLS-119s3467es.htm",
+  "summary": {
+    "id": "119-s-3467",
+    "label": "S. 3467",
+    "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-12-14",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Klobuchar, Amy [D-MN]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-11T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3467es/xml/BILLS-119s3467es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-12-01T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3467rs/xml/BILLS-119s3467rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-12-11T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3467is/xml/BILLS-119s3467is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3467",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3467.xml",
+    "source_updated": "2026-12-15T13:26:32Z"
+  },
+  "sections": 4,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-171",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt171/html/CRPT-119srpt171.htm",
+      "views": [],
+      "cbo": [
+        "The bill would authorize a combined annual total of $5 million for the Swimming Pool Safety Grant Program and the Education and Awareness Program for fiscal years 2026 through 2030.",
+        "Lastly, this section would require the CPSC to conduct outreach and would authorize $2.5 million per year for FY26 through FY30 to carry out the grant program.",
+        "Lastly, this section would authorize $2.5 million per year for FY26 through FY30 for the Education and Awareness Program."
+      ],
+      "price_tag": null,
+      "cbo_missing_at_filing": false
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-12-01",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3467rs/html/BILLS-119s3467rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-11",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3467es/html/BILLS-119s3467es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list yet.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

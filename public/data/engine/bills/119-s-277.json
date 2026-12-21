@@ -1,0 +1,100 @@
+{
+  "bill": "119-s-277",
+  "legis_num": "S. 277",
+  "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes.",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s277es/html/BILLS-119s277es.htm",
+  "summary": {
+    "id": "119-s-277",
+    "label": "S. 277",
+    "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes.",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-12-16",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Blackburn, Marsha [R-TN]",
+    "crs_summary": "This bill provides for the transfer of the Forest Service's interest in the approximately 0.62-acre parcel of land within the Chickasaw State Forest to the state of Tennessee in order to resolve the encroachment of Bethel Baptist Church on that parcel. Both the parcel and the church are located in Chester County, Tennessee.\nOn August 12, 1955, the Forest Service conveyed the parcel to the state but retained a reversionary interest in the land that takes effect if the state forest land ceases to be used for public purposes. The bill directs the Forest Service to release the reversionary interest to the state.\nAdditionally, the Forest Service must convey to the state its mineral interest in the parcel. The conveyance must be done by quitclaim deed and without warranty or consideration (such as payment).\nAs a condition of the release and the conveyance, the state must pay for any administrative costs incurred by the Forest Service in carrying out the release and conveyance. The Forest Service must release the reversionary interest and convey the parcel without undertaking any appraisal, environmental review, or other report.",
+    "crs_summary_version": "Reported to Senate",
+    "cbo": [
+      {
+        "date": "2026-05-26T19:24:00Z",
+        "title": "S. 277, a bill to release a federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes",
+        "url": "https://www.cbo.gov/publication/62476",
+        "description": "As reported by the Senate Committee on Agriculture, Nutrition, and Forestry on October 27, 2025"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-12-15T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s277es/xml/BILLS-119s277es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2025-10-27T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s277rs/xml/BILLS-119s277rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-01-28T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s277is/xml/BILLS-119s277is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/277",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s277.xml",
+    "source_updated": "2026-12-20T22:50:25Z"
+  },
+  "sections": 1,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 1
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Opening text",
+      "heading": "",
+      "quote": "… Notwithstanding any other provision of law, the conveyance under paragraph (1) shall occur-- (A) without any exploratory program as to the character of the mineral deposits in the land; (B) without any findings as to known mineral values and mineral development …"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2025-10-27",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s277rs/html/BILLS-119s277rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-15",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s277es/html/BILLS-119s277es.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-277",
+        "title": "S. 277, a bill to release a federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes",
+        "date": "2026-05-26",
+        "url": "https://www.cbo.gov/publication/62476",
+        "description": "As reported by the Senate Committee on Agriculture, Nutrition, and Forestry on October 27, 2025"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

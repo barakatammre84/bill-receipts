@@ -3312,6 +3312,17 @@
           "hired": [
             "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION FKA PROPERTY CASUALTY INSURERS ASSOC. OF AMERICA"
           ]
+        },
+        {
+          "id": "119-s-3923",
+          "label": "S. 3923",
+          "reports": 3,
+          "issue": "Disaster Planning/Emergencies",
+          "latest_url": "https://lda.gov/filings/public/filing/1088fa3d-35e8-4a51-8f8c-9c4e25516574/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION FKA PROPERTY CASUALTY INSURERS ASSOC. OF AMERICA"
+          ]
         }
       ],
       "lobbying": {
@@ -18139,6 +18150,508 @@
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
       "checked_on": "2026-12-17"
+    },
+    "choctaw-nation-of-oklahoma": {
+      "name": "CHOCTAW NATION OF OKLAHOMA",
+      "bills": [
+        {
+          "id": "119-s-4035",
+          "label": "S. 4035",
+          "reports": 3,
+          "issue": "Indian/Native American Affairs",
+          "latest_url": "https://lda.gov/filings/public/filing/4ac9c557-a7fc-4661-aa46-e75b1611eee5/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "HOLLAND & KNIGHT LLP"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 6,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "HOLLAND & KNIGHT LLP",
+            "income": 250000
+          },
+          {
+            "name": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
+            "income": 30000
+          }
+        ],
+        "issues": [
+          "Aviation/Airlines/Airports",
+          "Indian/Native American Affairs"
+        ],
+        "described_as": "Native American Tribe",
+        "state": "OK",
+        "latest_url": "https://lda.gov/filings/public/filing/2b40e80d-cb26-4a55-8938-2a6d3ee33347/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
+    },
+    "shakopee-mdewakanton-dakota-sioux-community": {
+      "name": "SHAKOPEE MDEWAKANTON DAKOTA (SIOUX) COMMUNITY",
+      "bills": [
+        {
+          "id": "119-s-4035",
+          "label": "S. 4035",
+          "reports": 3,
+          "issue": "Gaming/Gambling/Casino",
+          "latest_url": "https://lda.gov/filings/public/filing/7414ed02-9e94-497f-854b-92160db35ef8/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "HOLLAND & KNIGHT LLP"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "HOLLAND & KNIGHT LLP",
+            "income": 60000
+          }
+        ],
+        "issues": [
+          "Gaming/Gambling/Casino",
+          "Indian/Native American Affairs"
+        ],
+        "described_as": null,
+        "state": "MN",
+        "latest_url": "https://lda.gov/filings/public/filing/7414ed02-9e94-497f-854b-92160db35ef8/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
+    },
+    "mille-lacs-band-of-ojibwe-indians": {
+      "name": "MILLE LACS BAND OF OJIBWE INDIANS",
+      "bills": [
+        {
+          "id": "119-s-4035",
+          "label": "S. 4035",
+          "reports": 1,
+          "issue": "Gaming/Gambling/Casino",
+          "latest_url": "https://lda.gov/filings/public/filing/56509286-3f08-463e-9e0c-7f9fc2a131cb/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026",
+          "hired": [
+            "HOLLAND & KNIGHT LLP"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "HOLLAND & KNIGHT LLP",
+            "income": 240000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Gaming/Gambling/Casino",
+          "Indian/Native American Affairs",
+          "Natural Resources"
+        ],
+        "described_as": null,
+        "state": "MN",
+        "latest_url": "https://lda.gov/filings/public/filing/6cbd0dc5-aaf9-4592-bcb3-c7be6deed195/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
+    },
+    "the-conservation-alliance": {
+      "name": "THE CONSERVATION ALLIANCE",
+      "bills": [
+        {
+          "id": "119-s-2440",
+          "label": "S. 2440",
+          "reports": 1,
+          "issue": "Environment/Superfund",
+          "latest_url": "https://lda.gov/filings/public/filing/78090142-7f90-4535-affd-816977d65a9e/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "HIGH STREET STRATEGIES LLC"
+          ]
+        },
+        {
+          "id": "119-s-1262",
+          "label": "S. 1262",
+          "reports": 1,
+          "issue": "Environment/Superfund",
+          "latest_url": "https://lda.gov/filings/public/filing/78090142-7f90-4535-affd-816977d65a9e/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "HIGH STREET STRATEGIES LLC"
+          ]
+        },
+        {
+          "id": "119-s-277",
+          "label": "S. 277",
+          "reports": 1,
+          "issue": "Environment/Superfund",
+          "latest_url": "https://lda.gov/filings/public/filing/78090142-7f90-4535-affd-816977d65a9e/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "HIGH STREET STRATEGIES LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "HIGH STREET STRATEGIES LLC",
+            "income": 14600
+          }
+        ],
+        "issues": [
+          "Environment/Superfund"
+        ],
+        "described_as": "Fund and advocate for the protection of North Americas wild places.",
+        "state": "OR",
+        "latest_url": "https://lda.gov/filings/public/filing/78090142-7f90-4535-affd-816977d65a9e/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
+    },
+    "university-of-california": {
+      "name": "UNIVERSITY OF CALIFORNIA",
+      "bills": [
+        {
+          "id": "119-s-3923",
+          "label": "S. 3923",
+          "reports": 8,
+          "issue": "Budget/Appropriations",
+          "latest_url": "https://lda.gov/filings/public/filing/7a5dcf15-5f76-455a-babb-d1da8d447d7b/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 2230000,
+        "firms": [],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Copyright/Patent/Trademark",
+          "Defense",
+          "Education",
+          "Energy/Nuclear",
+          "Health Issues",
+          "Immigration",
+          "Medical/Disease Research/Clinical Labs",
+          "Medicare/Medicaid",
+          "Science/Technology",
+          "Sports/Athletics"
+        ],
+        "described_as": null,
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/7a5dcf15-5f76-455a-babb-d1da8d447d7b/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
+    },
+    "the-university-of-florida-board-of-trustees": {
+      "name": "THE UNIVERSITY OF FLORIDA BOARD OF TRUSTEES",
+      "bills": [
+        {
+          "id": "119-s-3923",
+          "label": "S. 3923",
+          "reports": 2,
+          "issue": "Budget/Appropriations",
+          "latest_url": "https://lda.gov/filings/public/filing/22e3b7fd-7216-475f-b191-3deed44a52c0/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 520000,
+        "firms": [],
+        "issues": [
+          "Budget/Appropriations",
+          "Defense",
+          "Education",
+          "Health Issues",
+          "Immigration",
+          "Medical/Disease Research/Clinical Labs",
+          "Science/Technology",
+          "Small Business",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": null,
+        "state": "FL",
+        "latest_url": "https://lda.gov/filings/public/filing/ec324ecd-4f71-4c9d-b936-7899fb8ba3a7/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
+    },
+    "university-corporation-for-atmospheric-research": {
+      "name": "UNIVERSITY CORPORATION FOR ATMOSPHERIC RESEARCH",
+      "bills": [
+        {
+          "id": "119-s-3923",
+          "label": "S. 3923",
+          "reports": 2,
+          "issue": "Science/Technology",
+          "latest_url": "https://lda.gov/filings/public/filing/8dee3656-b8c9-424d-abcd-4623716ff7fc/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "THE WAYFINDER GROUP"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "THE WAYFINDER GROUP",
+            "income": 210000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Science/Technology"
+        ],
+        "described_as": "Nonprofit consortium providing research/training in the atmospheric and related sciences",
+        "state": "CO",
+        "latest_url": "https://lda.gov/filings/public/filing/8dee3656-b8c9-424d-abcd-4623716ff7fc/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
+    },
+    "accuweather": {
+      "name": "ACCUWEATHER",
+      "bills": [
+        {
+          "id": "119-s-3923",
+          "label": "S. 3923",
+          "reports": 1,
+          "issue": "Science/Technology",
+          "latest_url": "https://lda.gov/filings/public/filing/ee8e26aa-1ccd-476a-af5b-6ea5770ae176/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "BLANK ROME GOVERNMENT RELATIONS"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 0,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [],
+        "issues": [],
+        "described_as": null,
+        "state": null,
+        "latest_url": null,
+        "latest_period": null
+      },
+      "checked_on": "2026-12-21"
+    },
+    "gulf-of-mexico-reef-fish-shareholders-alliance": {
+      "name": "GULF OF MEXICO REEF FISH SHAREHOLDERS' ALLIANCE",
+      "bills": [
+        {
+          "id": "119-s-3923",
+          "label": "S. 3923",
+          "reports": 1,
+          "issue": "Marine/Maritime/Boating/Fisheries",
+          "latest_url": "https://lda.gov/filings/public/filing/f2daaec9-b2a5-4f0e-b196-4f7dbaef2c63/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "K&L GATES, LLP"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "K&L GATES, LLP",
+            "income": 50000
+          }
+        ],
+        "issues": [
+          "Marine/Maritime/Boating/Fisheries"
+        ],
+        "described_as": "Sustainability issues pertaining to fisheries management.",
+        "state": "TX",
+        "latest_url": "https://lda.gov/filings/public/filing/f2daaec9-b2a5-4f0e-b196-4f7dbaef2c63/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
+    },
+    "tomorrow-io": {
+      "name": "TOMORROW.IO",
+      "bills": [
+        {
+          "id": "119-s-3923",
+          "label": "S. 3923",
+          "reports": 1,
+          "issue": "Science/Technology",
+          "latest_url": "https://lda.gov/filings/public/filing/9631c8be-1701-4745-a6d9-43356e2b76b2/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026",
+          "hired": [
+            "GREEN CAPITOL LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 5,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "GREEN CAPITOL LLC",
+            "income": 40000
+          },
+          {
+            "name": "TAFT STETTINIUS & HOLLISTER LLP DBA TAFT ADVISORS LLC FKA (TAFT, STETTINIUS & HO",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Science/Technology"
+        ],
+        "described_as": "Software Development",
+        "state": "MA",
+        "latest_url": "https://lda.gov/filings/public/filing/f48f9c30-d6c5-46e5-a3a1-70ab967d2c56/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
+    },
+    "united-states-capitol-police-labor-committee": {
+      "name": "UNITED STATES CAPITOL POLICE LABOR COMMITTEE",
+      "bills": [
+        {
+          "id": "119-s-1514",
+          "label": "S. 1514",
+          "reports": 5,
+          "issue": "Budget/Appropriations",
+          "latest_url": "https://lda.gov/filings/public/filing/937a5b11-e28e-4a6a-a932-b6fe3dc7dcb1/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2025",
+          "hired": [
+            "MCALLISTER & QUINN, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "MCALLISTER & QUINN, LLC",
+            "income": 30000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Government Issues",
+          "Labor Issues/Antitrust/Workplace",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Retirement"
+        ],
+        "described_as": "Union member representation",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/230cc896-bba6-4704-94df-feb0fcd777ec/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
+    },
+    "the-trust-for-public-land": {
+      "name": "THE TRUST FOR PUBLIC LAND",
+      "bills": [
+        {
+          "id": "119-s-282",
+          "label": "S. 282",
+          "reports": 7,
+          "issue": "Natural Resources",
+          "latest_url": "https://lda.gov/filings/public/filing/db6efeb4-3d5d-42bc-90a1-d00d68554542/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": [
+            "CONSERVATION PATHWAYS, LLC"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "CONSERVATION PATHWAYS, LLC",
+            "income": 60000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Natural Resources"
+        ],
+        "described_as": "Nonprofit land conservation",
+        "state": "DE",
+        "latest_url": "https://lda.gov/filings/public/filing/db6efeb4-3d5d-42bc-90a1-d00d68554542/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
+    },
+    "backcountry-hunters-and-anglers": {
+      "name": "BACKCOUNTRY HUNTERS & ANGLERS",
+      "bills": [
+        {
+          "id": "119-s-282",
+          "label": "S. 282",
+          "reports": 6,
+          "issue": "Natural Resources",
+          "latest_url": "https://lda.gov/filings/public/filing/04a0f769-b8ae-4264-85f9-4e055301a45b/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 26409,
+        "firms": [],
+        "issues": [
+          "Agriculture",
+          "Budget/Appropriations",
+          "Natural Resources"
+        ],
+        "described_as": "Advocates for sportsmen and conservation federal policy",
+        "state": "MT",
+        "latest_url": "https://lda.gov/filings/public/filing/04a0f769-b8ae-4264-85f9-4e055301a45b/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-21"
     }
   }
 }

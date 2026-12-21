@@ -1,0 +1,101 @@
+{
+  "bill": "119-s-1514",
+  "legis_num": "S. 1514",
+  "title": "Quinault Indian Nation Land Transfer Act",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1514es/html/BILLS-119s1514es.htm",
+  "summary": {
+    "id": "119-s-1514",
+    "label": "S. 1514",
+    "title": "Quinault Indian Nation Land Transfer Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-10-05",
+      "text": "Held at the desk."
+    },
+    "sponsor": "Sen. Cantwell, Maria [D-WA]",
+    "crs_summary": "Quinault Indian Nation Land Transfer Act\nThis bill administratively transfers approximately 72 acres of specified lands in Washington from the U.S. Forest Service to the Department of the Interior. Interior must take this land into trust for the benefit of the Quinault Indian Nation. Land taken into trust shall be part of the tribe's reservation.\nThe bill prohibits gaming on the land taken into trust.\nThe bill requires Interior, for purposes of taking the land into trust, to meet the disclosure requirements for hazardous substances, pollutants, or contaminants, without otherwise being required to remediate or abate those hazardous substances, pollutants, or contaminants.",
+    "crs_summary_version": "Introduced in Senate",
+    "cbo": [
+      {
+        "date": "2026-09-30T16:48:00Z",
+        "title": "S. 1514, Quinault Indian Nation Land Transfer Act",
+        "url": "https://www.cbo.gov/publication/62826",
+        "description": "As reported by the Senate Committee on Indian Affairs on September 22, 2026"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Engrossed in Senate",
+        "date": "2026-09-30T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1514es/xml/BILLS-119s1514es.xml"
+      },
+      {
+        "type": "Reported to Senate",
+        "date": "2026-09-22T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1514rs/xml/BILLS-119s1514rs.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-04-29T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1514is/xml/BILLS-119s1514is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1514",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1514.xml",
+    "source_updated": "2026-12-20T21:50:22Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [
+    {
+      "citation": "S. Rept. 119-148",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt148/html/CRPT-119srpt148.htm",
+      "views": [],
+      "cbo": [],
+      "price_tag": null,
+      "cbo_missing_at_filing": null
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Reported to Senate",
+      "date": "2026-09-22",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1514rs/html/BILLS-119s1514rs.htm"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-09-30",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1514es/html/BILLS-119s1514es.htm"
+    },
+    "changes": [
+      {
+        "kind": "reworded",
+        "where": "Sec. 2",
+        "heading": "LAND TAKEN INTO TRUST FOR THE BENEFIT OF THE QUINAULT INDIAN",
+        "detail": "was: …into trust under subsection (a) subsection (a)(1) shall be (1) part of the Quinault Indian Reservation; and (2) administered by the Secretary of the…; now: …into trust under subsection (a)(1) shall be (1) part of the Quinault Indian Reservation; and (2) administered by the Secretary of the Interior in…"
+      }
+    ],
+    "total": 1
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-1514",
+        "title": "S. 1514, Quinault Indian Nation Land Transfer Act",
+        "date": "2026-09-30",
+        "url": "https://www.cbo.gov/publication/62826",
+        "description": "As reported by the Senate Committee on Indian Affairs on September 22, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

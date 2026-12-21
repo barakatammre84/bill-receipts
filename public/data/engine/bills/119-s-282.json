@@ -1,0 +1,70 @@
+{
+  "bill": "119-s-282",
+  "legis_num": "S. 282",
+  "title": "Katahdin Woods and Waters National Monument Access Act, as amended",
+  "category": "Items that may be considered under suspension of the rules",
+  "text_url": "https://docs.house.gov/billsthisweek/20261221/s282_rh_xml.pdf",
+  "summary": {
+    "id": "119-s-282",
+    "label": "S. 282",
+    "title": "Katahdin Woods and Waters National Monument Access Act",
+    "status": "passed_senate",
+    "latest_action": {
+      "date": "2026-11-18",
+      "text": "Ordered to be Reported (Amended) by Unanimous Consent."
+    },
+    "sponsor": "Sen. King, Angus S., Jr. [I-ME]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Referred in House",
+        "date": "2026-02-02T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282rfh/xml/BILLS-119s282rfh.xml"
+      },
+      {
+        "type": "Engrossed in Senate",
+        "date": "2025-06-18T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282es/xml/BILLS-119s282es.xml"
+      },
+      {
+        "type": "Introduced in Senate",
+        "date": "2025-01-28T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282is/xml/BILLS-119s282is.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s282.xml",
+    "source_updated": "2026-11-20T09:08:25Z"
+  },
+  "sections": 5,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": {
+    "from": {
+      "type": "Engrossed in Senate",
+      "date": "2025-06-18",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282es/html/BILLS-119s282es.htm"
+    },
+    "to": {
+      "type": "Referred in House",
+      "date": "2026-02-02",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282rfh/html/BILLS-119s282rfh.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list yet.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

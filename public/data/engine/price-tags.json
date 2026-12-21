@@ -40,6 +40,26 @@
           "period": "2027-2031"
         }
       ]
+    },
+    "119-s-620": {
+      "title": "Veterinary Services to Improve Public Health in Rural Communities Act",
+      "headline": "+$1 million",
+      "what": "in spending, if Congress provides the money in funding bills",
+      "period": "2025-2035",
+      "per_person": "1 cents",
+      "source": {
+        "label": "cbo",
+        "src": "https://www.govinfo.gov/content/pkg/CRPT-119srpt69/html/CRPT-119srpt69.htm",
+        "where": "as printed in S. Rept. 119-69"
+      },
+      "effects": [
+        {
+          "what": "spending subject to appropriation",
+          "change": "increase",
+          "amount": 1000000,
+          "period": "2025-2035"
+        }
+      ]
     }
   },
   "checked": {
@@ -192,6 +212,20 @@
     "119-hr-9237": "2026-12-17",
     "119-hr-4931": "2026-12-17",
     "119-hr-7613": "2026-12-17",
-    "119-s-4784": "2026-12-20"
+    "119-s-4784": "2026-12-20",
+    "119-s-4035": "2026-12-21",
+    "119-s-2440": "2026-12-21",
+    "119-s-1262": "2026-12-21",
+    "119-s-277": "2026-12-21",
+    "119-s-3923": "2026-12-21",
+    "119-s-296": "2026-12-21",
+    "119-s-620": "2026-12-21",
+    "119-s-1514": "2026-12-21",
+    "119-s-282": "2026-12-21",
+    "119-s-3467": "2026-12-21",
+    "119-hres-1705": "2026-12-21",
+    "119-s-71": "2026-12-21",
+    "119-s-5691": "2026-12-21",
+    "119-s-6088": "2026-12-21"
   }
 }
