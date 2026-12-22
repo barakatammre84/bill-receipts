@@ -7575,6 +7575,15 @@
           "latest_url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
           "latest_period": "2nd Quarter (Apr 1 - June 30) 2026",
           "hired": []
+        },
+        {
+          "id": "119-hr-6504",
+          "label": "H.R. 6504",
+          "reports": 8,
+          "issue": "Trade (domestic/foreign)",
+          "latest_url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026",
+          "hired": []
         }
       ],
       "lobbying": {
@@ -18652,6 +18661,147 @@
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
       "checked_on": "2026-12-21"
+    },
+    "cintas": {
+      "name": "CINTAS",
+      "bills": [
+        {
+          "id": "119-hr-6504",
+          "label": "H.R. 6504",
+          "reports": 8,
+          "issue": "Trade (domestic/foreign)",
+          "latest_url": "https://lda.gov/filings/public/filing/d1226b83-d905-4570-ae02-ab1711be9f9e/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 5,
+        "own_reports": 3,
+        "own_expenses": 1030000,
+        "firms": [
+          {
+            "name": "MILLER STRATEGIES, LLC",
+            "income": 550000
+          }
+        ],
+        "issues": [
+          "Apparel/Clothing Industry/Textiles",
+          "Health Issues",
+          "Labor Issues/Antitrust/Workplace",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)"
+        ],
+        "described_as": "Workwear and apparel, facilities, first aid & safety, and fire protection",
+        "state": "OH",
+        "latest_url": "https://lda.gov/filings/public/filing/d1226b83-d905-4570-ae02-ab1711be9f9e/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-22"
+    },
+    "coalition-for-a-prosperous-america": {
+      "name": "COALITION FOR A PROSPEROUS AMERICA",
+      "bills": [
+        {
+          "id": "119-hr-6504",
+          "label": "H.R. 6504",
+          "reports": 4,
+          "issue": "Tariff (miscellaneous tariff bills)",
+          "latest_url": "https://lda.gov/filings/public/filing/ce1afc39-c461-4283-a4aa-6dc79a722ed8/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 3,
+        "own_expenses": 900000,
+        "firms": [],
+        "issues": [
+          "Agriculture",
+          "Apparel/Clothing Industry/Textiles",
+          "Budget/Appropriations",
+          "Consumer Issues/Safety/Products",
+          "Defense",
+          "Energy/Nuclear",
+          "Financial Institutions/Investments/Securities",
+          "Foreign Relations",
+          "Health Issues",
+          "Homeland Security",
+          "Manufacturing",
+          "Tariff (miscellaneous tariff bills)",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)"
+        ],
+        "described_as": null,
+        "state": "MA",
+        "latest_url": "https://lda.gov/filings/public/filing/ce1afc39-c461-4283-a4aa-6dc79a722ed8/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-22"
+    },
+    "national-retail-federation": {
+      "name": "NATIONAL RETAIL FEDERATION",
+      "bills": [
+        {
+          "id": "119-hr-6504",
+          "label": "H.R. 6504",
+          "reports": 4,
+          "issue": "Trade (domestic/foreign)",
+          "latest_url": "https://lda.gov/filings/public/filing/aea43440-147c-4991-a460-14851e24da4a/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026",
+          "hired": []
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 16,
+        "own_reports": 3,
+        "own_expenses": 5965000,
+        "firms": [
+          {
+            "name": "THOLOS GOVERNMENT RELATIONS",
+            "income": 180000
+          },
+          {
+            "name": "FEROX STRATEGIES",
+            "income": 90000
+          },
+          {
+            "name": "ULMAN PUBLIC POLICY & FEDERAL RELATIONS",
+            "income": 30000
+          },
+          {
+            "name": "INVARIANT LLC",
+            "income": 0
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Banking",
+          "Consumer Issues/Safety/Products",
+          "Education",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Financial Institutions/Investments/Securities",
+          "Food Industry (safety, labeling, etc.)",
+          "Health Issues",
+          "Immigration",
+          "Labor Issues/Antitrust/Workplace",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Science/Technology",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)",
+          "Transportation"
+        ],
+        "described_as": "Trade association representing retailers",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/e14a779b-a53e-4060-a30b-ddeecf1a18fd/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-22"
     }
   }
 }

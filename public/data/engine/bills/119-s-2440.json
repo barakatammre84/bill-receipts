@@ -14,8 +14,8 @@
       "text": "Held at the desk."
     },
     "sponsor": "Sen. Hyde-Smith, Cindy [R-MS]",
-    "crs_summary": "",
-    "crs_summary_version": "",
+    "crs_summary": "This bill directs the Forest Service to convey approximately 310.7 acres of land within the Homochitto National Forest in Franklin County, Mississippi, to the Scenic Rivers Development Alliance, an instrumentality of the State of Mississippi. The alliance must use the land for public recreation and fish and wildlife habitat.\nThe alliance must pay for the land in cash in an amount equal to the fair market value of the land. The alliance must also pay at closing any reasonable appraisal, survey, and closing costs.\nThe alliance may not subsequently convey the land to a nonpublic entity, nor subdivide the land into residential lots.\nThe conveyance must be subject to a written agreement under which the alliance (1) agrees to cover the costs of upkeep and maintenance of the Okhissa Lake Dam, and (2) assumes responsibility and liability for compliance with all federal and state dam safety laws and regulations. Under the agreement, the Forest Service must also reserve (1) easements on the land for certain public roads and trails; and (2) all mineral rights, oil and gas rights, and all other subsurface rights in the conveyed land.\nProceeds from the sale of the land must be deposited into a fund for the acquisition of land and interests in land for the National Forest System.\nThe bill exempts the Forest Service from certain environmental review requirements when carrying out the conveyance.",
+    "crs_summary_version": "Reported to Senate",
     "cbo": [
       {
         "date": "2026-09-28T20:46:00Z",
@@ -43,7 +43,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2440",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2440.xml",
-    "source_updated": "2026-12-20T21:50:22Z"
+    "source_updated": "2026-12-21T17:50:21Z"
   },
   "sections": 1,
   "family_line": null,
