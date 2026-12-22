@@ -8,14 +8,14 @@
     "id": "119-s-4035",
     "label": "S. 4035",
     "title": "DEATH BETS Act",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-11-20",
-      "text": "Held at the desk."
+      "date": "2026-12-21",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Schiff, Adam B. [D-CA]",
-    "crs_summary": "",
-    "crs_summary_version": "",
+    "crs_summary": "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act or the DEATH BETS Act\nThis bill prohibits entities registered with the Commodity Futures Trading Commission from listing or accepting an agreement, contract, transaction, or swap (1) that references terrorism, assassination, war, a U.S. Armed Forces military operation, or similar activity; or (2) in which the event for the contract at the time of listing is reasonably expected to resolve principally based on the death of an individual.",
+    "crs_summary_version": "Passed Senate",
     "cbo": [],
     "text_versions": [
       {
@@ -31,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4035.xml",
-    "source_updated": "2026-12-11T22:22:30Z"
+    "source_updated": "2026-12-22T09:05:44Z"
   },
   "sections": 3,
   "family_line": null,
@@ -67,12 +67,6 @@
     ],
     "total": 2
   },
-  "cbo_list": {
-    "estimated_before_vote": false,
-    "headline": "No CBO cost estimate on CBO's list yet.",
-    "estimates": [],
-    "earlier_versions": [],
-    "weekly_summary": null
-  },
+  "cbo_list": null,
   "price_tag": null
 }

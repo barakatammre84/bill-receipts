@@ -81,20 +81,6 @@
     "changes": [],
     "total": 0
   },
-  "cbo_list": {
-    "estimated_before_vote": true,
-    "headline": "CBO has published a cost estimate.",
-    "estimates": [
-      {
-        "billId": "119-s-2440",
-        "title": "S. 2440, a bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes",
-        "date": "2026-09-28",
-        "url": "https://www.cbo.gov/publication/62812",
-        "description": "As reported by the Senate Committee on Agriculture, Nutrition, and Forestry on October 27, 2025"
-      }
-    ],
-    "earlier_versions": [],
-    "weekly_summary": null
-  },
+  "cbo_list": null,
   "price_tag": null
 }

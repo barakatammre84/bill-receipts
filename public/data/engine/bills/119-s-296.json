@@ -8,10 +8,10 @@
     "id": "119-s-296",
     "label": "S. 296",
     "title": "Finish the Arkansas Valley Conduit Act",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-12-16",
-      "text": "Held at the desk."
+      "date": "2026-12-21",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Bennet, Michael F. [D-CO]",
     "crs_summary": "Finish the Arkansas Valley Conduit Act\nThis bill reduces payments that communities within the Arkansas River Valley must pay to the Bureau of Reclamation for the construction of the Arkansas Valley Conduit, a pipeline in Colorado for delivering water from the Pueblo Reservoir to such communities. Specifically, it removes interest payments and extends the repayment period to 100 years.",
@@ -31,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s296.xml",
-    "source_updated": "2026-12-17T18:23:23Z"
+    "source_updated": "2026-12-22T09:05:57Z"
   },
   "sections": 2,
   "family_line": null,
@@ -54,12 +54,6 @@
     "changes": [],
     "total": 0
   },
-  "cbo_list": {
-    "estimated_before_vote": false,
-    "headline": "No CBO cost estimate on CBO's list yet.",
-    "estimates": [],
-    "earlier_versions": [],
-    "weekly_summary": null
-  },
+  "cbo_list": null,
   "price_tag": null
 }

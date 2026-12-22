@@ -1,7 +1,7 @@
 {
   "note": "Who lives in each congressional district, from the Census Bureau's 2025 American Community Survey (1-year estimates). These are survey estimates with a margin of error, and some districts have no figure for a fact when too few people answered. Shares are of people (poverty, veterans age 18+, uninsured) or of households (food help, Social Security, homeowners, renters).",
   "year": 2025,
-  "checked_on": "2026-12-16",
+  "checked_on": "2026-12-22",
   "source": {
     "label": "official_record",
     "src": "https://data.census.gov/",

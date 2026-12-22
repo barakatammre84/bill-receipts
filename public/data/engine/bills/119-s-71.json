@@ -77,20 +77,6 @@
     "changes": [],
     "total": 0
   },
-  "cbo_list": {
-    "estimated_before_vote": true,
-    "headline": "CBO has published a cost estimate.",
-    "estimates": [
-      {
-        "billId": "119-s-71",
-        "title": "S. 71, Baby Changing on Board Act",
-        "date": "2026-02-27",
-        "url": "https://www.cbo.gov/publication/62192",
-        "description": "As ordered reported by the Senate Committee on Commerce, Science, and Transportation on February 12, 2026"
-      }
-    ],
-    "earlier_versions": [],
-    "weekly_summary": null
-  },
+  "cbo_list": null,
   "price_tag": null
 }
