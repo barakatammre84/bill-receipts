@@ -10,8 +10,8 @@
     "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes.",
     "status": "passed_senate",
     "latest_action": {
-      "date": "2026-12-17",
-      "text": "Held at the desk."
+      "date": "2026-12-21",
+      "text": "On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 159 - 173 (Roll no. 381)."
     },
     "sponsor": "Sen. Hyde-Smith, Cindy [R-MS]",
     "crs_summary": "This bill directs the Forest Service to convey approximately 310.7 acres of land within the Homochitto National Forest in Franklin County, Mississippi, to the Scenic Rivers Development Alliance, an instrumentality of the State of Mississippi. The alliance must use the land for public recreation and fish and wildlife habitat.\nThe alliance must pay for the land in cash in an amount equal to the fair market value of the land. The alliance must also pay at closing any reasonable appraisal, survey, and closing costs.\nThe alliance may not subsequently convey the land to a nonpublic entity, nor subdivide the land into residential lots.\nThe conveyance must be subject to a written agreement under which the alliance (1) agrees to cover the costs of upkeep and maintenance of the Okhissa Lake Dam, and (2) assumes responsibility and liability for compliance with all federal and state dam safety laws and regulations. Under the agreement, the Forest Service must also reserve (1) easements on the land for certain public roads and trails; and (2) all mineral rights, oil and gas rights, and all other subsurface rights in the conveyed land.\nProceeds from the sale of the land must be deposited into a fund for the acquisition of land and interests in land for the National Forest System.\nThe bill exempts the Forest Service from certain environmental review requirements when carrying out the conveyance.",
@@ -43,7 +43,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/2440",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2440.xml",
-    "source_updated": "2026-12-21T17:50:21Z"
+    "source_updated": "2026-12-22T15:50:22Z"
   },
   "sections": 1,
   "family_line": null,
@@ -81,6 +81,20 @@
     "changes": [],
     "total": 0
   },
-  "cbo_list": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-2440",
+        "title": "S. 2440, a bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes",
+        "date": "2026-09-28",
+        "url": "https://www.cbo.gov/publication/62812",
+        "description": "As reported by the Senate Committee on Agriculture, Nutrition, and Forestry on October 27, 2025"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
   "price_tag": null
 }

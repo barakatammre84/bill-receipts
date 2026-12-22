@@ -8,16 +8,21 @@
     "id": "119-s-6088",
     "label": "S. 6088",
     "title": "Export Controls Modernization Act of 2026",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-12-20",
-      "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent."
+      "date": "2026-12-21",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Cotton, Tom [R-AR]",
     "crs_summary": "",
     "crs_summary_version": "",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/uslm/BILLS-119s6088enr.xml"
+      },
       {
         "type": "Engrossed in Senate",
         "date": "2026-12-20T05:00:00Z",
@@ -26,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
-    "source_updated": "2026-12-21T16:16:23Z"
+    "source_updated": "2026-12-22T11:58:23Z"
   },
   "sections": 8,
   "family_line": null,
@@ -51,7 +56,69 @@
   ],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
-  "cbo_list": null,
+  "versions": {
+    "from": {
+      "type": "Enrolled Bill",
+      "date": "",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/uslm/BILLS-119s6088enr.xml"
+    },
+    "to": {
+      "type": "Engrossed in Senate",
+      "date": "2026-12-20",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm"
+    },
+    "changes": [
+      {
+        "kind": "added",
+        "where": "Sec. 2",
+        "heading": "LICENSE REQUIREMENT FOR EXPORTS OF COVERED INTEGRATED CIRCUITS",
+        "detail": "LICENSE REQUIREMENT FOR EXPORTS OF COVERED INTEGRATED CIRCUITS TO COUNTRIES OF CONCERN. The Export Controls Act of 2018 (50 U.S.C. 4811 et seq.) is amended by inserting after section 1758 the …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 1758A",
+        "heading": "CONTROL OF EXPORTS OF COVERED INTEGRATED CIRCUITS",
+        "detail": "CONTROL OF EXPORTS OF COVERED INTEGRATED CIRCUITS. ``(a) License Requirement.--"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 3",
+        "heading": "MULTILATERAL ALIGNMENT OF CONTROLS ON SEMICONDUCTOR",
+        "detail": "MULTILATERAL ALIGNMENT OF CONTROLS ON SEMICONDUCTOR MANUFACTURING EQUIPMENT. (a) Review.-- (1) In general.--Not later than 90 days after the date of the enactment of this Act, and annually thereafter …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 4",
+        "heading": "CHIP SECURITY",
+        "detail": "CHIP SECURITY. (a) Sense of Congress.--It is the sense of Congress that-- (1) technology developed in the United States should serve as the foundation for the global ecosystem of artificial …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 5",
+        "heading": "STRENGTHENING ENFORCEMENT, LICENSE PROCESSING, AND IMPACT",
+        "detail": "STRENGTHENING ENFORCEMENT, LICENSE PROCESSING, AND IMPACT ASSESSMENTS UNDER THE EXPORT CONTROL REFORM ACT OF 2018. (a) Increase in Civil Penalties.-- (1) In general.--Section 1760(c)(1)(A) of the …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 6",
+        "heading": "BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS",
+        "detail": "BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS. (a) Sense of Congress.--It is the sense of Congress that-- (1) artificial intelligence models owned by United States private sector entities are …"
+      },
+      {
+        "kind": "added",
+        "where": "Sec. 7",
+        "heading": "EXTENSION OF FENTANYL SANCTIONS ACT",
+        "detail": "EXTENSION OF FENTANYL SANCTIONS ACT. Section 7234 of the Fentanyl Sanctions Act (21 U.S.C. 2334) is amended by striking ``the date that is 7 years after the date of the enactment of this Act'' and …"
+      }
+    ],
+    "total": 7
+  },
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list yet.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
   "price_tag": null
 }

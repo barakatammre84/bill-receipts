@@ -8,14 +8,14 @@
     "id": "119-s-3923",
     "label": "S. 3923",
     "title": "Weather Research and Forecasting Innovation Reauthorization Act of 2026",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-11-12",
-      "text": "Held at the desk."
+      "date": "2026-12-21",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Cruz, Ted [R-TX]",
-    "crs_summary": "",
-    "crs_summary_version": "",
+    "crs_summary": "Weather Research and Forecasting Innovation Reauthorization Act of 2026\nThis bill reauthorizes, revises, and establishes several programs related to weather forecasting, monitoring, and research. \nThe bill reauthorizes through FY2031 programs that are administered by the National Oceanic and Atmospheric Administration (NOAA), including the U.S. Weather Research Program and the Integrated Ocean Observing System. It also provides statutory authority for NOAA's Verification of the Origins of Rotation in Tornadoes Experiment (known as VORTEX-USA).\nThe bill also requires NOAA to establish programs that support weather forecasting technology, including improvements to radar accuracy, weather forecasting in underserved areas, and coastal flooding forecasting. The bill provides statutory authority for NOAA to contract with the private sector to obtain weather-related data and a pilot program to test the compatibility of this data with NOAA infrastructure. \nIn addition, NOAA must improve weather-related communication systems, including those related to hazardous weather events, through system upgrades that use more modern technology (e.g., cloud-based services) and that allow for expanded coverage (e.g., in rural areas).\nNOAA must also administer programs that support weather forecasting for agricultural and water management, including pilot programs to improve precipitation forecasts in the western and central states and a soil moisture monitoring network. \nFinally, the bill requires",
+    "crs_summary_version": "Passed Senate",
     "cbo": [
       {
         "date": "2026-10-16T19:43:00Z",
@@ -43,7 +43,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3923",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3923.xml",
-    "source_updated": "2026-12-21T18:50:22Z"
+    "source_updated": "2026-12-22T14:50:25Z"
   },
   "sections": 87,
   "family_line": null,
@@ -479,6 +479,20 @@
     ],
     "total": 301
   },
-  "cbo_list": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-3923",
+        "title": "S. 3923, Weather Research and Forecasting Innovation Reauthorization Act of 2026",
+        "date": "2026-10-16",
+        "url": "https://www.cbo.gov/publication/62862",
+        "description": "As reported by the Senate Committee on Commerce, Science, and Transportation on September 28, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
   "price_tag": null
 }
