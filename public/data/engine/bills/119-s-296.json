@@ -54,12 +54,6 @@
     "changes": [],
     "total": 0
   },
-  "cbo_list": {
-    "estimated_before_vote": false,
-    "headline": "No CBO cost estimate on CBO's list yet.",
-    "estimates": [],
-    "earlier_versions": [],
-    "weekly_summary": null
-  },
+  "cbo_list": null,
   "price_tag": null
 }

@@ -1,7 +1,7 @@
 {
   "note": "Political action committees that the Federal Election Commission lists as connected to an organization in our lobbying data, matched by name, and their direct gifts to candidates this cycle by the candidate's party.",
   "cycle": 2026,
-  "checked_on": "2026-12-17",
+  "checked_on": "2026-12-23",
   "source": {
     "label": "official_record",
     "src": "https://www.fec.gov/data/browse-data/?tab=bulk-data",
@@ -25,10 +25,10 @@
         "id": "C00002469",
         "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
         "connected": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-        "dem": 2251000,
+        "dem": 2378000,
         "rep": 73500,
-        "other": 65000,
-        "candidates": 314,
+        "other": 60000,
+        "candidates": 326,
         "url": "https://www.fec.gov/data/committee/C00002469/?cycle=2026"
       }
     ],
@@ -39,8 +39,8 @@
         "connected": "AMERICAN TRUCKING ASSOCIATIONS INC.",
         "dem": 113500,
         "rep": 237350,
-        "other": 7500,
-        "candidates": 130,
+        "other": 8500,
+        "candidates": 131,
         "url": "https://www.fec.gov/data/committee/C00002881/?cycle=2026"
       }
     ],
@@ -87,8 +87,8 @@
         "connected": "NATIONAL ASSOCIATION OF REALTORS",
         "dem": 1900450,
         "rep": 2167500,
-        "other": 84500,
-        "candidates": 524,
+        "other": 79500,
+        "candidates": 523,
         "url": "https://www.fec.gov/data/committee/C00030718/?cycle=2026"
       }
     ],
@@ -99,8 +99,8 @@
         "connected": "INDEPENDENT COMMUNITY BANKERS OF AMERICA",
         "dem": 250500,
         "rep": 376000,
-        "other": 3500,
-        "candidates": 183,
+        "other": 0,
+        "candidates": 182,
         "url": "https://www.fec.gov/data/committee/C00032698/?cycle=2026"
       }
     ],
@@ -138,6 +138,18 @@
         "other": 0,
         "candidates": 34,
         "url": "https://www.fec.gov/data/committee/C00035535/?cycle=2026"
+      }
+    ],
+    "national-retail-federation": [
+      {
+        "id": "C00040329",
+        "name": "NATIONAL RETAIL FEDERATION RETAILPAC",
+        "connected": "NATIONAL RETAIL FEDERATION",
+        "dem": 16500,
+        "rep": 47500,
+        "other": 1000,
+        "candidates": 49,
+        "url": "https://www.fec.gov/data/committee/C00040329/?cycle=2026"
       }
     ],
     "american-society-of-association-executives": [
@@ -371,8 +383,8 @@
         "connected": "PRUDENTIAL FINANCIAL, INC.",
         "dem": 170500,
         "rep": 199500,
-        "other": 1500,
-        "candidates": 117,
+        "other": 0,
+        "candidates": 116,
         "url": "https://www.fec.gov/data/committee/C00127779/?cycle=2026"
       },
       {
@@ -393,8 +405,8 @@
         "connected": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
         "dem": 832000,
         "rep": 853000,
-        "other": 12000,
-        "candidates": 260,
+        "other": 7000,
+        "candidates": 259,
         "url": "https://www.fec.gov/data/committee/C00130773/?cycle=2026"
       }
     ],
@@ -499,10 +511,10 @@
         "id": "C00235853",
         "name": "HUMAN RIGHTS CAMPAIGN PAC",
         "connected": "HUMAN RIGHTS CAMPAIGN",
-        "dem": 265946,
+        "dem": 439980,
         "rep": 0,
-        "other": -2500,
-        "candidates": 89,
+        "other": 4950,
+        "candidates": 130,
         "url": "https://www.fec.gov/data/committee/C00235853/?cycle=2026"
       }
     ],
@@ -578,6 +590,30 @@
         "url": "https://www.fec.gov/data/committee/C00290973/?cycle=2026"
       }
     ],
+    "freeport-mcmoran-inc": [
+      {
+        "id": "C00320101",
+        "name": "FREEPORT-MCMORAN INC. CITIZENSHIP COMMITTEE",
+        "connected": "FREEPORT-MCMORAN INC.",
+        "dem": 57000,
+        "rep": 72500,
+        "other": 5000,
+        "candidates": 28,
+        "url": "https://www.fec.gov/data/committee/C00320101/?cycle=2026"
+      }
+    ],
+    "berkshire-hathaway-energy": [
+      {
+        "id": "C00324483",
+        "name": "BERKSHIRE HATHAWAY ENERGY COMPANY PAC",
+        "connected": "BERKSHIRE HATHAWAY ENERGY COMPANY",
+        "dem": 55000,
+        "rep": 97000,
+        "other": 1000,
+        "candidates": 62,
+        "url": "https://www.fec.gov/data/committee/C00324483/?cycle=2026"
+      }
+    ],
     "airports-council-international-north-america": [
       {
         "id": "C00341800",
@@ -621,8 +657,8 @@
         "connected": "VISA INC",
         "dem": 223000,
         "rep": 223500,
-        "other": 11000,
-        "candidates": 135,
+        "other": 10000,
+        "candidates": 134,
         "url": "https://www.fec.gov/data/committee/C00365122/?cycle=2026"
       }
     ],
@@ -631,10 +667,10 @@
         "id": "C00365502",
         "name": "BWX TECHNOLOGIES, INC POLITICAL ACTION COMMITTEE",
         "connected": "BWX TECHNOLOGIES INC",
-        "dem": 65500,
-        "rep": 247000,
+        "dem": 80500,
+        "rep": 298000,
         "other": 15000,
-        "candidates": 79,
+        "candidates": 83,
         "url": "https://www.fec.gov/data/committee/C00365502/?cycle=2026"
       }
     ],
@@ -705,8 +741,8 @@
         "connected": "AMERIPRISE FINANCIAL INC.",
         "dem": 161500,
         "rep": 192000,
-        "other": 4000,
-        "candidates": 116,
+        "other": 1500,
+        "candidates": 115,
         "url": "https://www.fec.gov/data/committee/C00414474/?cycle=2026"
       }
     ],
@@ -717,8 +753,8 @@
         "connected": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
         "dem": 237000,
         "rep": 285000,
-        "other": 7500,
-        "candidates": 138,
+        "other": 5500,
+        "candidates": 137,
         "url": "https://www.fec.gov/data/committee/C00431312/?cycle=2026"
       }
     ],
@@ -770,6 +806,18 @@
         "url": "https://www.fec.gov/data/committee/C00442020/?cycle=2026"
       }
     ],
+    "cintas": [
+      {
+        "id": "C00449165",
+        "name": "CINTAS CORPORATION PARTNERS PAC",
+        "connected": "CINTAS CORPORATION",
+        "dem": 5000,
+        "rep": 34000,
+        "other": 0,
+        "candidates": 16,
+        "url": "https://www.fec.gov/data/committee/C00449165/?cycle=2026"
+      }
+    ],
     "u-s-travel-association": [
       {
         "id": "C00457754",
@@ -787,9 +835,9 @@
         "id": "C00466813",
         "name": "HUMANE WORLD ACTION FUND POLITICAL ACTION COMMITTEE",
         "connected": "HUMANE WORLD ACTION FUND",
-        "dem": 192000,
-        "rep": 75000,
-        "other": 1000,
+        "dem": 194000,
+        "rep": 77500,
+        "other": 0,
         "candidates": 124,
         "url": "https://www.fec.gov/data/committee/C00466813/?cycle=2026"
       }
@@ -1008,6 +1056,18 @@
         "other": 0,
         "candidates": 0,
         "url": "https://www.fec.gov/data/committee/C00904524/?cycle=2026"
+      }
+    ],
+    "coalition-for-a-prosperous-america": [
+      {
+        "id": "C00929547",
+        "name": "MAKE IT HERE PAC (COALITION FOR A PROSPEROUS AMERICA PAC)",
+        "connected": "COALITION FOR A PROSPEROUS AMERICA",
+        "dem": 0,
+        "rep": 0,
+        "other": 0,
+        "candidates": 0,
+        "url": "https://www.fec.gov/data/committee/C00929547/?cycle=2026"
       }
     ],
     "american-rivers-action-fund": [

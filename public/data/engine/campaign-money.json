@@ -1,7 +1,7 @@
 {
   "note": "Campaign money for each member of Congress in this two-year election cycle, from the Federal Election Commission's bulk data. Receipts are what the member's own campaign committee reported. Top committees are political action committees and other committees that gave directly to the campaign. Spending by outside groups for or against a member is not included.",
   "cycle": 2026,
-  "checked_on": "2026-12-17",
+  "checked_on": "2026-12-23",
   "source": {
     "label": "official_record",
     "src": "https://www.fec.gov/data/browse-data/?tab=bulk-data",
@@ -220,7 +220,7 @@
           "amount": 10000
         },
         {
-          "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
+          "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
           "amount": 10000
         }
       ]
@@ -254,7 +254,7 @@
           "amount": 15000
         },
         {
-          "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
+          "name": "TOMORROW IS MEANINGFUL PAC",
           "amount": 15000
         }
       ]
@@ -374,7 +374,7 @@
           "amount": 10000
         },
         {
-          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+          "name": "WATERPAC - NATIONAL RURAL WATER ASSOCIATION POLITICAL COMMITTEE",
           "amount": 10000
         },
         {
@@ -544,11 +544,11 @@
           "amount": 10000
         },
         {
-          "name": "AMERICAN EXPRESS COMPANY POLITICAL ACTION COMMITTEE (AXPPAC)",
+          "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
           "amount": 10000
         },
         {
-          "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+          "name": "AMERICAN EXPRESS COMPANY POLITICAL ACTION COMMITTEE (AXPPAC)",
           "amount": 10000
         }
       ]
@@ -944,6 +944,10 @@
           "amount": 10000
         },
         {
+          "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+          "amount": 10000
+        },
+        {
           "name": "THE BOEING COMPANY PAC",
           "amount": 10000
         },
@@ -953,10 +957,6 @@
         },
         {
           "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-          "amount": 10000
-        },
-        {
-          "name": "AIR LINE PILOTS ASSOCIATION PAC",
           "amount": 10000
         }
       ]
@@ -1114,11 +1114,11 @@
           "amount": 10000
         },
         {
-          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+          "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
           "amount": 10000
         },
         {
-          "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
+          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
@@ -1182,10 +1182,6 @@
           "amount": 10000
         },
         {
-          "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-          "amount": 10000
-        },
-        {
           "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
           "amount": 10000
         },
@@ -1194,7 +1190,11 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+          "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
+          "amount": 10000
+        },
+        {
+          "name": "DOMINION ENERGY, INC. POLITICAL ACTION COMMITTEE - DOMINION PAC",
           "amount": 10000
         }
       ]
@@ -1326,11 +1326,11 @@
           "amount": 10000
         },
         {
-          "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+          "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
           "amount": 10000
         },
         {
-          "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+          "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
           "amount": 10000
         }
       ]
@@ -1432,7 +1432,7 @@
           "amount": 10000
         },
         {
-          "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+          "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
           "amount": 10000
         }
       ]
@@ -1496,11 +1496,11 @@
           "amount": 10000
         },
         {
-          "name": "DELTA DENTAL PLANS ASSOCIATION PAC",
-          "amount": 10000
+          "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+          "amount": 7500
         },
         {
-          "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+          "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
           "amount": 7500
         }
       ]
@@ -1560,11 +1560,11 @@
           "amount": 10000
         },
         {
-          "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
+          "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
           "amount": 10000
         },
         {
-          "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+          "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
           "amount": 10000
         },
         {
@@ -1602,7 +1602,7 @@
           "amount": 10000
         },
         {
-          "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
+          "name": "HISPANIC LEADERSHIP TRUST",
           "amount": 10000
         }
       ]
@@ -1828,6 +1828,10 @@
           "amount": 14000
         },
         {
+          "name": "CRH AMERICAS, INC. PAC",
+          "amount": 13000
+        },
+        {
           "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
           "amount": 10000
         },
@@ -1838,10 +1842,6 @@
         {
           "name": "SOUTHWEST AIRLINES PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE (SWAPA PAC)",
           "amount": 10000
-        },
-        {
-          "name": "CRH AMERICAS, INC. PAC",
-          "amount": 9000
         }
       ]
     },
@@ -1938,11 +1938,11 @@
           "amount": 10000
         },
         {
-          "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+          "name": "CENCORA, INC. PAC",
           "amount": 10000
         },
         {
-          "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+          "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
           "amount": 10000
         }
       ]
@@ -1972,11 +1972,11 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
           "amount": 10000
         },
         {
-          "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+          "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
           "amount": 10000
         }
       ]
@@ -2256,12 +2256,12 @@
     "J000289": {
       "cand_id": "H6OH04082",
       "name": "JORDAN, JAMES D.",
-      "receipts": 6159410.5,
-      "individuals": 4135539.46,
-      "pacs": 680065.34,
+      "receipts": 6180910.5,
+      "individuals": 4136539.46,
+      "pacs": 690565.34,
       "party": 0,
       "self": 0,
-      "cash": 1816600.24,
+      "cash": 1829100.24,
       "debts": 0,
       "through": "2026-11-23",
       "top_committees": [
@@ -2350,7 +2350,7 @@
           "amount": 10000
         },
         {
-          "name": "OCEAN SPRAY CRANBERRIES INC. POLITICAL ACTION COMMITTEE",
+          "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
           "amount": 10000
         }
       ]
@@ -2486,8 +2486,8 @@
           "amount": 12500
         },
         {
-          "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
-          "amount": 11000
+          "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+          "amount": 10994
         }
       ]
     },
@@ -2576,6 +2576,10 @@
           "amount": 10000
         },
         {
+          "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
+          "amount": 10000
+        },
+        {
           "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
@@ -2585,10 +2589,6 @@
         },
         {
           "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
-          "amount": 10000
-        },
-        {
-          "name": "GOOGLE LLC NETPAC",
           "amount": 10000
         }
       ]
@@ -2656,7 +2656,7 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "AMERICAN MOBILIZATION PAC",
           "amount": 10000
         }
       ]
@@ -2724,7 +2724,7 @@
           "amount": 10000
         },
         {
-          "name": "AIR LINE PILOTS ASSOCIATION PAC",
+          "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
           "amount": 10000
         }
       ]
@@ -2754,11 +2754,11 @@
           "amount": 10000
         },
         {
-          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+          "name": "AMERICA'S CREDIT UNIONS PAC",
           "amount": 10000
         },
         {
-          "name": "AMERICA'S CREDIT UNIONS PAC",
+          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -2792,7 +2792,7 @@
           "amount": 5000
         },
         {
-          "name": "VICTORY EAST",
+          "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
           "amount": 5000
         }
       ]
@@ -2962,7 +2962,7 @@
           "amount": 10000
         },
         {
-          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+          "name": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -3086,8 +3086,8 @@
           "amount": 6250
         },
         {
-          "name": "PREMERA BLUE CROSS POLITICAL ACTION COMMITTEE/PREMERA PAC",
-          "amount": 5000
+          "name": "CGI TECHNOLOGIES AND SOLUTIONS INC. PAC",
+          "amount": 5500
         }
       ]
     },
@@ -3460,7 +3460,7 @@
           "amount": 10000
         },
         {
-          "name": "ALABAMA POWER CO EMPLOYEES FEDERAL POLITICAL ACTION CMTE (APC EMPLOYEES FEDERAL PAC)",
+          "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -4140,7 +4140,7 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+          "name": "ALZHEIMERS IMPACT MOVEMENT POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -4166,7 +4166,7 @@
           "amount": 10000
         },
         {
-          "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+          "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
           "amount": 10000
         },
         {
@@ -4174,7 +4174,7 @@
           "amount": 10000
         },
         {
-          "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
+          "name": "AIR LINE PILOTS ASSOCIATION PAC",
           "amount": 10000
         }
       ]
@@ -4310,7 +4310,7 @@
           "amount": 10000
         },
         {
-          "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
+          "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
           "amount": 10000
         }
       ]
@@ -4434,6 +4434,10 @@
           "amount": 10000
         },
         {
+          "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
+          "amount": 10000
+        },
+        {
           "name": "BWX TECHNOLOGIES, INC POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
@@ -4443,10 +4447,6 @@
         },
         {
           "name": "NELSON MULLINS RILEY & SCARBOROUGH, LLP FEDERAL POLITICAL COMMITTEE",
-          "amount": 10000
-        },
-        {
-          "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -4578,11 +4578,11 @@
           "amount": 7000
         },
         {
-          "name": "ASSOCIATION OF FUNDRAISING PROFESSIONALS POLITICAL ACTION COMMITTEE",
-          "amount": 6500
+          "name": "SAMSUNG ELECTRONICS AMERICA INC POLITICAL ACTION COMMITTEE",
+          "amount": 7000
         },
         {
-          "name": "HY-VEE INC EMPLOYEES' POLITICAL ACTION COMMITTEE",
+          "name": "ASSOCIATION OF FUNDRAISING PROFESSIONALS POLITICAL ACTION COMMITTEE",
           "amount": 6500
         }
       ]
@@ -5008,11 +5008,11 @@
       "through": "2026-11-23",
       "top_committees": [
         {
-          "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
+          "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
           "amount": 10000
         },
         {
-          "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
+          "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
           "amount": 10000
         },
         {
@@ -5152,11 +5152,11 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
           "amount": 10000
         },
         {
-          "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
@@ -5186,11 +5186,11 @@
           "amount": 5000
         },
         {
-          "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+          "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
           "amount": 5000
         },
         {
-          "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
+          "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
           "amount": 5000
         },
         {
@@ -5492,15 +5492,15 @@
           "amount": 10000
         },
         {
-          "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
-          "amount": 10000
-        },
-        {
           "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
           "amount": 10000
         },
         {
           "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+          "amount": 10000
+        },
+        {
+          "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
           "amount": 10000
         }
       ]
@@ -5700,11 +5700,11 @@
           "amount": 10000
         },
         {
-          "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+          "name": "PHILLIPS 66 PAC",
           "amount": 10000
         },
         {
-          "name": "PHILLIPS 66 PAC",
+          "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -6104,11 +6104,11 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "PROTECTIVE LIFE CORPORATION FEDERAL POLITICAL ACTION COMMITTEE ('PROTECTIVEPAC')",
           "amount": 10000
         },
         {
-          "name": "PROTECTIVE LIFE CORPORATION FEDERAL POLITICAL ACTION COMMITTEE ('PROTECTIVEPAC')",
+          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
@@ -6278,11 +6278,11 @@
           "amount": 10000
         },
         {
-          "name": "LOWE'S COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+          "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
           "amount": 10000
         },
         {
-          "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+          "name": "LOWE'S COMPANIES, INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -6448,11 +6448,11 @@
           "amount": 10000
         },
         {
-          "name": "COX ENTERPRISES PAC (COXPAC) INC.",
+          "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
           "amount": 10000
         },
         {
-          "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
+          "name": "COX ENTERPRISES PAC (COXPAC) INC.",
           "amount": 10000
         }
       ]
@@ -6478,15 +6478,15 @@
           "amount": 10000
         },
         {
+          "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
+          "amount": 10000
+        },
+        {
           "name": "CONSTELLATION ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (CEPAC)",
           "amount": 10000
         },
         {
           "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
-          "amount": 10000
-        },
-        {
-          "name": "REPUBLICAN GOVERNANCE GROUP/TUESDAY GROUP PAC",
           "amount": 10000
         }
       ]
@@ -6814,10 +6814,6 @@
           "amount": 8500
         },
         {
-          "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
-          "amount": 7500
-        },
-        {
           "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
           "amount": 5000
         },
@@ -6827,6 +6823,10 @@
         },
         {
           "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+          "amount": 5000
+        },
+        {
+          "name": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC. POLITICAL ACTION COMMITTEE",
           "amount": 5000
         }
       ]
@@ -6920,16 +6920,16 @@
           "amount": 5000
         },
         {
+          "name": "MOUNTAINEER PAC",
+          "amount": 5000
+        },
+        {
+          "name": "AMERICAN REVIVAL PAC",
+          "amount": 5000
+        },
+        {
           "name": "LAND OF OPPORTUNITY PAC",
           "amount": 4000
-        },
-        {
-          "name": "MAGGIE'S LIST",
-          "amount": 3100
-        },
-        {
-          "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
-          "amount": 2500
         }
       ]
     },
@@ -7060,11 +7060,11 @@
           "amount": 10000
         },
         {
-          "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+          "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
-          "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
+          "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -7128,11 +7128,11 @@
           "amount": 10000
         },
         {
-          "name": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS POLITICAL ACTION COMMITTEE",
+          "name": "FRESENIUS MEDICAL CARE HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
-          "name": "FRESENIUS MEDICAL CARE HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
+          "name": "AMERICAN ASSOCIATION OF NURSE PRACTITIONERS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -7354,11 +7354,11 @@
       "through": "2026-11-23",
       "top_committees": [
         {
-          "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
+          "name": "PROGRESSIVE TURNOUT PROJECT",
           "amount": 10000
         },
         {
-          "name": "PROGRESSIVE TURNOUT PROJECT",
+          "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
           "amount": 10000
         },
         {
@@ -7520,7 +7520,15 @@
       "through": "2026-11-23",
       "top_committees": [
         {
+          "name": "CENCORA, INC. PAC",
+          "amount": 10000
+        },
+        {
           "name": "PFIZER INC. PAC",
+          "amount": 10000
+        },
+        {
+          "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
           "amount": 10000
         },
         {
@@ -7529,14 +7537,6 @@
         },
         {
           "name": "VERIZON COMMUNICATIONS, INC. POLITICAL ACTION COMMITTEE (VERIZON PAC)",
-          "amount": 10000
-        },
-        {
-          "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
-          "amount": 10000
-        },
-        {
-          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -7842,7 +7842,7 @@
           "amount": 10000
         },
         {
-          "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+          "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
           "amount": 10000
         }
       ]
@@ -7940,11 +7940,11 @@
           "amount": 10000
         },
         {
-          "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+          "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
           "amount": 10000
         },
         {
-          "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+          "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
           "amount": 10000
         }
       ]
@@ -8106,15 +8106,15 @@
           "amount": 7500
         },
         {
+          "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
+          "amount": 5000
+        },
+        {
           "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
           "amount": 5000
         },
         {
           "name": "THE GOLDMAN SACHS GROUP, INC. POLITICAL ACTION COMMITTEE",
-          "amount": 5000
-        },
-        {
-          "name": "MOLINA HEALTHCARE, INC. PAC",
           "amount": 5000
         }
       ]
@@ -8280,11 +8280,11 @@
           "amount": 10000
         },
         {
-          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+          "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
           "amount": 10000
         },
         {
-          "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
+          "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
           "amount": 10000
         }
       ]
@@ -8422,40 +8422,6 @@
         {
           "name": "BULLDOG PAC",
           "amount": 5000
-        }
-      ]
-    },
-    "G000585": {
-      "cand_id": "H8CA34266",
-      "name": "GOMEZ, JIMMY",
-      "receipts": 1421226.57,
-      "individuals": 827658.96,
-      "pacs": 590111.6,
-      "party": 32.68,
-      "self": 0,
-      "cash": 580261.7,
-      "debts": 104033.52,
-      "through": "2026-11-23",
-      "top_committees": [
-        {
-          "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
-          "amount": 10000
-        },
-        {
-          "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL NO. 12 FEDERAL PAC",
-          "amount": 10000
-        },
-        {
-          "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
-          "amount": 10000
-        },
-        {
-          "name": "TURQUOISE PAC",
-          "amount": 10000
-        },
-        {
-          "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
-          "amount": 10000
         }
       ]
     },
@@ -8782,7 +8748,7 @@
           "amount": 10000
         },
         {
-          "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+          "name": "AMERICAN COUNCIL OF LIFE INSURERS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -8812,7 +8778,7 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+          "name": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
           "amount": 10000
         },
         {
@@ -8850,7 +8816,7 @@
           "amount": 10000
         },
         {
-          "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+          "name": "FAIR SHOT PAC",
           "amount": 10000
         }
       ]
@@ -8880,11 +8846,11 @@
           "amount": 10000
         },
         {
-          "name": "AIR LINE PILOTS ASSOCIATION PAC",
+          "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
           "amount": 10000
         },
         {
-          "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
+          "name": "AIR LINE PILOTS ASSOCIATION PAC",
           "amount": 10000
         }
       ]
@@ -9054,7 +9020,7 @@
           "amount": 10000
         },
         {
-          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+          "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
           "amount": 10000
         }
       ]
@@ -9118,11 +9084,11 @@
           "amount": 5000
         },
         {
-          "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+          "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
           "amount": 5000
         },
         {
-          "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+          "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
           "amount": 5000
         }
       ]
@@ -9152,11 +9118,11 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+          "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
           "amount": 10000
         },
         {
-          "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+          "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
           "amount": 10000
         }
       ]
@@ -9246,7 +9212,7 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+          "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
           "amount": 10000
         },
         {
@@ -9254,7 +9220,7 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
           "amount": 10000
         },
         {
@@ -9280,11 +9246,11 @@
           "amount": 10000
         },
         {
-          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+          "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
           "amount": 10000
         },
         {
-          "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
+          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
@@ -9318,15 +9284,15 @@
           "amount": 10000
         },
         {
+          "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+          "amount": 10000
+        },
+        {
           "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
           "amount": 7500
         },
         {
           "name": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS (IPAL)",
-          "amount": 5000
-        },
-        {
-          "name": "NATIONAL ELEVATOR CONSTRUCTORS PAC/ INTN'L  UNION OF ELEVATOR CONSTRUCTORS (NEC PAC)",
           "amount": 5000
         }
       ]
@@ -9518,11 +9484,11 @@
           "amount": 10000
         },
         {
-          "name": "SOUTHERN COMPANY EMPLOYEES PAC",
+          "name": "UNITED STATES STEEL CORPORATION POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
-          "name": "UNITED STATES STEEL CORPORATION POLITICAL ACTION COMMITTEE",
+          "name": "SOUTHERN COMPANY EMPLOYEES PAC",
           "amount": 10000
         },
         {
@@ -9832,11 +9798,11 @@
           "amount": 10000
         },
         {
-          "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
+          "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
           "amount": 10000
         },
         {
-          "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+          "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
           "amount": 10000
         }
       ]
@@ -9858,11 +9824,11 @@
           "amount": 10000
         },
         {
-          "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
+          "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
           "amount": 10000
         },
         {
-          "name": "AMERICAN ACADEMY OF OPHTHALMOLOGY INC POLITICAL COMMITTEE (OPHTHPAC)",
+          "name": "AMERICAN COLLEGE OF PHYSICIAN SERVICES INC PAC; AKA ACP SERVICES PAC",
           "amount": 10000
         },
         {
@@ -9870,7 +9836,7 @@
           "amount": 10000
         },
         {
-          "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
+          "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -9888,11 +9854,11 @@
       "through": "2026-11-23",
       "top_committees": [
         {
-          "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+          "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
-          "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+          "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
           "amount": 10000
         },
         {
@@ -10262,6 +10228,10 @@
       "through": "2026-11-23",
       "top_committees": [
         {
+          "name": "BWX TECHNOLOGIES, INC POLITICAL ACTION COMMITTEE",
+          "amount": 10000
+        },
+        {
           "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
           "amount": 10000
         },
@@ -10275,10 +10245,6 @@
         },
         {
           "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-          "amount": 10000
-        },
-        {
-          "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
           "amount": 10000
         }
       ]
@@ -10444,11 +10410,11 @@
           "amount": 5000
         },
         {
-          "name": "FEDERATION OF AMERICAN HOSPITALS PAC",
+          "name": "NELSON MULLINS RILEY & SCARBOROUGH, LLP FEDERAL POLITICAL COMMITTEE",
           "amount": 5000
         },
         {
-          "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
+          "name": "FEDERATION OF AMERICAN HOSPITALS PAC",
           "amount": 5000
         }
       ]
@@ -10500,6 +10466,10 @@
       "through": "2026-11-23",
       "top_committees": [
         {
+          "name": "CENCORA, INC. PAC",
+          "amount": 10000
+        },
+        {
           "name": "FRESENIUS MEDICAL CARE HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
@@ -10513,10 +10483,6 @@
         },
         {
           "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-          "amount": 10000
-        },
-        {
-          "name": "NATIONAL COMMUNITY PHARMACISTS ASSOCIATION - PAC",
           "amount": 10000
         }
       ]
@@ -10870,7 +10836,7 @@
       "party": 0,
       "self": 50000,
       "cash": 173352.16,
-      "debts": 360928.39,
+      "debts": 0,
       "through": "2026-11-23",
       "top_committees": [
         {
@@ -10976,11 +10942,11 @@
       "through": "2026-11-23",
       "top_committees": [
         {
-          "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+          "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
           "amount": 10000
         },
         {
-          "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+          "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
           "amount": 10000
         },
         {
@@ -10994,40 +10960,6 @@
         {
           "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
           "amount": 10000
-        }
-      ]
-    },
-    "B000825": {
-      "cand_id": "H0CO03165",
-      "name": "BOEBERT, LAUREN",
-      "receipts": 1354386.06,
-      "individuals": 1024167.23,
-      "pacs": 228197.92,
-      "party": 0,
-      "self": 0,
-      "cash": 173508.46,
-      "debts": 0,
-      "through": "2026-11-23",
-      "top_committees": [
-        {
-          "name": "WESTERN SUGAR COOPERATIVE PAC",
-          "amount": 10000
-        },
-        {
-          "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
-          "amount": 10000
-        },
-        {
-          "name": "MAKING A SENSIBLE SHIFT IN ELECTIONS PAC",
-          "amount": 10000
-        },
-        {
-          "name": "ANTI-WOKE FUND",
-          "amount": 10000
-        },
-        {
-          "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
-          "amount": 7500
         }
       ]
     },
@@ -11090,11 +11022,11 @@
           "amount": 10000
         },
         {
-          "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
+          "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "AMERICAN REVIVAL PAC",
           "amount": 10000
         }
       ]
@@ -11192,11 +11124,11 @@
           "amount": 10000
         },
         {
-          "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
+          "name": "NATIONAL ROOFING CONTRACTORS ASSOCIATION ROOF PAC",
           "amount": 10000
         },
         {
-          "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
+          "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -11264,8 +11196,8 @@
           "amount": 8500
         },
         {
-          "name": "FREEDOM CAUCUS FUND",
-          "amount": 5092
+          "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+          "amount": 6500
         }
       ]
     },
@@ -11282,6 +11214,10 @@
       "through": "2026-11-23",
       "top_committees": [
         {
+          "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
+          "amount": 15000
+        },
+        {
           "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
           "amount": 15000
         },
@@ -11295,10 +11231,6 @@
         },
         {
           "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
-          "amount": 10000
-        },
-        {
-          "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
           "amount": 10000
         }
       ]
@@ -11354,11 +11286,11 @@
           "amount": 10000
         },
         {
-          "name": "HONOR COURAGE COMMITMENT PAC",
+          "name": "BUNGE NORTH AMERICA INC POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
-          "name": "BUNGE NORTH AMERICA INC POLITICAL ACTION COMMITTEE",
+          "name": "HONOR COURAGE COMMITMENT PAC",
           "amount": 10000
         },
         {
@@ -11494,11 +11426,11 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
           "amount": 10000
         },
         {
-          "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
@@ -11562,11 +11494,11 @@
           "amount": 10000
         },
         {
-          "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+          "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+          "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
@@ -11698,11 +11630,11 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
+          "name": "HONOR COURAGE COMMITMENT PAC",
           "amount": 10000
         },
         {
-          "name": "HONOR COURAGE COMMITMENT PAC",
+          "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
           "amount": 10000
         },
         {
@@ -11902,15 +11834,15 @@
           "amount": 10000
         },
         {
+          "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
+          "amount": 10000
+        },
+        {
+          "name": "CRH AMERICAS, INC. PAC",
+          "amount": 10000
+        },
+        {
           "name": "EASTMANPAC-POLITICAL ACTION COMMITTEE OF EASTMAN CHEMICAL COMPANY",
-          "amount": 10000
-        },
-        {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-          "amount": 10000
-        },
-        {
-          "name": "PROFESSIONAL COMPOUNDING CENTERS OF AMERICA POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -12080,7 +12012,7 @@
           "amount": 10000
         },
         {
-          "name": "HEALTH CARE SERVICE CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+          "name": "THE OPTIONS CLEARING CORPORATION PAC",
           "amount": 10000
         }
       ]
@@ -12144,11 +12076,11 @@
           "amount": 5000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
           "amount": 5000
         },
         {
-          "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "amount": 5000
         }
       ]
@@ -12170,11 +12102,11 @@
           "amount": 10000
         },
         {
-          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+          "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
           "amount": 10000
         },
         {
-          "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
@@ -12284,7 +12216,7 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "AMERICAN MOBILIZATION PAC",
           "amount": 10000
         }
       ]
@@ -12352,7 +12284,7 @@
           "amount": 10000
         },
         {
-          "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
+          "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
           "amount": 10000
         }
       ]
@@ -12564,12 +12496,12 @@
     "F000474": {
       "cand_id": "H2NE01118",
       "name": "FLOOD, MIKE",
-      "receipts": 3058292.72,
-      "individuals": 1320967.49,
-      "pacs": 1496877.38,
+      "receipts": 3058567.72,
+      "individuals": 1321742.49,
+      "pacs": 1496377.38,
       "party": 0,
       "self": 0,
-      "cash": 4649.03,
+      "cash": 4924.03,
       "debts": 6045.9,
       "through": "2026-11-23",
       "top_committees": [
@@ -12646,11 +12578,11 @@
           "amount": 10000
         },
         {
-          "name": "AIR LINE PILOTS ASSOCIATION PAC",
+          "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
           "amount": 10000
         },
         {
-          "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
+          "name": "AIR LINE PILOTS ASSOCIATION PAC",
           "amount": 10000
         },
         {
@@ -12828,7 +12760,7 @@
           "amount": 10000
         },
         {
-          "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+          "name": "PARSONS CORPORATION POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -12994,11 +12926,11 @@
           "amount": 10000
         },
         {
-          "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+          "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
           "amount": 10000
         },
         {
-          "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+          "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
           "amount": 10000
         }
       ]
@@ -13096,11 +13028,11 @@
           "amount": 10000
         },
         {
-          "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+          "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
           "amount": 10000
         },
         {
-          "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+          "name": "ZIMMER BIOMET HOLDINGS, INC. POLITICAL ACTION COMMITTEE (A.K.A. 'ZIMMER BIOMET PAC')",
           "amount": 10000
         }
       ]
@@ -13232,11 +13164,11 @@
           "amount": 10000
         },
         {
-          "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+          "name": "CONQUERING CANCER PAC",
           "amount": 10000
         },
         {
-          "name": "CONQUERING CANCER PAC",
+          "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
           "amount": 10000
         }
       ]
@@ -13568,11 +13500,11 @@
           "amount": 10000
         },
         {
-          "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+          "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
           "amount": 10000
         },
         {
-          "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
+          "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
@@ -13788,12 +13720,12 @@
     "A000379": {
       "cand_id": "H2MO04207",
       "name": "ALFORD, MARK",
-      "receipts": 1655001.89,
-      "individuals": 867351.13,
-      "pacs": 734310.91,
+      "receipts": 1653001.89,
+      "individuals": 863851.13,
+      "pacs": 728810.91,
       "party": 200,
       "self": 0,
-      "cash": 754912.24,
+      "cash": 737520.24,
       "debts": 0,
       "through": "2026-11-23",
       "top_committees": [
@@ -13874,11 +13806,11 @@
           "amount": 10000
         },
         {
-          "name": "AMERICA'S CREDIT UNIONS PAC",
+          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "AMERICA'S CREDIT UNIONS PAC",
           "amount": 10000
         },
         {
@@ -14082,11 +14014,11 @@
           "amount": 10000
         },
         {
-          "name": "AIR LINE PILOTS ASSOCIATION PAC",
+          "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
           "amount": 10000
         },
         {
-          "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
+          "name": "AIR LINE PILOTS ASSOCIATION PAC",
           "amount": 10000
         }
       ]
@@ -14128,14 +14060,14 @@
     "G000599": {
       "cand_id": "H2NY10308",
       "name": "GOLDMAN, DANIEL",
-      "receipts": 8699480.02,
+      "receipts": 8812054.59,
       "individuals": 4997893.15,
       "pacs": 483751,
       "party": 613,
-      "self": 2450000,
-      "cash": 12358.21,
-      "debts": 7097702.31,
-      "through": "2026-09-30",
+      "self": 2550000,
+      "cash": 0,
+      "debts": 0,
+      "through": "2026-12-21",
       "top_committees": [
         {
           "name": "GULF STATES TOYOTA INC FEDERAL POLITICAL ACTION COMMITTEE",
@@ -14320,11 +14252,11 @@
           "amount": 10000
         },
         {
-          "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+          "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
           "amount": 10000
         },
         {
-          "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+          "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
           "amount": 10000
         }
       ]
@@ -14354,12 +14286,12 @@
           "amount": 6000
         },
         {
-          "name": "FREEDOM CAUCUS FUND",
-          "amount": 5070
+          "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+          "amount": 5500
         },
         {
-          "name": "COMMERCIAL METALS COMPANY PAC (CMC PAC)",
-          "amount": 5000
+          "name": "FREEDOM CAUCUS FUND",
+          "amount": 5070
         }
       ]
     },
@@ -14410,11 +14342,11 @@
       "through": "2026-11-23",
       "top_committees": [
         {
-          "name": "PAC TO THE FUTURE",
+          "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
           "amount": 10000
         },
         {
-          "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
+          "name": "PAC TO THE FUTURE",
           "amount": 10000
         },
         {
@@ -14422,11 +14354,11 @@
           "amount": 10000
         },
         {
-          "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+          "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
           "amount": 10000
         },
         {
-          "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+          "name": "AMERICAN ASSOCIATION OF CHILD & ADOLESCENT PSYCHIATRY PAC (AACAP-PAC)",
           "amount": 10000
         }
       ]
@@ -14482,11 +14414,11 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+          "name": "END CITIZENS UNITED",
           "amount": 10000
         },
         {
-          "name": "END CITIZENS UNITED",
+          "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
           "amount": 10000
         },
         {
@@ -14550,6 +14482,10 @@
           "amount": 10000
         },
         {
+          "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+          "amount": 10000
+        },
+        {
           "name": "DUKE ENERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (DUKEPAC)",
           "amount": 10000
         },
@@ -14559,10 +14495,6 @@
         },
         {
           "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
-          "amount": 10000
-        },
-        {
-          "name": "MILLIKEN & COMPANY PAC",
           "amount": 10000
         }
       ]
@@ -14626,11 +14558,11 @@
           "amount": 10000
         },
         {
-          "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+          "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
           "amount": 10000
         },
         {
-          "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+          "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
           "amount": 10000
         }
       ]
@@ -14664,7 +14596,7 @@
           "amount": 3000
         },
         {
-          "name": "THE GUARDIAN FUND",
+          "name": "INDEPENDENT BANKERS ASSOCIATION OF TEXAS FEDERAL PAC (IBAT FEDPAC)",
           "amount": 2500
         }
       ]
@@ -15064,11 +14996,11 @@
           "amount": 10000
         },
         {
-          "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+          "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
           "amount": 10000
         },
         {
-          "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+          "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
           "amount": 10000
         },
         {
@@ -15238,11 +15170,11 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
           "amount": 10000
         },
         {
-          "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
+          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -15268,15 +15200,15 @@
           "amount": 10000
         },
         {
+          "name": "NETJETS INC. PAC",
+          "amount": 10000
+        },
+        {
           "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
           "amount": 10000
         },
         {
           "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-          "amount": 10000
-        },
-        {
-          "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -15404,15 +15336,15 @@
           "amount": 10000
         },
         {
+          "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+          "amount": 6000
+        },
+        {
           "name": "AMERICA'S BOLD ERA PAC",
           "amount": 5000
         },
         {
           "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
-          "amount": 5000
-        },
-        {
-          "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
           "amount": 5000
         }
       ]
@@ -15566,6 +15498,10 @@
       "through": "2026-09-30",
       "top_committees": [
         {
+          "name": "CENCORA, INC. PAC",
+          "amount": 10000
+        },
+        {
           "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
           "amount": 10000
         },
@@ -15579,10 +15515,6 @@
         },
         {
           "name": "AMERICAN WATER WORKS COMPANY, INC. EMPLOYEE FEDERAL PAC",
-          "amount": 10000
-        },
-        {
-          "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -15646,7 +15578,7 @@
           "amount": 10000
         },
         {
-          "name": "AIR LINE PILOTS ASSOCIATION PAC",
+          "name": "CRH AMERICAS, INC. PAC",
           "amount": 10000
         },
         {
@@ -15736,11 +15668,11 @@
       "through": "2026-11-23",
       "top_committees": [
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "AMALGAMATED TRANSIT UNION - COPE",
           "amount": 10000
         },
         {
-          "name": "AMALGAMATED TRANSIT UNION - COPE",
+          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
@@ -15786,7 +15718,7 @@
           "amount": 10000
         },
         {
-          "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+          "name": "SUPPORTING HOUSE PROBLEM SOLVERS - SHP PAC",
           "amount": 10000
         }
       ]
@@ -15842,11 +15774,11 @@
           "amount": 10000
         },
         {
-          "name": "PAC TO THE FUTURE",
+          "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
           "amount": 10000
         },
         {
-          "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+          "name": "PAC TO THE FUTURE",
           "amount": 10000
         },
         {
@@ -15854,7 +15786,7 @@
           "amount": 10000
         },
         {
-          "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+          "name": "FAIR SHOT PAC",
           "amount": 10000
         }
       ]
@@ -15880,7 +15812,7 @@
           "amount": 10000
         },
         {
-          "name": "CHC BOLD PAC",
+          "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
           "amount": 10000
         },
         {
@@ -15888,7 +15820,7 @@
           "amount": 10000
         },
         {
-          "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+          "name": "CHC BOLD PAC",
           "amount": 10000
         }
       ]
@@ -15914,15 +15846,15 @@
           "amount": 10000
         },
         {
-          "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-          "amount": 10000
-        },
-        {
           "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
           "amount": 10000
         },
         {
           "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+          "amount": 10000
+        },
+        {
+          "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
           "amount": 10000
         }
       ]
@@ -15974,15 +15906,11 @@
       "through": "2026-11-23",
       "top_committees": [
         {
-          "name": "PAC TO THE FUTURE",
-          "amount": 10000
-        },
-        {
           "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
           "amount": 10000
         },
         {
-          "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+          "name": "PAC TO THE FUTURE",
           "amount": 10000
         },
         {
@@ -15991,6 +15919,10 @@
         },
         {
           "name": "FAIR SHOT PAC",
+          "amount": 10000
+        },
+        {
+          "name": "NATIONAL UNION OF HEALTHCARE WORKERS FEDERAL COMMITTEE ON POLITICAL EDUCATION",
           "amount": 10000
         }
       ]
@@ -16012,6 +15944,10 @@
           "amount": 11869
         },
         {
+          "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+          "amount": 10000
+        },
+        {
           "name": "REPUBLICAN GOVERNANCE GROUP/TUESDAY GROUP PAC",
           "amount": 10000
         },
@@ -16021,10 +15957,6 @@
         },
         {
           "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
-          "amount": 10000
-        },
-        {
-          "name": "NEW YORK LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -16046,6 +15978,10 @@
           "amount": 10000
         },
         {
+          "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+          "amount": 10000
+        },
+        {
           "name": "PARSONS CORPORATION POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
@@ -16055,10 +15991,6 @@
         },
         {
           "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
-          "amount": 10000
-        },
-        {
-          "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
           "amount": 10000
         }
       ]
@@ -16194,7 +16126,7 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -16216,11 +16148,11 @@
           "amount": 10500
         },
         {
-          "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
           "amount": 10000
         },
         {
@@ -16416,6 +16348,10 @@
       "through": "2026-11-23",
       "top_committees": [
         {
+          "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
+          "amount": 10000
+        },
+        {
           "name": "DTE ENERGY COMPANY POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
@@ -16429,10 +16365,6 @@
         },
         {
           "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
-          "amount": 10000
-        },
-        {
-          "name": "FIRST IN FREEDOM PAC",
           "amount": 10000
         }
       ]
@@ -16590,6 +16522,10 @@
           "amount": 5000
         },
         {
+          "name": "AMERICAN REVIVAL PAC",
+          "amount": 5000
+        },
+        {
           "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
           "amount": 5000
         },
@@ -16599,10 +16535,6 @@
         },
         {
           "name": "JIM JORDAN FOR CONGRESS",
-          "amount": 4000
-        },
-        {
-          "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
           "amount": 4000
         }
       ]
@@ -16734,12 +16666,12 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+          "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
-          "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
-          "amount": 9994
+          "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+          "amount": 10000
         }
       ]
     },
@@ -16960,6 +16892,10 @@
       "through": "2026-11-23",
       "top_committees": [
         {
+          "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+          "amount": 10000
+        },
+        {
           "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
           "amount": 10000
         },
@@ -16968,15 +16904,11 @@
           "amount": 10000
         },
         {
-          "name": "NO LABELS PAC",
-          "amount": 10000
-        },
-        {
           "name": "SUSTAINABLE ENERGY AND ENVIRONMENT COALITION PAC (SEEC PAC)",
           "amount": 10000
         },
         {
-          "name": "NETJETS ASSOCIATION OF SHARED AIRCRAFT PILOTS PAC; NJASAP PAC",
+          "name": "NO LABELS PAC",
           "amount": 10000
         }
       ]
@@ -17104,7 +17036,7 @@
           "amount": 10000
         },
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
@@ -17112,7 +17044,7 @@
           "amount": 10000
         },
         {
-          "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
+          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         }
       ]
@@ -17426,12 +17358,12 @@
     "M001239": {
       "cand_id": "H0VA07133",
       "name": "MCGUIRE, JOHN J. MR. III",
-      "receipts": 2640650.18,
-      "individuals": 1665834.58,
+      "receipts": 2640422.91,
+      "individuals": 1665607.31,
       "pacs": 646430.75,
       "party": 250,
       "self": 0,
-      "cash": 109862.48,
+      "cash": 108589.77,
       "debts": 6573,
       "through": "2026-11-23",
       "top_committees": [
@@ -17486,7 +17418,7 @@
           "amount": 10000
         },
         {
-          "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+          "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
           "amount": 10000
         }
       ]
@@ -17504,11 +17436,11 @@
       "through": "2026-11-23",
       "top_committees": [
         {
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
           "amount": 10000
         },
         {
-          "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
         {
@@ -17856,11 +17788,11 @@
           "amount": 15000
         },
         {
-          "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
+          "name": "AMERICAN REVIVAL PAC",
           "amount": 15000
         },
         {
-          "name": "TENNESSEE BANKERS ASSOCIATION FEDERAL POLITICAL ACTION COMMITTEE",
+          "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
           "amount": 15000
         }
       ]
@@ -17984,6 +17916,10 @@
           "amount": 10000
         },
         {
+          "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+          "amount": 10000
+        },
+        {
           "name": "EUREKA POLITICAL ACTION COMMITTEE",
           "amount": 10000
         },
@@ -17993,10 +17929,6 @@
         },
         {
           "name": "AMERICAN PISTACHIO GROWERS PISTACHIO POLITICAL ACTION COMMITTEE",
-          "amount": 10000
-        },
-        {
-          "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
           "amount": 10000
         }
       ]
