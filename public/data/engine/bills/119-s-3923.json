@@ -479,6 +479,20 @@
     ],
     "total": 301
   },
-  "cbo_list": null,
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-s-3923",
+        "title": "S. 3923, Weather Research and Forecasting Innovation Reauthorization Act of 2026",
+        "date": "2026-10-16",
+        "url": "https://www.cbo.gov/publication/62862",
+        "description": "As reported by the Senate Committee on Commerce, Science, and Transportation on September 28, 2026"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
   "price_tag": null
 }
