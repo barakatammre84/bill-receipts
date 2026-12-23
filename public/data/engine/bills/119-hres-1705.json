@@ -7,17 +7,22 @@
   "summary": {
     "id": "119-hres-1705",
     "label": "H.Res. 1705",
-    "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community.",
-    "status": "introduced",
+    "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.",
+    "status": "agreed_house",
     "latest_action": {
-      "date": "2026-12-16",
-      "text": "Referred to the House Committee on Oversight and Government Reform."
+      "date": "2026-12-21",
+      "text": "The title of the measure was amended. Agreed to without objection."
     },
     "sponsor": "Rep. Krishnamoorthi, Raja [D-IL-8]",
-    "crs_summary": "",
-    "crs_summary_version": "",
+    "crs_summary": "This resolution (1) calls on the executive branch and state and local leaders to educate the public on the contributions of the Indian American community and highlight its stories and voices; and (2) honors the contributions of Indian American servicemembers.",
+    "crs_summary_version": "Introduced in House",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Engrossed in House",
+        "date": "2026-12-21T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1705eh/xml/BILLS-119hres1705eh.xml"
+      },
       {
         "type": "Introduced in House",
         "date": "2026-12-16T05:00:00Z",
@@ -26,7 +31,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-resolution/1705",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1705.xml",
-    "source_updated": "2026-12-18T16:45:44Z"
+    "source_updated": "2026-12-22T22:05:00Z"
   },
   "sections": 1,
   "family_line": null,
@@ -35,7 +40,20 @@
   "findings": [],
   "white_house": [],
   "committee_reports": [],
-  "versions": null,
+  "versions": {
+    "from": {
+      "type": "Introduced in House",
+      "date": "2026-12-16",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1705ih/html/BILLS-119hres1705ih.htm"
+    },
+    "to": {
+      "type": "Engrossed in House",
+      "date": "2026-12-21",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1705eh/html/BILLS-119hres1705eh.htm"
+    },
+    "changes": [],
+    "total": 0
+  },
   "cbo_list": {
     "estimated_before_vote": false,
     "headline": "No CBO cost estimate on CBO's list yet.",
