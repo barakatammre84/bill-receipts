@@ -8,10 +8,10 @@
     "id": "119-s-620",
     "label": "S. 620",
     "title": "Veterinary Services to Improve Public Health in Rural Communities Act",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2025-12-15",
-      "text": "Held at the desk."
+      "date": "2026-12-21",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Murkowski, Lisa [R-AK]",
     "crs_summary": "Veterinary Services to Improve Public Health in Rural Communities Act\nThis bill expands support for public health veterinary services (e.g., disease surveillance or vaccination) in tribal communities to address zoonotic infectious diseases (i.e., diseases that spread between humans and animals).\nSpecifically, the bill authorizes the Department of Health and Human Services (HHS), acting through the Indian Health Service (IHS), to expend funds for public health veterinary services to prevent and control zoonotic disease infection and transmission in IHS areas where the risk for disease occurrence in humans and wildlife is endemic.\nHHS may assign or deploy veterinary public health officers from the U.S. Public Health Service (USPHS) Commissioned Corps to IHS areas.\nAdditionally, HHS must submit a biennial report to Congress on the use of funds, the assignment and deployment of veterinary public health officers from the USPHS Commissioned Corps, data related to the monitoring and disease surveillance of zoonotic diseases, and related services.\nThe bill also includes the IHS as a coordinating agency in the National One Health Framework. (This framework addresses zoonotic diseases and advances public health preparedness in the United States.)\nThe bill requires the Department of Agriculture to conduct a feasibility study on the delivery of oral rabies vaccines to wildlife reservoir species that are connected to the transmission of rabies to tribal members living in Arctic regions of",
@@ -25,6 +25,11 @@
       }
     ],
     "text_versions": [
+      {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s620enr/uslm/BILLS-119s620enr.xml"
+      },
       {
         "type": "Engrossed in Senate",
         "date": "2025-12-11T05:00:00Z",
@@ -43,7 +48,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/620",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s620.xml",
-    "source_updated": "2026-10-29T21:28:15Z"
+    "source_updated": "2026-12-23T04:08:18Z"
   },
   "sections": 5,
   "family_line": null,

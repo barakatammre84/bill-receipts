@@ -10,8 +10,8 @@
     "title": "Katahdin Woods and Waters National Monument Access Act",
     "status": "passed_both",
     "latest_action": {
-      "date": "2026-12-21",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
+      "date": "2026-12-22",
+      "text": "Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent."
     },
     "sponsor": "Sen. King, Angus S., Jr. [I-ME]",
     "crs_summary": "Katahdin Woods and Waters National Monument Access Act\nThis bill permits the Department of the Interior to acquire specified land to expand the boundaries of the Katahdin Woods and Waters National Monument in Maine. Interior may not use eminent domain to acquire such land. \nInterior must allow hunting, fishing, and any other outdoor recreation activity on the newly acquired land provided the activity was in existence before the acquisition.\nInterior must also generally allow the gathering of fiddlehead ferns (Matteuccia struthiopteris) on the land for noncommercial use and consumption, but may impose limits if such gathering could adversely affect the monument’s resources. \nInterior must collaborate with local communities and tribal governments to educate the public about the natural environment and history of land management in the monument, including the shaping of the land by Native communities and practices, timber management, and other activities. \nThe bill permits Interior to conduct noncommercial timber harvests as necessary. Interior must collaborate with stakeholders to ensure safe interactions between logging operations and visitors.\nSeparately, the bill permits Interior to acquire up to 10 acres of land outside the boundaries but within the vicinity of the monument for visitor services and administration. Interior may enter into agreements with the State of Maine, tribal or local governments, or private entities to accomplish such an acquisition and to develop a co",
@@ -27,6 +27,11 @@
         "type": "Engrossed Amendment House",
         "date": "2026-12-21T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282eah/xml/BILLS-119s282eah.xml"
+      },
+      {
+        "type": "Reported in House",
+        "date": "2026-12-21T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282rh/xml/BILLS-119s282rh.xml"
       },
       {
         "type": "Referred in House",
@@ -46,7 +51,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s282.xml",
-    "source_updated": "2026-12-23T04:08:18Z"
+    "source_updated": "2026-12-23T11:58:24Z"
   },
   "sections": 5,
   "family_line": null,
@@ -57,42 +62,17 @@
   "committee_reports": [],
   "versions": {
     "from": {
-      "type": "Referred in House",
-      "date": "2026-02-02",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282rfh/html/BILLS-119s282rfh.htm"
-    },
-    "to": {
       "type": "Engrossed Amendment House",
       "date": "2026-12-21",
       "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282eah/html/BILLS-119s282eah.htm"
     },
-    "changes": [
-      {
-        "kind": "added",
-        "where": "Sec. 3",
-        "heading": "ACQUISITION OF ADDITIONAL INTERESTS IN LAND FOR NATIONAL",
-        "detail": "ACQUISITION OF ADDITIONAL INTERESTS IN LAND FOR NATIONAL MONUMENT. (a) Boundary.--The boundaries of the National Monument shall be the boundaries established by the Proclamation. (b) Acquisition.-- …"
-      },
-      {
-        "kind": "removed",
-        "where": "Sec. 3",
-        "heading": "ACQUISITION OF ADDITIONAL LAND FOR NATIONAL MONUMENT",
-        "detail": "ACQUISITION OF ADDITIONAL LAND FOR NATIONAL MONUMENT. (a) Boundary.--The boundaries of the National Monument shall be the boundaries established by the Proclamation. (b) Acquisition.-- (1) In …"
-      },
-      {
-        "kind": "reworded",
-        "where": "Sec. 2",
-        "heading": "DEFINITIONS",
-        "detail": "was: …numbered 686/193,181 and dated March 2024.…; now: …numbered 686/193,181 and dated November 2026.…"
-      },
-      {
-        "kind": "reworded",
-        "where": "Sec. 4",
-        "heading": "ADMINISTRATION OF NATIONAL MONUMENT",
-        "detail": "was: …National Park System. (b) Hunting, Fishing, and Outdoor Recreation on Acquired Land. The Secretary shall allow hunting, fishing, or any other outdoor…; now: …National Park System. (b) Collection of Fiddlehead Ferns. (1) In general. Subject to paragraph (2), the Secretary shall allow the gathering by hand of…"
-      }
-    ],
-    "total": 4
+    "to": {
+      "type": "Reported in House",
+      "date": "2026-12-21",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s282rh/html/BILLS-119s282rh.htm"
+    },
+    "changes": [],
+    "total": 0
   },
   "cbo_list": {
     "estimated_before_vote": false,

@@ -8,16 +8,21 @@
     "id": "119-s-5691",
     "label": "S. 5691",
     "title": "Memorializing Peace Corps Service Act",
-    "status": "passed_senate",
+    "status": "passed_both",
     "latest_action": {
-      "date": "2026-12-09",
-      "text": "Held at the desk."
+      "date": "2026-12-21",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
     },
     "sponsor": "Sen. Smith, Tina [D-MN]",
     "crs_summary": "Memorializing Peace Corps Service Act\nThis bill authorizes the use of the Peace Corps name and logo on any death announcement, gravestone, plaque, or other grave marker for a person who served as a Peace Corps volunteer, officer, or employee.",
     "crs_summary_version": "Passed Senate",
     "cbo": [],
     "text_versions": [
+      {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5691enr/uslm/BILLS-119s5691enr.xml"
+      },
       {
         "type": "Engrossed in Senate",
         "date": "2026-12-08T05:00:00Z",
@@ -31,7 +36,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/5691",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5691.xml",
-    "source_updated": "2026-12-21T16:50:15Z"
+    "source_updated": "2026-12-23T09:05:45Z"
   },
   "sections": 2,
   "family_line": null,

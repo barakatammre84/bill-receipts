@@ -26,6 +26,11 @@
     ],
     "text_versions": [
       {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s277enr/uslm/BILLS-119s277enr.xml"
+      },
+      {
         "type": "Engrossed in Senate",
         "date": "2026-12-15T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s277es/xml/BILLS-119s277es.xml"
@@ -43,7 +48,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/277",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s277.xml",
-    "source_updated": "2026-12-22T18:50:24Z"
+    "source_updated": "2026-12-24T02:50:24Z"
   },
   "sections": 1,
   "family_line": null,

@@ -599,7 +599,7 @@
     },
     "WI-08": {
       "population": 736848,
-      "contracts": -644159903,
+      "contracts": -644221867,
       "grants": 438627262,
       "direct_payments": 220513566
     },
@@ -1643,7 +1643,7 @@
     },
     "NY-20": {
       "population": 774705,
-      "contracts": 347874286,
+      "contracts": 347873300,
       "grants": 4585589198,
       "direct_payments": 124648445
     },
@@ -2003,7 +2003,7 @@
     },
     "PA-12": {
       "population": 756600,
-      "contracts": 6951406765,
+      "contracts": 6951403165,
       "grants": 120403382,
       "direct_payments": 7572526345
     },

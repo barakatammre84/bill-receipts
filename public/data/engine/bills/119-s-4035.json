@@ -19,6 +19,11 @@
     "cbo": [],
     "text_versions": [
       {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035enr/uslm/BILLS-119s4035enr.xml"
+      },
+      {
         "type": "Engrossed in Senate",
         "date": "2026-11-19T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035es/xml/BILLS-119s4035es.xml"
@@ -31,7 +36,7 @@
     ],
     "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
     "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4035.xml",
-    "source_updated": "2026-12-22T09:05:44Z"
+    "source_updated": "2026-12-23T09:05:35Z"
   },
   "sections": 3,
   "family_line": null,
