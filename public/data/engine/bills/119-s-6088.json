@@ -24,6 +24,11 @@
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/uslm/BILLS-119s6088enr.xml"
       },
       {
+        "type": "Considered and Passed Senate",
+        "date": "2026-12-20T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088cps/xml/BILLS-119s6088cps.xml"
+      },
+      {
         "type": "Engrossed in Senate",
         "date": "2026-12-20T05:00:00Z",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xml/BILLS-119s6088es.xml"
@@ -58,60 +63,17 @@
   "committee_reports": [],
   "versions": {
     "from": {
-      "type": "Enrolled Bill",
-      "date": "",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/uslm/BILLS-119s6088enr.xml"
+      "type": "Considered and Passed Senate",
+      "date": "2026-12-20",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088cps/html/BILLS-119s6088cps.htm"
     },
     "to": {
       "type": "Engrossed in Senate",
       "date": "2026-12-20",
       "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm"
     },
-    "changes": [
-      {
-        "kind": "added",
-        "where": "Sec. 2",
-        "heading": "LICENSE REQUIREMENT FOR EXPORTS OF COVERED INTEGRATED CIRCUITS",
-        "detail": "LICENSE REQUIREMENT FOR EXPORTS OF COVERED INTEGRATED CIRCUITS TO COUNTRIES OF CONCERN. The Export Controls Act of 2018 (50 U.S.C. 4811 et seq.) is amended by inserting after section 1758 the …"
-      },
-      {
-        "kind": "added",
-        "where": "Sec. 1758A",
-        "heading": "CONTROL OF EXPORTS OF COVERED INTEGRATED CIRCUITS",
-        "detail": "CONTROL OF EXPORTS OF COVERED INTEGRATED CIRCUITS. ``(a) License Requirement.--"
-      },
-      {
-        "kind": "added",
-        "where": "Sec. 3",
-        "heading": "MULTILATERAL ALIGNMENT OF CONTROLS ON SEMICONDUCTOR",
-        "detail": "MULTILATERAL ALIGNMENT OF CONTROLS ON SEMICONDUCTOR MANUFACTURING EQUIPMENT. (a) Review.-- (1) In general.--Not later than 90 days after the date of the enactment of this Act, and annually thereafter …"
-      },
-      {
-        "kind": "added",
-        "where": "Sec. 4",
-        "heading": "CHIP SECURITY",
-        "detail": "CHIP SECURITY. (a) Sense of Congress.--It is the sense of Congress that-- (1) technology developed in the United States should serve as the foundation for the global ecosystem of artificial …"
-      },
-      {
-        "kind": "added",
-        "where": "Sec. 5",
-        "heading": "STRENGTHENING ENFORCEMENT, LICENSE PROCESSING, AND IMPACT",
-        "detail": "STRENGTHENING ENFORCEMENT, LICENSE PROCESSING, AND IMPACT ASSESSMENTS UNDER THE EXPORT CONTROL REFORM ACT OF 2018. (a) Increase in Civil Penalties.-- (1) In general.--Section 1760(c)(1)(A) of the …"
-      },
-      {
-        "kind": "added",
-        "where": "Sec. 6",
-        "heading": "BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS",
-        "detail": "BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS. (a) Sense of Congress.--It is the sense of Congress that-- (1) artificial intelligence models owned by United States private sector entities are …"
-      },
-      {
-        "kind": "added",
-        "where": "Sec. 7",
-        "heading": "EXTENSION OF FENTANYL SANCTIONS ACT",
-        "detail": "EXTENSION OF FENTANYL SANCTIONS ACT. Section 7234 of the Fentanyl Sanctions Act (21 U.S.C. 2334) is amended by striking ``the date that is 7 years after the date of the enactment of this Act'' and …"
-      }
-    ],
-    "total": 7
+    "changes": [],
+    "total": 0
   },
   "cbo_list": {
     "estimated_before_vote": false,
