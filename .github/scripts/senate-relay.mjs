@@ -27,21 +27,51 @@ async function site(body) {
   return data;
 }
 
+// senate.gov now and then refuses a single download with HTTP 403 (or a server error), then serves the
+// same file moments later. So each download gets a few tries, with a pause between them.
+const RETRY_WAITS = [10_000, 30_000]; // pauses before the 2nd and 3rd tries
+const RETRY_STATUS = new Set([403, 429, 500, 502, 503, 504]);
+
 async function senate(url) {
-  const r = await fetch(url, { headers: { "user-agent": UA, accept: "application/xml, text/xml, */*" } });
-  await sleep(700);
-  if (r.status !== 200) {
-    console.log(`  ${url}: HTTP ${r.status}`);
-    return null;
+  for (let attempt = 0; ; attempt++) {
+    let status;
+    try {
+      const r = await fetch(url, { headers: { "user-agent": UA, accept: "application/xml, text/xml, */*" } });
+      status = r.status;
+      if (status === 200) {
+        const text = await r.text();
+        await sleep(700);
+        return text;
+      }
+    } catch (e) {
+      status = `network error (${e instanceof Error ? e.message : e})`;
+    }
+    await sleep(700);
+    const retryable = typeof status !== "number" || RETRY_STATUS.has(status);
+    if (!retryable || attempt >= RETRY_WAITS.length) {
+      console.log(`  ${url}: HTTP ${status}${attempt ? ` after ${attempt + 1} tries` : ""}`);
+      return null;
+    }
+    console.log(`  ${url}: HTTP ${status}, trying again in ${RETRY_WAITS[attempt] / 1000}s`);
+    await sleep(RETRY_WAITS[attempt]);
   }
-  return r.text();
 }
 
 const { menus: menuUrls } = await site({});
 const menus = {};
-for (const url of menuUrls) {
+for (const [i, url] of menuUrls.entries()) {
   const xml = await senate(url);
-  if (xml === null) throw new Error(`senate.gov refused the vote list ${url}`);
+  if (xml === null) {
+    if (i === 0) {
+      // The current session's list is required. senate.gov's refusals pass on their own, and the next
+      // scheduled run (in 20 minutes) picks up where this one stopped, so note it instead of failing.
+      console.log(`::warning::senate.gov refused the vote list ${url} after several tries; the next run will try again.`);
+      process.exit(0);
+    }
+    // An earlier session's list is optional: the site loads what it can from the current one.
+    console.log(`  skipping ${url} for this run`);
+    continue;
+  }
   menus[url] = [...xml.matchAll(/<vote_number>\s*(\d+)\s*<\/vote_number>/g)].map((m) => Number(m[1]));
   console.log(`${url}: ${menus[url].length} votes listed`);
 }
