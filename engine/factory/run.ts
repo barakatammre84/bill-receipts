@@ -47,6 +47,9 @@ interface TrackedReceipt {
   text_url: string; // the official text the receipt was checked against
   text_date?: string; // YYYY-MM-DD the voted text was posted (CBO estimates before this are for an older version)
   vote_date?: string; // YYYY-MM-DD of the House vote
+  senate_vote?: string; // senate.gov roll call XML of the Senate's passage (or concurrence) vote
+  senate_vote_date?: string; // YYYY-MM-DD of that vote
+  public_law?: string; // e.g. "119-110" once signed; the receipt then leaves "Could become law"
   house_roll?: string; // House Clerk roll call XML for the vote
   debate_dates?: string[]; // days of floor debate (YYYY-MM-DD) to read in the Congressional Record
 }
@@ -533,11 +536,13 @@ async function couldBecomeLaw(max = 60) {
   const prev = new Map<string, any>((old?.bills ?? []).map((b: any) => [b.id, b]));
   const ids = new Set<string>();
   const passedBy = new Map<string, { house: string | null; senate: string | null }>();
+  const enacted = new Set<string>();
   // Our own receipts: a House vote on a rule or amendment can carry the bill (e.g. H.Res. 1689 for H.R. 1520).
   for (const t of tracked) {
     const id = `${t.bill.congress}-${t.bill.type}-${t.bill.number}`;
+    if (t.public_law) { enacted.add(id); continue; } // signed into law: not waiting on anyone
     ids.add(id);
-    if (t.house_roll && t.vote_date) passedBy.set(id, { house: t.vote_date, senate: passedBy.get(id)?.senate ?? null });
+    passedBy.set(id, { house: t.house_roll && t.vote_date ? t.vote_date : null, senate: t.senate_vote && t.senate_vote_date ? t.senate_vote_date : null });
   }
   for (const chamber of ["house", "senate"]) {
     try {
@@ -559,6 +564,7 @@ async function couldBecomeLaw(max = 60) {
   const out: any[] = [];
   let looked = 0;
   for (const id of ids) {
+    if (enacted.has(id)) continue;
     const p = prev.get(id);
     if (p?.checked_on === today || looked >= max) { if (p) out.push(p); continue; }
     looked++;
@@ -599,7 +605,9 @@ async function couldBecomeLaw(max = 60) {
         const E = JSON.parse(readFileSync(join(OUT, `${t.id}.json`), "utf8"));
         Object.assign(entry, {
           title: R.official_name ?? R.title, receipt_url: t.page ?? null,
-          latest_action: { date: t.vote_date, text: "Passed the House in a recorded vote." },
+          latest_action: t.senate_vote_date
+            ? { date: t.senate_vote_date, text: `Passed the Senate in a recorded vote on ${t.senate_vote_date}, after the House on ${t.vote_date}.`, src: t.senate_vote }
+            : { date: t.vote_date, text: "Passed the House in a recorded vote.", src: t.house_roll },
           price: E.price_tag ? entry.price : null, cbo_on_file: [], cbo_note: E.cbo_list?.headline ?? null,
           family: E.family_line ?? null, text_url: t.text_url,
         });
