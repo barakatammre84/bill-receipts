@@ -144,6 +144,152 @@
       "checked_on": "2026-12-26"
     },
     {
+      "id": "119-s-4035",
+      "label": "S. 4035",
+      "title": "DEATH BETS Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-22",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035es/xml/BILLS-119s4035es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "119-s-1262",
+      "label": "S. 1262",
+      "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-22",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-02-27T19:05:00Z",
+          "url": "https://www.cbo.gov/publication/62195"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1262es/xml/BILLS-119s1262es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1262",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "119-s-277",
+      "label": "S. 277",
+      "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes.",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-22",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-05-26T19:24:00Z",
+          "url": "https://www.cbo.gov/publication/62476"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s277es/xml/BILLS-119s277es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/277",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "119-s-296",
+      "label": "S. 296",
+      "title": "Finish the Arkansas Valley Conduit Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-22",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s296es/xml/BILLS-119s296es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "119-s-620",
+      "label": "S. 620",
+      "title": "Veterinary Services to Improve Public Health in Rural Communities Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-22",
+        "text": "Presented to President."
+      },
+      "price": {
+        "headline": "+$1 million",
+        "what": "in spending, if Congress provides the money in funding bills",
+        "period": "2025-2035",
+        "per_person": "1 cents",
+        "effects": [
+          {
+            "what": "spending subject to appropriation",
+            "change": "increase",
+            "amount": 1000000,
+            "period": "2025-2035"
+          }
+        ],
+        "source": {
+          "label": "cbo",
+          "src": "https://www.govinfo.gov/content/pkg/CRPT-119srpt69/html/CRPT-119srpt69.htm",
+          "where": "as printed in S. Rept. 119-69"
+        }
+      },
+      "cbo_on_file": [
+        {
+          "date": "2025-08-13T19:03:00Z",
+          "url": "https://www.cbo.gov/publication/61670"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s620es/xml/BILLS-119s620es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/620",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "119-s-1514",
+      "label": "S. 1514",
+      "title": "Quinault Indian Nation Land Transfer Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-22",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-09-30T16:48:00Z",
+          "url": "https://www.cbo.gov/publication/62826"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1514es/xml/BILLS-119s1514es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1514",
+      "checked_on": "2026-12-26"
+    },
+    {
       "id": "119-s-282",
       "label": "S. 282",
       "title": "Katahdin Woods and Waters National Monument Access Act",
@@ -152,14 +298,73 @@
       "next": "Waiting on the President (or final agreement between the chambers)",
       "latest_action": {
         "date": "2026-12-22",
-        "text": "Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent."
+        "text": "Presented to President."
       },
       "price": null,
       "cbo_on_file": [],
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s282rh/xml/BILLS-119s282rh.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "119-s-3467",
+      "label": "S. 3467",
+      "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-22",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3467es/xml/BILLS-119s3467es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3467",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "119-s-71",
+      "label": "S. 71",
+      "title": "Baby Changing on Board Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-22",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [
+        {
+          "date": "2026-02-27T19:07:00Z",
+          "url": "https://www.cbo.gov/publication/62192"
+        }
+      ],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s71es/xml/BILLS-119s71es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/71",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "id": "119-s-5691",
+      "label": "S. 5691",
+      "title": "Memorializing Peace Corps Service Act",
+      "status": "passed_both",
+      "status_label": "Passed the House and Senate",
+      "next": "Waiting on the President (or final agreement between the chambers)",
+      "latest_action": {
+        "date": "2026-12-22",
+        "text": "Presented to President."
+      },
+      "price": null,
+      "cbo_on_file": [],
+      "family": null,
+      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s5691es/xml/BILLS-119s5691es.xml",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/5691",
+      "checked_on": "2026-12-26"
     },
     {
       "id": "119-hr-6504",
@@ -328,70 +533,6 @@
       "checked_on": "2026-12-26"
     },
     {
-      "id": "119-s-4035",
-      "label": "S. 4035",
-      "title": "DEATH BETS Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035es/xml/BILLS-119s4035es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
-      "checked_on": "2026-12-24"
-    },
-    {
-      "id": "119-s-1262",
-      "label": "S. 1262",
-      "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-02-27T19:05:00Z",
-          "url": "https://www.cbo.gov/publication/62195"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1262es/xml/BILLS-119s1262es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1262",
-      "checked_on": "2026-12-24"
-    },
-    {
-      "id": "119-s-277",
-      "label": "S. 277",
-      "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes.",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-05-26T19:24:00Z",
-          "url": "https://www.cbo.gov/publication/62476"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s277es/xml/BILLS-119s277es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/277",
-      "checked_on": "2026-12-24"
-    },
-    {
       "id": "119-s-3923",
       "label": "S. 3923",
       "title": "Weather Research and Forecasting Innovation Reauthorization Act of 2026",
@@ -412,148 +553,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3923es/xml/BILLS-119s3923es.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3923",
-      "checked_on": "2026-12-24"
-    },
-    {
-      "id": "119-s-296",
-      "label": "S. 296",
-      "title": "Finish the Arkansas Valley Conduit Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s296es/xml/BILLS-119s296es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
-      "checked_on": "2026-12-24"
-    },
-    {
-      "id": "119-s-620",
-      "label": "S. 620",
-      "title": "Veterinary Services to Improve Public Health in Rural Communities Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": {
-        "headline": "+$1 million",
-        "what": "in spending, if Congress provides the money in funding bills",
-        "period": "2025-2035",
-        "per_person": "1 cents",
-        "effects": [
-          {
-            "what": "spending subject to appropriation",
-            "change": "increase",
-            "amount": 1000000,
-            "period": "2025-2035"
-          }
-        ],
-        "source": {
-          "label": "cbo",
-          "src": "https://www.govinfo.gov/content/pkg/CRPT-119srpt69/html/CRPT-119srpt69.htm",
-          "where": "as printed in S. Rept. 119-69"
-        }
-      },
-      "cbo_on_file": [
-        {
-          "date": "2025-08-13T19:03:00Z",
-          "url": "https://www.cbo.gov/publication/61670"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s620es/xml/BILLS-119s620es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/620",
-      "checked_on": "2026-12-24"
-    },
-    {
-      "id": "119-s-1514",
-      "label": "S. 1514",
-      "title": "Quinault Indian Nation Land Transfer Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-09-30T16:48:00Z",
-          "url": "https://www.cbo.gov/publication/62826"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1514es/xml/BILLS-119s1514es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/1514",
-      "checked_on": "2026-12-24"
-    },
-    {
-      "id": "119-s-3467",
-      "label": "S. 3467",
-      "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3467es/xml/BILLS-119s3467es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/3467",
-      "checked_on": "2026-12-24"
-    },
-    {
-      "id": "119-s-71",
-      "label": "S. 71",
-      "title": "Baby Changing on Board Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [
-        {
-          "date": "2026-02-27T19:07:00Z",
-          "url": "https://www.cbo.gov/publication/62192"
-        }
-      ],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s71es/xml/BILLS-119s71es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/71",
-      "checked_on": "2026-12-24"
-    },
-    {
-      "id": "119-s-5691",
-      "label": "S. 5691",
-      "title": "Memorializing Peace Corps Service Act",
-      "status": "passed_both",
-      "status_label": "Passed the House and Senate",
-      "next": "Waiting on the President (or final agreement between the chambers)",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "price": null,
-      "cbo_on_file": [],
-      "family": null,
-      "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s5691es/xml/BILLS-119s5691es.xml",
-      "congress_gov": "https://www.congress.gov/bill/119th-congress/senate-bill/5691",
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-26"
     },
     {
       "id": "119-s-6019",
@@ -888,7 +888,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2913pcs/xml/BILLS-119hr2913pcs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-26"
     },
     {
       "id": "119-hr-3495",
@@ -1187,7 +1187,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7008pcs/xml/BILLS-119hr7008pcs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-26"
     },
     {
       "id": "119-hr-9576",
@@ -1508,7 +1508,7 @@
       "family": null,
       "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9436rfs/xml/BILLS-119hr9436rfs.xml",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/9436",
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-26"
     }
   ]
 }
