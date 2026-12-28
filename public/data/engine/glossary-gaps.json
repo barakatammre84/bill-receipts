@@ -2,39 +2,24 @@
   "about": "Words from the Senate glossary that appear in the bills the engine read, but have no full plain-language explainer yet. Write the top ones next.",
   "next_to_write": [
     {
-      "term": "public law",
-      "count": 87,
-      "bills": 5
-    },
-    {
-      "term": "authorization",
-      "count": 63,
-      "bills": 5
-    },
-    {
       "term": "United States Code",
-      "count": 145,
-      "bills": 4
+      "count": 108,
+      "bills": 1
     },
     {
-      "term": "oversight",
-      "count": 6,
-      "bills": 3
-    },
-    {
-      "term": "legislative day",
-      "count": 3,
-      "bills": 3
+      "term": "public law",
+      "count": 66,
+      "bills": 1
     },
     {
       "term": "appropriation",
-      "count": 35,
-      "bills": 2
+      "count": 34,
+      "bills": 1
     },
     {
-      "term": "subcommittee",
-      "count": 6,
-      "bills": 2
+      "term": "authorization",
+      "count": 20,
+      "bills": 1
     },
     {
       "term": "sergeant at arms",
@@ -72,7 +57,17 @@
       "bills": 1
     },
     {
+      "term": "oversight",
+      "count": 3,
+      "bills": 1
+    },
+    {
       "term": "secretary of the Senate",
+      "count": 3,
+      "bills": 1
+    },
+    {
+      "term": "subcommittee",
       "count": 3,
       "bills": 1
     },
@@ -83,11 +78,6 @@
     },
     {
       "term": "floor leader",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "hold",
       "count": 2,
       "bills": 1
     },
@@ -122,7 +112,17 @@
       "bills": 1
     },
     {
-      "term": "measure",
+      "term": "minority leader",
+      "count": 1,
+      "bills": 1
+    },
+    {
+      "term": "Statutes at Large",
+      "count": 1,
+      "bills": 1
+    },
+    {
+      "term": "supplemental appropriation",
       "count": 1,
       "bills": 1
     }
@@ -130,11 +130,11 @@
   "full_explainers_seen": [
     {
       "term": "Fiscal year",
-      "count": 330
+      "count": 204
     },
     {
       "term": "Appropriations",
-      "count": 182
+      "count": 125
     },
     {
       "term": "Pay-as-you-go (PAYGO)",
