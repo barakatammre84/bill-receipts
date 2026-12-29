@@ -6413,6 +6413,48 @@
         }
       ]
     },
+    "national-council-on-teacher-retirement-9370-studio-court-elk-grove-ca-95758": {
+      "name": "NATIONAL COUNCIL ON TEACHER RETIREMENT 9370 STUDIO COURT ELK GROVE CA 95758",
+      "bills": [
+        {
+          "id": "119-hr-1013",
+          "label": "H.R. 1013",
+          "reports": 6,
+          "issue": "Banking",
+          "latest_url": "https://lda.gov/filings/public/filing/65c1d704-dcff-41a6-b9a5-def19e2d5a3b/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026",
+          "hired": [
+            "MR. PETER SNELL"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 3,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "MR. PETER SNELL",
+            "income": 180000
+          }
+        ],
+        "issues": [
+          "Banking",
+          "Bankruptcy",
+          "Education",
+          "Financial Institutions/Investments/Securities",
+          "Government Issues",
+          "Retirement",
+          "Taxation/Internal Revenue Code"
+        ],
+        "described_as": "non-profit tax exempt 501(c)(6) association representing teacher public retirement systems",
+        "state": "CA",
+        "latest_url": "https://lda.gov/filings/public/filing/76894d52-444b-4f1c-9f9b-453a88a4509c/print/",
+        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+      },
+      "checked_on": "2026-12-29"
+    },
     "willis-north-america-inc": {
       "name": "WILLIS NORTH AMERICA INC.",
       "bills": [
@@ -6459,104 +6501,6 @@
         "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
       },
       "checked_on": "2026-12-26"
-    },
-    "investment-company-institute": {
-      "name": "INVESTMENT COMPANY INSTITUTE",
-      "bills": [
-        {
-          "id": "119-hr-1013",
-          "label": "H.R. 1013",
-          "reports": 5,
-          "issue": "Financial Institutions/Investments/Securities",
-          "latest_url": "https://lda.gov/filings/public/filing/afa38541-45bc-4d96-a209-3fd2c6ec28ac/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2025",
-          "hired": [
-            "CGCN GROUP, LLC"
-          ]
-        }
-      ],
-      "lobbying": {
-        "year": 2026,
-        "reports": 36,
-        "own_reports": 3,
-        "own_expenses": 3991303,
-        "firms": [
-          {
-            "name": "FEDERAL HALL POLICY ADVISORS, LLC",
-            "income": 150000
-          },
-          {
-            "name": "CAPITOL COUNSEL LLC",
-            "income": 120000
-          },
-          {
-            "name": "HARBINGER STRATEGIES, LLC",
-            "income": 120000
-          },
-          {
-            "name": "RESOLUTION PUBLIC AFFAIRS, LLC",
-            "income": 120000
-          },
-          {
-            "name": "FEDERAL RESOURCES GROUP",
-            "income": 90000
-          },
-          {
-            "name": "FS VECTOR LLC",
-            "income": 90000
-          },
-          {
-            "name": "THE LIVINGSTON GROUP, LLC",
-            "income": 90000
-          },
-          {
-            "name": "LONGBOW PUBLIC POLICY GROUP, LLC",
-            "income": 60000
-          },
-          {
-            "name": "RICH FEUER ANDERSON",
-            "income": 60000
-          },
-          {
-            "name": "DALY CONSULTING GROUP",
-            "income": 50000
-          },
-          {
-            "name": "MR. DOYCE BOESCH",
-            "income": 26600
-          },
-          {
-            "name": "MORGAN, LEWIS & BOCKIUS, LLP",
-            "income": 10000
-          }
-        ],
-        "issues": [
-          "Agriculture",
-          "Banking",
-          "Budget/Appropriations",
-          "Financial Institutions/Investments/Securities",
-          "Labor Issues/Antitrust/Workplace",
-          "Retirement",
-          "Taxation/Internal Revenue Code"
-        ],
-        "described_as": "Trade association representing investment funds",
-        "state": "DC",
-        "latest_url": "https://lda.gov/filings/public/filing/02cf4d97-6e99-4b9f-b734-88da9521882e/print/",
-        "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-      },
-      "checked_on": "2026-12-26",
-      "pacs": [
-        {
-          "id": "C00105981",
-          "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
-          "connected": "INVESTMENT COMPANY INSTITUTE",
-          "dem": 392000,
-          "rep": 523500,
-          "other": 4500,
-          "candidates": 187,
-          "url": "https://www.fec.gov/data/committee/C00105981/?cycle=2026"
-        }
-      ]
     },
     "entergy-services-llc": {
       "name": "ENTERGY SERVICES LLC",
