@@ -1,7 +1,7 @@
 {
   "note": "Political action committees that the Federal Election Commission lists as connected to an organization in our lobbying data, matched by name, and their direct gifts to candidates this cycle by the candidate's party.",
   "cycle": 2026,
-  "checked_on": "2026-12-23",
+  "checked_on": "2026-12-29",
   "source": {
     "label": "official_record",
     "src": "https://www.fec.gov/data/browse-data/?tab=bulk-data",
@@ -304,18 +304,6 @@
         "url": "https://www.fec.gov/data/committee/C00100321/?cycle=2026"
       }
     ],
-    "investment-company-institute": [
-      {
-        "id": "C00105981",
-        "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
-        "connected": "INVESTMENT COMPANY INSTITUTE",
-        "dem": 392000,
-        "rep": 523500,
-        "other": 4500,
-        "candidates": 187,
-        "url": "https://www.fec.gov/data/committee/C00105981/?cycle=2026"
-      }
-    ],
     "american-hospital-association": [
       {
         "id": "C00106146",
@@ -369,10 +357,10 @@
         "id": "C00125641",
         "name": "INTEL CORPORATION POLITICAL ACTION COMMITTEE",
         "connected": "INTEL CORPORATION",
-        "dem": 34000,
-        "rep": 65500,
-        "other": 0,
-        "candidates": 52,
+        "dem": 56000,
+        "rep": 74000,
+        "other": 1500,
+        "candidates": 68,
         "url": "https://www.fec.gov/data/committee/C00125641/?cycle=2026"
       }
     ],
@@ -451,10 +439,10 @@
         "id": "C00172296",
         "name": "NATIONAL COMMITTEE TO PRESERVE SOCIAL SECURITY & MEDICARE PAC",
         "connected": "NATIONAL COMMITTEE TO PRESERVE SOCIAL SECURITY AND MEDICARE",
-        "dem": 41496,
+        "dem": 44955,
         "rep": 0,
         "other": 2118,
-        "candidates": 38,
+        "candidates": 40,
         "url": "https://www.fec.gov/data/committee/C00172296/?cycle=2026"
       }
     ],
@@ -511,10 +499,10 @@
         "id": "C00235853",
         "name": "HUMAN RIGHTS CAMPAIGN PAC",
         "connected": "HUMAN RIGHTS CAMPAIGN",
-        "dem": 439980,
+        "dem": 443430,
         "rep": 0,
         "other": 4950,
-        "candidates": 130,
+        "candidates": 131,
         "url": "https://www.fec.gov/data/committee/C00235853/?cycle=2026"
       }
     ],
@@ -679,10 +667,10 @@
         "id": "C00377952",
         "name": "CUMMINS INC. POLITICAL ACTION COMMITTEE (CIPAC)",
         "connected": "CUMMINS INC.",
-        "dem": 82000,
-        "rep": 83000,
+        "dem": 98000,
+        "rep": 93500,
         "other": 1000,
-        "candidates": 93,
+        "candidates": 109,
         "url": "https://www.fec.gov/data/committee/C00377952/?cycle=2026"
       }
     ],
@@ -859,10 +847,10 @@
         "id": "C00486217",
         "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
         "connected": "LPL FINANCIAL LLC",
-        "dem": 220500,
-        "rep": 228500,
+        "dem": 221500,
+        "rep": 242000,
         "other": 6000,
-        "candidates": 111,
+        "candidates": 113,
         "url": "https://www.fec.gov/data/committee/C00486217/?cycle=2026"
       }
     ],
