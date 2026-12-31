@@ -1106,6 +1106,105 @@
       },
       "checked_on": "2026-12-30"
     },
+    "emd-serono-inc": {
+      "name": "EMD SERONO, INC.",
+      "bills": [
+        {
+          "id": "119-hr-1520",
+          "label": "H.R. 1520",
+          "reports": 1,
+          "issue": "Budget/Appropriations",
+          "latest_url": "https://lda.gov/filings/public/filing/e976ea6d-d0ac-4b1d-bafc-85e6a1d8560d/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "THE D MAJOR GROUP"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 19,
+        "own_reports": 3,
+        "own_expenses": 2250000,
+        "firms": [
+          {
+            "name": "CAPITOL COUNSEL LLC",
+            "income": 150000
+          },
+          {
+            "name": "TIBER CREEK GROUP",
+            "income": 150000
+          },
+          {
+            "name": "TODD STRATEGY GROUP",
+            "income": 150000
+          },
+          {
+            "name": "THE D MAJOR GROUP",
+            "income": 120000
+          },
+          {
+            "name": "FEROX STRATEGIES",
+            "income": 90000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Copyright/Patent/Trademark",
+          "Defense",
+          "Health Issues",
+          "Medicare/Medicaid",
+          "Pharmacy",
+          "Science/Technology",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)",
+          "Veterans"
+        ],
+        "described_as": "Biopharmaceutical and device delivery manufacturing",
+        "state": "DC",
+        "latest_url": "https://lda.gov/filings/public/filing/e976ea6d-d0ac-4b1d-bafc-85e6a1d8560d/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-31"
+    },
+    "the-doctors-hospital-at-renaissance": {
+      "name": "THE DOCTORS HOSPITAL AT RENAISSANCE",
+      "bills": [
+        {
+          "id": "119-hr-1520",
+          "label": "H.R. 1520",
+          "reports": 1,
+          "issue": "Budget/Appropriations",
+          "latest_url": "https://lda.gov/filings/public/filing/2ef704ce-5674-4cef-81c8-797d40bae7a3/print/",
+          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026",
+          "hired": [
+            "THE D MAJOR GROUP"
+          ]
+        }
+      ],
+      "lobbying": {
+        "year": 2026,
+        "reports": 4,
+        "own_reports": 0,
+        "own_expenses": null,
+        "firms": [
+          {
+            "name": "THE D MAJOR GROUP",
+            "income": 160000
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Health Issues",
+          "Medicare/Medicaid"
+        ],
+        "described_as": "Health system",
+        "state": "TX",
+        "latest_url": "https://lda.gov/filings/public/filing/2ef704ce-5674-4cef-81c8-797d40bae7a3/print/",
+        "latest_period": "4th Quarter (Oct 1 - Dec 31) 2026"
+      },
+      "checked_on": "2026-12-31"
+    },
     "air-transport-association-of-america-inc-d-b-a-airlines-for-america": {
       "name": "AIR TRANSPORT ASSOCIATION OF AMERICA, INC. (D/B/A AIRLINES FOR AMERICA)",
       "bills": [
