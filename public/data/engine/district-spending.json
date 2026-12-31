@@ -89,7 +89,7 @@
     },
     "DC-98": {
       "population": 670050,
-      "contracts": 30596284836,
+      "contracts": 30593322985,
       "grants": 5781970455,
       "direct_payments": 334179587
     },
@@ -1749,17 +1749,17 @@
       "grants": 312164631,
       "direct_payments": 749549743
     },
-    "PA-13": {
-      "population": 762589,
-      "contracts": 1163940718,
-      "grants": 225966644,
-      "direct_payments": 7369702136
-    },
     "NM-03": {
       "population": 703657,
       "contracts": 6097441593,
       "grants": 577133604,
       "direct_payments": 327004145
+    },
+    "PA-13": {
+      "population": 762589,
+      "contracts": 1163940718,
+      "grants": 225966644,
+      "direct_payments": 7369702136
     },
     "FL-28": {
       "population": 765935,
