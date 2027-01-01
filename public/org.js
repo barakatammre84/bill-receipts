@@ -3,6 +3,7 @@
 // Data: /data/engine/organizations.json (fact engine: lda.gov + FEC bulk files). Facts as filed; no labels or scores.
 import { money } from '/influence.js';
 import { findDistricts, savedDistricts } from '/district.js';
+import { hasOrg, toggleOrg } from '/values-store.js';
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -30,6 +31,10 @@ if (!org) {
   const L = org.lobbying;
   $('#org-about').textContent = [L?.described_as ? `Describes itself in its lobbying reports as: ${L.described_as}.` : '', L?.state ? `Listed in ${L.state}.` : ''].filter(Boolean).join(' ');
   renderBills(); renderLobbying(); renderPacs(); setupLetter();
+  const add = $('#addvalues');
+  const label = () => { add.textContent = hasOrg(slug) ? 'On My values (tap to remove)' : 'Add to My values'; };
+  add.hidden = false; label();
+  add.addEventListener('click', () => { toggleOrg(slug); label(); track('org_values'); });
   $('#limits').hidden = false;
   track('org_view');
   const saved = await savedDistricts();
