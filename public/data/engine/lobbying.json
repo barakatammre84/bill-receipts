@@ -2480,7 +2480,7 @@
     },
     "119-hr-4219": {
       "label": "H.R. 4219",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 1,
       "reports": 2,
       "top": [
@@ -2498,9 +2498,9 @@
     },
     "119-hr-4795": {
       "label": "H.R. 4795",
-      "checked_on": "2026-12-31",
-      "organizations": 4,
-      "reports": 4,
+      "checked_on": "2027-01-01",
+      "organizations": 3,
+      "reports": 3,
       "top": [
         {
           "client": "AFL-CIO",
@@ -2525,14 +2525,6 @@
           "issue": "Civil Rights/Civil Liberties",
           "latest_url": "https://lda.gov/filings/public/filing/ef43d6e5-82ee-4da6-a44f-a9eb67ddf9e8/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "WOUNDED WARRIOR PROJECT",
-          "reports": 1,
-          "hired": [],
-          "issue": "Veterans",
-          "latest_url": "https://lda.gov/filings/public/filing/efcedb5b-e5ee-4ac9-860b-a2eb1b8aef83/print/",
-          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2025"
         }
       ]
     },
@@ -2976,18 +2968,10 @@
     },
     "119-hr-1501": {
       "label": "H.R. 1501",
-      "checked_on": "2026-12-31",
-      "organizations": 6,
-      "reports": 14,
+      "checked_on": "2027-01-01",
+      "organizations": 4,
+      "reports": 8,
       "top": [
-        {
-          "client": "NATIONAL MINING ASSOCIATION",
-          "reports": 6,
-          "hired": [],
-          "issue": "Natural Resources",
-          "latest_url": "https://lda.gov/filings/public/filing/45811e2c-d0a3-4612-9705-1ce03bb8c00f/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
         {
           "client": "AMERICAN EXPLORATION & MINING ASSOCIATION",
           "reports": 3,
@@ -2997,20 +2981,12 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
-          "client": "TOYOTA MOTOR NORTH AMERICA INC (TMA)",
-          "reports": 2,
+          "client": "NATIONAL MINING ASSOCIATION",
+          "reports": 3,
           "hired": [],
-          "issue": "Energy/Nuclear",
-          "latest_url": "https://lda.gov/filings/public/filing/bdd62ac1-2e52-4f19-b5a6-fbfc0248ff6c/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2025"
-        },
-        {
-          "client": "ASSOCIATION FOR UNCREWED VEHICLE SYSTEMS INTERNATIONAL",
-          "reports": 1,
-          "hired": [],
-          "issue": "Transportation",
-          "latest_url": "https://lda.gov/filings/public/filing/dc8f67ac-e564-4743-8369-dff092208986/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2025"
+          "issue": "Natural Resources",
+          "latest_url": "https://lda.gov/filings/public/filing/45811e2c-d0a3-4612-9705-1ce03bb8c00f/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
           "client": "EARTHJUSTICE ACTION",
@@ -3032,7 +3008,7 @@
     },
     "119-hr-9436": {
       "label": "H.R. 9436",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 7,
       "reports": 10,
       "top": [
