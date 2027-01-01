@@ -5466,6 +5466,236 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         }
       ]
+    },
+    "119-hr-1": {
+      "label": "H.R. 1",
+      "checked_on": "2027-01-01",
+      "organizations": 216,
+      "reports": 299,
+      "top": [
+        {
+          "client": "TERRAPOWER, LLC",
+          "reports": 9,
+          "hired": [],
+          "issue": "Energy/Nuclear",
+          "latest_url": "https://lda.gov/filings/public/filing/d4dcb2ec-8b4d-4ae1-8cf3-2009ed81ff4d/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "AMERICAN SOCIETY OF ADDICTION MEDICINE",
+          "reports": 6,
+          "hired": [],
+          "issue": "Alcohol and Drug Abuse",
+          "latest_url": "https://lda.gov/filings/public/filing/b5326e89-bbc1-41d2-8020-6a9817c92b9d/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "AMERICAN PHYSICAL THERAPY ASSOCIATION",
+          "reports": 4,
+          "hired": [],
+          "issue": "Health Issues",
+          "latest_url": "https://lda.gov/filings/public/filing/188725d6-6c31-4754-a8f0-1d6174a7621d/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "THE UNIVERSITY OF FLORIDA BOARD OF TRUSTEES",
+          "reports": 4,
+          "hired": [],
+          "issue": "Taxation/Internal Revenue Code",
+          "latest_url": "https://lda.gov/filings/public/filing/f22dfdb9-641d-467c-b8c3-3fa7095504ac/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "TRUCK TRAILER MANUFACTURERS ASSOCIATION, INC.",
+          "reports": 4,
+          "hired": [
+            "MR. GREGORY COHEN"
+          ],
+          "issue": "Trucking/Shipping",
+          "latest_url": "https://lda.gov/filings/public/filing/00d9aedb-3e66-4d6f-8278-cb7356fe7d9c/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS",
+          "reports": 3,
+          "hired": [
+            "WHEAT SHROYER GOVERNMENT RELATIONS LLC"
+          ],
+          "issue": "Medicare/Medicaid",
+          "latest_url": "https://lda.gov/filings/public/filing/9ee6efcd-14a1-407c-88df-a9e952f12559/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "AMERICAN AUTOMOTIVE LEASING ASSOCIATION",
+          "reports": 3,
+          "hired": [
+            "MR. GREGORY COHEN"
+          ],
+          "issue": "Automotive Industry",
+          "latest_url": "https://lda.gov/filings/public/filing/e7626ca0-bb1a-4708-aca4-be5be137fe50/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "AMERICAN NURSES ASSOCIATION",
+          "reports": 3,
+          "hired": [
+            "WHEAT SHROYER GOVERNMENT RELATIONS LLC"
+          ],
+          "issue": "Education",
+          "latest_url": "https://lda.gov/filings/public/filing/9103d16e-a2c8-44ee-aefc-eab4f2c0825f/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "AMERICAN SOCIETY OF CIVIL ENGINEERS",
+          "reports": 3,
+          "hired": [],
+          "issue": "Environment/Superfund",
+          "latest_url": "https://lda.gov/filings/public/filing/db8deece-a577-44d0-b990-e125e4c58bab/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "BOCKORNY GROUP ON BEHALF OF POET, LLC",
+          "reports": 3,
+          "hired": [
+            "STUMPTOWN STRATEGIES"
+          ],
+          "issue": "Energy/Nuclear",
+          "latest_url": "https://lda.gov/filings/public/filing/7ea50040-0f5c-4314-8224-a45a5be431d3/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "BWX TECHNOLOGIES INC",
+          "reports": 3,
+          "hired": [],
+          "issue": "Energy/Nuclear",
+          "latest_url": "https://lda.gov/filings/public/filing/ce82fc14-6458-4d08-b192-bbfe7d71c2b5/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "GIFFORDS",
+          "reports": 3,
+          "hired": [
+            "SUNNYSIDE STRATEGY"
+          ],
+          "issue": "Budget/Appropriations",
+          "latest_url": "https://lda.gov/filings/public/filing/bee41b88-94ee-497d-bced-669b8c07fe13/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
+          "reports": 3,
+          "hired": [
+            "WHEAT SHROYER GOVERNMENT RELATIONS LLC"
+          ],
+          "issue": "Budget/Appropriations",
+          "latest_url": "https://lda.gov/filings/public/filing/348be394-fd8a-4bc3-b8ae-3bd712a0d49c/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "PORTLAND CEMENT ASSOCIATION",
+          "reports": 3,
+          "hired": [
+            "AMERICAN CEMENT ASSOCIATION (FORMERLY PORTLAND CEMENT ASSOCIATION)"
+          ],
+          "issue": "Environment/Superfund",
+          "latest_url": "https://lda.gov/filings/public/filing/482823da-2819-4881-9457-0db8e278d3f9/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "ACCENTURE LLP",
+          "reports": 2,
+          "hired": [],
+          "issue": "Taxation/Internal Revenue Code",
+          "latest_url": "https://lda.gov/filings/public/filing/51880f25-4e46-46a9-8dce-437197f038f8/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        }
+      ]
+    },
+    "119-hr-10": {
+      "label": "H.R. 10",
+      "checked_on": "2027-01-01",
+      "organizations": 0,
+      "reports": 0,
+      "top": []
+    },
+    "119-hr-7": {
+      "label": "H.R. 7",
+      "checked_on": "2027-01-01",
+      "organizations": 1,
+      "reports": 16,
+      "top": [
+        {
+          "client": "SUSAN B ANTHONY LIST",
+          "reports": 16,
+          "hired": [],
+          "issue": "Family issues/Abortion/Adoption",
+          "latest_url": "https://lda.gov/filings/public/filing/7c20158c-f4d3-49cb-b355-4196379a79f3/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        }
+      ]
+    },
+    "119-hr-2": {
+      "label": "H.R. 2",
+      "checked_on": "2027-01-01",
+      "organizations": 4,
+      "reports": 10,
+      "top": [
+        {
+          "client": "FEDERATION FOR AMERICAN IMMIGRATION REFORM",
+          "reports": 3,
+          "hired": [],
+          "issue": "Immigration",
+          "latest_url": "https://lda.gov/filings/public/filing/0729297c-cfe8-4985-9e1f-b65fa56b2452/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "NATIONAL TURFGRASS FEDERATION",
+          "reports": 3,
+          "hired": [
+            "MR. JONATHAN MOORE"
+          ],
+          "issue": "Agriculture",
+          "latest_url": "https://lda.gov/filings/public/filing/9f7873f3-8301-4126-aed5-e30045392524/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "NEBRASKA HOSPITAL ASSOCIATION",
+          "reports": 3,
+          "hired": [],
+          "issue": "Health Issues",
+          "latest_url": "https://lda.gov/filings/public/filing/60c11c88-7600-4340-9c3b-f71d3f81bd4a/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "AMERICAN CIVIL LIBERTIES UNION",
+          "reports": 1,
+          "hired": [],
+          "issue": "Civil Rights/Civil Liberties",
+          "latest_url": "https://lda.gov/filings/public/filing/f87b3a79-e43d-4eca-93a5-fcd50d994e18/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
+        }
+      ]
+    },
+    "119-hr-6": {
+      "label": "H.R. 6",
+      "checked_on": "2027-01-01",
+      "organizations": 0,
+      "reports": 0,
+      "top": []
+    },
+    "119-hr-8": {
+      "label": "H.R. 8",
+      "checked_on": "2027-01-01",
+      "organizations": 0,
+      "reports": 0,
+      "top": []
+    },
+    "119-hres-5": {
+      "label": "H. Res. 5",
+      "checked_on": "2027-01-01",
+      "organizations": 0,
+      "reports": 0,
+      "top": []
     }
   }
 }

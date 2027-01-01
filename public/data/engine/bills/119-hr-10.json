@@ -1,0 +1,82 @@
+{
+  "bill": "119-hr-10",
+  "legis_num": "H.R. 10",
+  "title": "Richard L. Trumka Protecting the Right to Organize Act of 2027",
+  "category": "Items that may be considered pursuant to a rule",
+  "text_url": "https://docs.house.gov/billsthisweek/20261228/BILLS-119hr10.pdf",
+  "summary": {
+    "id": "119-hr-10",
+    "label": "H.R. 10",
+    "title": "Reserved for the Speaker.",
+    "status": "introduced",
+    "latest_action": {
+      "date": "",
+      "text": ""
+    },
+    "sponsor": "Rep. Johnson, Mike [R-LA-4]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/10",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10.xml",
+    "source_updated": "2026-06-11T23:26:42Z"
+  },
+  "sections": 26,
+  "family_line": "Paychecks and jobs (Unemployment benefits)",
+  "family_money": [
+    {
+      "id": "jobs",
+      "label": "Paychecks and jobs",
+      "explanation": "Names unemployment benefits, or pay for federal workers and service members.",
+      "programs": [
+        {
+          "name": "Unemployment benefits",
+          "count": 1,
+          "places": [
+            "Sec. 308"
+          ],
+          "quote": "… be construed to affect the definitions of ‘‘employer’’ or ‘‘employee’’ under the laws of any State that govern the wages, work hours, workers’ compensation, or unemployment insurance of employees.",
+          "where": "Sec. 308",
+          "heading": "RULE OF CONSTRUCTION"
+        }
+      ]
+    }
+  ],
+  "findings_summary": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 2
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 611",
+      "heading": "WHISTLEBLOWER PROTECTIONS",
+      "quote": "… Notwithstanding any other provision of law, the rights and remedies provided for in this section may not be waived by any agreement, policy, form, or condition of employment, including by any predispute arbitration agreement"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 301",
+      "heading": "ELECTRONIC VOTING IN UNION ELECTIONS",
+      "quote": "… Notwithstanding any other provision of law, subject to the provisions of this section, not later than 1 year after the date of the enactment of this Act, the National Labor Relations Board shall implement a system and procedures to conduct representation …"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list yet.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

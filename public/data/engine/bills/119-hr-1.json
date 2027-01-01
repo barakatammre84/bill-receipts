@@ -1,0 +1,609 @@
+{
+  "bill": "119-hr-1",
+  "legis_num": "H.R. 1",
+  "title": "Protecting Healthcare and Lowering Costs Act of 2027",
+  "category": "Items that may be considered pursuant to a rule",
+  "text_url": "https://docs.house.gov/billsthisweek/20261228/BILLS-119hr1.pdf",
+  "summary": {
+    "id": "119-hr-1",
+    "label": "H.R. 1",
+    "title": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+    "status": "became_law",
+    "latest_action": {
+      "date": "2025-07-04",
+      "text": "Became Public Law No: 119-21."
+    },
+    "sponsor": "Rep. Arrington, Jodey C. [R-TX-19]",
+    "crs_summary": "This bill reduces taxes, reduces or increases spending for various federal programs, increases the statutory debt limit, and otherwise addresses agencies and programs throughout the federal government. \nIt is known as a reconciliation bill and includes legislation submitted by several congressional committees pursuant to provisions in the FY2025 congressional budget resolution (H Con. Res. 14) that directed the committees to submit legislation to the House or Senate Budget Committee that will increase or decrease the deficit and increase the statutory debt limit by specified amounts. (Reconciliation bills are considered by Congress using expedited legislative procedures that prevent a filibuster and restrict amendments in the Senate.)\nTITLE I--COMMITTEE ON AGRICULTURE, NUTRITION, AND FORESTRY\nThis title addresses a wide range of Department of Agriculture (USDA) programs, including by changing the Supplemental Nutrition Assistance Program (SNAP) and extending programs authorized by the Agriculture Improvement Act of 2018 (commonly known as the 2018 farm bill).\nSubtitle A--Nutrition\n(Sec. 10101) This section prohibits USDA from increasing the cost of the Thrifty Food Plan (TFP) based on a reevaluation of the contents of the TFP (i.e., the market basket of goods). Further, any annual adjustment to the cost of the plan must be based on the Consumer Price Index for All Urban Consumers.\nAs background, USDA created the TFP (the cost of purchasing a nutritionally adequate low-cost di",
+    "crs_summary_version": "Passed Senate",
+    "cbo": [
+      {
+        "date": "2025-06-04T14:00:00Z",
+        "title": "Estimated Budgetary Effects of H.R. 1, the One Big Beautiful Bill Act",
+        "url": "https://www.cbo.gov/publication/61461",
+        "description": "As passed by the House of Representatives on May 22, 2025"
+      },
+      {
+        "date": "2025-06-17T18:00:00Z",
+        "title": "H.R. 1, One Big Beautiful Bill Act (Dynamic Estimate)",
+        "url": "https://www.cbo.gov/publication/61486",
+        "description": "As passed by the House of Representatives on May 22, 2025"
+      },
+      {
+        "date": "2025-06-28T23:32:00Z",
+        "title": "Information About the Budgetary Effects of an Amendment in the Nature of a Substitute to H.R. 1, the One Big Beautiful Bill Act, as posted on the website of the Senate Committee on the Budget on June 27, 2025",
+        "url": "https://www.cbo.gov/publication/61536",
+        "description": "CBO and the staff of the Joint Committee on Taxation have estimated the effects of the amendment relative to the baseline used for budget enforcement for consideration in the Senate."
+      },
+      {
+        "date": "2025-06-29T03:29:00Z",
+        "title": "Estimated Budgetary Effects of an Amendment in the Nature of a Substitute to H.R. 1, the One Big Beautiful Bill Act, Relative to the Budget Enforcement Baseline for Consideration in the Senate",
+        "url": "https://www.cbo.gov/publication/61533",
+        "description": "As posted on the website of the Senate Committee on the Budget on June 27, 2025"
+      },
+      {
+        "date": "2025-06-29T14:31:00Z",
+        "title": "Estimated Budgetary Effects of an Amendment in the Nature of a Substitute to H.R. 1, the One Big Beautiful Bill Act, Relative to CBO&#039;s January 2025 Baseline",
+        "url": "https://www.cbo.gov/publication/61534",
+        "description": "As posted on the website of the Senate Committee on the Budget on June 27, 2025"
+      },
+      {
+        "date": "2025-06-29T14:43:00Z",
+        "title": "Estimated Budgetary Effects of Title VII, Finance, Within an Amendment in the Nature of a Substitute to H.R. 1",
+        "url": "https://www.cbo.gov/publication/61535",
+        "description": "As posted on the website of the Senate Committee on the Budget on June 27, 2025"
+      },
+      {
+        "date": "2025-07-02T01:45:00Z",
+        "title": "Information Concerning the Budgetary Effects of H.R. 1, as Passed by the Senate on July 1, 2025",
+        "url": "https://www.cbo.gov/publication/61537",
+        "description": "As passed by the Senate on July 1, 2025"
+      },
+      {
+        "date": "2025-07-21T18:15:00Z",
+        "title": "Estimated Budgetary Effects of Public Law 119-21, to Provide for Reconciliation Pursuant to Title II of H. Con. Res. 14, Relative to the Budget Enforcement Baseline for Consideration in the Senate",
+        "url": "https://www.cbo.gov/publication/61569",
+        "description": "Public Law 119-21 as enacted on July 4, 2025"
+      },
+      {
+        "date": "2025-07-21T18:29:00Z",
+        "title": "Estimated Budgetary Effects of Public Law 119-21, to Provide for Reconciliation Pursuant to Title II of H. Con. Res. 14, Relative to CBO’s January 2025 Baseline",
+        "url": "https://www.cbo.gov/publication/61570",
+        "description": "Public Law 119-21 as enacted on July 4, 2025"
+      }
+    ],
+    "text_versions": [
+      {
+        "type": "Enrolled Bill",
+        "date": "",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1enr/xml/BILLS-119hr1enr.xml"
+      },
+      {
+        "type": "Engrossed Amendment Senate",
+        "date": "2025-07-01T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1eas/xml/BILLS-119hr1eas.xml"
+      },
+      {
+        "type": "Placed on Calendar Senate",
+        "date": "2025-06-28T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1pcs/xml/BILLS-119hr1pcs.xml"
+      },
+      {
+        "type": "Engrossed in House",
+        "date": "2025-05-22T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1eh/xml/BILLS-119hr1eh.xml"
+      },
+      {
+        "type": "Reported in House",
+        "date": "2025-05-20T04:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1rh/xml/BILLS-119hr1rh.xml"
+      },
+      {
+        "type": "Public Law",
+        "date": "2025-07-05T03:59:59Z",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/uslm/PLAW-119publ21.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1.xml",
+    "source_updated": "2026-05-08T14:41:30Z"
+  },
+  "sections": 2,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [
+    {
+      "title": "Senate Amendment to H.R. 1 – One Big Beautiful Bill Act",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/03/SAP-HR1-SenAmendment.pdf",
+      "stance": "Strongly supports",
+      "quote": "The Administration strongly supports passage of the Senate Amendment to H.R. 1, the One Big Beautiful Bill Act. This bill implements critical aspects of President Trump’s budgetary agenda by delivering bigger paychecks for Americans, driving massive economic growth, unleashing American energy, strengthening border security and national defense, modernizing America’s air traffic control system, preserving key safety …"
+    },
+    {
+      "title": "H.R. 1 – One Big Beautiful Bill Act",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/03/SAP-HR1.pdf",
+      "stance": "Strongly supports",
+      "quote": "The Administration strongly supports passage of H.R. 1, the One Big Beautiful Bill Act. This bill implements critical aspects of President Trump’s budgetary agenda by delivering bigger paychecks for Americans, driving massive economic growth, unleashing American energy, strengthening border security and national defense, preserving key safety net programs for Americans who need them, while ending waste, fraud, and …"
+    }
+  ],
+  "committee_reports": [
+    {
+      "citation": "H. Rept. 119-106,Book 1",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt106/html/CRPT-119hrpt106.htm",
+      "views": [],
+      "cbo": [],
+      "price_tag": null,
+      "cbo_missing_at_filing": null
+    },
+    {
+      "citation": "H. Rept. 119-106,Book 2",
+      "url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt106/html/CRPT-119hrpt106.htm",
+      "views": [],
+      "cbo": [],
+      "price_tag": null,
+      "cbo_missing_at_filing": null
+    }
+  ],
+  "versions": {
+    "from": {
+      "type": "Engrossed Amendment Senate",
+      "date": "2025-07-01",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1eas/html/BILLS-119hr1eas.htm"
+    },
+    "to": {
+      "type": "Public Law",
+      "date": "2025-07-05",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/uslm/PLAW-119publ21.xml"
+    },
+    "changes": [
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "Subtitle A--Nutrition",
+        "detail": "Sec. 10101. Re-evaluation of thrifty food plan. Sec. 10102. Modifications to SNAP work requirements for able-bodied adults. Sec. 10103. Availability of standard utility allowances based on receipt of …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "Subtitle B--Forestry",
+        "detail": "Sec. 10201. Rescission of amounts for forestry."
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "Subtitle C--Commodities",
+        "detail": "Sec. 10301. Effective reference price; reference price. Sec. 10302. Base acres. Sec. 10303. Producer election. Sec. 10304. Price loss coverage. Sec. 10305. Agriculture risk coverage. Sec. 10306. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "Subtitle D--Disaster Assistance Programs",
+        "detail": "Sec. 10401. Supplemental agricultural disaster assistance."
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "Subtitle E--Crop Insurance",
+        "detail": "Sec. 10501. Beginning farmer and rancher benefit. Sec. 10502. Area-based crop insurance coverage and affordability. Sec. 10503. Administrative and operating expense adjustments. Sec. 10504. Premium …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "Subtitle F--Additional Investments in Rural America",
+        "detail": "Sec. 10601. Conservation. Sec. 10602. Supplemental agricultural trade promotion program. Sec. 10603. Nutrition. Sec. 10604. Research. Sec. 10605. Energy. Sec. 10606. Horticulture. Sec. 10607. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title V",
+        "heading": "Subtitle A--Oil and Gas Leasing",
+        "detail": "Sec. 50101. Onshore oil and gas leasing. Sec. 50102. Offshore oil and gas leasing. Sec. 50103. Royalties on extracted methane. Sec. 50104. Alaska oil and gas leasing. Sec. 50105. National Petroleum …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title V",
+        "heading": "Subtitle B--Mining",
+        "detail": "Sec. 50201. Coal leasing. Sec. 50202. Coal royalty. Sec. 50203. Leases for known recoverable coal resources. Sec. 50204. Authorization to mine Federal coal."
+      },
+      {
+        "kind": "removed",
+        "where": "Title V",
+        "heading": "Subtitle C--Lands",
+        "detail": "Sec. 50301. Timber sales and long-term contracting for the Forest Service and the Bureau of Land Management. Sec. 50302. Renewable energy fees on Federal land. Sec. 50303. Renewable energy revenue …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title V",
+        "heading": "Subtitle D--Energy",
+        "detail": "Sec. 50401. Strategic Petroleum Reserve. Sec. 50402. Repeals; rescissions. Sec. 50403. Energy dominance financing. Sec. 50404. Transformational artificial intelligence models."
+      },
+      {
+        "kind": "removed",
+        "where": "Title V",
+        "heading": "Subtitle E--Water",
+        "detail": "Sec. 50501. Water conveyance and surface water storage enhancement."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "Subtitle A--Tax",
+        "detail": "Sec. 70001. References to the Internal Revenue Code of 1986, etc. Chapter 1--Providing Permanent Tax Relief for Middle-class Families and"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "Workers",
+        "detail": "Sec. 70101. Extension and enhancement of reduced rates. Sec. 70102. Extension and enhancement of increased standard deduction. Sec. 70103. Termination of deduction for personal exemptions other than …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "class Tax Relief",
+        "detail": "Sec. 70201. No tax on tips. Sec. 70202. No tax on overtime. Sec. 70203. No tax on car loan interest. Sec. 70204. Trump accounts and contribution pilot program. Chapter 3--Establishing Certainty and …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "Creators",
+        "detail": "subchapter a--permanent u.s. business tax reform and boosting domestic Subchapter A--Permanent U.S. Business Tax Reform and Boosting Domestic"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "investment",
+        "detail": "Sec. 70301. Full expensing for certain business property. Sec. 70302. Full expensing of domestic research and experimental expenditures. Sec. 70303. Modification of limitation on business interest. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "PART I--Foreign Tax Credit",
+        "detail": "Sec. 70311. Modifications related to foreign tax credit limitation. Sec. 70312. Modifications to determination of deemed paid credit for taxes properly attributable to tested income. Sec. 70313. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "Income",
+        "detail": "Sec. 70321. Modification of deduction for foreign-derived deduction eligible income and net CFC tested income. Sec. 70322. Determination of deduction eligible income. Sec. 70323. Rules related to …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "PART III--Base Erosion Minimum Tax",
+        "detail": "Sec. 70331. Extension and modification of base erosion minimum tax amount."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "PART IV--Business Interest Limitation",
+        "detail": "Sec. 70341. Coordination of business interest limitation with interest capitalization provisions. Sec. 70342. Definition of adjusted taxable income for business interest limitation."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "PART V--Other International Tax Reforms",
+        "detail": "Sec. 70351. Permanent extension of look-thru rule for related controlled foreign corporations. Sec. 70352. Repeal of election for 1-month deferral in determination of taxable year of specified …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "Businesses",
+        "detail": "subchapter a--permanent investments in families and children Sec. 70401. Enhancement of employer-provided child care credit. Sec. 70402. Enhancement of adoption credit. Sec. 70403. Recognizing Indian …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "exempt institutions",
+        "detail": "Sec. 70411. Tax credit for contributions of individuals to scholarship granting organizations. Sec. 70412. Exclusion for employer payments of student loans. Sec. 70413. Additional expenses treated as …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "Energy, and Other Reforms",
+        "detail": "subchapter a--termination of green new deal subsidies Sec. 70501. Termination of previously-owned clean vehicle credit. Sec. 70502. Termination of clean vehicle credit. Sec. 70503. Termination of …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "subchapter c--other reforms",
+        "detail": "Sec. 70531. Modifications to de minimis entry privilege for commercial shipments. Chapter 6--Enhancing Deduction and Income Tax Credit Guardrails, and"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "Other Reforms",
+        "detail": "Sec. 70601. Modification and extension of limitation on excess business losses of noncorporate taxpayers. Sec. 70602. Treatment of payments from partnerships to partners for property or services. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "Chapter 1--Medicaid",
+        "detail": "subchapter a--reducing fraud and improving enrollment processes Sec. 71101. Moratorium on implementation of rule relating to eligibility and enrollment in Medicare Savings Programs. Sec. 71102. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "subchapter b--preventing wasteful spending",
+        "detail": "Sec. 71111. Moratorium on implementation of rule relating to staffing standards for long-term care facilities under the Medicare and Medicaid programs. Sec. 71112. Reducing State Medicaid costs. Sec. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "subchapter c--stopping abusive financing practices",
+        "detail": "Sec. 71114. Sunsetting increased FMAP incentive. Sec. 71115. Provider taxes. Sec. 71116. State directed payments. Sec. 71117. Requirements regarding waiver of uniform tax requirement for Medicaid …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "subchapter d--increasing personal accountability",
+        "detail": "Sec. 71119. Requirement for States to establish Medicaid community engagement requirements for certain individuals. Sec. 71120. Modifying cost sharing requirements for certain expansion individuals …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "subchapter e--expanding access to care",
+        "detail": "Sec. 71121. Making certain adjustments to coverage of home or community-based services under Medicaid."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "subchapter a--strengthening eligibility requirements",
+        "detail": "Sec. 71201. Limiting Medicare coverage of certain individuals."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "subchapter b--improving services for seniors",
+        "detail": "Sec. 71202. Temporary payment increase under the medicare physician fee schedule to account for exceptional circumstances. Sec. 71203. Expanding and clarifying the exclusion for orphan drugs under …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "subchapter a--improving eligibility criteria",
+        "detail": "Sec. 71301. Permitting premium tax credit only for certain individuals. Sec. 71302. Disallowing premium tax credit during periods of medicaid ineligibility due to alien status."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "subchapter b--preventing waste, fraud, and abuse",
+        "detail": "Sec. 71303. Requiring verification of eligibility for premium tax credit. Sec. 71304. Disallowing premium tax credit in case of certain coverage enrolled in during special enrollment period. Sec. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "subchapter c--enhancing choice for patients",
+        "detail": "Sec. 71306. Permanent extension of safe harbor for absence of deductible for telehealth services. Sec. 71307. Allowance of bronze and catastrophic plans in connection with health savings accounts. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "Chapter 4--Protecting Rural Hospitals and Providers",
+        "detail": "Sec. 71401. Rural Health Transformation Program."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "Subtitle C--Increase in Debt Limit",
+        "detail": "Sec. 72001. Modification of limitation on the public debt."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VII",
+        "heading": "Subtitle D--Unemployment",
+        "detail": "Sec. 73001. Ending unemployment payments to jobless millionaires."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VIII",
+        "heading": "Subtitle A--Exemption of Certain Assets",
+        "detail": "Sec. 80001. Exemption of certain assets."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VIII",
+        "heading": "Subtitle B--Loan Limits",
+        "detail": "Sec. 81001. Establishment of loan limits for graduate and professional students and parent borrowers; termination of graduate and professional PLUS loans."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VIII",
+        "heading": "Subtitle C--Loan Repayment",
+        "detail": "Sec. 82001. Loan repayment. Sec. 82002. Deferment; forbearance. Sec. 82003. Loan rehabilitation. Sec. 82004. Public service loan forgiveness. Sec. 82005. Student loan servicing."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VIII",
+        "heading": "Subtitle D--Pell Grants",
+        "detail": "Sec. 83001. Eligibility. Sec. 83002. Workforce Pell Grants. Sec. 83003. Pell shortfall. Sec. 83004. Federal Pell Grant exclusion relating to other grant aid."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VIII",
+        "heading": "Subtitle E--Accountability",
+        "detail": "Sec. 84001. Ineligibility based on low earning outcomes."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VIII",
+        "heading": "Subtitle F--Regulatory Relief",
+        "detail": "Sec. 85001. Delay of rule relating to borrower defense to repayment. Sec. 85002. Delay of rule relating to closed school discharges."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VIII",
+        "heading": "Subtitle G--Garden of Heroes",
+        "detail": "Sec. 86001. Garden of Heroes."
+      },
+      {
+        "kind": "removed",
+        "where": "Title VIII",
+        "heading": "Subtitle H--Office of Refugee Resettlement",
+        "detail": "Sec. 87001. Potential sponsor vetting for unaccompanied alien children appropriation."
+      },
+      {
+        "kind": "removed",
+        "where": "Title IX",
+        "heading": "Subtitle A--Homeland Security Provisions",
+        "detail": "Sec. 90001. Border infrastructure and wall system. Sec. 90002. U.S. Customs and Border Protection personnel, fleet vehicles, and facilities. Sec. 90003. Detention capacity. Sec. 90004. Border …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title IX",
+        "heading": "Subtitle B--Governmental Affairs Provisions",
+        "detail": "Sec. 90101. FEHB improvements. Sec. 90102. Pandemic Response Accountability Committee. Sec. 90103. Appropriation for the Office of Management and Budget."
+      },
+      {
+        "kind": "removed",
+        "where": "Title X",
+        "heading": "PART I--Immigration Fees",
+        "detail": "Sec. 100001. Applicability of the immigration laws. Sec. 100002. Asylum fee. Sec. 100003. Employment authorization document fees. Sec. 100004. Immigration parole fee. Sec. 100005. Special immigrant …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title X",
+        "heading": "PART II--Immigration and Law Enforcement Funding",
+        "detail": "Sec. 100051. Appropriation for the Department of Homeland Security. Sec. 100052. Appropriation for U.S. Immigration and Customs Enforcement. Sec. 100053. Appropriation for Federal Law Enforcement …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title X",
+        "heading": "Subtitle B--Judiciary Matters",
+        "detail": "Sec. 100101. Appropriation to the Administrative Office of the United States Courts. Sec. 100102. Appropriation to the Federal Judicial Center."
+      },
+      {
+        "kind": "removed",
+        "where": "Title X",
+        "heading": "Subtitle C--Radiation Exposure Compensation Matters",
+        "detail": "Sec. 100201. Extension of fund. Sec. 100202. Claims relating to atmospheric testing. Sec. 100203. Claims relating to uranium mining. Sec. 100204. Claims relating to Manhattan Project waste. Sec. …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I, Sec. 10101",
+        "heading": "RE-EVALUATION OF THRIFTY FOOD PLAN",
+        "detail": "RE-EVALUATION OF THRIFTY FOOD PLAN. (a) In General.--Section 3 of the Food and Nutrition Act of 2008 (7 U.S.C. 2012) is amended by striking subsection (u) and inserting the following: ``(u) Thrifty …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "additional 22 percent per person, which additional",
+        "detail": "percentage shall not total more than 200 percent."
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "to reflect the cost of food in Hawaii and urban and",
+        "detail": "rural Alaska; ``(B) make cost adjustments in the separate thrifty"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "States and the District of Columbia; and",
+        "detail": "``(C) on October 1, 2025, and on each October 1 thereafter, adjust the cost of the thrifty food plan to"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "Statistics of the Department of Labor, for the most",
+        "detail": "recent 12-month period ending in June."
+      },
+      {
+        "kind": "removed",
+        "where": "Title I",
+        "heading": "food composition data, consumption patterns, and",
+        "detail": "dietary guidance. ``(B) Cost neutrality.--The Secretary shall not increase the cost of the thrifty food plan based on a re-evaluation under this paragraph.''. (b) Conforming Amendments.-- (1) Section …"
+      },
+      {
+        "kind": "removed",
+        "where": "Title I, Sec. 10102",
+        "heading": "MODIFICATIONS TO SNAP WORK REQUIREMENTS FOR ABLE-BODIED",
+        "detail": "MODIFICATIONS TO SNAP WORK REQUIREMENTS FOR ABLE-BODIED ADULTS. (a) Exceptions.--Section 6(o) of the Food and Nutrition Act of 2008 (7 U.S.C. 2015(o)) is amended by striking paragraph (3) and …"
+      }
+    ],
+    "total": 1345
+  },
+  "cbo_list": {
+    "estimated_before_vote": true,
+    "headline": "CBO has published a cost estimate.",
+    "estimates": [
+      {
+        "billId": "119-hr-1",
+        "title": "Estimated Effects on the Number of Uninsured People in 2034 Resulting From Policies Incorporated Within CBO&#x2019;s Baseline Projections and H.R. 1, the One Big Beautiful Bill Act",
+        "date": "2025-06-04",
+        "url": "https://www.cbo.gov/publication/61463",
+        "description": "A letter to the Honorable Ron Wyden, the Honorable Frank Pallone, Jr., and the Honorable Richard E. Neal concerning the estimated effects on the number of uninsured people in 2034 resulting from policies incorporated within CBO&#x2019;s baseline projections and H.R. 1, the One Big Beautiful Bill Act"
+      },
+      {
+        "billId": "119-hr-1",
+        "title": "Estimated Budgetary Effects of H.R. 1, the One Big Beautiful Bill Act",
+        "date": "2025-06-04",
+        "url": "https://www.cbo.gov/publication/61461",
+        "description": "As passed by the House of Representatives on May 22, 2025"
+      },
+      {
+        "billId": "119-hr-1",
+        "title": "H.R. 1, One Big Beautiful Bill Act (Dynamic Estimate)",
+        "date": "2025-06-17",
+        "url": "https://www.cbo.gov/publication/61486",
+        "description": "As passed by the House of Representatives on May 22, 2025"
+      },
+      {
+        "billId": "119-hr-1",
+        "title": "Information Concerning Medicaid-Related Provisions in Title IV of H.R. 1",
+        "date": "2025-06-24",
+        "url": "https://www.cbo.gov/publication/61510",
+        "description": "CBO estimates that enacting the Medicaid provisions in title IV of H.R. 1 would increase the number of people without health insurance by 7.8 million in 2034 relative to baseline projections under current law."
+      },
+      {
+        "billId": "119-hr-1",
+        "title": "Information About the Budgetary Effects of an Amendment in the Nature of a Substitute to H.R. 1, the One Big Beautiful Bill Act, as posted on the website of the Senate Committee on the Budget on June 27, 2025",
+        "date": "2025-06-28",
+        "url": "https://www.cbo.gov/publication/61536",
+        "description": "CBO and the staff of the Joint Committee on Taxation have estimated the effects of the amendment relative to the baseline used for budget enforcement for consideration in the Senate."
+      },
+      {
+        "billId": "119-hr-1",
+        "title": "Estimated Budgetary Effects of Title VII, Finance, Within an Amendment in the Nature of a Substitute to H.R. 1",
+        "date": "2025-06-29",
+        "url": "https://www.cbo.gov/publication/61535",
+        "description": "As posted on the website of the Senate Committee on the Budget on June 27, 2025"
+      },
+      {
+        "billId": "119-hr-1",
+        "title": "<![CDATA[Estimated Budgetary Effects of an Amendment in the Nature of a Substitute to H.R. 1, the One Big Beautiful Bill Act, Relative to CBO&#039;s January 2025 Baseline]]>",
+        "date": "2025-06-29",
+        "url": "https://www.cbo.gov/publication/61534",
+        "description": "As posted on the website of the Senate Committee on the Budget on June 27, 2025"
+      },
+      {
+        "billId": "119-hr-1",
+        "title": "Estimated Budgetary Effects of an Amendment in the Nature of a Substitute to H.R. 1, the One Big Beautiful Bill Act, Relative to the Budget Enforcement Baseline for Consideration in the Senate",
+        "date": "2025-06-29",
+        "url": "https://www.cbo.gov/publication/61533",
+        "description": "As posted on the website of the Senate Committee on the Budget on June 27, 2025"
+      },
+      {
+        "billId": "119-hr-1",
+        "title": "Information Concerning the Budgetary Effects of H.R. 1, as Passed by the Senate on July 1, 2025",
+        "date": "2025-07-02",
+        "url": "https://www.cbo.gov/publication/61537",
+        "description": "As passed by the Senate on July 1, 2025"
+      },
+      {
+        "billId": "119-hr-1",
+        "title": "Estimated Budgetary Effects of Public Law 119-21, to Provide for Reconciliation Pursuant to Title II of H. Con. Res. 14, Relative to CBO&#x2019;s January 2025 Baseline",
+        "date": "2025-07-21",
+        "url": "https://www.cbo.gov/publication/61570",
+        "description": "Public Law 119-21 as enacted on July 4, 2025"
+      },
+      {
+        "billId": "119-hr-1",
+        "title": "Estimated Budgetary Effects of Public Law 119-21, to Provide for Reconciliation Pursuant to Title II of H. Con. Res. 14, Relative to the Budget Enforcement Baseline for Consideration in the Senate",
+        "date": "2025-07-21",
+        "url": "https://www.cbo.gov/publication/61569",
+        "description": "Public Law 119-21 as enacted on July 4, 2025"
+      }
+    ],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

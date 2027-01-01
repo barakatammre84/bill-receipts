@@ -1,0 +1,41 @@
+{
+  "bill": "119-hr-8",
+  "legis_num": "H.R. 8",
+  "title": "Universal Background Checks Act",
+  "category": "Items that may be considered pursuant to a rule",
+  "text_url": "https://docs.house.gov/billsthisweek/20261228/BILLS-119hr8.pdf",
+  "summary": {
+    "id": "119-hr-8",
+    "label": "H.R. 8",
+    "title": "Reserved for the Speaker.",
+    "status": "introduced",
+    "latest_action": {
+      "date": "",
+      "text": ""
+    },
+    "sponsor": "Rep. Johnson, Mike [R-LA-4]",
+    "crs_summary": "",
+    "crs_summary_version": "",
+    "cbo": [],
+    "text_versions": [],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/8",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8.xml",
+    "source_updated": "2025-12-18T00:41:13Z"
+  },
+  "sections": 3,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list yet.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

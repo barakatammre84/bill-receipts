@@ -3,22 +3,87 @@
   "next_to_write": [
     {
       "term": "United States Code",
-      "count": 108,
-      "bills": 1
+      "count": 125,
+      "bills": 7
     },
     {
       "term": "public law",
-      "count": 66,
-      "bills": 1
+      "count": 73,
+      "bills": 6
+    },
+    {
+      "term": "authorization",
+      "count": 32,
+      "bills": 5
+    },
+    {
+      "term": "joint resolution",
+      "count": 20,
+      "bills": 2
+    },
+    {
+      "term": "question",
+      "count": 13,
+      "bills": 2
+    },
+    {
+      "term": "majority leader",
+      "count": 11,
+      "bills": 2
+    },
+    {
+      "term": "minority leader",
+      "count": 11,
+      "bills": 2
+    },
+    {
+      "term": "oversight",
+      "count": 11,
+      "bills": 2
+    },
+    {
+      "term": "subcommittee",
+      "count": 11,
+      "bills": 2
+    },
+    {
+      "term": "measure",
+      "count": 9,
+      "bills": 2
+    },
+    {
+      "term": "Congressional Record",
+      "count": 8,
+      "bills": 2
+    },
+    {
+      "term": "quorum",
+      "count": 6,
+      "bills": 2
+    },
+    {
+      "term": "caucus",
+      "count": 4,
+      "bills": 2
+    },
+    {
+      "term": "concurrent resolution",
+      "count": 4,
+      "bills": 2
+    },
+    {
+      "term": "floor",
+      "count": 4,
+      "bills": 2
+    },
+    {
+      "term": "joint committee",
+      "count": 3,
+      "bills": 2
     },
     {
       "term": "appropriation",
       "count": 34,
-      "bills": 1
-    },
-    {
-      "term": "authorization",
-      "count": 20,
       "bills": 1
     },
     {
@@ -37,18 +102,13 @@
       "bills": 1
     },
     {
-      "term": "senator",
+      "term": "budget authority",
       "count": 4,
       "bills": 1
     },
     {
-      "term": "caucus",
-      "count": 3,
-      "bills": 1
-    },
-    {
-      "term": "floor",
-      "count": 3,
+      "term": "senator",
+      "count": 4,
       "bills": 1
     },
     {
@@ -57,7 +117,7 @@
       "bills": 1
     },
     {
-      "term": "oversight",
+      "term": "point of order",
       "count": 3,
       "bills": 1
     },
@@ -65,84 +125,24 @@
       "term": "secretary of the Senate",
       "count": 3,
       "bills": 1
-    },
-    {
-      "term": "subcommittee",
-      "count": 3,
-      "bills": 1
-    },
-    {
-      "term": "Congressional Record",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "floor leader",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "joint committee",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "majority leader",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "parliamentarian",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "policy committees",
-      "count": 2,
-      "bills": 1
-    },
-    {
-      "term": "concurrent resolution",
-      "count": 1,
-      "bills": 1
-    },
-    {
-      "term": "joint resolution",
-      "count": 1,
-      "bills": 1
-    },
-    {
-      "term": "minority leader",
-      "count": 1,
-      "bills": 1
-    },
-    {
-      "term": "Statutes at Large",
-      "count": 1,
-      "bills": 1
-    },
-    {
-      "term": "supplemental appropriation",
-      "count": 1,
-      "bills": 1
     }
   ],
   "full_explainers_seen": [
     {
       "term": "Fiscal year",
-      "count": 204
+      "count": 222
     },
     {
       "term": "Appropriations",
-      "count": 125
+      "count": 131
     },
     {
       "term": "Pay-as-you-go (PAYGO)",
-      "count": 8
+      "count": 10
     },
     {
       "term": "Budget reconciliation",
-      "count": 3
+      "count": 5
     },
     {
       "term": "Continuing resolution",

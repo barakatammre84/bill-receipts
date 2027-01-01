@@ -1,0 +1,63 @@
+{
+  "bill": "119-hr-6",
+  "legis_num": "H.R. 6",
+  "title": "American Dream and Promise Act of 2027",
+  "category": "Items that may be considered pursuant to a rule",
+  "text_url": "https://docs.house.gov/billsthisweek/20261228/BILLS-119hr6.pdf",
+  "summary": null,
+  "sections": 22,
+  "family_line": null,
+  "family_money": [],
+  "findings_summary": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "count": 4
+    }
+  ],
+  "findings": [
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 102",
+      "heading": "PERMANENT RESIDENT STATUS ON A CONDITIONAL BASIS FOR CERTAIN LONG-TERM RESIDENTS WHO ENTERED THE UNITED STATES AS CHILDREN",
+      "quote": "… Notwithstanding any other provision of law, and except as provided in section 104(c)(2), an alien shall be considered, at the time of obtaining the status of an alien lawfully admitted for permanent residence under this section, to have obtained such status on …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 104",
+      "heading": "REMOVAL OF CONDITIONAL BASIS OF PERMANENT RESIDENT STATUS",
+      "quote": "… Notwithstanding any other provision of law, the Secretary or the Attorney General shall adjust to the status of an alien lawfully admitted for permanent resident status without conditional basis, any alien who— (i) demonstrates eligibility for lawful permanent …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 202",
+      "heading": "ADJUSTMENT OF STATUS FOR CERTAIN NATIONALS OF CERTAIN COUNTRIES DESIGNATED FOR TEMPORARY PROTECTED STATUS OR DEFERRED ENFORCED DEPARTURE",
+      "quote": "… Notwithstanding any other provision of law, the Secretary or the Attorney General shall adjust to the status of an alien lawfully admitted for permanent residence, an alien described in subsection (b) if the alien— (1) applies for such adjustment, including …"
+    },
+    {
+      "kind": "override",
+      "label": "Applies even where other rules say otherwise",
+      "explanation": "Starts with \"notwithstanding\": this part wins over the bill's general rule or another law. Exceptions like this are often where specific programs get special treatment.",
+      "where": "Sec. 308",
+      "heading": "RULEMAKING",
+      "quote": "… Notwithstanding section 553 of title 5, United States Code, the regulation shall be effective, on an interim basis, immediately upon publication, but may be subject to change and revision after public notice and opportunity for a period of public …"
+    }
+  ],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list yet.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}

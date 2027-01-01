@@ -1,0 +1,103 @@
+{
+  "bill": "119-hres-5",
+  "legis_num": "H. Res. 5",
+  "title": "Adopting the Rules of the House of Representatives for the One Hundred Twentieth Congress, and for other purposes.",
+  "category": "Items that may be considered",
+  "text_url": "https://docs.house.gov/billsthisweek/20261228/BILLS-119hres5.pdf",
+  "summary": {
+    "id": "119-hres-5",
+    "label": "H.Res. 5",
+    "title": "Adopting the Rules of the House of Representatives for the One Hundred Nineteenth Congress, and for other purposes.",
+    "status": "agreed_house",
+    "latest_action": {
+      "date": "2025-01-03",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+    },
+    "sponsor": "Rep. Fischbach, Michelle [R-MN-7]",
+    "crs_summary": "This resolution establishes rules for the House of Representatives for the 119th Congress.\nThe resolution adopts the rules from the 118th Congress with specified changes, including\n• providing that a resolution vacating the Office of Speaker is only privileged (takes precedence over all matters other than motions to adjourn) if it is offered by a sponsor of the majority party joined by eight cosponsors from the majority party; \n• providing that the Speaker may only entertain a motion to suspend the rules on Mondays, Tuesdays, and Wednesdays; \n• prohibiting waiver (by rule or by order) of the germaneness rule (which requires amendments to be of the same subject matter as the measure under consideration); and \n• prohibiting consideration of measures that exceed a specified long-term budget impact according to the Congressional Budget Office.\nAdditional changes include\n• authorizing the use of electronic voting within a committee;\n• authorizing remote appearances by non-executive branch witnesses and their counsel in committee proceedings; \n• eliminating the House Office of Diversity and Inclusion; \n• eliminating certain collective bargaining rights for employees of the House of Representatives; \n• reauthorizing the House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party; \n• reauthorizing the Tom Lantos Human Rights Commission; and \n• reauthorizing the House Democracy Assistance Commission (an entity that advises democratic p",
+    "crs_summary_version": "Introduced in House",
+    "cbo": [],
+    "text_versions": [
+      {
+        "type": "Engrossed in House",
+        "date": "2025-01-03T05:00:00Z",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres5eh/xml/BILLS-119hres5eh.xml"
+      }
+    ],
+    "congress_gov": "https://www.congress.gov/bill/119th-congress/house-resolution/5",
+    "source": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres5.xml",
+    "source_updated": "2026-12-21T01:26:22Z"
+  },
+  "sections": 5,
+  "family_line": "Your taxes (Child tax credit, Income tax rates, Health insurance tax credit) · School and student loans (Student loans)",
+  "family_money": [
+    {
+      "id": "taxes",
+      "label": "Your taxes",
+      "explanation": "Names a part of the federal tax code that sets what households owe or get back.",
+      "programs": [
+        {
+          "name": "Child tax credit",
+          "count": 1,
+          "places": [
+            "Sec. 5"
+          ],
+          "quote": "… 7) to amend the Internal Revenue Code of 1986 to establish a refundable child tax credit with monthly advance payment. (10) The bill (H.R. ll) to limit the enforceability of predispute nondisclosure contract clauses relating to the …",
+          "where": "Sec. 5",
+          "heading": "ORDERS OF BUSINESS"
+        },
+        {
+          "name": "Income tax rates",
+          "count": 1,
+          "places": [
+            "Sec. 2"
+          ],
+          "quote": "… (2) In clause 10 of rule XX, strike ‘‘or increasing Federal income tax rates (within the meaning of clause 5 of rule XXI)’’. (ff) PAY-AS-YOU-GO POINT OF ORDER.—In rule XXI, amend clause 10 to read as follows: ‘‘10.(a)(1) Except as provided …",
+          "where": "Sec. 2",
+          "heading": "CHANGES TO THE STANDING RULES"
+        },
+        {
+          "name": "Health insurance tax credit",
+          "count": 2,
+          "places": [
+            "Sec. 3",
+            "Sec. 5"
+          ],
+          "quote": "… of measures that— (1) repeal Public Law 119–21; (2) reverse executive actions that reduce Gross Domestic Product; or (3) renew the enhanced health care premium tax credits that expired at the end of 2025. (e) WAR POWERS RESOLUTION.—During …",
+          "where": "Sec. 3",
+          "heading": "SEPARATE ORDERS"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "label": "School and student loans",
+      "explanation": "Names college aid or student loans.",
+      "programs": [
+        {
+          "name": "Student loans",
+          "count": 1,
+          "places": [
+            "Sec. 3"
+          ],
+          "quote": "… (C) PARTICIPATION IN STUDENT LOAN RE- PAYMENT PROGRAM.—Pursuant to the authority of section 105(b) of the Legislative Branch Appropriations Act, 2003 (2 U.S.C.",
+          "where": "Sec. 3",
+          "heading": "SEPARATE ORDERS"
+        }
+      ]
+    }
+  ],
+  "findings_summary": [],
+  "findings": [],
+  "white_house": [],
+  "committee_reports": [],
+  "versions": null,
+  "cbo_list": {
+    "estimated_before_vote": false,
+    "headline": "No CBO cost estimate on CBO's list yet.",
+    "estimates": [],
+    "earlier_versions": [],
+    "weekly_summary": null
+  },
+  "price_tag": null
+}
