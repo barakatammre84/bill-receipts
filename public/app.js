@@ -92,6 +92,26 @@ $('#partrule').textContent = R.part_rule;
 $('#partsheadline').textContent = `${R.riders.length} more parts of this bill`;
 $('#asof').textContent = `Facts on this page were last checked ${R.as_of_label}.`;
 
+// ---------- Where this bill is: House -> Senate -> President -> Law ----------
+// Built from the receipt's status lines, so it can't drift from them.
+{
+  const stat = (label) => (R.status || []).find((x) => x.label === label)?.value || '';
+  const passed = (v) => /^passed/i.test(v);
+  const house = stat('House'), senate = stat('Senate'), pres = stat('President');
+  const signed = /^signed/i.test(pres), vetoed = /^vetoed/i.test(pres);
+  const steps = [
+    { name: 'House', done: passed(house), note: passed(house) ? `Passed ${R.house.yes}–${R.house.no} · ${R.house.date}` : 'Not voted yet' },
+    { name: 'Senate', done: passed(senate), note: passed(senate) ? 'Passed' : "Hasn't voted yet" },
+    { name: 'President', done: signed, note: signed ? 'Signed' : vetoed ? 'Vetoed' : 'Signs it or vetoes it' },
+    { name: 'Law', done: signed, note: signed ? 'It is law' : 'Only after all three' },
+  ];
+  const now = steps.findIndex((x) => !x.done);
+  $('#stepper').innerHTML = steps
+    .map((x, i) => `<li class="${x.done ? 'done' : i === now ? 'now' : ''}"${i === now ? ' aria-current="step"' : ''}><b>${esc(x.name)}</b>${esc(x.note)}</li>`)
+    .join('');
+}
+
+
 // ---------- Easy to miss: what the automatic scan of the bill text found (engine/factory) ----------
 fetch(`/data/engine/${R.id}.json`).then((r) => (r.ok ? r.json() : null)).then((E) => {
   if (!E) return;

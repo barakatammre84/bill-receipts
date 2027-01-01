@@ -4,7 +4,8 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "reading-level": "node scripts/reading-level.mjs"
   },
   "devDependencies": {
     "playwright-core": "^1.65.2",
