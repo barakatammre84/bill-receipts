@@ -3,7 +3,7 @@
   "title": "The December stopgap",
   "subtitle": "Keeps the government open until March 19, 2027",
   "question": "Would you have voted for this stopgap spending bill?",
-  "summary": "Government funding runs out Friday, Dec 11. This bill keeps most agencies running at today's budget until March 19, 2027. It also sets full-year budgets for veterans and for Congress, and extends some expiring programs. The House passed it. The Senate hasn't voted on it.",
+  "summary": "Government funding was due to run out Friday, Dec 11. This bill keeps most agencies running at today's budget until March 19, 2027. It also sets full-year budgets for veterans and for Congress, and extends some expiring programs. The House passed it on Dec 9, and the Senate passed it on Dec 11, 82 to 14.",
   "yes_label": "Yes",
   "house": {
     "result": "Passed",
@@ -11,7 +11,7 @@
     "no": 74,
     "date": "Dec 9"
   },
-  "senate_status": "Not voted",
+  "senate_status": "Passed 82 to 14 on Dec 11",
   "official_name": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 (House amendment to H.R. 1520, via H.Res. 1689)",
   "status": [
     {
@@ -22,13 +22,13 @@
     },
     {
       "label": "Senate",
-      "value": "Has not voted on this bill as of Dec 10. Senate leaders are negotiating a separate, larger package.",
-      "src": "https://www.senate.gov/legislative/floor_activity_pail.htm",
-      "checked": false
+      "value": "Passed 82 to 14 on Dec 11, 2026, agreeing to the House version. Yes: 47 Republicans, 34 Democrats, 1 independent. No: 4 Republicans, 10 Democrats. 4 did not vote.",
+      "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm",
+      "checked": true
     },
     {
       "label": "Deadline",
-      "value": "Current funding runs out Dec 11, 2026",
+      "value": "Funding was due to run out Dec 11, 2026. This bill extends most of it to March 19, 2027.",
       "src": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf",
       "checked": true
     }
@@ -194,8 +194,8 @@
   ],
   "money": "Lobbying reports for October to December are due Jan 20, 2027. We will add who lobbied on this bill, with links to each filing, after they are published.",
   "house_vote_src": "https://clerk.house.gov/evs/2026/roll343.xml",
-  "as_of": "2026-12-10",
-  "as_of_label": "Dec 10, 2026",
+  "as_of": "2026-12-12",
+  "as_of_label": "Dec 12, 2026",
   "why_yes": [
     {
       "text": "Avoids a shutdown on Dec 11 without a giant year-end spending package, and settles full-year budgets for veterans, military bases and Congress.",

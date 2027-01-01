@@ -20,7 +20,7 @@ function kit(item) {
       head: R.question,
       lines: [['HOUSE', house.toUpperCase() + ' (' + R.house.date.toUpperCase() + ')'], ['SENATE', R.senate_status.toUpperCase()]],
       body: R.summary,
-      post: `${R.question}\n\nThe House voted ${fmt(R.house.yes)} to ${fmt(R.house.no)} on ${R.house.date}. ${/^not voted/i.test(R.senate_status) ? 'The Senate hasn\'t voted yet.' : ''}\n\nHere's the receipt, with a source for every fact:`.replace(/ \n/g, '\n'),
+      post: `${R.question}\n\nThe House voted ${fmt(R.house.yes)} to ${fmt(R.house.no)} on ${R.house.date}. ${/^not voted/i.test(R.senate_status) ? 'The Senate hasn\'t voted yet.' : `Senate: ${R.senate_status}.`}\n\nHere's the receipt, with a source for every fact:`.replace(/ \n/g, '\n'),
       poll: ['Yes, pass it', 'No, reject it', 'Split out the extras', "Show me my rep's vote"],
       reply: (src) => `X polls are anonymous and don't reach your lawmakers. See how your representative voted, and vote by district: ${link(src)}`,
     };
