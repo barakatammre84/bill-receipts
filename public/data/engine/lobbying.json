@@ -8,7 +8,7 @@
   "bills": {
     "119-hr-11235": {
       "label": "H.R. 11235",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
@@ -31,13 +31,13 @@
     },
     "119-hr-3495": {
       "label": "H.R. 3495",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 4,
-      "reports": 25,
+      "reports": 15,
       "top": [
         {
           "client": "USANA HEALTH SCIENCES INC.",
-          "reports": 8,
+          "reports": 6,
           "hired": [
             "MICHAEL BEST STRATEGIES LLC"
           ],
@@ -47,7 +47,7 @@
         },
         {
           "client": "ALTICOR INC",
-          "reports": 6,
+          "reports": 3,
           "hired": [],
           "issue": "Labor Issues/Antitrust/Workplace",
           "latest_url": "https://lda.gov/filings/public/filing/54d63365-22a2-444d-84ae-419e11d3e4a5/print/",
@@ -55,7 +55,7 @@
         },
         {
           "client": "CALIFORNIA ASSOCIATION OF REALTORS",
-          "reports": 6,
+          "reports": 3,
           "hired": [],
           "issue": "Labor Issues/Antitrust/Workplace",
           "latest_url": "https://lda.gov/filings/public/filing/a6deb92c-9392-43df-805f-6a34cb72e91f/print/",
@@ -63,7 +63,7 @@
         },
         {
           "client": "NATIONAL ASSOCIATION OF REALTORS",
-          "reports": 5,
+          "reports": 3,
           "hired": [],
           "issue": "Labor Issues/Antitrust/Workplace",
           "latest_url": "https://lda.gov/filings/public/filing/42cee678-7b46-4fec-bcc9-d67a7b34c86e/print/",
@@ -91,95 +91,17 @@
     },
     "119-hr-5267": {
       "label": "H.R. 5267",
-      "checked_on": "2026-12-31",
-      "organizations": 19,
-      "reports": 60,
+      "checked_on": "2027-01-01",
+      "organizations": 17,
+      "reports": 37,
       "top": [
         {
-          "client": "AMERICAN HOTEL & LODGING ASSOCIATION",
-          "reports": 6,
-          "hired": [
-            "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
-            "ULMAN PUBLIC POLICY & FEDERAL RELATIONS",
-            "TIBER CREEK GROUP"
-          ],
-          "issue": "Travel/Tourism",
-          "latest_url": "https://lda.gov/filings/public/filing/53dab47f-bb42-4d40-b8e7-d1fc81bb89c7/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "HILTON WORLDWIDE",
-          "reports": 5,
-          "hired": [],
-          "issue": "Labor Issues/Antitrust/Workplace",
-          "latest_url": "https://lda.gov/filings/public/filing/8705aff9-7602-4b6d-a1d8-9183ad958326/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
           "client": "AFL-CIO",
-          "reports": 4,
+          "reports": 3,
           "hired": [],
           "issue": "Labor Issues/Antitrust/Workplace",
           "latest_url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "EPCON JV, LLC",
-          "reports": 4,
-          "hired": [
-            "SCHOENING STRATEGIES, LLC"
-          ],
-          "issue": "Housing",
-          "latest_url": "https://lda.gov/filings/public/filing/cf4d2146-944d-437b-9de3-e10914b83fb0/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "INTERNATIONAL FRANCHISE ASSOCIATION (IFA)",
-          "reports": 4,
-          "hired": [
-            "KOUNTOUPES DENHAM CARR & REID, LLC"
-          ],
-          "issue": "Labor Issues/Antitrust/Workplace",
-          "latest_url": "https://lda.gov/filings/public/filing/73641878-9be8-43fa-b358-c9b1a6270bac/print/",
-          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
-        },
-        {
-          "client": "MCDONALD'S CORPORATION",
-          "reports": 4,
-          "hired": [
-            "BROWNSTEIN HYATT FARBER SCHRECK, LLP"
-          ],
-          "issue": "Labor Issues/Antitrust/Workplace",
-          "latest_url": "https://lda.gov/filings/public/filing/ec256a32-3a9f-4b31-8109-c63df55271b1/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "UPS (UNITED PARCEL SERVICE)",
-          "reports": 4,
-          "hired": [],
-          "issue": "Labor Issues/Antitrust/Workplace",
-          "latest_url": "https://lda.gov/filings/public/filing/888399ba-c02f-4abd-8ea7-124fa8d69558/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "WYNDHAM HOTELS & RESORTS, INC.",
-          "reports": 4,
-          "hired": [
-            "BROWNSTEIN HYATT FARBER SCHRECK, LLP"
-          ],
-          "issue": "Travel/Tourism",
-          "latest_url": "https://lda.gov/filings/public/filing/8f0320d0-43d1-43a1-bfcd-00ead8297127/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "ACORN CONSULTING ON BEHALF OF INTERNATIONAL FRANCHISE ASSOCIATION",
-          "reports": 3,
-          "hired": [
-            "CAPITOL COUNSEL LLC"
-          ],
-          "issue": "Labor Issues/Antitrust/Workplace",
-          "latest_url": "https://lda.gov/filings/public/filing/5260dd8c-4414-4d61-b0c4-ee9f7eb86584/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
         },
         {
           "client": "ALLIANCE FOR RETIRED AMERICANS",
@@ -190,31 +112,43 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
-          "client": "FEDEX CORPORATION",
-          "reports": 3,
-          "hired": [],
-          "issue": "Labor Issues/Antitrust/Workplace",
-          "latest_url": "https://lda.gov/filings/public/filing/b7e108a2-508d-46ee-b01d-6b1b0c32b4a5/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2025"
-        },
-        {
-          "client": "INTERNATIONAL FRANCHISE ASSOCIATION",
+          "client": "AMERICAN HOTEL & LODGING ASSOCIATION",
           "reports": 3,
           "hired": [
-            "OFF HILL STRATEGIES L.L.C.",
-            "HARBINGER STRATEGIES, LLC"
+            "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+            "ULMAN PUBLIC POLICY & FEDERAL RELATIONS"
           ],
-          "issue": "Labor Issues/Antitrust/Workplace",
-          "latest_url": "https://lda.gov/filings/public/filing/d92cb322-6ee5-43f2-bc76-a8e0dba2f274/print/",
+          "issue": "Travel/Tourism",
+          "latest_url": "https://lda.gov/filings/public/filing/53dab47f-bb42-4d40-b8e7-d1fc81bb89c7/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
-          "client": "NATIONAL RESTAURANT ASSOCIATION",
+          "client": "EPCON JV, LLC",
+          "reports": 3,
+          "hired": [
+            "SCHOENING STRATEGIES, LLC"
+          ],
+          "issue": "Housing",
+          "latest_url": "https://lda.gov/filings/public/filing/cf4d2146-944d-437b-9de3-e10914b83fb0/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "HILTON WORLDWIDE",
           "reports": 3,
           "hired": [],
           "issue": "Labor Issues/Antitrust/Workplace",
-          "latest_url": "https://lda.gov/filings/public/filing/ce31e38d-e745-4144-911b-fff1ce564e7d/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+          "latest_url": "https://lda.gov/filings/public/filing/8705aff9-7602-4b6d-a1d8-9183ad958326/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "MCDONALD'S CORPORATION",
+          "reports": 3,
+          "hired": [
+            "BROWNSTEIN HYATT FARBER SCHRECK, LLP"
+          ],
+          "issue": "Labor Issues/Antitrust/Workplace",
+          "latest_url": "https://lda.gov/filings/public/filing/ec256a32-3a9f-4b31-8109-c63df55271b1/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
           "client": "THE WENDY'S COMPANY",
@@ -225,18 +159,82 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
-          "client": "CENTER FOR INDIVIDUAL FREEDOM",
+          "client": "UPS (UNITED PARCEL SERVICE)",
+          "reports": 3,
+          "hired": [],
+          "issue": "Labor Issues/Antitrust/Workplace",
+          "latest_url": "https://lda.gov/filings/public/filing/888399ba-c02f-4abd-8ea7-124fa8d69558/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "WYNDHAM HOTELS & RESORTS, INC.",
+          "reports": 3,
+          "hired": [
+            "BROWNSTEIN HYATT FARBER SCHRECK, LLP"
+          ],
+          "issue": "Travel/Tourism",
+          "latest_url": "https://lda.gov/filings/public/filing/8f0320d0-43d1-43a1-bfcd-00ead8297127/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "DINE BRANDS GLOBAL INC.",
           "reports": 2,
+          "hired": [
+            "COVINGTON & BURLING LLP"
+          ],
+          "issue": "Food Industry (safety, labeling, etc.)",
+          "latest_url": "https://lda.gov/filings/public/filing/a10adb83-d136-4fac-9a77-0951e0f59bfb/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "INTERNATIONAL FRANCHISE ASSOCIATION (IFA)",
+          "reports": 2,
+          "hired": [
+            "KOUNTOUPES DENHAM CARR & REID, LLC"
+          ],
+          "issue": "Labor Issues/Antitrust/Workplace",
+          "latest_url": "https://lda.gov/filings/public/filing/73641878-9be8-43fa-b358-c9b1a6270bac/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
+        },
+        {
+          "client": "ACORN CONSULTING ON BEHALF OF INTERNATIONAL FRANCHISE ASSOCIATION",
+          "reports": 1,
+          "hired": [
+            "CAPITOL COUNSEL LLC"
+          ],
+          "issue": "Labor Issues/Antitrust/Workplace",
+          "latest_url": "https://lda.gov/filings/public/filing/5260dd8c-4414-4d61-b0c4-ee9f7eb86584/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "CENTER FOR INDIVIDUAL FREEDOM",
+          "reports": 1,
           "hired": [],
           "issue": "Labor Issues/Antitrust/Workplace",
           "latest_url": "https://lda.gov/filings/public/filing/c0be59de-6c62-43b2-af87-9c2fb9141a21/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "INSPIRE BRANDS, INC.",
+          "reports": 1,
+          "hired": [],
+          "issue": "Labor Issues/Antitrust/Workplace",
+          "latest_url": "https://lda.gov/filings/public/filing/9b21486e-8ba3-4d06-878c-416987dab6d4/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS",
+          "reports": 1,
+          "hired": [],
+          "issue": "Labor Issues/Antitrust/Workplace",
+          "latest_url": "https://lda.gov/filings/public/filing/26ab227f-007a-4dbb-85d3-27e65e0ac8e7/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
         }
       ]
     },
     "119-s-162": {
       "label": "S. 162",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
@@ -250,7 +248,7 @@
     },
     "119-hr-1520": {
       "label": "H.R. 1520",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 2,
       "reports": 2,
       "top": [
@@ -803,7 +801,7 @@
     },
     "119-hr-8730": {
       "label": "H.R. 8730",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 14,
       "reports": 34,
       "top": [
@@ -1299,7 +1297,7 @@
     },
     "119-hr-2913": {
       "label": "H.R. 2913",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 1,
       "reports": 3,
       "top": [
@@ -1315,7 +1313,7 @@
     },
     "119-hr-3100": {
       "label": "H.R. 3100",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
@@ -1350,40 +1348,24 @@
     },
     "119-hr-4464": {
       "label": "H.R. 4464",
-      "checked_on": "2026-12-31",
-      "organizations": 5,
-      "reports": 14,
+      "checked_on": "2027-01-01",
+      "organizations": 4,
+      "reports": 8,
       "top": [
         {
-          "client": "PREMIER, INC.",
-          "reports": 5,
-          "hired": [],
-          "issue": "Health Issues",
-          "latest_url": "https://lda.gov/filings/public/filing/e4c35c60-3a7a-49a6-8edc-83a1721d2d50/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
           "client": "HEALTHCARE LEADERSHIP COUNCIL",
-          "reports": 4,
+          "reports": 3,
           "hired": [],
           "issue": "Health Issues",
           "latest_url": "https://lda.gov/filings/public/filing/c6060d9e-8ef2-44aa-8a08-702a00dba278/print/",
           "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
         },
         {
-          "client": "AMERICAN COLLEGE OF PREVENTIVE MEDICINE",
-          "reports": 2,
+          "client": "PREMIER, INC.",
+          "reports": 3,
           "hired": [],
-          "issue": "Budget/Appropriations",
-          "latest_url": "https://lda.gov/filings/public/filing/933187d3-1199-40af-b21e-3f8539d7c42d/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2025"
-        },
-        {
-          "client": "AMERICAN MEDICAL ASSOCIATION",
-          "reports": 2,
-          "hired": [],
-          "issue": "Budget/Appropriations",
-          "latest_url": "https://lda.gov/filings/public/filing/ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242/print/",
+          "issue": "Health Issues",
+          "latest_url": "https://lda.gov/filings/public/filing/e4c35c60-3a7a-49a6-8edc-83a1721d2d50/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
@@ -1393,76 +1375,44 @@
           "issue": "Health Issues",
           "latest_url": "https://lda.gov/filings/public/filing/3e406975-22d3-4e20-bce1-88984977adfc/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "AMERICAN MEDICAL ASSOCIATION",
+          "reports": 1,
+          "hired": [],
+          "issue": "Budget/Appropriations",
+          "latest_url": "https://lda.gov/filings/public/filing/ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         }
       ]
     },
     "119-hr-9640": {
       "label": "H.R. 9640",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-9600": {
       "label": "H.R. 9600",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-8483": {
       "label": "H.R. 8483",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-2102": {
       "label": "H.R. 2102",
-      "checked_on": "2026-12-31",
-      "organizations": 14,
-      "reports": 47,
+      "checked_on": "2027-01-01",
+      "organizations": 11,
+      "reports": 26,
       "top": [
-        {
-          "client": "DISABLED AMERICAN VETERANS",
-          "reports": 8,
-          "hired": [],
-          "issue": "Veterans",
-          "latest_url": "https://lda.gov/filings/public/filing/79a357d0-30b8-4918-8305-e63f86f6c9d1/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "MILITARY OFFICERS ASSOCIATION OF AMERICA",
-          "reports": 8,
-          "hired": [],
-          "issue": "Veterans",
-          "latest_url": "https://lda.gov/filings/public/filing/bcfc28e6-6d2a-4a16-bab4-392e2045928e/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "ASSOCIATION OF THE UNITED STATES ARMY, (INC.)",
-          "reports": 6,
-          "hired": [],
-          "issue": "Veterans",
-          "latest_url": "https://lda.gov/filings/public/filing/20257bde-2d69-408e-8ad6-868e46752466/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "IRAQ AND AFGHANISTAN VETERANS OF AMERICA INC",
-          "reports": 4,
-          "hired": [],
-          "issue": "Veterans",
-          "latest_url": "https://lda.gov/filings/public/filing/24f0dbfb-b7c4-4f53-9f4f-8482d8aeccc4/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "WOUNDED WARRIOR PROJECT",
-          "reports": 4,
-          "hired": [],
-          "issue": "Veterans",
-          "latest_url": "https://lda.gov/filings/public/filing/1e5c01ae-d853-40db-b33a-64963d9dfbb3/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
         {
           "client": "AIR FORCE SERGEANTS ASSOCIATION",
           "reports": 3,
@@ -1472,12 +1422,36 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
-          "client": "PARALYZED VETERANS OF AMERICA",
+          "client": "ASSOCIATION OF THE UNITED STATES ARMY, (INC.)",
           "reports": 3,
           "hired": [],
           "issue": "Veterans",
-          "latest_url": "https://lda.gov/filings/public/filing/14748bdb-1d41-4db8-8b57-2fc15c40c9de/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2025"
+          "latest_url": "https://lda.gov/filings/public/filing/20257bde-2d69-408e-8ad6-868e46752466/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "DISABLED AMERICAN VETERANS",
+          "reports": 3,
+          "hired": [],
+          "issue": "Veterans",
+          "latest_url": "https://lda.gov/filings/public/filing/79a357d0-30b8-4918-8305-e63f86f6c9d1/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "IRAQ AND AFGHANISTAN VETERANS OF AMERICA INC",
+          "reports": 3,
+          "hired": [],
+          "issue": "Veterans",
+          "latest_url": "https://lda.gov/filings/public/filing/24f0dbfb-b7c4-4f53-9f4f-8482d8aeccc4/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "MILITARY OFFICERS ASSOCIATION OF AMERICA",
+          "reports": 3,
+          "hired": [],
+          "issue": "Veterans",
+          "latest_url": "https://lda.gov/filings/public/filing/bcfc28e6-6d2a-4a16-bab4-392e2045928e/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
           "client": "PEACE OFFICERS RESEARCH ASSOCIATION OF CALIFORNIA",
@@ -1490,12 +1464,12 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
-          "client": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-          "reports": 2,
+          "client": "WOUNDED WARRIOR PROJECT",
+          "reports": 3,
           "hired": [],
-          "issue": "Taxation/Internal Revenue Code",
-          "latest_url": "https://lda.gov/filings/public/filing/75318bb9-327c-4cc6-a626-a9bb4a8a3a7f/print/",
-          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2025"
+          "issue": "Veterans",
+          "latest_url": "https://lda.gov/filings/public/filing/1e5c01ae-d853-40db-b33a-64963d9dfbb3/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
           "client": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
@@ -1522,14 +1496,6 @@
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
-          "client": "K9S FOR WARRIORS, INC.",
-          "reports": 1,
-          "hired": [],
-          "issue": "Veterans",
-          "latest_url": "https://lda.gov/filings/public/filing/b3245107-1c48-48a5-ada0-8213d392eb1b/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2025"
-        },
-        {
           "client": "MENTAL HEALTH ASSOCIATION OF NEW YORK CITY, INC. (DBA VIBRANT EMOTIONAL HEALTH)",
           "reports": 1,
           "hired": [
@@ -1543,13 +1509,13 @@
     },
     "119-hr-1013": {
       "label": "H.R. 1013",
-      "checked_on": "2026-12-31",
-      "organizations": 24,
-      "reports": 149,
+      "checked_on": "2027-01-01",
+      "organizations": 15,
+      "reports": 50,
       "top": [
         {
           "client": "TIAA",
-          "reports": 20,
+          "reports": 8,
           "hired": [
             "PORTERFIELD, FETTIG & SEARS, LLC"
           ],
@@ -1559,109 +1525,63 @@
         },
         {
           "client": "VANGUARD GROUP",
-          "reports": 14,
+          "reports": 6,
           "hired": [],
           "issue": "Financial Institutions/Investments/Securities",
           "latest_url": "https://lda.gov/filings/public/filing/6d56c67a-92fa-4a51-8903-1db112f5da68/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
-          "client": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
-          "reports": 13,
-          "hired": [],
-          "issue": "Financial Institutions/Investments/Securities",
-          "latest_url": "https://lda.gov/filings/public/filing/8f014c54-6909-4be7-a5a0-95cca38d9e80/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
-        },
-        {
-          "client": "T. ROWE PRICE GROUP, INC.",
-          "reports": 12,
-          "hired": [],
-          "issue": "Financial Institutions/Investments/Securities",
-          "latest_url": "https://lda.gov/filings/public/filing/948b9a26-e3a5-41cc-ab3f-0bb6406b082f/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "CHURCH ALLIANCE",
-          "reports": 10,
-          "hired": [
-            "K&L GATES, LLP"
-          ],
-          "issue": "Financial Institutions/Investments/Securities",
-          "latest_url": "https://lda.gov/filings/public/filing/e1d0bbf8-1b11-4bb0-b653-ac2b5ce4ebb5/print/",
-          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2025"
-        },
-        {
-          "client": "LPL FINANCIAL",
-          "reports": 9,
-          "hired": [],
-          "issue": "Retirement",
-          "latest_url": "https://lda.gov/filings/public/filing/8128904c-e48c-4329-b4e7-ed11e1d20bb5/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "AMERICAN SOCIETY OF PENSION PROFESSIONALS & ACTUARIES",
-          "reports": 7,
-          "hired": [],
-          "issue": "Retirement",
-          "latest_url": "https://lda.gov/filings/public/filing/04f8c964-0e92-4805-9db8-77330bb9b486/print/",
-          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
-        },
-        {
-          "client": "AMERIPRISE FINANCIAL, INC.",
-          "reports": 7,
-          "hired": [],
-          "issue": "Retirement",
-          "latest_url": "https://lda.gov/filings/public/filing/9b22a19b-a62c-4dd8-81a8-2a17e12e9635/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
           "client": "FRANKLIN TEMPLETON, INC. AND AFFILIATES (FORMERLY FRANKLIN RESOURCES, INC.)",
-          "reports": 7,
+          "reports": 4,
           "hired": [],
           "issue": "Financial Institutions/Investments/Securities",
           "latest_url": "https://lda.gov/filings/public/filing/3609a576-92b5-441a-8206-86ade62f9891/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
-          "client": "PRUDENTIAL FINANCIAL",
-          "reports": 7,
-          "hired": [
-            "PORTERFIELD, FETTIG & SEARS, LLC"
-          ],
+          "client": "T. ROWE PRICE GROUP, INC.",
+          "reports": 4,
+          "hired": [],
           "issue": "Financial Institutions/Investments/Securities",
-          "latest_url": "https://lda.gov/filings/public/filing/b8c41661-a0e9-492a-a6e2-7a539e6a996e/print/",
+          "latest_url": "https://lda.gov/filings/public/filing/948b9a26-e3a5-41cc-ab3f-0bb6406b082f/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
           "client": "AMERICAN ASSOCIATION FOR JUSTICE",
-          "reports": 6,
+          "reports": 3,
           "hired": [],
           "issue": "Financial Institutions/Investments/Securities",
           "latest_url": "https://lda.gov/filings/public/filing/3d207ca1-0d36-4dea-a158-ec7ef9193754/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
-          "client": "AMERICAN RETIREMENT ASSOCIATION",
-          "reports": 6,
-          "hired": [
-            "CGCN GROUP, LLC"
-          ],
-          "issue": "Financial Institutions/Investments/Securities",
-          "latest_url": "https://lda.gov/filings/public/filing/0e31351a-785b-4261-8f83-1811f675a887/print/",
-          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
+          "client": "AMERIPRISE FINANCIAL, INC.",
+          "reports": 3,
+          "hired": [],
+          "issue": "Retirement",
+          "latest_url": "https://lda.gov/filings/public/filing/9b22a19b-a62c-4dd8-81a8-2a17e12e9635/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
           "client": "GUARDIAN LIFE INSURANCE COMPANY OF AMERICA",
-          "reports": 6,
+          "reports": 3,
           "hired": [],
           "issue": "Retirement",
           "latest_url": "https://lda.gov/filings/public/filing/6e374eb2-7a54-4cff-99b4-714af27085be/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
+          "client": "LPL FINANCIAL",
+          "reports": 3,
+          "hired": [],
+          "issue": "Retirement",
+          "latest_url": "https://lda.gov/filings/public/filing/8128904c-e48c-4329-b4e7-ed11e1d20bb5/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
           "client": "NATIONAL COUNCIL ON TEACHER RETIREMENT 9370 STUDIO COURT ELK GROVE CA 95758",
-          "reports": 6,
+          "reports": 3,
           "hired": [
             "MR. PETER SNELL"
           ],
@@ -1670,18 +1590,62 @@
           "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
         },
         {
+          "client": "PRUDENTIAL FINANCIAL",
+          "reports": 3,
+          "hired": [
+            "PORTERFIELD, FETTIG & SEARS, LLC"
+          ],
+          "issue": "Financial Institutions/Investments/Securities",
+          "latest_url": "https://lda.gov/filings/public/filing/b8c41661-a0e9-492a-a6e2-7a539e6a996e/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
           "client": "WILLIS NORTH AMERICA INC.",
-          "reports": 6,
+          "reports": 3,
           "hired": [],
           "issue": "Retirement",
           "latest_url": "https://lda.gov/filings/public/filing/aa6e8d3b-0083-433e-b273-fc754083982f/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "AMERICAN RETIREMENT ASSOCIATION",
+          "reports": 2,
+          "hired": [
+            "CGCN GROUP, LLC"
+          ],
+          "issue": "Financial Institutions/Investments/Securities",
+          "latest_url": "https://lda.gov/filings/public/filing/0e31351a-785b-4261-8f83-1811f675a887/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
+        },
+        {
+          "client": "AMERICAN SOCIETY OF PENSION PROFESSIONALS & ACTUARIES",
+          "reports": 2,
+          "hired": [],
+          "issue": "Retirement",
+          "latest_url": "https://lda.gov/filings/public/filing/04f8c964-0e92-4805-9db8-77330bb9b486/print/",
+          "latest_period": "2nd Quarter (Apr 1 - June 30) 2026"
+        },
+        {
+          "client": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
+          "reports": 2,
+          "hired": [],
+          "issue": "Financial Institutions/Investments/Securities",
+          "latest_url": "https://lda.gov/filings/public/filing/8f014c54-6909-4be7-a5a0-95cca38d9e80/print/",
+          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
+        },
+        {
+          "client": "METLIFE GROUP, INC.",
+          "reports": 1,
+          "hired": [],
+          "issue": "Retirement",
+          "latest_url": "https://lda.gov/filings/public/filing/5f5dee77-57c1-4b6f-9c2c-8b3312569f3e/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         }
       ]
     },
     "119-hr-9612": {
       "label": "H.R. 9612",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 7,
       "reports": 9,
       "top": [
@@ -1747,13 +1711,21 @@
     },
     "119-hr-3978": {
       "label": "H.R. 3978",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 7,
-      "reports": 20,
+      "reports": 14,
       "top": [
         {
+          "client": "ENTERGY SERVICES LLC",
+          "reports": 3,
+          "hired": [],
+          "issue": "Energy/Nuclear",
+          "latest_url": "https://lda.gov/filings/public/filing/06dffd02-156c-4644-ab94-d663f3f728de/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
           "client": "OKLO INC.",
-          "reports": 6,
+          "reports": 3,
           "hired": [
             "HOLLAND & KNIGHT LLP"
           ],
@@ -1763,21 +1735,13 @@
         },
         {
           "client": "DOW CHEMICAL COMPANY DBA DOW",
-          "reports": 5,
+          "reports": 2,
           "hired": [
             "THE DOW CHEMICAL COMPANY, DBA DOW"
           ],
           "issue": "Energy/Nuclear",
           "latest_url": "https://lda.gov/filings/public/filing/685b927e-ab76-448b-a6e7-b0fee28ee9ad/print/",
           "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
-        },
-        {
-          "client": "ENTERGY SERVICES LLC",
-          "reports": 3,
-          "hired": [],
-          "issue": "Energy/Nuclear",
-          "latest_url": "https://lda.gov/filings/public/filing/06dffd02-156c-4644-ab94-d663f3f728de/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
           "client": "ORANO USA LLC (FORMERLY KNOWN AS AREVA NUCLEAR MATERIALS LLC)",
@@ -1955,9 +1919,9 @@
     },
     "119-hr-9340": {
       "label": "H.R. 9340",
-      "checked_on": "2026-12-31",
-      "organizations": 60,
-      "reports": 105,
+      "checked_on": "2027-01-01",
+      "organizations": 59,
+      "reports": 104,
       "top": [
         {
           "client": "ORACLE CORPORATION",
@@ -2091,7 +2055,7 @@
     },
     "119-hr-9576": {
       "label": "H.R. 9576",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -2107,9 +2071,9 @@
     },
     "119-hr-9497": {
       "label": "H.R. 9497",
-      "checked_on": "2026-12-31",
-      "organizations": 67,
-      "reports": 104,
+      "checked_on": "2027-01-01",
+      "organizations": 66,
+      "reports": 103,
       "top": [
         {
           "client": "QUINTESSENCE MARINE INC. D/B/A INVERSA LEATHERS",
@@ -2261,7 +2225,7 @@
     },
     "119-hr-10326": {
       "label": "H.R. 10326",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 2,
       "reports": 2,
       "top": [
@@ -2285,7 +2249,7 @@
     },
     "119-hr-9500": {
       "label": "H.R. 9500",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 2,
       "reports": 3,
       "top": [
@@ -2311,25 +2275,17 @@
     },
     "119-hr-2140": {
       "label": "H.R. 2140",
-      "checked_on": "2026-12-31",
-      "organizations": 7,
-      "reports": 19,
+      "checked_on": "2027-01-01",
+      "organizations": 5,
+      "reports": 9,
       "top": [
         {
           "client": "AMERICAN TRUCKING ASSOCIATIONS",
-          "reports": 7,
+          "reports": 3,
           "hired": [],
           "issue": "Environment/Superfund",
           "latest_url": "https://lda.gov/filings/public/filing/90e7648e-de26-4d62-ac2d-9a68d34ffe5a/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "CUMMINS INC",
-          "reports": 4,
-          "hired": [],
-          "issue": "Transportation",
-          "latest_url": "https://lda.gov/filings/public/filing/74181b92-385f-445d-aad2-59f5370551b5/print/",
-          "latest_period": "2nd Quarter (Apr 1 - June 30) 2025"
         },
         {
           "client": "CATERPILLAR INC",
@@ -2338,16 +2294,6 @@
           "issue": "Clean Air and Water (quality)",
           "latest_url": "https://lda.gov/filings/public/filing/b45f43b4-bd94-442f-b29c-568963e36a04/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "ENGINE MANUFACTURERS ASSOCIATION",
-          "reports": 2,
-          "hired": [
-            "CROWELL & MORING LLP"
-          ],
-          "issue": "Trucking/Shipping",
-          "latest_url": "https://lda.gov/filings/public/filing/ccbe8d4a-e296-439d-b68f-025497a0c68c/print/",
-          "latest_period": "2nd Quarter (Apr 1 - June 30) 2025"
         },
         {
           "client": "SIERRA CLUB",
@@ -2377,13 +2323,13 @@
     },
     "119-hr-4646": {
       "label": "H.R. 4646",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 1,
-      "reports": 5,
+      "reports": 3,
       "top": [
         {
           "client": "CITRUS COUNTY",
-          "reports": 5,
+          "reports": 3,
           "hired": [
             "ALCALDE & FAY"
           ],
@@ -2395,7 +2341,7 @@
     },
     "119-hr-8278": {
       "label": "H.R. 8278",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 5,
       "reports": 9,
       "top": [
@@ -2443,21 +2389,13 @@
     },
     "119-hr-2978": {
       "label": "H.R. 2978",
-      "checked_on": "2026-12-31",
-      "organizations": 12,
-      "reports": 36,
+      "checked_on": "2027-01-01",
+      "organizations": 9,
+      "reports": 20,
       "top": [
         {
-          "client": "CONSUMER BANKERS ASSOCIATION",
-          "reports": 6,
-          "hired": [],
-          "issue": "Banking",
-          "latest_url": "https://lda.gov/filings/public/filing/d6dd92a1-f29d-49ab-ac5d-c945e23aa35f/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
           "client": "FEDERAL HALL POLICY ADVISORS, LLC ON BEHALF OF DEFI EDUCATION FUND",
-          "reports": 6,
+          "reports": 4,
           "hired": [
             "GOLDSTEIN POLICY SOLUTIONS LLC"
           ],
@@ -2466,30 +2404,20 @@
           "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
         },
         {
+          "client": "CONSUMER BANKERS ASSOCIATION",
+          "reports": 3,
+          "hired": [],
+          "issue": "Banking",
+          "latest_url": "https://lda.gov/filings/public/filing/d6dd92a1-f29d-49ab-ac5d-c945e23aa35f/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
           "client": "AARP",
-          "reports": 4,
+          "reports": 2,
           "hired": [],
           "issue": "Financial Institutions/Investments/Securities",
           "latest_url": "https://lda.gov/filings/public/filing/5e947cad-7bb7-4291-bb48-85856b0c8c27/print/",
           "latest_period": "1st Quarter (Jan 1 - Mar 31) 2026"
-        },
-        {
-          "client": "SOLANA POLICY INSTITUTE",
-          "reports": 4,
-          "hired": [],
-          "issue": "Financial Institutions/Investments/Securities",
-          "latest_url": "https://lda.gov/filings/public/filing/cd5210a8-12b7-49c8-9628-f076ebbb3f63/print/",
-          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2025"
-        },
-        {
-          "client": "BLOCKCHAIN ASSOCIATION",
-          "reports": 3,
-          "hired": [
-            "GOLDSTEIN POLICY SOLUTIONS LLC"
-          ],
-          "issue": "Financial Institutions/Investments/Securities",
-          "latest_url": "https://lda.gov/filings/public/filing/58400bf9-34bd-44d7-bb0c-8ff7c77651a6/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2025"
         },
         {
           "client": "AMERICAN BANKERS ASSOCIATION",
@@ -2516,16 +2444,6 @@
           "issue": "Banking",
           "latest_url": "https://lda.gov/filings/public/filing/b071ff3e-4f9d-4232-8d2c-9b5e2eaefa8d/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "DEFI EDUCATION FUND",
-          "reports": 2,
-          "hired": [
-            "GOLDSTEIN POLICY SOLUTIONS LLC"
-          ],
-          "issue": "Financial Institutions/Investments/Securities",
-          "latest_url": "https://lda.gov/filings/public/filing/c4663569-f177-4de6-bfa5-a7c034ae6d56/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2025"
         },
         {
           "client": "INDEPENDENT COMMUNITY BANKERS OF AMERICA",
@@ -2555,7 +2473,7 @@
     },
     "119-hr-3276": {
       "label": "H.R. 3276",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
@@ -2666,7 +2584,7 @@
     },
     "119-s-4668": {
       "label": "S. 4668",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 54,
       "reports": 111,
       "top": [
@@ -2814,18 +2732,10 @@
     },
     "119-hr-7008": {
       "label": "H.R. 7008",
-      "checked_on": "2026-12-31",
-      "organizations": 12,
-      "reports": 23,
+      "checked_on": "2027-01-01",
+      "organizations": 11,
+      "reports": 19,
       "top": [
-        {
-          "client": "ASSOCIATED BUILDERS AND CONTRACTORS INC",
-          "reports": 4,
-          "hired": [],
-          "issue": "Environment/Superfund",
-          "latest_url": "https://lda.gov/filings/public/filing/241dbc3a-f495-47d7-b139-0b94a993cc7e/print/",
-          "latest_period": "4th Quarter (Oct 1 - Dec 31) 2025"
-        },
         {
           "client": "YWCA USA",
           "reports": 4,
@@ -3858,13 +3768,23 @@
     },
     "119-hr-1144": {
       "label": "H.R. 1144",
-      "checked_on": "2026-12-31",
-      "organizations": 9,
-      "reports": 43,
+      "checked_on": "2027-01-01",
+      "organizations": 8,
+      "reports": 23,
       "top": [
         {
+          "client": "CONFERENCE OF PROVINCIALS OF NORTH AMERICA",
+          "reports": 5,
+          "hired": [
+            "NATIONAL ADVOCACY CENTER OF THE SISTERS OF THE GOOD SHEPHERD"
+          ],
+          "issue": "Foreign Relations",
+          "latest_url": "https://lda.gov/filings/public/filing/d8b92f8f-6e75-4ced-92f1-a072e2e1d30a/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
           "client": "COVENANT HOUSE",
-          "reports": 12,
+          "reports": 5,
           "hired": [
             "UNCORKED ADVOCATES"
           ],
@@ -3874,25 +3794,15 @@
         },
         {
           "client": "AIR TRANSPORT ASSOCIATION OF AMERICA, INC. (D/B/A AIRLINES FOR AMERICA)",
-          "reports": 8,
+          "reports": 4,
           "hired": [],
           "issue": "Aviation/Airlines/Airports",
           "latest_url": "https://lda.gov/filings/public/filing/d864b0ff-413e-4a20-8368-907cbaeef379/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         },
         {
-          "client": "CONFERENCE OF PROVINCIALS OF NORTH AMERICA",
-          "reports": 8,
-          "hired": [
-            "NATIONAL ADVOCACY CENTER OF THE SISTERS OF THE GOOD SHEPHERD"
-          ],
-          "issue": "Foreign Relations",
-          "latest_url": "https://lda.gov/filings/public/filing/d8b92f8f-6e75-4ced-92f1-a072e2e1d30a/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
           "client": "CATHOLIC HEALTH ASSOCIATION OF THE UNITED STATES",
-          "reports": 6,
+          "reports": 3,
           "hired": [],
           "issue": "Civil Rights/Civil Liberties",
           "latest_url": "https://lda.gov/filings/public/filing/286c55a8-eace-4517-b7e0-23773ae23f2b/print/",
@@ -3900,7 +3810,7 @@
         },
         {
           "client": "GENERAL FEDERATION OF WOMEN'S CLUBS",
-          "reports": 5,
+          "reports": 3,
           "hired": [
             "UNIFIED SOLUTIONS, LLC"
           ],
@@ -3931,14 +3841,6 @@
           "issue": "Immigration",
           "latest_url": "https://lda.gov/filings/public/filing/d4cf6d3f-3e53-4f67-a32d-cecac3a8e294/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
-        {
-          "client": "PLANNED PARENTHOOD FEDERATION OF AMERICA INC",
-          "reports": 1,
-          "hired": [],
-          "issue": "Foreign Relations",
-          "latest_url": "https://lda.gov/filings/public/filing/64438ec7-29fd-406a-a0cb-526da024e393/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2025"
         }
       ]
     },
@@ -4653,7 +4555,7 @@
     },
     "119-hr-11373": {
       "label": "H.R. 11373",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
@@ -4856,7 +4758,7 @@
     },
     "119-hr-7273": {
       "label": "H.R. 7273",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 18,
       "reports": 49,
       "top": [
@@ -4994,7 +4896,7 @@
     },
     "119-hr-11424": {
       "label": "H.R. 11424",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
@@ -5156,7 +5058,7 @@
     },
     "119-hr-7613": {
       "label": "H.R. 7613",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 48,
       "reports": 126,
       "top": [
@@ -5296,14 +5198,14 @@
     },
     "119-hr-4931": {
       "label": "H.R. 4931",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-4035": {
       "label": "S. 4035",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 3,
       "reports": 7,
       "top": [
@@ -5341,7 +5243,7 @@
     },
     "119-s-2440": {
       "label": "S. 2440",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -5359,7 +5261,7 @@
     },
     "119-s-1262": {
       "label": "S. 1262",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -5377,7 +5279,7 @@
     },
     "119-s-277": {
       "label": "S. 277",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 1,
       "reports": 1,
       "top": [
@@ -5395,7 +5297,7 @@
     },
     "119-s-3923": {
       "label": "S. 3923",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 7,
       "reports": 18,
       "top": [
@@ -5469,52 +5371,31 @@
     },
     "119-s-296": {
       "label": "S. 296",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-620": {
       "label": "S. 620",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-1514": {
       "label": "S. 1514",
-      "checked_on": "2026-12-31",
-      "organizations": 1,
-      "reports": 5,
-      "top": [
-        {
-          "client": "UNITED STATES CAPITOL POLICE LABOR COMMITTEE",
-          "reports": 5,
-          "hired": [
-            "MCALLISTER & QUINN, LLC"
-          ],
-          "issue": "Budget/Appropriations",
-          "latest_url": "https://lda.gov/filings/public/filing/937a5b11-e28e-4a6a-a932-b6fe3dc7dcb1/print/",
-          "latest_period": "1st Quarter (Jan 1 - Mar 31) 2025"
-        }
-      ]
+      "checked_on": "2027-01-01",
+      "organizations": 0,
+      "reports": 0,
+      "top": []
     },
     "119-s-282": {
       "label": "S. 282",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 2,
-      "reports": 13,
+      "reports": 9,
       "top": [
-        {
-          "client": "THE TRUST FOR PUBLIC LAND",
-          "reports": 7,
-          "hired": [
-            "CONSERVATION PATHWAYS, LLC"
-          ],
-          "issue": "Natural Resources",
-          "latest_url": "https://lda.gov/filings/public/filing/db6efeb4-3d5d-42bc-90a1-d00d68554542/print/",
-          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
-        },
         {
           "client": "BACKCOUNTRY HUNTERS & ANGLERS",
           "reports": 6,
@@ -5522,53 +5403,63 @@
           "issue": "Natural Resources",
           "latest_url": "https://lda.gov/filings/public/filing/04a0f769-b8ae-4264-85f9-4e055301a45b/print/",
           "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
+        },
+        {
+          "client": "THE TRUST FOR PUBLIC LAND",
+          "reports": 3,
+          "hired": [
+            "CONSERVATION PATHWAYS, LLC"
+          ],
+          "issue": "Natural Resources",
+          "latest_url": "https://lda.gov/filings/public/filing/db6efeb4-3d5d-42bc-90a1-d00d68554542/print/",
+          "latest_period": "3rd Quarter (July 1 - Sep 30) 2026"
         }
       ]
     },
     "119-s-3467": {
       "label": "S. 3467",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hres-1705": {
       "label": "H. Res. 1705",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-71": {
       "label": "S. 71",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-5691": {
       "label": "S. 5691",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-s-6088": {
       "label": "S. 6088",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 0,
       "reports": 0,
       "top": []
     },
     "119-hr-6504": {
       "label": "H.R. 6504",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "organizations": 4,
-      "reports": 24,
+      "reports": 19,
       "top": [
         {
           "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-          "reports": 8,
+          "reports": 7,
           "hired": [],
           "issue": "Trade (domestic/foreign)",
           "latest_url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
@@ -5576,7 +5467,7 @@
         },
         {
           "client": "CINTAS",
-          "reports": 8,
+          "reports": 6,
           "hired": [],
           "issue": "Trade (domestic/foreign)",
           "latest_url": "https://lda.gov/filings/public/filing/d1226b83-d905-4570-ae02-ab1711be9f9e/print/",
@@ -5584,7 +5475,7 @@
         },
         {
           "client": "COALITION FOR A PROSPEROUS AMERICA",
-          "reports": 4,
+          "reports": 3,
           "hired": [],
           "issue": "Tariff (miscellaneous tariff bills)",
           "latest_url": "https://lda.gov/filings/public/filing/ce1afc39-c461-4283-a4aa-6dc79a722ed8/print/",
@@ -5592,7 +5483,7 @@
         },
         {
           "client": "NATIONAL RETAIL FEDERATION",
-          "reports": 4,
+          "reports": 3,
           "hired": [],
           "issue": "Trade (domestic/foreign)",
           "latest_url": "https://lda.gov/filings/public/filing/aea43440-147c-4991-a460-14851e24da4a/print/",
